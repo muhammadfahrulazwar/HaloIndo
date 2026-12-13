@@ -1,6 +1,6 @@
 // Original assessment items. Listening stimuli reuse exact course recordings,
 // not the lesson's scored questions. Objectives are practice, not certification.
-import {lessons} from './curriculum.js?v=0.10.0';
+import {lessons} from './curriculum.js?v=1.0.0';
 const bank={
  A1:{
  minutes:20,

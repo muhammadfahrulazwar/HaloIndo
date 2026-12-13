@@ -12,9 +12,10 @@ try:
         ctx=browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True)
         page=ctx.new_page();errors=[]
         page.on('pageerror',lambda e:errors.append(str(e)))
-        page.goto(base);page.get_by_role('heading',name='Level Exams').wait_for()
-        assert page.locator('.exam-card').count()==6
+        page.goto(base);page.get_by_role('heading',name='Selamat datang!').wait_for()
         assert page.locator('.level-card').count()==6
+        page.locator('.exam-shortcut').click();page.get_by_role('heading',name='Level Exams').wait_for()
+        assert page.locator('.exam-card').count()==6
         page.wait_for_function('!!navigator.serviceWorker.controller')
         for level in ('A1','A2','B1','B2','C1','C2'):
             page.goto(base+'#exam/'+level)
