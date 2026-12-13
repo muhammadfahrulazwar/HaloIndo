@@ -95,12 +95,24 @@ try:
         assert page.locator('.path-stage').count()==3
         assert page.locator('.level-card').count()==6
         assert page.locator('.study-card .primary').count()==1
+        assert page.locator('.study-card .primary').bounding_box()['y']+page.locator('.study-card .primary').bounding_box()['height']<page.locator('nav').bounding_box()['y']
+        assert page.locator('.quick-review').get_attribute('href')=='#cards'
+        assert page.locator('.overview-discovery .primary').get_attribute('href')=='#more/explore'
+        assert page.locator('.home-cover').get_attribute('src').endswith('conversation-atelier.webp')
+        route(page,'#progress')
+        assert page.locator('.level-breakdown-list>a').count()==6
+        route(page,'#cards')
+        page.locator('[data-flip]').click()
+        assert page.locator('.card-face [lang=en]').count()==1
+        page.locator('[data-flip]').click()
+        route(page,'#home')
         page.wait_for_function("document.querySelector('.home-cover').complete && document.querySelector('.home-cover').naturalWidth>0")
         page.wait_for_function("document.fonts.check('400 16px Halo Sans')")
         page.get_by_role('link',name='Explanation language: English').click()
         page.get_by_role('heading',name='Language',exact=True).wait_for()
         route(page,'#more')
         page.wait_for_function("document.querySelector('.more-hero-photo img').complete && document.querySelector('.more-hero-photo img').naturalWidth>0")
+        assert page.locator('.more-hero-photo img').get_attribute('src').endswith('archipelago-atelier.webp')
         manifest=page.evaluate("async()=>await (await fetch('manifest.webmanifest')).json()")
         assert [i['sizes'] for i in manifest['icons']]==['192x192','512x512','512x512']
         assert manifest['name']=='HaloIndo — Learn Indonesian' and manifest['short_name']=='HaloIndo'
@@ -119,7 +131,7 @@ try:
         context.set_offline(False)
         assert not errors,errors
         print('PASS v0.10.0 migration: progress, flashcards, saved articles, exam history/active timer, theme, voice, speed and audio bytes preserved')
-        print('PASS 22 routes × 4 widths in dark mode, 22 light mobile routes, section jumps and PWA icon offline')
+        print('PASS 22 routes × 4 widths in dark mode, 22 light mobile routes, section jumps, mobile primary action, level breakdown, flashcard reveal and PWA offline')
         # Screenshots are review artifacts, not new production assets.
         shots=ROOT/'redesign-screenshots';shots.mkdir(exist_ok=True)
         for w,h in [(390,844),(1280,900)]:
@@ -127,5 +139,14 @@ try:
             for name,path in [('overview','#home'),('course','#course/A1'),('lesson','#lesson/a1-01-01'),('vocabulary','#cards'),('progress','#progress'),('exam','#exam/A1'),('more','#more'),('explore','#more/explore')]:
                 route(page,path)
                 page.screenshot(path=str(shots/f'{w}-{name}.png'),full_page=False)
+            route(page,'#home')
+            page.locator('.path-section').scroll_into_view_if_needed()
+            page.screenshot(path=str(shots/f'{w}-path.png'),full_page=False)
+            route(page,'#more/appearance')
+            page.locator('input[name=more-theme][value=night]').check()
+            route(page,'#home')
+            page.screenshot(path=str(shots/f'{w}-dark.png'),full_page=False)
+            route(page,'#more/appearance')
+            page.locator('input[name=more-theme][value=classic]').check()
         browser.close()
 finally:server.shutdown()
