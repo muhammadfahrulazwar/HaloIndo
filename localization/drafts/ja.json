@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "locale": "ja",
+  "entries": {
+    "level.A1.name": {
+      "source": "Beginner",
+      "text": "入門",
+      "action": "translate"
+    },
+    "level.A1.goal": {
+      "source": "Introduce yourself and navigate simple everyday encounters.",
+      "text": "自己紹介をし、日常の簡単なやり取りができる。",
+      "action": "translate"
+    },
+    "level.A1.unit.1": {
+      "source": "First words",
+      "text": "最初の言葉",
+      "action": "translate"
+    },
+    "level.A1.unit.2": {
+      "source": "Numbers and prices",
+      "text": "数字と値段",
+      "action": "translate"
+    },
+    "level.A1.unit.3": {
+      "source": "Family and people",
+      "text": "家族と人々",
+      "action": "translate"
+    },
+    "level.A1.unit.4": {
+      "source": "Time and routines",
+      "text": "時間と日課",
+      "action": "translate"
+    },
+    "level.A1.unit.5": {
+      "source": "Food and drinks",
+      "text": "食べ物と飲み物",
+      "action": "translate"
+    },
+    "level.A1.unit.6": {
+      "source": "Places and directions",
+      "text": "場所と道案内",
+      "action": "translate"
+    },
+    "level.A1.unit.7": {
+      "source": "Shopping",
+      "text": "買い物",
+      "action": "translate"
+    },
+    "level.A1.unit.8": {
+      "source": "Home and objects",
+      "text": "家と物",
+      "action": "translate"
+    },
+    "level.A1.unit.9": {
+      "source": "Simple travel",
+      "text": "簡単な旅行",
+      "action": "translate"
+    },
+    "level.A1.unit.10": {
+      "source": "A1 review",
+      "text": "A1の復習",
+      "action": "translate"
+    },
+    "level.A2.name": {
+      "source": "Elementary",
+      "text": "初級",
+      "action": "translate"
+    },
+    "level.A2.goal": {
+      "source": "Handle familiar situations and communicate immediate needs.",
+      "text": "身近な場面に対応し、差し迫った必要を伝えられる。",
+      "action": "translate"
+    },
+    "level.A2.unit.1": {
+      "source": "Daily life",
+      "text": "日常生活",
+      "action": "translate"
+    },
+    "level.A2.unit.2": {
+      "source": "Health and wellbeing",
+      "text": "健康と心身の調子",
+      "action": "translate"
+    },
+    "level.A2.unit.3": {
+      "source": "Transport",
+      "text": "交通",
+      "action": "translate"
+    },
+    "level.A2.unit.4": {
+      "source": "At the market",
+      "text": "市場で",
+      "action": "translate"
+    },
+    "level.A2.unit.5": {
+      "source": "Making plans",
+      "text": "計画を立てる",
+      "action": "translate"
+    },
+    "level.A2.unit.6": {
+      "source": "Friends and invitations",
+      "text": "友人と招待",
+      "action": "translate"
+    },
+    "level.A2.unit.7": {
+      "source": "Past experiences",
+      "text": "過去の経験",
+      "action": "translate"
+    },
+    "level.A2.unit.8": {
+      "source": "School and work",
+      "text": "学校と仕事",
+      "action": "translate"
+    },
+    "level.A2.unit.9": {
+      "source": "Everyday services",
+      "text": "日常のサービス",
+      "action": "translate"
+    },
+    "level.A2.unit.10": {
+      "source": "A2 review",
+      "text": "A2の復習",
+      "action": "translate"
+    },
+    "level.B1.name": {
+      "source": "Intermediate",
+      "text": "中級",
+      "action": "translate"
+    },
+    "level.B1.goal": {
+      "source": "Communicate independently and explain familiar experiences and opinions.",
+      "text": "自立して会話し、身近な経験や意見を説明できる。",
+      "action": "translate"
+    },
+    "level.B1.unit.1": {
+      "source": "Stories and memories",
+      "text": "物語と思い出",
+      "action": "translate"
+    },
+    "level.B1.unit.2": {
+      "source": "Hobbies and interests",
+      "text": "趣味と関心",
+      "action": "translate"
+    },
+    "level.B1.unit.3": {
+      "source": "Travel problems",
+      "text": "旅行のトラブル",
+      "action": "translate"
+    },
+    "level.B1.unit.4": {
+      "source": "Workplace conversations",
+      "text": "職場での会話",
+      "action": "translate"
+    },
+    "level.B1.unit.5": {
+      "source": "Study and learning",
+      "text": "勉強と学習",
+      "action": "translate"
+    },
+    "level.B1.unit.6": {
+      "source": "News and information",
+      "text": "ニュースと情報",
+      "action": "translate"
+    },
+    "level.B1.unit.7": {
+      "source": "Culture and traditions",
+      "text": "文化と伝統",
+      "action": "translate"
+    },
+    "level.B1.unit.8": {
+      "source": "Giving advice",
+      "text": "アドバイスをする",
+      "action": "translate"
+    },
+    "level.B1.unit.9": {
+      "source": "Digital life",
+      "text": "デジタル生活",
+      "action": "translate"
+    },
+    "level.B1.unit.10": {
+      "source": "Community",
+      "text": "地域社会",
+      "action": "translate"
+    },
+    "level.B1.unit.11": {
+      "source": "Agreeing and disagreeing",
+      "text": "賛成と反対",
+      "action": "translate"
+    },
+    "level.B1.unit.12": {
+      "source": "B1 review",
+      "text": "B1の復習",
+      "action": "translate"
+    },
+    "level.B2.name": {
+      "source": "Upper intermediate",
+      "text": "中上級",
+      "action": "translate"
+    },
+    "level.B2.goal": {
+      "source": "Discuss complex subjects and adapt language to social and professional contexts.",
+      "text": "複雑な話題を議論し、社会的・職業的な場面に合わせて言葉を使える。",
+      "action": "translate"
+    },
+    "level.B2.unit.1": {
+      "source": "Professional communication",
+      "text": "職業上のコミュニケーション",
+      "action": "translate"
+    },
+    "level.B2.unit.2": {
+      "source": "Education and careers",
+      "text": "教育とキャリア",
+      "action": "translate"
+    },
+    "level.B2.unit.3": {
+      "source": "Public services",
+      "text": "公共サービス",
+      "action": "translate"
+    },
+    "level.B2.unit.4": {
+      "source": "Media literacy",
+      "text": "メディアリテラシー",
+      "action": "translate"
+    },
+    "level.B2.unit.5": {
+      "source": "Social issues",
+      "text": "社会問題",
+      "action": "translate"
+    },
+    "level.B2.unit.6": {
+      "source": "Environment",
+      "text": "環境",
+      "action": "translate"
+    },
+    "level.B2.unit.7": {
+      "source": "Business communication",
+      "text": "ビジネスコミュニケーション",
+      "action": "translate"
+    },
+    "level.B2.unit.8": {
+      "source": "Persuasion and negotiation",
+      "text": "説得と交渉",
+      "action": "translate"
+    },
+    "level.B2.unit.9": {
+      "source": "Formal writing",
+      "text": "フォーマルな文章",
+      "action": "translate"
+    },
+    "level.B2.unit.10": {
+      "source": "Presentations",
+      "text": "プレゼンテーション",
+      "action": "translate"
+    },
+    "level.B2.unit.11": {
+      "source": "Language and identity",
+      "text": "言語とアイデンティティ",
+      "action": "translate"
+    },
+    "level.B2.unit.12": {
+      "source": "B2 review",
+      "text": "B2の復習",
+      "action": "translate"
+    },
+    "level.C1.name": {
+      "source": "Advanced",
+      "text": "上級",
+      "action": "translate"
+    },
+    "level.C1.goal": {
+      "source": "Express sophisticated ideas fluently in academic, social and professional settings.",
+      "text": "学術的・社会的・職業的な場面で高度な考えを流暢に表現できる。",
+      "action": "translate"
+    },
+    "level.C1.unit.1": {
+      "source": "Academic reading",
+      "text": "学術的読解",
+      "action": "translate"
+    },
+    "level.C1.unit.2": {
+      "source": "Argumentation",
+      "text": "論証",
+      "action": "translate"
+    },
+    "level.C1.unit.3": {
+      "source": "Professional reports",
+      "text": "業務報告書",
+      "action": "translate"
+    },
+    "level.C1.unit.4": {
+      "source": "Research and evidence",
+      "text": "研究と根拠",
+      "action": "translate"
+    },
+    "level.C1.unit.5": {
+      "source": "Rhetoric and nuance",
+      "text": "修辞とニュアンス",
+      "action": "translate"
+    },
+    "level.C1.unit.6": {
+      "source": "Formal correspondence",
+      "text": "正式な書簡",
+      "action": "translate"
+    },
+    "level.C1.unit.7": {
+      "source": "Literary analysis",
+      "text": "文学分析",
+      "action": "translate"
+    },
+    "level.C1.unit.8": {
+      "source": "Public discourse",
+      "text": "公共の言説",
+      "action": "translate"
+    },
+    "level.C1.unit.9": {
+      "source": "Regional variation and register",
+      "text": "地域差と文体",
+      "action": "translate"
+    },
+    "level.C1.unit.10": {
+      "source": "C1 review",
+      "text": "C1の復習",
+      "action": "translate"
+    },
+    "level.C2.name": {
+      "source": "Proficient",
+      "text": "熟達",
+      "action": "translate"
+    },
+    "level.C2.goal": {
+      "source": "Understand nuanced language across contexts and communicate with precision.",
+      "text": "さまざまな場面の微妙な言語表現を理解し、正確に伝えられる。",
+      "action": "translate"
+    },
+    "level.C2.unit.1": {
+      "source": "Advanced idiom",
+      "text": "高度な慣用表現",
+      "action": "translate"
+    },
+    "level.C2.unit.2": {
+      "source": "Literature and interpretation",
+      "text": "文学と解釈",
+      "action": "translate"
+    },
+    "level.C2.unit.3": {
+      "source": "Specialist texts",
+      "text": "専門的な文章",
+      "action": "translate"
+    },
+    "level.C2.unit.4": {
+      "source": "Critical discourse",
+      "text": "批判的言説",
+      "action": "translate"
+    },
+    "level.C2.unit.5": {
+      "source": "Translation and register",
+      "text": "翻訳と文体",
+      "action": "translate"
+    },
+    "level.C2.unit.6": {
+      "source": "Cultural nuance",
+      "text": "文化的ニュアンス",
+      "action": "translate"
+    },
+    "level.C2.unit.7": {
+      "source": "Extended academic writing",
+      "text": "長い学術文章",
+      "action": "translate"
+    },
+    "level.C2.unit.8": {
+      "source": "Extended presentations",
+      "text": "長時間の発表",
+      "action": "translate"
+    },
+    "level.C2.unit.9": {
+      "source": "Synthesis and debate",
+      "text": "総合と討論",
+      "action": "translate"
+    },
+    "level.C2.unit.10": {
+      "source": "C2 review",
+      "text": "C2の復習",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.title": {
+      "source": "Hello!",
+      "text": "こんにちは！",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.subtitle": {
+      "source": "Greet someone and respond politely.",
+      "text": "あいさつをし、丁寧に答えましょう。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.0": {
+      "source": "Good morning!",
+      "text": "おはようございます！",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.1": {
+      "source": "Good morning! How are you?",
+      "text": "おはようございます！お元気ですか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.2": {
+      "source": "Fine, thank you.",
+      "text": "元気です。ありがとうございます。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.3": {
+      "source": "You’re welcome.",
+      "text": "どういたしまして。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.title": {
+      "source": "Greetings change with the time of day.",
+      "text": "あいさつは時間帯によって変わります。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.body": {
+      "source": "Selamat pagi is used in the morning, selamat siang around midday, selamat sore in the late afternoon, and selamat malam in the evening.",
+      "text": "Selamat pagi は朝、selamat siang は正午ごろ、selamat sore は午後遅く、selamat malam は夜に使います。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.title": {
+      "source": "A polite response",
+      "text": "丁寧な返事",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.body": {
+      "source": "Apa kabar? asks how someone is. Baik, terima kasih is a useful answer.",
+      "text": "Apa kabar? は相手の調子を尋ねる表現です。Baik, terima kasih は便利な返事です。",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.0": {
+      "source": "Hello",
+      "text": "こんにちは",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.1": {
+      "source": "Good morning",
+      "text": "おはようございます",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.2": {
+      "source": "Good day (around midday)",
+      "text": "こんにちは（正午ごろ）",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.3": {
+      "source": "Good afternoon (late)",
+      "text": "こんにちは（午後遅く）",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.4": {
+      "source": "Good evening",
+      "text": "こんばんは",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.5": {
+      "source": "How are you?",
+      "text": "お元気ですか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.6": {
+      "source": "Fine / good",
+      "text": "元気／良い",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.7": {
+      "source": "Thank you",
+      "text": "ありがとうございます",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.8": {
+      "source": "You’re welcome",
+      "text": "どういたしまして",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.question": {
+      "source": "How do you say “Good morning”?",
+      "text": "「おはようございます」はインドネシア語で何と言いますか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.option.0": {
+      "source": "Selamat malam",
+      "text": "Selamat malam",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.1": {
+      "source": "Selamat pagi",
+      "text": "Selamat pagi",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.2": {
+      "source": "Apa kabar?",
+      "text": "Apa kabar?",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.question": {
+      "source": "Someone says “Terima kasih.” A polite reply is…",
+      "text": "相手が「Terima kasih.」と言いました。丁寧な返事は…",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.1.option.0": {
+      "source": "Sama-sama",
+      "text": "Sama-sama",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.1": {
+      "source": "Selamat sore",
+      "text": "Selamat sore",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.2": {
+      "source": "Halo",
+      "text": "Halo",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.2.question": {
+      "source": "What does “Apa kabar?” mean?",
+      "text": "「Apa kabar?」はどういう意味ですか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.0": {
+      "source": "Where are you?",
+      "text": "どこにいますか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.1": {
+      "source": "What is your name?",
+      "text": "お名前は何ですか？",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.2": {
+      "source": "How are you?",
+      "text": "お元気ですか？",
+      "action": "translate"
+    }
+  }
+}

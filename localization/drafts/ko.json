@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "locale": "ko",
+  "entries": {
+    "level.A1.name": {
+      "source": "Beginner",
+      "text": "입문",
+      "action": "translate"
+    },
+    "level.A1.goal": {
+      "source": "Introduce yourself and navigate simple everyday encounters.",
+      "text": "자기소개를 하고 간단한 일상 상황에 대처합니다.",
+      "action": "translate"
+    },
+    "level.A1.unit.1": {
+      "source": "First words",
+      "text": "첫 단어",
+      "action": "translate"
+    },
+    "level.A1.unit.2": {
+      "source": "Numbers and prices",
+      "text": "숫자와 가격",
+      "action": "translate"
+    },
+    "level.A1.unit.3": {
+      "source": "Family and people",
+      "text": "가족과 사람",
+      "action": "translate"
+    },
+    "level.A1.unit.4": {
+      "source": "Time and routines",
+      "text": "시간과 일과",
+      "action": "translate"
+    },
+    "level.A1.unit.5": {
+      "source": "Food and drinks",
+      "text": "음식과 음료",
+      "action": "translate"
+    },
+    "level.A1.unit.6": {
+      "source": "Places and directions",
+      "text": "장소와 길 안내",
+      "action": "translate"
+    },
+    "level.A1.unit.7": {
+      "source": "Shopping",
+      "text": "쇼핑",
+      "action": "translate"
+    },
+    "level.A1.unit.8": {
+      "source": "Home and objects",
+      "text": "집과 사물",
+      "action": "translate"
+    },
+    "level.A1.unit.9": {
+      "source": "Simple travel",
+      "text": "간단한 여행",
+      "action": "translate"
+    },
+    "level.A1.unit.10": {
+      "source": "A1 review",
+      "text": "A1 복습",
+      "action": "translate"
+    },
+    "level.A2.name": {
+      "source": "Elementary",
+      "text": "초급",
+      "action": "translate"
+    },
+    "level.A2.goal": {
+      "source": "Handle familiar situations and communicate immediate needs.",
+      "text": "익숙한 상황에 대처하고 즉각적인 필요를 전달합니다.",
+      "action": "translate"
+    },
+    "level.A2.unit.1": {
+      "source": "Daily life",
+      "text": "일상생활",
+      "action": "translate"
+    },
+    "level.A2.unit.2": {
+      "source": "Health and wellbeing",
+      "text": "건강과 웰빙",
+      "action": "translate"
+    },
+    "level.A2.unit.3": {
+      "source": "Transport",
+      "text": "교통",
+      "action": "translate"
+    },
+    "level.A2.unit.4": {
+      "source": "At the market",
+      "text": "시장에서",
+      "action": "translate"
+    },
+    "level.A2.unit.5": {
+      "source": "Making plans",
+      "text": "계획 세우기",
+      "action": "translate"
+    },
+    "level.A2.unit.6": {
+      "source": "Friends and invitations",
+      "text": "친구와 초대",
+      "action": "translate"
+    },
+    "level.A2.unit.7": {
+      "source": "Past experiences",
+      "text": "과거 경험",
+      "action": "translate"
+    },
+    "level.A2.unit.8": {
+      "source": "School and work",
+      "text": "학교와 직장",
+      "action": "translate"
+    },
+    "level.A2.unit.9": {
+      "source": "Everyday services",
+      "text": "일상 서비스",
+      "action": "translate"
+    },
+    "level.A2.unit.10": {
+      "source": "A2 review",
+      "text": "A2 복습",
+      "action": "translate"
+    },
+    "level.B1.name": {
+      "source": "Intermediate",
+      "text": "중급",
+      "action": "translate"
+    },
+    "level.B1.goal": {
+      "source": "Communicate independently and explain familiar experiences and opinions.",
+      "text": "독립적으로 의사소통하고 익숙한 경험과 의견을 설명합니다.",
+      "action": "translate"
+    },
+    "level.B1.unit.1": {
+      "source": "Stories and memories",
+      "text": "이야기와 추억",
+      "action": "translate"
+    },
+    "level.B1.unit.2": {
+      "source": "Hobbies and interests",
+      "text": "취미와 관심사",
+      "action": "translate"
+    },
+    "level.B1.unit.3": {
+      "source": "Travel problems",
+      "text": "여행 중 문제",
+      "action": "translate"
+    },
+    "level.B1.unit.4": {
+      "source": "Workplace conversations",
+      "text": "직장 대화",
+      "action": "translate"
+    },
+    "level.B1.unit.5": {
+      "source": "Study and learning",
+      "text": "공부와 학습",
+      "action": "translate"
+    },
+    "level.B1.unit.6": {
+      "source": "News and information",
+      "text": "뉴스와 정보",
+      "action": "translate"
+    },
+    "level.B1.unit.7": {
+      "source": "Culture and traditions",
+      "text": "문화와 전통",
+      "action": "translate"
+    },
+    "level.B1.unit.8": {
+      "source": "Giving advice",
+      "text": "조언하기",
+      "action": "translate"
+    },
+    "level.B1.unit.9": {
+      "source": "Digital life",
+      "text": "디지털 생활",
+      "action": "translate"
+    },
+    "level.B1.unit.10": {
+      "source": "Community",
+      "text": "지역사회",
+      "action": "translate"
+    },
+    "level.B1.unit.11": {
+      "source": "Agreeing and disagreeing",
+      "text": "동의와 반대",
+      "action": "translate"
+    },
+    "level.B1.unit.12": {
+      "source": "B1 review",
+      "text": "B1 복습",
+      "action": "translate"
+    },
+    "level.B2.name": {
+      "source": "Upper intermediate",
+      "text": "중상급",
+      "action": "translate"
+    },
+    "level.B2.goal": {
+      "source": "Discuss complex subjects and adapt language to social and professional contexts.",
+      "text": "복잡한 주제를 논의하고 사회적·직업적 상황에 맞게 언어를 사용합니다.",
+      "action": "translate"
+    },
+    "level.B2.unit.1": {
+      "source": "Professional communication",
+      "text": "직업적 의사소통",
+      "action": "translate"
+    },
+    "level.B2.unit.2": {
+      "source": "Education and careers",
+      "text": "교육과 진로",
+      "action": "translate"
+    },
+    "level.B2.unit.3": {
+      "source": "Public services",
+      "text": "공공 서비스",
+      "action": "translate"
+    },
+    "level.B2.unit.4": {
+      "source": "Media literacy",
+      "text": "미디어 이해력",
+      "action": "translate"
+    },
+    "level.B2.unit.5": {
+      "source": "Social issues",
+      "text": "사회 문제",
+      "action": "translate"
+    },
+    "level.B2.unit.6": {
+      "source": "Environment",
+      "text": "환경",
+      "action": "translate"
+    },
+    "level.B2.unit.7": {
+      "source": "Business communication",
+      "text": "비즈니스 의사소통",
+      "action": "translate"
+    },
+    "level.B2.unit.8": {
+      "source": "Persuasion and negotiation",
+      "text": "설득과 협상",
+      "action": "translate"
+    },
+    "level.B2.unit.9": {
+      "source": "Formal writing",
+      "text": "격식체 글쓰기",
+      "action": "translate"
+    },
+    "level.B2.unit.10": {
+      "source": "Presentations",
+      "text": "발표",
+      "action": "translate"
+    },
+    "level.B2.unit.11": {
+      "source": "Language and identity",
+      "text": "언어와 정체성",
+      "action": "translate"
+    },
+    "level.B2.unit.12": {
+      "source": "B2 review",
+      "text": "B2 복습",
+      "action": "translate"
+    },
+    "level.C1.name": {
+      "source": "Advanced",
+      "text": "고급",
+      "action": "translate"
+    },
+    "level.C1.goal": {
+      "source": "Express sophisticated ideas fluently in academic, social and professional settings.",
+      "text": "학문적·사회적·직업적 상황에서 복합적인 생각을 유창하게 표현합니다.",
+      "action": "translate"
+    },
+    "level.C1.unit.1": {
+      "source": "Academic reading",
+      "text": "학술 독해",
+      "action": "translate"
+    },
+    "level.C1.unit.2": {
+      "source": "Argumentation",
+      "text": "논증",
+      "action": "translate"
+    },
+    "level.C1.unit.3": {
+      "source": "Professional reports",
+      "text": "업무 보고서",
+      "action": "translate"
+    },
+    "level.C1.unit.4": {
+      "source": "Research and evidence",
+      "text": "연구와 근거",
+      "action": "translate"
+    },
+    "level.C1.unit.5": {
+      "source": "Rhetoric and nuance",
+      "text": "수사법과 뉘앙스",
+      "action": "translate"
+    },
+    "level.C1.unit.6": {
+      "source": "Formal correspondence",
+      "text": "공식 서신",
+      "action": "translate"
+    },
+    "level.C1.unit.7": {
+      "source": "Literary analysis",
+      "text": "문학 분석",
+      "action": "translate"
+    },
+    "level.C1.unit.8": {
+      "source": "Public discourse",
+      "text": "공적 담론",
+      "action": "translate"
+    },
+    "level.C1.unit.9": {
+      "source": "Regional variation and register",
+      "text": "지역적 변이와 언어 사용역",
+      "action": "translate"
+    },
+    "level.C1.unit.10": {
+      "source": "C1 review",
+      "text": "C1 복습",
+      "action": "translate"
+    },
+    "level.C2.name": {
+      "source": "Proficient",
+      "text": "숙달",
+      "action": "translate"
+    },
+    "level.C2.goal": {
+      "source": "Understand nuanced language across contexts and communicate with precision.",
+      "text": "다양한 맥락에서 미묘한 표현을 이해하고 정확하게 의사소통합니다.",
+      "action": "translate"
+    },
+    "level.C2.unit.1": {
+      "source": "Advanced idiom",
+      "text": "고급 관용표현",
+      "action": "translate"
+    },
+    "level.C2.unit.2": {
+      "source": "Literature and interpretation",
+      "text": "문학과 해석",
+      "action": "translate"
+    },
+    "level.C2.unit.3": {
+      "source": "Specialist texts",
+      "text": "전문 분야 글",
+      "action": "translate"
+    },
+    "level.C2.unit.4": {
+      "source": "Critical discourse",
+      "text": "비판적 담론",
+      "action": "translate"
+    },
+    "level.C2.unit.5": {
+      "source": "Translation and register",
+      "text": "번역과 언어 사용역",
+      "action": "translate"
+    },
+    "level.C2.unit.6": {
+      "source": "Cultural nuance",
+      "text": "문화적 뉘앙스",
+      "action": "translate"
+    },
+    "level.C2.unit.7": {
+      "source": "Extended academic writing",
+      "text": "긴 학술적 글쓰기",
+      "action": "translate"
+    },
+    "level.C2.unit.8": {
+      "source": "Extended presentations",
+      "text": "긴 발표",
+      "action": "translate"
+    },
+    "level.C2.unit.9": {
+      "source": "Synthesis and debate",
+      "text": "종합과 토론",
+      "action": "translate"
+    },
+    "level.C2.unit.10": {
+      "source": "C2 review",
+      "text": "C2 복습",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.title": {
+      "source": "Hello!",
+      "text": "안녕하세요!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.subtitle": {
+      "source": "Greet someone and respond politely.",
+      "text": "인사하고 정중하게 대답해 보세요.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.0": {
+      "source": "Good morning!",
+      "text": "좋은 아침입니다!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.1": {
+      "source": "Good morning! How are you?",
+      "text": "좋은 아침입니다! 잘 지내세요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.2": {
+      "source": "Fine, thank you.",
+      "text": "잘 지내요, 감사합니다.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.3": {
+      "source": "You’re welcome.",
+      "text": "천만에요.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.title": {
+      "source": "Greetings change with the time of day.",
+      "text": "인사말은 시간대에 따라 달라집니다.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.body": {
+      "source": "Selamat pagi is used in the morning, selamat siang around midday, selamat sore in the late afternoon, and selamat malam in the evening.",
+      "text": "Selamat pagi는 아침에, selamat siang은 정오 무렵에, selamat sore는 늦은 오후에, selamat malam은 저녁에 사용합니다.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.title": {
+      "source": "A polite response",
+      "text": "정중한 대답",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.body": {
+      "source": "Apa kabar? asks how someone is. Baik, terima kasih is a useful answer.",
+      "text": "Apa kabar?는 상대방의 안부를 묻는 표현입니다. Baik, terima kasih는 유용한 대답입니다.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.0": {
+      "source": "Hello",
+      "text": "안녕하세요",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.1": {
+      "source": "Good morning",
+      "text": "좋은 아침입니다",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.2": {
+      "source": "Good day (around midday)",
+      "text": "안녕하세요 (정오 무렵)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.3": {
+      "source": "Good afternoon (late)",
+      "text": "안녕하세요 (늦은 오후)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.4": {
+      "source": "Good evening",
+      "text": "안녕하세요 (저녁)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.5": {
+      "source": "How are you?",
+      "text": "잘 지내세요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.6": {
+      "source": "Fine / good",
+      "text": "잘 지냄 / 좋음",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.7": {
+      "source": "Thank you",
+      "text": "감사합니다",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.8": {
+      "source": "You’re welcome",
+      "text": "천만에요",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.question": {
+      "source": "How do you say “Good morning”?",
+      "text": "“좋은 아침입니다”를 인도네시아어로 어떻게 말하나요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.option.0": {
+      "source": "Selamat malam",
+      "text": "Selamat malam",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.1": {
+      "source": "Selamat pagi",
+      "text": "Selamat pagi",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.2": {
+      "source": "Apa kabar?",
+      "text": "Apa kabar?",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.question": {
+      "source": "Someone says “Terima kasih.” A polite reply is…",
+      "text": "상대가 “Terima kasih.”라고 말했습니다. 정중한 대답은…",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.1.option.0": {
+      "source": "Sama-sama",
+      "text": "Sama-sama",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.1": {
+      "source": "Selamat sore",
+      "text": "Selamat sore",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.2": {
+      "source": "Halo",
+      "text": "Halo",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.2.question": {
+      "source": "What does “Apa kabar?” mean?",
+      "text": "“Apa kabar?”는 무슨 뜻인가요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.0": {
+      "source": "Where are you?",
+      "text": "어디에 있나요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.1": {
+      "source": "What is your name?",
+      "text": "이름이 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.2": {
+      "source": "How are you?",
+      "text": "잘 지내세요?",
+      "action": "translate"
+    }
+  }
+}

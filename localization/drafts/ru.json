@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "locale": "ru",
+  "entries": {
+    "level.A1.name": {
+      "source": "Beginner",
+      "text": "Начальный",
+      "action": "translate"
+    },
+    "level.A1.goal": {
+      "source": "Introduce yourself and navigate simple everyday encounters.",
+      "text": "Представляйтесь и справляйтесь с простыми повседневными ситуациями общения.",
+      "action": "translate"
+    },
+    "level.A1.unit.1": {
+      "source": "First words",
+      "text": "Первые слова",
+      "action": "translate"
+    },
+    "level.A1.unit.2": {
+      "source": "Numbers and prices",
+      "text": "Числа и цены",
+      "action": "translate"
+    },
+    "level.A1.unit.3": {
+      "source": "Family and people",
+      "text": "Семья и люди",
+      "action": "translate"
+    },
+    "level.A1.unit.4": {
+      "source": "Time and routines",
+      "text": "Время и распорядок дня",
+      "action": "translate"
+    },
+    "level.A1.unit.5": {
+      "source": "Food and drinks",
+      "text": "Еда и напитки",
+      "action": "translate"
+    },
+    "level.A1.unit.6": {
+      "source": "Places and directions",
+      "text": "Места и ориентирование",
+      "action": "translate"
+    },
+    "level.A1.unit.7": {
+      "source": "Shopping",
+      "text": "Покупки",
+      "action": "translate"
+    },
+    "level.A1.unit.8": {
+      "source": "Home and objects",
+      "text": "Дом и предметы",
+      "action": "translate"
+    },
+    "level.A1.unit.9": {
+      "source": "Simple travel",
+      "text": "Простые путешествия",
+      "action": "translate"
+    },
+    "level.A1.unit.10": {
+      "source": "A1 review",
+      "text": "Повторение A1",
+      "action": "translate"
+    },
+    "level.A2.name": {
+      "source": "Elementary",
+      "text": "Базовый",
+      "action": "translate"
+    },
+    "level.A2.goal": {
+      "source": "Handle familiar situations and communicate immediate needs.",
+      "text": "Справляйтесь со знакомыми ситуациями и сообщайте о насущных потребностях.",
+      "action": "translate"
+    },
+    "level.A2.unit.1": {
+      "source": "Daily life",
+      "text": "Повседневная жизнь",
+      "action": "translate"
+    },
+    "level.A2.unit.2": {
+      "source": "Health and wellbeing",
+      "text": "Здоровье и благополучие",
+      "action": "translate"
+    },
+    "level.A2.unit.3": {
+      "source": "Transport",
+      "text": "Транспорт",
+      "action": "translate"
+    },
+    "level.A2.unit.4": {
+      "source": "At the market",
+      "text": "На рынке",
+      "action": "translate"
+    },
+    "level.A2.unit.5": {
+      "source": "Making plans",
+      "text": "Планирование",
+      "action": "translate"
+    },
+    "level.A2.unit.6": {
+      "source": "Friends and invitations",
+      "text": "Друзья и приглашения",
+      "action": "translate"
+    },
+    "level.A2.unit.7": {
+      "source": "Past experiences",
+      "text": "Прошлый опыт",
+      "action": "translate"
+    },
+    "level.A2.unit.8": {
+      "source": "School and work",
+      "text": "Учёба и работа",
+      "action": "translate"
+    },
+    "level.A2.unit.9": {
+      "source": "Everyday services",
+      "text": "Повседневные услуги",
+      "action": "translate"
+    },
+    "level.A2.unit.10": {
+      "source": "A2 review",
+      "text": "Повторение A2",
+      "action": "translate"
+    },
+    "level.B1.name": {
+      "source": "Intermediate",
+      "text": "Средний",
+      "action": "translate"
+    },
+    "level.B1.goal": {
+      "source": "Communicate independently and explain familiar experiences and opinions.",
+      "text": "Общайтесь самостоятельно и объясняйте знакомый опыт и мнения.",
+      "action": "translate"
+    },
+    "level.B1.unit.1": {
+      "source": "Stories and memories",
+      "text": "Истории и воспоминания",
+      "action": "translate"
+    },
+    "level.B1.unit.2": {
+      "source": "Hobbies and interests",
+      "text": "Увлечения и интересы",
+      "action": "translate"
+    },
+    "level.B1.unit.3": {
+      "source": "Travel problems",
+      "text": "Проблемы в путешествиях",
+      "action": "translate"
+    },
+    "level.B1.unit.4": {
+      "source": "Workplace conversations",
+      "text": "Разговоры на работе",
+      "action": "translate"
+    },
+    "level.B1.unit.5": {
+      "source": "Study and learning",
+      "text": "Учёба и обучение",
+      "action": "translate"
+    },
+    "level.B1.unit.6": {
+      "source": "News and information",
+      "text": "Новости и информация",
+      "action": "translate"
+    },
+    "level.B1.unit.7": {
+      "source": "Culture and traditions",
+      "text": "Культура и традиции",
+      "action": "translate"
+    },
+    "level.B1.unit.8": {
+      "source": "Giving advice",
+      "text": "Советы",
+      "action": "translate"
+    },
+    "level.B1.unit.9": {
+      "source": "Digital life",
+      "text": "Цифровая жизнь",
+      "action": "translate"
+    },
+    "level.B1.unit.10": {
+      "source": "Community",
+      "text": "Сообщество",
+      "action": "translate"
+    },
+    "level.B1.unit.11": {
+      "source": "Agreeing and disagreeing",
+      "text": "Согласие и несогласие",
+      "action": "translate"
+    },
+    "level.B1.unit.12": {
+      "source": "B1 review",
+      "text": "Повторение B1",
+      "action": "translate"
+    },
+    "level.B2.name": {
+      "source": "Upper intermediate",
+      "text": "Выше среднего",
+      "action": "translate"
+    },
+    "level.B2.goal": {
+      "source": "Discuss complex subjects and adapt language to social and professional contexts.",
+      "text": "Обсуждайте сложные темы и адаптируйте речь к социальным и профессиональным ситуациям.",
+      "action": "translate"
+    },
+    "level.B2.unit.1": {
+      "source": "Professional communication",
+      "text": "Профессиональная коммуникация",
+      "action": "translate"
+    },
+    "level.B2.unit.2": {
+      "source": "Education and careers",
+      "text": "Образование и карьера",
+      "action": "translate"
+    },
+    "level.B2.unit.3": {
+      "source": "Public services",
+      "text": "Государственные услуги",
+      "action": "translate"
+    },
+    "level.B2.unit.4": {
+      "source": "Media literacy",
+      "text": "Медиаграмотность",
+      "action": "translate"
+    },
+    "level.B2.unit.5": {
+      "source": "Social issues",
+      "text": "Социальные проблемы",
+      "action": "translate"
+    },
+    "level.B2.unit.6": {
+      "source": "Environment",
+      "text": "Окружающая среда",
+      "action": "translate"
+    },
+    "level.B2.unit.7": {
+      "source": "Business communication",
+      "text": "Деловое общение",
+      "action": "translate"
+    },
+    "level.B2.unit.8": {
+      "source": "Persuasion and negotiation",
+      "text": "Убеждение и переговоры",
+      "action": "translate"
+    },
+    "level.B2.unit.9": {
+      "source": "Formal writing",
+      "text": "Официальная письменная речь",
+      "action": "translate"
+    },
+    "level.B2.unit.10": {
+      "source": "Presentations",
+      "text": "Презентации",
+      "action": "translate"
+    },
+    "level.B2.unit.11": {
+      "source": "Language and identity",
+      "text": "Язык и идентичность",
+      "action": "translate"
+    },
+    "level.B2.unit.12": {
+      "source": "B2 review",
+      "text": "Повторение B2",
+      "action": "translate"
+    },
+    "level.C1.name": {
+      "source": "Advanced",
+      "text": "Продвинутый",
+      "action": "translate"
+    },
+    "level.C1.goal": {
+      "source": "Express sophisticated ideas fluently in academic, social and professional settings.",
+      "text": "Свободно выражайте сложные мысли в академической, социальной и профессиональной среде.",
+      "action": "translate"
+    },
+    "level.C1.unit.1": {
+      "source": "Academic reading",
+      "text": "Академическое чтение",
+      "action": "translate"
+    },
+    "level.C1.unit.2": {
+      "source": "Argumentation",
+      "text": "Аргументация",
+      "action": "translate"
+    },
+    "level.C1.unit.3": {
+      "source": "Professional reports",
+      "text": "Профессиональные отчёты",
+      "action": "translate"
+    },
+    "level.C1.unit.4": {
+      "source": "Research and evidence",
+      "text": "Исследования и доказательства",
+      "action": "translate"
+    },
+    "level.C1.unit.5": {
+      "source": "Rhetoric and nuance",
+      "text": "Риторика и нюансы",
+      "action": "translate"
+    },
+    "level.C1.unit.6": {
+      "source": "Formal correspondence",
+      "text": "Официальная переписка",
+      "action": "translate"
+    },
+    "level.C1.unit.7": {
+      "source": "Literary analysis",
+      "text": "Литературный анализ",
+      "action": "translate"
+    },
+    "level.C1.unit.8": {
+      "source": "Public discourse",
+      "text": "Общественный дискурс",
+      "action": "translate"
+    },
+    "level.C1.unit.9": {
+      "source": "Regional variation and register",
+      "text": "Региональные различия и регистры речи",
+      "action": "translate"
+    },
+    "level.C1.unit.10": {
+      "source": "C1 review",
+      "text": "Повторение C1",
+      "action": "translate"
+    },
+    "level.C2.name": {
+      "source": "Proficient",
+      "text": "Владение в совершенстве",
+      "action": "translate"
+    },
+    "level.C2.goal": {
+      "source": "Understand nuanced language across contexts and communicate with precision.",
+      "text": "Понимайте языковые нюансы в разных контекстах и общайтесь точно.",
+      "action": "translate"
+    },
+    "level.C2.unit.1": {
+      "source": "Advanced idiom",
+      "text": "Сложные идиомы",
+      "action": "translate"
+    },
+    "level.C2.unit.2": {
+      "source": "Literature and interpretation",
+      "text": "Литература и интерпретация",
+      "action": "translate"
+    },
+    "level.C2.unit.3": {
+      "source": "Specialist texts",
+      "text": "Специализированные тексты",
+      "action": "translate"
+    },
+    "level.C2.unit.4": {
+      "source": "Critical discourse",
+      "text": "Критический дискурс",
+      "action": "translate"
+    },
+    "level.C2.unit.5": {
+      "source": "Translation and register",
+      "text": "Перевод и регистры речи",
+      "action": "translate"
+    },
+    "level.C2.unit.6": {
+      "source": "Cultural nuance",
+      "text": "Культурные нюансы",
+      "action": "translate"
+    },
+    "level.C2.unit.7": {
+      "source": "Extended academic writing",
+      "text": "Развёрнутое академическое письмо",
+      "action": "translate"
+    },
+    "level.C2.unit.8": {
+      "source": "Extended presentations",
+      "text": "Развёрнутые выступления",
+      "action": "translate"
+    },
+    "level.C2.unit.9": {
+      "source": "Synthesis and debate",
+      "text": "Синтез и дискуссия",
+      "action": "translate"
+    },
+    "level.C2.unit.10": {
+      "source": "C2 review",
+      "text": "Повторение C2",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.title": {
+      "source": "Hello!",
+      "text": "Привет!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.subtitle": {
+      "source": "Greet someone and respond politely.",
+      "text": "Поздоровайтесь с собеседником и вежливо ответьте.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.0": {
+      "source": "Good morning!",
+      "text": "Доброе утро!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.1": {
+      "source": "Good morning! How are you?",
+      "text": "Доброе утро! Как дела?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.2": {
+      "source": "Fine, thank you.",
+      "text": "Хорошо, спасибо.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.3": {
+      "source": "You’re welcome.",
+      "text": "Пожалуйста.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.title": {
+      "source": "Greetings change with the time of day.",
+      "text": "Приветствия меняются в зависимости от времени суток.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.body": {
+      "source": "Selamat pagi is used in the morning, selamat siang around midday, selamat sore in the late afternoon, and selamat malam in the evening.",
+      "text": "Selamat pagi употребляют утром, selamat siang — около полудня, selamat sore — в конце дня, а selamat malam — вечером.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.title": {
+      "source": "A polite response",
+      "text": "Вежливый ответ",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.body": {
+      "source": "Apa kabar? asks how someone is. Baik, terima kasih is a useful answer.",
+      "text": "С помощью Apa kabar? спрашивают, как у человека дела. Baik, terima kasih — подходящий ответ.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.0": {
+      "source": "Hello",
+      "text": "Привет",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.1": {
+      "source": "Good morning",
+      "text": "Доброе утро",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.2": {
+      "source": "Good day (around midday)",
+      "text": "Добрый день (около полудня)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.3": {
+      "source": "Good afternoon (late)",
+      "text": "Добрый день (ближе к вечеру)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.4": {
+      "source": "Good evening",
+      "text": "Добрый вечер",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.5": {
+      "source": "How are you?",
+      "text": "Как дела?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.6": {
+      "source": "Fine / good",
+      "text": "Хорошо / хороший",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.7": {
+      "source": "Thank you",
+      "text": "Спасибо",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.8": {
+      "source": "You’re welcome",
+      "text": "Пожалуйста",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.question": {
+      "source": "How do you say “Good morning”?",
+      "text": "Как сказать «Доброе утро» по-индонезийски?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.option.0": {
+      "source": "Selamat malam",
+      "text": "Selamat malam",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.1": {
+      "source": "Selamat pagi",
+      "text": "Selamat pagi",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.2": {
+      "source": "Apa kabar?",
+      "text": "Apa kabar?",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.question": {
+      "source": "Someone says “Terima kasih.” A polite reply is…",
+      "text": "Кто-то говорит «Terima kasih.». Вежливый ответ —…",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.1.option.0": {
+      "source": "Sama-sama",
+      "text": "Sama-sama",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.1": {
+      "source": "Selamat sore",
+      "text": "Selamat sore",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.2": {
+      "source": "Halo",
+      "text": "Halo",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.2.question": {
+      "source": "What does “Apa kabar?” mean?",
+      "text": "Что означает «Apa kabar?»",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.0": {
+      "source": "Where are you?",
+      "text": "Где ты?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.1": {
+      "source": "What is your name?",
+      "text": "Как тебя зовут?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.2": {
+      "source": "How are you?",
+      "text": "Как дела?",
+      "action": "translate"
+    }
+  }
+}

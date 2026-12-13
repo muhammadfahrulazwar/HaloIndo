@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "locale": "ar",
+  "entries": {
+    "level.A1.name": {
+      "source": "Beginner",
+      "text": "مبتدئ",
+      "action": "translate"
+    },
+    "level.A1.goal": {
+      "source": "Introduce yourself and navigate simple everyday encounters.",
+      "text": "عرّف بنفسك وتعامل مع اللقاءات اليومية البسيطة.",
+      "action": "translate"
+    },
+    "level.A1.unit.1": {
+      "source": "First words",
+      "text": "الكلمات الأولى",
+      "action": "translate"
+    },
+    "level.A1.unit.2": {
+      "source": "Numbers and prices",
+      "text": "الأعداد والأسعار",
+      "action": "translate"
+    },
+    "level.A1.unit.3": {
+      "source": "Family and people",
+      "text": "الأسرة والأشخاص",
+      "action": "translate"
+    },
+    "level.A1.unit.4": {
+      "source": "Time and routines",
+      "text": "الوقت والروتين اليومي",
+      "action": "translate"
+    },
+    "level.A1.unit.5": {
+      "source": "Food and drinks",
+      "text": "الطعام والشراب",
+      "action": "translate"
+    },
+    "level.A1.unit.6": {
+      "source": "Places and directions",
+      "text": "الأماكن والاتجاهات",
+      "action": "translate"
+    },
+    "level.A1.unit.7": {
+      "source": "Shopping",
+      "text": "التسوق",
+      "action": "translate"
+    },
+    "level.A1.unit.8": {
+      "source": "Home and objects",
+      "text": "المنزل والأشياء",
+      "action": "translate"
+    },
+    "level.A1.unit.9": {
+      "source": "Simple travel",
+      "text": "السفر البسيط",
+      "action": "translate"
+    },
+    "level.A1.unit.10": {
+      "source": "A1 review",
+      "text": "مراجعة A1",
+      "action": "translate"
+    },
+    "level.A2.name": {
+      "source": "Elementary",
+      "text": "أساسي",
+      "action": "translate"
+    },
+    "level.A2.goal": {
+      "source": "Handle familiar situations and communicate immediate needs.",
+      "text": "تعامل مع المواقف المألوفة وعبّر عن احتياجاتك الفورية.",
+      "action": "translate"
+    },
+    "level.A2.unit.1": {
+      "source": "Daily life",
+      "text": "الحياة اليومية",
+      "action": "translate"
+    },
+    "level.A2.unit.2": {
+      "source": "Health and wellbeing",
+      "text": "الصحة والعافية",
+      "action": "translate"
+    },
+    "level.A2.unit.3": {
+      "source": "Transport",
+      "text": "النقل",
+      "action": "translate"
+    },
+    "level.A2.unit.4": {
+      "source": "At the market",
+      "text": "في السوق",
+      "action": "translate"
+    },
+    "level.A2.unit.5": {
+      "source": "Making plans",
+      "text": "وضع الخطط",
+      "action": "translate"
+    },
+    "level.A2.unit.6": {
+      "source": "Friends and invitations",
+      "text": "الأصدقاء والدعوات",
+      "action": "translate"
+    },
+    "level.A2.unit.7": {
+      "source": "Past experiences",
+      "text": "التجارب السابقة",
+      "action": "translate"
+    },
+    "level.A2.unit.8": {
+      "source": "School and work",
+      "text": "الدراسة والعمل",
+      "action": "translate"
+    },
+    "level.A2.unit.9": {
+      "source": "Everyday services",
+      "text": "الخدمات اليومية",
+      "action": "translate"
+    },
+    "level.A2.unit.10": {
+      "source": "A2 review",
+      "text": "مراجعة A2",
+      "action": "translate"
+    },
+    "level.B1.name": {
+      "source": "Intermediate",
+      "text": "متوسط",
+      "action": "translate"
+    },
+    "level.B1.goal": {
+      "source": "Communicate independently and explain familiar experiences and opinions.",
+      "text": "تواصل باستقلالية واشرح تجاربك وآراءك حول الموضوعات المألوفة.",
+      "action": "translate"
+    },
+    "level.B1.unit.1": {
+      "source": "Stories and memories",
+      "text": "القصص والذكريات",
+      "action": "translate"
+    },
+    "level.B1.unit.2": {
+      "source": "Hobbies and interests",
+      "text": "الهوايات والاهتمامات",
+      "action": "translate"
+    },
+    "level.B1.unit.3": {
+      "source": "Travel problems",
+      "text": "مشكلات السفر",
+      "action": "translate"
+    },
+    "level.B1.unit.4": {
+      "source": "Workplace conversations",
+      "text": "محادثات في مكان العمل",
+      "action": "translate"
+    },
+    "level.B1.unit.5": {
+      "source": "Study and learning",
+      "text": "الدراسة والتعلم",
+      "action": "translate"
+    },
+    "level.B1.unit.6": {
+      "source": "News and information",
+      "text": "الأخبار والمعلومات",
+      "action": "translate"
+    },
+    "level.B1.unit.7": {
+      "source": "Culture and traditions",
+      "text": "الثقافة والتقاليد",
+      "action": "translate"
+    },
+    "level.B1.unit.8": {
+      "source": "Giving advice",
+      "text": "تقديم النصائح",
+      "action": "translate"
+    },
+    "level.B1.unit.9": {
+      "source": "Digital life",
+      "text": "الحياة الرقمية",
+      "action": "translate"
+    },
+    "level.B1.unit.10": {
+      "source": "Community",
+      "text": "المجتمع",
+      "action": "translate"
+    },
+    "level.B1.unit.11": {
+      "source": "Agreeing and disagreeing",
+      "text": "الاتفاق والاختلاف",
+      "action": "translate"
+    },
+    "level.B1.unit.12": {
+      "source": "B1 review",
+      "text": "مراجعة B1",
+      "action": "translate"
+    },
+    "level.B2.name": {
+      "source": "Upper intermediate",
+      "text": "فوق المتوسط",
+      "action": "translate"
+    },
+    "level.B2.goal": {
+      "source": "Discuss complex subjects and adapt language to social and professional contexts.",
+      "text": "ناقش الموضوعات المعقدة وكيّف لغتك وفق السياقات الاجتماعية والمهنية.",
+      "action": "translate"
+    },
+    "level.B2.unit.1": {
+      "source": "Professional communication",
+      "text": "التواصل المهني",
+      "action": "translate"
+    },
+    "level.B2.unit.2": {
+      "source": "Education and careers",
+      "text": "التعليم والمهن",
+      "action": "translate"
+    },
+    "level.B2.unit.3": {
+      "source": "Public services",
+      "text": "الخدمات العامة",
+      "action": "translate"
+    },
+    "level.B2.unit.4": {
+      "source": "Media literacy",
+      "text": "الثقافة الإعلامية",
+      "action": "translate"
+    },
+    "level.B2.unit.5": {
+      "source": "Social issues",
+      "text": "القضايا الاجتماعية",
+      "action": "translate"
+    },
+    "level.B2.unit.6": {
+      "source": "Environment",
+      "text": "البيئة",
+      "action": "translate"
+    },
+    "level.B2.unit.7": {
+      "source": "Business communication",
+      "text": "التواصل في الأعمال",
+      "action": "translate"
+    },
+    "level.B2.unit.8": {
+      "source": "Persuasion and negotiation",
+      "text": "الإقناع والتفاوض",
+      "action": "translate"
+    },
+    "level.B2.unit.9": {
+      "source": "Formal writing",
+      "text": "الكتابة الرسمية",
+      "action": "translate"
+    },
+    "level.B2.unit.10": {
+      "source": "Presentations",
+      "text": "العروض التقديمية",
+      "action": "translate"
+    },
+    "level.B2.unit.11": {
+      "source": "Language and identity",
+      "text": "اللغة والهوية",
+      "action": "translate"
+    },
+    "level.B2.unit.12": {
+      "source": "B2 review",
+      "text": "مراجعة B2",
+      "action": "translate"
+    },
+    "level.C1.name": {
+      "source": "Advanced",
+      "text": "متقدم",
+      "action": "translate"
+    },
+    "level.C1.goal": {
+      "source": "Express sophisticated ideas fluently in academic, social and professional settings.",
+      "text": "عبّر بطلاقة عن أفكار متطورة في الأوساط الأكاديمية والاجتماعية والمهنية.",
+      "action": "translate"
+    },
+    "level.C1.unit.1": {
+      "source": "Academic reading",
+      "text": "القراءة الأكاديمية",
+      "action": "translate"
+    },
+    "level.C1.unit.2": {
+      "source": "Argumentation",
+      "text": "بناء الحجج",
+      "action": "translate"
+    },
+    "level.C1.unit.3": {
+      "source": "Professional reports",
+      "text": "التقارير المهنية",
+      "action": "translate"
+    },
+    "level.C1.unit.4": {
+      "source": "Research and evidence",
+      "text": "البحث والأدلة",
+      "action": "translate"
+    },
+    "level.C1.unit.5": {
+      "source": "Rhetoric and nuance",
+      "text": "البلاغة والفروق الدقيقة",
+      "action": "translate"
+    },
+    "level.C1.unit.6": {
+      "source": "Formal correspondence",
+      "text": "المراسلات الرسمية",
+      "action": "translate"
+    },
+    "level.C1.unit.7": {
+      "source": "Literary analysis",
+      "text": "التحليل الأدبي",
+      "action": "translate"
+    },
+    "level.C1.unit.8": {
+      "source": "Public discourse",
+      "text": "الخطاب العام",
+      "action": "translate"
+    },
+    "level.C1.unit.9": {
+      "source": "Regional variation and register",
+      "text": "التنوع الإقليمي ومستويات اللغة",
+      "action": "translate"
+    },
+    "level.C1.unit.10": {
+      "source": "C1 review",
+      "text": "مراجعة C1",
+      "action": "translate"
+    },
+    "level.C2.name": {
+      "source": "Proficient",
+      "text": "إتقان",
+      "action": "translate"
+    },
+    "level.C2.goal": {
+      "source": "Understand nuanced language across contexts and communicate with precision.",
+      "text": "افهم الفروق الدقيقة في اللغة عبر السياقات المختلفة وتواصل بدقة.",
+      "action": "translate"
+    },
+    "level.C2.unit.1": {
+      "source": "Advanced idiom",
+      "text": "التعابير الاصطلاحية المتقدمة",
+      "action": "translate"
+    },
+    "level.C2.unit.2": {
+      "source": "Literature and interpretation",
+      "text": "الأدب والتفسير",
+      "action": "translate"
+    },
+    "level.C2.unit.3": {
+      "source": "Specialist texts",
+      "text": "النصوص المتخصصة",
+      "action": "translate"
+    },
+    "level.C2.unit.4": {
+      "source": "Critical discourse",
+      "text": "الخطاب النقدي",
+      "action": "translate"
+    },
+    "level.C2.unit.5": {
+      "source": "Translation and register",
+      "text": "الترجمة ومستويات اللغة",
+      "action": "translate"
+    },
+    "level.C2.unit.6": {
+      "source": "Cultural nuance",
+      "text": "الفروق الثقافية الدقيقة",
+      "action": "translate"
+    },
+    "level.C2.unit.7": {
+      "source": "Extended academic writing",
+      "text": "الكتابة الأكاديمية المطولة",
+      "action": "translate"
+    },
+    "level.C2.unit.8": {
+      "source": "Extended presentations",
+      "text": "العروض التقديمية المطولة",
+      "action": "translate"
+    },
+    "level.C2.unit.9": {
+      "source": "Synthesis and debate",
+      "text": "التركيب والمناظرة",
+      "action": "translate"
+    },
+    "level.C2.unit.10": {
+      "source": "C2 review",
+      "text": "مراجعة C2",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.title": {
+      "source": "Hello!",
+      "text": "مرحبًا!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.subtitle": {
+      "source": "Greet someone and respond politely.",
+      "text": "ألقِ التحية على شخص وردّ بأدب.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.0": {
+      "source": "Good morning!",
+      "text": "صباح الخير!",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.1": {
+      "source": "Good morning! How are you?",
+      "text": "صباح الخير! كيف حالك؟",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.2": {
+      "source": "Fine, thank you.",
+      "text": "بخير، شكرًا لك.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.3": {
+      "source": "You’re welcome.",
+      "text": "عفوًا.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.title": {
+      "source": "Greetings change with the time of day.",
+      "text": "تختلف التحيات حسب وقت اليوم.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.body": {
+      "source": "Selamat pagi is used in the morning, selamat siang around midday, selamat sore in the late afternoon, and selamat malam in the evening.",
+      "text": "تُستخدم Selamat pagi في الصباح، وselamat siang نحو الظهيرة، وselamat sore في وقت متأخر من بعد الظهر، وselamat malam في المساء.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.title": {
+      "source": "A polite response",
+      "text": "ردّ مهذب",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.body": {
+      "source": "Apa kabar? asks how someone is. Baik, terima kasih is a useful answer.",
+      "text": "تُستخدم Apa kabar? للسؤال عن حال شخص ما. وتُعدّ Baik, terima kasih إجابة مفيدة.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.0": {
+      "source": "Hello",
+      "text": "مرحبًا",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.1": {
+      "source": "Good morning",
+      "text": "صباح الخير",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.2": {
+      "source": "Good day (around midday)",
+      "text": "طاب يومك (نحو الظهيرة)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.3": {
+      "source": "Good afternoon (late)",
+      "text": "مساء الخير (آخر فترة بعد الظهر)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.4": {
+      "source": "Good evening",
+      "text": "مساء الخير (في الليل)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.5": {
+      "source": "How are you?",
+      "text": "كيف حالك؟",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.6": {
+      "source": "Fine / good",
+      "text": "بخير / جيد",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.7": {
+      "source": "Thank you",
+      "text": "شكرًا لك",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.8": {
+      "source": "You’re welcome",
+      "text": "عفوًا",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.question": {
+      "source": "How do you say “Good morning”?",
+      "text": "كيف تقول «صباح الخير» بالإندونيسية؟",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.option.0": {
+      "source": "Selamat malam",
+      "text": "Selamat malam",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.1": {
+      "source": "Selamat pagi",
+      "text": "Selamat pagi",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.2": {
+      "source": "Apa kabar?",
+      "text": "Apa kabar?",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.question": {
+      "source": "Someone says “Terima kasih.” A polite reply is…",
+      "text": "قال شخص «Terima kasih.». الردّ المهذب هو…",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.1.option.0": {
+      "source": "Sama-sama",
+      "text": "Sama-sama",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.1": {
+      "source": "Selamat sore",
+      "text": "Selamat sore",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.2": {
+      "source": "Halo",
+      "text": "Halo",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.2.question": {
+      "source": "What does “Apa kabar?” mean?",
+      "text": "ما معنى «Apa kabar?»",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.0": {
+      "source": "Where are you?",
+      "text": "أين أنت؟",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.1": {
+      "source": "What is your name?",
+      "text": "ما اسمك؟",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.2": {
+      "source": "How are you?",
+      "text": "كيف حالك؟",
+      "action": "translate"
+    }
+  }
+}

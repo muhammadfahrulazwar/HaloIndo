@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "locale": "fr",
+  "entries": {
+    "level.A1.name": {
+      "source": "Beginner",
+      "text": "Débutant",
+      "action": "translate"
+    },
+    "level.A1.goal": {
+      "source": "Introduce yourself and navigate simple everyday encounters.",
+      "text": "Présentez-vous et gérez des rencontres simples de la vie quotidienne.",
+      "action": "translate"
+    },
+    "level.A1.unit.1": {
+      "source": "First words",
+      "text": "Premiers mots",
+      "action": "translate"
+    },
+    "level.A1.unit.2": {
+      "source": "Numbers and prices",
+      "text": "Nombres et prix",
+      "action": "translate"
+    },
+    "level.A1.unit.3": {
+      "source": "Family and people",
+      "text": "Famille et personnes",
+      "action": "translate"
+    },
+    "level.A1.unit.4": {
+      "source": "Time and routines",
+      "text": "Heure et routines",
+      "action": "translate"
+    },
+    "level.A1.unit.5": {
+      "source": "Food and drinks",
+      "text": "Nourriture et boissons",
+      "action": "translate"
+    },
+    "level.A1.unit.6": {
+      "source": "Places and directions",
+      "text": "Lieux et itinéraires",
+      "action": "translate"
+    },
+    "level.A1.unit.7": {
+      "source": "Shopping",
+      "text": "Achats",
+      "action": "translate"
+    },
+    "level.A1.unit.8": {
+      "source": "Home and objects",
+      "text": "Maison et objets",
+      "action": "translate"
+    },
+    "level.A1.unit.9": {
+      "source": "Simple travel",
+      "text": "Voyages simples",
+      "action": "translate"
+    },
+    "level.A1.unit.10": {
+      "source": "A1 review",
+      "text": "Révision A1",
+      "action": "translate"
+    },
+    "level.A2.name": {
+      "source": "Elementary",
+      "text": "Élémentaire",
+      "action": "translate"
+    },
+    "level.A2.goal": {
+      "source": "Handle familiar situations and communicate immediate needs.",
+      "text": "Gérez les situations familières et exprimez vos besoins immédiats.",
+      "action": "translate"
+    },
+    "level.A2.unit.1": {
+      "source": "Daily life",
+      "text": "Vie quotidienne",
+      "action": "translate"
+    },
+    "level.A2.unit.2": {
+      "source": "Health and wellbeing",
+      "text": "Santé et bien-être",
+      "action": "translate"
+    },
+    "level.A2.unit.3": {
+      "source": "Transport",
+      "text": "Transports",
+      "action": "translate"
+    },
+    "level.A2.unit.4": {
+      "source": "At the market",
+      "text": "Au marché",
+      "action": "translate"
+    },
+    "level.A2.unit.5": {
+      "source": "Making plans",
+      "text": "Faire des projets",
+      "action": "translate"
+    },
+    "level.A2.unit.6": {
+      "source": "Friends and invitations",
+      "text": "Amis et invitations",
+      "action": "translate"
+    },
+    "level.A2.unit.7": {
+      "source": "Past experiences",
+      "text": "Expériences passées",
+      "action": "translate"
+    },
+    "level.A2.unit.8": {
+      "source": "School and work",
+      "text": "École et travail",
+      "action": "translate"
+    },
+    "level.A2.unit.9": {
+      "source": "Everyday services",
+      "text": "Services du quotidien",
+      "action": "translate"
+    },
+    "level.A2.unit.10": {
+      "source": "A2 review",
+      "text": "Révision A2",
+      "action": "translate"
+    },
+    "level.B1.name": {
+      "source": "Intermediate",
+      "text": "Intermédiaire",
+      "action": "translate"
+    },
+    "level.B1.goal": {
+      "source": "Communicate independently and explain familiar experiences and opinions.",
+      "text": "Communiquez de manière autonome et expliquez vos expériences et opinions sur des sujets familiers.",
+      "action": "translate"
+    },
+    "level.B1.unit.1": {
+      "source": "Stories and memories",
+      "text": "Récits et souvenirs",
+      "action": "translate"
+    },
+    "level.B1.unit.2": {
+      "source": "Hobbies and interests",
+      "text": "Loisirs et centres d’intérêt",
+      "action": "translate"
+    },
+    "level.B1.unit.3": {
+      "source": "Travel problems",
+      "text": "Problèmes en voyage",
+      "action": "translate"
+    },
+    "level.B1.unit.4": {
+      "source": "Workplace conversations",
+      "text": "Conversations au travail",
+      "action": "translate"
+    },
+    "level.B1.unit.5": {
+      "source": "Study and learning",
+      "text": "Études et apprentissage",
+      "action": "translate"
+    },
+    "level.B1.unit.6": {
+      "source": "News and information",
+      "text": "Actualités et informations",
+      "action": "translate"
+    },
+    "level.B1.unit.7": {
+      "source": "Culture and traditions",
+      "text": "Culture et traditions",
+      "action": "translate"
+    },
+    "level.B1.unit.8": {
+      "source": "Giving advice",
+      "text": "Donner des conseils",
+      "action": "translate"
+    },
+    "level.B1.unit.9": {
+      "source": "Digital life",
+      "text": "Vie numérique",
+      "action": "translate"
+    },
+    "level.B1.unit.10": {
+      "source": "Community",
+      "text": "Communauté",
+      "action": "translate"
+    },
+    "level.B1.unit.11": {
+      "source": "Agreeing and disagreeing",
+      "text": "Accord et désaccord",
+      "action": "translate"
+    },
+    "level.B1.unit.12": {
+      "source": "B1 review",
+      "text": "Révision B1",
+      "action": "translate"
+    },
+    "level.B2.name": {
+      "source": "Upper intermediate",
+      "text": "Intermédiaire supérieur",
+      "action": "translate"
+    },
+    "level.B2.goal": {
+      "source": "Discuss complex subjects and adapt language to social and professional contexts.",
+      "text": "Discutez de sujets complexes et adaptez votre langage aux contextes sociaux et professionnels.",
+      "action": "translate"
+    },
+    "level.B2.unit.1": {
+      "source": "Professional communication",
+      "text": "Communication professionnelle",
+      "action": "translate"
+    },
+    "level.B2.unit.2": {
+      "source": "Education and careers",
+      "text": "Éducation et carrières",
+      "action": "translate"
+    },
+    "level.B2.unit.3": {
+      "source": "Public services",
+      "text": "Services publics",
+      "action": "translate"
+    },
+    "level.B2.unit.4": {
+      "source": "Media literacy",
+      "text": "Éducation aux médias",
+      "action": "translate"
+    },
+    "level.B2.unit.5": {
+      "source": "Social issues",
+      "text": "Questions sociales",
+      "action": "translate"
+    },
+    "level.B2.unit.6": {
+      "source": "Environment",
+      "text": "Environnement",
+      "action": "translate"
+    },
+    "level.B2.unit.7": {
+      "source": "Business communication",
+      "text": "Communication d’entreprise",
+      "action": "translate"
+    },
+    "level.B2.unit.8": {
+      "source": "Persuasion and negotiation",
+      "text": "Persuasion et négociation",
+      "action": "translate"
+    },
+    "level.B2.unit.9": {
+      "source": "Formal writing",
+      "text": "Rédaction formelle",
+      "action": "translate"
+    },
+    "level.B2.unit.10": {
+      "source": "Presentations",
+      "text": "Présentations",
+      "action": "translate"
+    },
+    "level.B2.unit.11": {
+      "source": "Language and identity",
+      "text": "Langue et identité",
+      "action": "translate"
+    },
+    "level.B2.unit.12": {
+      "source": "B2 review",
+      "text": "Révision B2",
+      "action": "translate"
+    },
+    "level.C1.name": {
+      "source": "Advanced",
+      "text": "Avancé",
+      "action": "translate"
+    },
+    "level.C1.goal": {
+      "source": "Express sophisticated ideas fluently in academic, social and professional settings.",
+      "text": "Exprimez avec aisance des idées élaborées dans des contextes universitaires, sociaux et professionnels.",
+      "action": "translate"
+    },
+    "level.C1.unit.1": {
+      "source": "Academic reading",
+      "text": "Lecture universitaire",
+      "action": "translate"
+    },
+    "level.C1.unit.2": {
+      "source": "Argumentation",
+      "text": "Argumentation",
+      "action": "unchanged",
+      "reason": "The target-language term has the same spelling."
+    },
+    "level.C1.unit.3": {
+      "source": "Professional reports",
+      "text": "Rapports professionnels",
+      "action": "translate"
+    },
+    "level.C1.unit.4": {
+      "source": "Research and evidence",
+      "text": "Recherche et preuves",
+      "action": "translate"
+    },
+    "level.C1.unit.5": {
+      "source": "Rhetoric and nuance",
+      "text": "Rhétorique et nuances",
+      "action": "translate"
+    },
+    "level.C1.unit.6": {
+      "source": "Formal correspondence",
+      "text": "Correspondance formelle",
+      "action": "translate"
+    },
+    "level.C1.unit.7": {
+      "source": "Literary analysis",
+      "text": "Analyse littéraire",
+      "action": "translate"
+    },
+    "level.C1.unit.8": {
+      "source": "Public discourse",
+      "text": "Discours public",
+      "action": "translate"
+    },
+    "level.C1.unit.9": {
+      "source": "Regional variation and register",
+      "text": "Variations régionales et registres de langue",
+      "action": "translate"
+    },
+    "level.C1.unit.10": {
+      "source": "C1 review",
+      "text": "Révision C1",
+      "action": "translate"
+    },
+    "level.C2.name": {
+      "source": "Proficient",
+      "text": "Maîtrise",
+      "action": "translate"
+    },
+    "level.C2.goal": {
+      "source": "Understand nuanced language across contexts and communicate with precision.",
+      "text": "Comprenez les nuances de la langue selon le contexte et communiquez avec précision.",
+      "action": "translate"
+    },
+    "level.C2.unit.1": {
+      "source": "Advanced idiom",
+      "text": "Expressions idiomatiques avancées",
+      "action": "translate"
+    },
+    "level.C2.unit.2": {
+      "source": "Literature and interpretation",
+      "text": "Littérature et interprétation",
+      "action": "translate"
+    },
+    "level.C2.unit.3": {
+      "source": "Specialist texts",
+      "text": "Textes spécialisés",
+      "action": "translate"
+    },
+    "level.C2.unit.4": {
+      "source": "Critical discourse",
+      "text": "Discours critique",
+      "action": "translate"
+    },
+    "level.C2.unit.5": {
+      "source": "Translation and register",
+      "text": "Traduction et registres de langue",
+      "action": "translate"
+    },
+    "level.C2.unit.6": {
+      "source": "Cultural nuance",
+      "text": "Nuances culturelles",
+      "action": "translate"
+    },
+    "level.C2.unit.7": {
+      "source": "Extended academic writing",
+      "text": "Rédaction universitaire approfondie",
+      "action": "translate"
+    },
+    "level.C2.unit.8": {
+      "source": "Extended presentations",
+      "text": "Exposés longs",
+      "action": "translate"
+    },
+    "level.C2.unit.9": {
+      "source": "Synthesis and debate",
+      "text": "Synthèse et débat",
+      "action": "translate"
+    },
+    "level.C2.unit.10": {
+      "source": "C2 review",
+      "text": "Révision C2",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.title": {
+      "source": "Hello!",
+      "text": "Bonjour !",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.subtitle": {
+      "source": "Greet someone and respond politely.",
+      "text": "Saluez quelqu’un et répondez poliment.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.0": {
+      "source": "Good morning!",
+      "text": "Bonjour !",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.1": {
+      "source": "Good morning! How are you?",
+      "text": "Bonjour ! Comment ça va ?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.2": {
+      "source": "Fine, thank you.",
+      "text": "Bien, merci.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.dialogue.3": {
+      "source": "You’re welcome.",
+      "text": "De rien.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.title": {
+      "source": "Greetings change with the time of day.",
+      "text": "Les salutations varient selon le moment de la journée.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.0.body": {
+      "source": "Selamat pagi is used in the morning, selamat siang around midday, selamat sore in the late afternoon, and selamat malam in the evening.",
+      "text": "Selamat pagi s’utilise le matin, selamat siang vers midi, selamat sore en fin d’après-midi et selamat malam le soir.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.title": {
+      "source": "A polite response",
+      "text": "Une réponse polie",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.notes.1.body": {
+      "source": "Apa kabar? asks how someone is. Baik, terima kasih is a useful answer.",
+      "text": "Apa kabar? sert à demander comment va quelqu’un. Baik, terima kasih est une réponse utile.",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.0": {
+      "source": "Hello",
+      "text": "Salut",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.1": {
+      "source": "Good morning",
+      "text": "Bonjour (le matin)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.2": {
+      "source": "Good day (around midday)",
+      "text": "Bonjour (vers midi)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.3": {
+      "source": "Good afternoon (late)",
+      "text": "Bonjour (en fin d’après-midi)",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.4": {
+      "source": "Good evening",
+      "text": "Bonsoir",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.5": {
+      "source": "How are you?",
+      "text": "Comment ça va ?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.6": {
+      "source": "Fine / good",
+      "text": "Bien / bon",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.7": {
+      "source": "Thank you",
+      "text": "Merci",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.words.8": {
+      "source": "You’re welcome",
+      "text": "De rien",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.question": {
+      "source": "How do you say “Good morning”?",
+      "text": "Comment dit-on « Bonjour » le matin en indonésien ?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.0.option.0": {
+      "source": "Selamat malam",
+      "text": "Selamat malam",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.1": {
+      "source": "Selamat pagi",
+      "text": "Selamat pagi",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.0.option.2": {
+      "source": "Apa kabar?",
+      "text": "Apa kabar?",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.question": {
+      "source": "Someone says “Terima kasih.” A polite reply is…",
+      "text": "Quelqu’un dit « Terima kasih. » Une réponse polie est…",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.1.option.0": {
+      "source": "Sama-sama",
+      "text": "Sama-sama",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.1": {
+      "source": "Selamat sore",
+      "text": "Selamat sore",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.1.option.2": {
+      "source": "Halo",
+      "text": "Halo",
+      "action": "keep",
+      "reason": "Indonesian answer option; preserve the language being tested."
+    },
+    "lesson.a1-01-01.quiz.2.question": {
+      "source": "What does “Apa kabar?” mean?",
+      "text": "Que signifie « Apa kabar? »",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.0": {
+      "source": "Where are you?",
+      "text": "Où es-tu ?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.1": {
+      "source": "What is your name?",
+      "text": "Comment t’appelles-tu ?",
+      "action": "translate"
+    },
+    "lesson.a1-01-01.quiz.2.option.2": {
+      "source": "How are you?",
+      "text": "Comment ça va ?",
+      "action": "translate"
+    }
+  }
+}
