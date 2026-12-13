@@ -18,3 +18,15 @@ python tests/b2_browser.py ../haloindo-v050
 ```
 
 For Chromium, install Playwright 1.55.0 and run `python -m playwright install chromium`. For an independent audio recheck, install `scripts/requirements-audio.txt`, FFmpeg and FFprobe and run `python scripts/build_audio_b2.py --verify-existing`.
+
+## Recorded verification
+
+The strict audio gate passed 27 Node tests. The published build contains 830 new clips and 30 exact reused clips across 430 unique texts, for 100% coverage.
+
+The full B2 catalog uses 22116868 bytes and 3653.649 seconds of audio. Across A1–B2, 3452 physical files use 55638355 bytes.
+
+- v0.5.0 → v0.6.0, B2 0/12 → 12/12 with old tab open and 276 A1–B1 cached clips preserved
+- all 48 B2 routes at 360 px
+- B2 Nina/Omar playback, 75% speed, 72 unit clips, offline reload, saved vocabulary and retained B1 playback
+
+Audio source commit `4815b27deddcc2b658ca8c404e9323ea6dce145c`. [GitHub Actions run](https://github.com/muhammadfahrulazwar/HaloIndo/actions/runs/49105827449)
