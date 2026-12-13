@@ -44,7 +44,7 @@ def write_json(path, payload, prefix="", suffix=""):
 
 def main(level="b1"):
     label = level.upper()
-    levels = ("a1", "a2", "b1", "b2", "c1")
+    levels = ("a1", "a2", "b1", "b2", "c1", "c2")
     prior_levels = levels[:levels.index(level)]
     prior_label = "/".join(prior.upper() for prior in prior_levels)
     output = ROOT / f"assets/audio/{level}"

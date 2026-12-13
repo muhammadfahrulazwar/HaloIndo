@@ -1,8 +1,9 @@
-import {c1Lessons} from './c1.js?v=0.7.0';
-import {b2Lessons} from './b2.js?v=0.7.0';
-import {b1Lessons} from './b1.js?v=0.7.0';
-import {a2Lessons} from './a2.js?v=0.7.0';
-import {a1More} from './a1-more.js?v=0.7.0';
+import {c2Lessons} from './c2.js?v=0.8.0';
+import {c1Lessons} from './c1.js?v=0.8.0';
+import {b2Lessons} from './b2.js?v=0.8.0';
+import {b1Lessons} from './b1.js?v=0.8.0';
+import {a2Lessons} from './a2.js?v=0.8.0';
+import {a1More} from './a1-more.js?v=0.8.0';
 // Original Halo Indo curriculum proposal. Planned units contain no fictitious lessons.
 export const levels = [
   { id: 'A1', name: 'Beginner', goal: 'Introduce yourself and navigate simple everyday encounters.', units: ['First words', 'Numbers and prices', 'Family and people', 'Time and routines', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'A1 review'] },
@@ -18,7 +19,7 @@ const firstLessons = [
   {id:'a1-01-03',title:'Where are you from?',subtitle:'Talk about countries, residence and languages.',dialogue:[['A','Kamu tinggal di mana?','Where do you live?'],['B','Saya tinggal di Jakarta.','I live in Jakarta.'],['A','Apakah kamu bisa bahasa Indonesia?','Can you speak Indonesian?'],['B','Sedikit. Saya sedang belajar.','A little. I’m learning.']],notes:[['Di and dari','Di indicates a location; dari indicates origin. Saya tinggal di Jakarta means I live in Jakarta. Saya dari Jepang means I am from Japan.'],['Simple yes/no questions','Apakah can introduce a yes/no question, especially in careful or formal speech. In conversation, intonation may also mark a question.']],words:[['Tinggal','To live / stay'],['Di','In / at'],['Indonesia','Indonesia'],['Bahasa','Language'],['Bisa','Can / be able to'],['Sedikit','A little'],['Belajar','To learn'],['Sedang','Currently / in progress']],quiz:[{q:'Fill the gap: Saya tinggal ___ Bandung.',options:['dari','di','nama'],answer:1},{q:'Translate “Saya dari Jepang.”',options:['I live in Japan.','I study Japanese.','I am from Japan.'],answer:2},{q:'What is “a little” in Indonesian?',options:['Sedikit','Sedang','Bisa'],answer:0}]},
   {id:'a1-01-04',title:'Polite everyday phrases',subtitle:'Ask for help, apologize and say goodbye.',dialogue:[['A','Permisi, boleh saya bertanya?','Excuse me, may I ask a question?'],['B','Tentu.','Of course.'],['A','Maaf, saya belum mengerti.','Sorry, I don’t understand yet.'],['B','Tidak apa-apa.','It’s okay.'],['A','Terima kasih. Sampai jumpa!','Thank you. See you!']],notes:[['Making a polite request','Permisi gets someone’s attention politely. Tolong is useful for a request, and boleh saya…? asks permission.'],['Showing understanding','Belum means not yet. Saya belum mengerti tells someone you do not understand yet, leaving room for learning.']],words:[['Permisi','Excuse me'],['Tolong','Please / help'],['Maaf','Sorry'],['Boleh','May / allowed'],['Bertanya','To ask a question'],['Tentu','Of course'],['Belum','Not yet'],['Mengerti','To understand'],['Tidak apa-apa','It’s okay'],['Sampai jumpa','See you']],quiz:[{q:'Which expression is useful to get someone’s attention politely?',options:['Permisi','Sampai jumpa','Belum'],answer:0},{q:'Translate “Maaf, saya belum mengerti.”',options:['Sorry, I know your name.','Sorry, I don’t understand yet.','Excuse me, I can go.'],answer:1},{q:'What does “Sampai jumpa” mean?',options:['Thank you','Good morning','See you'],answer:2}]}
 ];
-export const lessons=[...firstLessons,...a1More,...a2Lessons,...b1Lessons,...b2Lessons,...c1Lessons];
+export const lessons=[...firstLessons,...a1More,...a2Lessons,...b1Lessons,...b2Lessons,...c1Lessons,...c2Lessons];
 export const lessonsForUnit=(level,index)=>lessons.filter(l=>l.id.startsWith(`${level.toLowerCase()}-${String(index+1).padStart(2,'0')}-`));
 export const totalUnits=levels.reduce((n,l)=>n+l.units.length,0);
 export const targetLessons=totalUnits*4;

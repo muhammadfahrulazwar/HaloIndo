@@ -6,16 +6,16 @@ Halo Indo is an independent Indonesian course for international learners, with E
 
 ## Releases
 
-| Level | Production v0.6.0 | v0.7.0 candidate |
+| Level | Production v0.7.0 | v0.8.0 candidate |
 | --- | --- | --- |
 | A1 | 10 units, 40 lessons | 10 units, 40 lessons |
 | A2 | 10 units, 40 lessons | 10 units, 40 lessons |
 | B1 | 12 units, 48 lessons | 12 units, 48 lessons |
 | B2 | 12 units, 48 lessons | 12 units, 48 lessons |
-| C1 | Planned | 10 units, 40 lessons |
-| C2 | Planned | Planned |
+| C1 | 10 units, 40 lessons | 10 units, 40 lessons |
+| C2 | Planned | 10 units, 40 lessons |
 
-C1 develops close reading, evidence synthesis, sustained argument and flexible register on top of B2 formal writing, presentations and negotiation. The course provides audio dialogues, vocabulary, grammar explanations, quizzes, independent speaking or writing tasks from A2 onward, and saved flashcards. Courses are original curriculum candidates. Formal BIPA educator and native-speaker review are pending, and Halo Indo grants no CEFR or BIPA certification.
+C2 completes the planned A1–C2 curriculum: 64 units and 256 lessons. It develops interpretation of nuanced and figurative language, specialist reading, translation, cultural mediation, academic synthesis and extended oral defence. The course provides audio dialogues, vocabulary, grammar explanations, quizzes, independent speaking or writing tasks from A2 onward, and saved flashcards. Courses are original curriculum candidates. Formal BIPA educator and native-speaker review are pending, and Halo Indo grants no CEFR or BIPA certification.
 
 Nina and Omar are prerecorded ArboTTS voices, synthesized through Piper during the build. The player supports automatic dialogue voices, manual voice selection, speed controls, and per-unit offline audio downloads. The PWA caches the app shell after the initial visit. Progress and cards are stored on the device, with JSON export. The app requires no backend, runtime AI, account, or API key.
 
@@ -28,11 +28,11 @@ npm run serve
 Open `http://localhost:8000`. A static host can serve the repository root over HTTPS. Relative asset URLs also support deployment under a subdirectory.
 
 ```sh
-REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 REQUIRE_C1_AUDIO=1 npm test
+REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 REQUIRE_C1_AUDIO=1 REQUIRE_C2_AUDIO=1 npm test
 python3 tests/static_smoke.py
 ```
 
-The [C1 candidate report](docs/C1_CANDIDATE_REPORT.md) documents the audio build and browser migration. See the [C1 curriculum matrix](docs/C1_CURRICULUM_MATRIX.md), [audio provenance and attribution](docs/A1_AUDIO.md), and [product roadmap](docs/PRODUCT_ROADMAP.md).
+The [C2 candidate report](docs/C2_CANDIDATE_REPORT.md) documents the audio build and browser migration. See the [C2 curriculum matrix](docs/C2_CURRICULUM_MATRIX.md), [audio provenance and attribution](docs/A1_AUDIO.md), and [product roadmap](docs/PRODUCT_ROADMAP.md).
 
 ## Architecture
 

@@ -1,0 +1,127 @@
+name: C2 audio verification and publication
+on:
+  push:
+    branches: [feature/c2-complete]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'index.html'
+      - 'styles.css'
+      - 'sw.js'
+      - 'package.json'
+      - '.github/workflows/c2-audio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: haloindo-c2-audio
+  cancel-in-progress: true
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/feature/c2-complete' && github.repository == 'muhammadfahrulazwar/HaloIndo'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python -m pip install -r scripts/requirements-audio.txt playwright==1.55.0
+      - name: Validate pilot, generate missing clips and verify the catalog
+        run: |
+          if test -f docs/C2_AUDIO_BUILD.json; then
+            python -u scripts/build_audio_c2.py --verify-existing
+          else
+            python -u scripts/build_audio_c2.py
+          fi
+      - name: Run required audio integrity and regression tests
+        run: |
+          set -o pipefail
+          REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 REQUIRE_C1_AUDIO=1 REQUIRE_C2_AUDIO=1 npm test | tee "$RUNNER_TEMP/haloindo-c2-tests.txt"
+          python tests/static_smoke.py
+      - run: python -m playwright install --with-deps chromium
+      - uses: actions/checkout@v4
+        with:
+          ref: 68585ab31e0a0ffea78a5379e1838e82ca07368e
+          path: legacy-v070
+          persist-credentials: false
+      - name: Verify C2 playback and the v0.7.0 mobile migration
+        run: |
+          set -o pipefail
+          python tests/c2_browser.py legacy-v070 | tee "$RUNNER_TEMP/haloindo-c2-browser.txt"
+      - name: Record measured release evidence
+        run: |
+          node --input-type=module <<'JS'
+          import {appendFileSync, readFileSync} from 'node:fs';
+          import {join} from 'node:path';
+          const doc = 'docs/C2_CANDIDATE_REPORT.md';
+          const marker = '## Recorded verification';
+          if (!readFileSync(doc, 'utf8').includes(marker)) {
+            const result = JSON.parse(readFileSync('docs/C2_AUDIO_BUILD.json', 'utf8'));
+            const readLog = name => readFileSync(join(process.env.RUNNER_TEMP, 'haloindo-c2-' + name + '.txt'), 'utf8');
+            const count = readLog('tests').match(/(?:ℹ|#) pass (\d+)/u)?.[1];
+            const passes = readLog('browser').trim().split('\n').filter(line => line.startsWith('PASS '));
+            if (!count || !passes.length) throw new Error('Missing validation evidence');
+            const run = result.actions_run ?? process.env.GITHUB_SERVER_URL + '/' + process.env.GITHUB_REPOSITORY + '/actions/runs/' + process.env.GITHUB_RUN_ID;
+            appendFileSync(doc, [
+              '', marker, '',
+              'The strict audio gate passed ' + count + ' Node tests. The published build contains ' +
+                result.new_clips + ' new clips and ' + result.reused_clips + ' exact reused clips across ' +
+                result.unique_texts + ' unique texts, for ' + result.coverage_percent + '% coverage.',
+              '',
+              'The full C2 catalog uses ' + result.c2_bytes_including_reuse + ' bytes and ' +
+                result.c2_duration_seconds + ' seconds of audio. Across A1–C2, ' +
+                result.total_physical_clips + ' physical files use ' + result.total_physical_bytes + ' bytes.',
+              '', ...passes.map(line => '- ' + line.slice(5)), '',
+              'Audio source commit `' + result.source_commit + '`. [GitHub Actions run](' + run + ')', ''
+            ].join('\n'));
+          }
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-c2-audio
+          path: |
+            assets/audio/c2/
+            src/audio-manifest-c2.js
+            docs/C2_AUDIO_BUILD.json
+            docs/C2_CANDIDATE_REPORT.md
+          if-no-files-found: error
+          retention-days: 14
+  publish:
+    needs: generate
+    if: github.ref == 'refs/heads/feature/c2-complete' && github.repository == 'muhammadfahrulazwar/HaloIndo'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-c2-audio
+          path: .audio-build/publish
+      - name: Publish only to the unchanged C2 branch
+        env:
+          START_SHA: ${{ github.sha }}
+        run: |
+          target=refs/heads/feature/c2-complete
+          test "$(git rev-parse HEAD)" = "$START_SHA"
+          test "$(git ls-remote origin "$target" | cut -f1)" = "$START_SHA"
+          mkdir -p assets/audio/c2
+          cp -a .audio-build/publish/assets/audio/c2/. assets/audio/c2/
+          cp .audio-build/publish/src/audio-manifest-c2.js src/
+          cp .audio-build/publish/docs/C2_*.json .audio-build/publish/docs/C2_CANDIDATE_REPORT.md docs/
+          git add -- assets/audio/c2 src/audio-manifest-c2.js docs/C2_AUDIO_BUILD.json docs/C2_CANDIDATE_REPORT.md
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'audio: publish verified Halo Indo C2 recordings'
+          git push --force-with-lease="$target:$START_SHA" origin "HEAD:$target"
