@@ -13,7 +13,7 @@ test('B2 adds 48 complete original lessons across twelve established units', () 
   const b2 = levels.find(level => level.id === 'B2');
   assert.equal(b2.units.length, 12);
   assert.equal(b2Lessons.length, 48);
-  const earlier = lessons.filter(lesson => !lesson.id.startsWith('b2-'));
+  const earlier = lessons.filter(lesson => /^(a1|a2|b1)-/.test(lesson.id));
   assert.equal(earlier.length, 128);
   const legacyDialogue = new Set(earlier.flatMap(lesson => lesson.dialogue.map(line => line[1])));
   for (const field of ['id', 'title', 'task']) {

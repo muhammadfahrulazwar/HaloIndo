@@ -1,8 +1,8 @@
-const CACHE='haloindo-v0.6.0';
+const CACHE='haloindo-v0.7.0';
 const AUDIO_CACHE='haloindo-audio-v1';
 // Every runtime module shares a release URL, so even a legacy cache-first
 // worker cannot supply older curriculum modules to the new HTML.
-const ASSETS=['./','./index.html','./styles.css?v=0.6.0','./icon.svg','./manifest.webmanifest','./src/app.js?v=0.6.0','./src/curriculum.js?v=0.6.0','./src/a1-more.js?v=0.6.0','./src/a2.js?v=0.6.0','./src/progress.js?v=0.6.0','./src/audio.js?v=0.6.0','./src/audio-manifest.js?v=0.6.0','./src/audio-manifest-a2.js?v=0.6.0','./src/b1.js?v=0.6.0','./src/audio-manifest-b1.js?v=0.6.0','./src/b2.js?v=0.6.0','./src/audio-manifest-b2.js?v=0.6.0'];
+const ASSETS=['./','./index.html','./styles.css?v=0.7.0','./icon.svg','./manifest.webmanifest','./src/app.js?v=0.7.0','./src/curriculum.js?v=0.7.0','./src/a1-more.js?v=0.7.0','./src/a2.js?v=0.7.0','./src/progress.js?v=0.7.0','./src/audio.js?v=0.7.0','./src/audio-manifest.js?v=0.7.0','./src/audio-manifest-a2.js?v=0.7.0','./src/b1.js?v=0.7.0','./src/audio-manifest-b1.js?v=0.7.0','./src/b2.js?v=0.7.0','./src/audio-manifest-b2.js?v=0.7.0','./src/c1.js?v=0.7.0','./src/audio-manifest-c1.js?v=0.7.0'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));

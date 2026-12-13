@@ -44,7 +44,8 @@ def write_json(path, payload, prefix="", suffix=""):
 
 def main(level="b1"):
     label = level.upper()
-    prior_levels = ("a1", "a2", "b1") if level == "b2" else ("a1", "a2")
+    levels = ("a1", "a2", "b1", "b2", "c1")
+    prior_levels = levels[:levels.index(level)]
     prior_label = "/".join(prior.upper() for prior in prior_levels)
     output = ROOT / f"assets/audio/{level}"
     manifest_path = ROOT / f"src/audio-manifest-{level}.js"

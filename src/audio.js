@@ -1,8 +1,9 @@
-import {audioManifest as a1AudioManifest} from './audio-manifest.js?v=0.6.0';
-import {a2AudioManifest} from './audio-manifest-a2.js?v=0.6.0';
-import {b1AudioManifest} from './audio-manifest-b1.js?v=0.6.0';
-import {b2AudioManifest} from './audio-manifest-b2.js?v=0.6.0';
-export const audioManifest={...a1AudioManifest,clips:{...a1AudioManifest.clips,...a2AudioManifest.clips,...b1AudioManifest.clips,...b2AudioManifest.clips}};
+import {audioManifest as a1AudioManifest} from './audio-manifest.js?v=0.7.0';
+import {a2AudioManifest} from './audio-manifest-a2.js?v=0.7.0';
+import {b1AudioManifest} from './audio-manifest-b1.js?v=0.7.0';
+import {b2AudioManifest} from './audio-manifest-b2.js?v=0.7.0';
+import {c1AudioManifest} from './audio-manifest-c1.js?v=0.7.0';
+export const audioManifest={...a1AudioManifest,clips:{...a1AudioManifest.clips,...a2AudioManifest.clips,...b1AudioManifest.clips,...b2AudioManifest.clips,...c1AudioManifest.clips}};
 export const AUDIO_CACHE='haloindo-audio-v1';
 export const normalizeAudioText=text=>String(text).normalize('NFC').trim().replace(/\s+/gu,' ');
 export const voiceFor=(choice,speaker)=>choice==='auto'?(speaker==='B'?'omar':'nina'):choice;
