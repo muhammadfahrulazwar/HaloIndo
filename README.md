@@ -6,14 +6,15 @@ Halo Indo is an independent Indonesian course for international learners, with E
 
 ## Releases
 
-| Level | Production v0.4.1 | v0.5.0 candidate |
+| Level | Production v0.5.0 | v0.6.0 candidate |
 | --- | --- | --- |
 | A1 | 10 units, 40 lessons | 10 units, 40 lessons |
 | A2 | 10 units, 40 lessons | 10 units, 40 lessons |
-| B1 | Planned | 12 units, 48 lessons |
-| B2–C2 | Planned | Planned |
+| B1 | 12 units, 48 lessons | 12 units, 48 lessons |
+| B2 | Planned | 12 units, 48 lessons |
+| C1–C2 | Planned | Planned |
 
-B1 adds connected storytelling, travel problem-solving, workplace exchanges, reporting, and reasoned disagreement. The course provides audio dialogues, vocabulary, grammar explanations, quizzes, independent speaking or writing tasks in A2 and B1, and saved flashcards. Courses are original curriculum candidates. Formal BIPA educator and native-speaker review are pending, and Halo Indo grants no CEFR or BIPA certification.
+B2 develops evidence evaluation, formal writing, presentations, negotiation, and register choices on top of B1 storytelling and practical exchange. The course provides audio dialogues, vocabulary, grammar explanations, quizzes, independent speaking or writing tasks from A2 onward, and saved flashcards. Courses are original curriculum candidates. Formal BIPA educator and native-speaker review are pending, and Halo Indo grants no CEFR or BIPA certification.
 
 Nina and Omar are prerecorded ArboTTS voices, synthesized through Piper during the build. The player supports automatic dialogue voices, manual voice selection, speed controls, and per-unit offline audio downloads. The PWA caches the app shell after the initial visit. Progress and cards are stored on the device, with JSON export. The app requires no backend, runtime AI, account, or API key.
 
@@ -26,11 +27,11 @@ npm run serve
 Open `http://localhost:8000`. A static host can serve the repository root over HTTPS. Relative asset URLs also support deployment under a subdirectory.
 
 ```sh
-REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 npm test
+REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 npm test
 python3 tests/static_smoke.py
 ```
 
-The [B1 candidate report](docs/B1_CANDIDATE_REPORT.md) documents browser verification, the pinned audio build, and the production migration. See the [curriculum matrix](docs/B1_CURRICULUM_MATRIX.md), [audio provenance and attribution](docs/A1_AUDIO.md), and [product roadmap](docs/PRODUCT_ROADMAP.md).
+The [B2 candidate report](docs/B2_CANDIDATE_REPORT.md) documents the audio build and browser migration. See the [B2 curriculum matrix](docs/B2_CURRICULUM_MATRIX.md), [audio provenance and attribution](docs/A1_AUDIO.md), and [product roadmap](docs/PRODUCT_ROADMAP.md).
 
 ## Architecture
 

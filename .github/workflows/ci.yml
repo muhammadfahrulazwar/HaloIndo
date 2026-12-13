@@ -1,5 +1,9 @@
 name: Halo Indo checks
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    branches-ignore: [feature/b2-complete]
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -14,11 +18,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: node --check src/app.js && node --check src/curriculum.js && node --check src/a1-more.js && node --check src/a2.js && node --check src/b1.js && node --check src/audio.js && node --check sw.js
+      - run: node --check src/app.js && node --check src/curriculum.js && node --check src/a1-more.js && node --check src/a2.js && node --check src/b1.js && node --check src/b2.js && node --check src/audio.js && node --check sw.js
       - name: Run curriculum and manifest regression tests
         run: |
           if test -f docs/B1_AUDIO_BUILD.json || test "$GITHUB_EVENT_NAME" = pull_request || test "$GITHUB_REF" = refs/heads/main; then
-            REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 npm test
+            REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 npm test
           else
             npm test
           fi
@@ -54,3 +58,9 @@ jobs:
           else
             python tests/b1_browser.py legacy-v041
           fi
+      - uses: actions/checkout@v4
+        with:
+          ref: cd4fb9afae70798ce749715c34f6bb35284aaf2c
+          path: legacy-v050
+          persist-credentials: false
+      - run: python tests/b2_browser.py legacy-v050
