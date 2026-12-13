@@ -1,0 +1,214 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "attribution": "ArboTTS by ARBO-TEAM; see docs/A1_AUDIO.md",
+  "synthesis": {
+    "length_scale": 1.12,
+    "volume": 0.8
+  },
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Dua pengiriman dari gudang timur belum tiba sesuai jadwal. Berdasarkan catatan pelacakan, keduanya berhenti di lokasi yang sama.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/bbf59de3ff4d2e1646f4cca1.mp3",
+      "bytes": 52890,
+      "duration": 8.777,
+      "sha256": "af166fdd0045ca118aeb88f0ed9fd199f672145d82bf7e6b22eb5a0ba00e240c"
+    },
+    {
+      "text": "Dua pengiriman dari gudang timur belum tiba sesuai jadwal. Berdasarkan catatan pelacakan, keduanya berhenti di lokasi yang sama.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/bbf59de3ff4d2e1646f4cca1.mp3",
+      "bytes": 56181,
+      "duration": 9.326,
+      "sha256": "0353dba70328e9542e534c23b0f039d593586e6e0f64e182b6651f1f4cad3463"
+    },
+    {
+      "text": "Kursus singkat lebih mudah disesuaikan dengan jam kerja, sedangkan program magang menawarkan pengalaman langsung dan pendampingan.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/3be40dca65a18395772a4492.mp3",
+      "bytes": 48815,
+      "duration": 8.098,
+      "sha256": "ac2d48918cf5f92ce01bce1678c1fccc644a96574fab98b888e245c4b17938bb"
+    },
+    {
+      "text": "Kursus singkat lebih mudah disesuaikan dengan jam kerja, sedangkan program magang menawarkan pengalaman langsung dan pendampingan.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/3be40dca65a18395772a4492.mp3",
+      "bytes": 50695,
+      "duration": 8.411,
+      "sha256": "6e50090280507263cf67f49b1790dff7a75d2bff395303a9c6f0fb553e7bb819"
+    },
+    {
+      "text": "Permohonan daring menghemat waktu bagi warga yang sudah memiliki dokumen digital. Di loket, petugas dapat membantu memeriksa berkas sebelum pengajuan.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/bd872c2ca2b5743f01b6116b.mp3",
+      "bytes": 58062,
+      "duration": 9.639,
+      "sha256": "1cd5fc0b5d33b640e9c4a19aca26f66346813ecec385a597f1bd5142a2bf60c9"
+    },
+    {
+      "text": "Permohonan daring menghemat waktu bagi warga yang sudah memiliki dokumen digital. Di loket, petugas dapat membantu memeriksa berkas sebelum pengajuan.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/bd872c2ca2b5743f01b6116b.mp3",
+      "bytes": 58689,
+      "duration": 9.744,
+      "sha256": "0454fc4628d44b2138dd69a93933543d7664a69c2e0f03cbb717474e6f1dfc9f"
+    },
+    {
+      "text": "Judulnya bilang taman baru menurunkan kemacetan. Namun, isi laporannya hanya membandingkan lalu lintas pada dua hari yang berbeda.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/bbf00d45357d459b479ebc44.mp3",
+      "bytes": 53203,
+      "duration": 8.829,
+      "sha256": "16e44d3cb91e6100a0c0365d27430ee33fb324f7f47b2dc520c0679aa889e32f"
+    },
+    {
+      "text": "Judulnya bilang taman baru menurunkan kemacetan. Namun, isi laporannya hanya membandingkan lalu lintas pada dua hari yang berbeda.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/bbf00d45357d459b479ebc44.mp3",
+      "bytes": 55241,
+      "duration": 9.169,
+      "sha256": "217a28e2d024f8e34df325e5d591be9ed2507371565102f8403d7949cca7cf05"
+    },
+    {
+      "text": "Dalam musyawarah tentang ruang bermain, usulan pagar mendapat dukungan paling banyak dari warga yang hadir.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/0cc3147bbae50c6a60d337e1.mp3",
+      "bytes": 41135,
+      "duration": 6.818,
+      "sha256": "0c0179b373877326405139914d754cd2feb76df662e4f3799a293b700f0574fe"
+    },
+    {
+      "text": "Dalam musyawarah tentang ruang bermain, usulan pagar mendapat dukungan paling banyak dari warga yang hadir.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/0cc3147bbae50c6a60d337e1.mp3",
+      "bytes": 43642,
+      "duration": 7.236,
+      "sha256": "21ac8f0f3801db8054a561e4d82da7e2a5fb8cace75c4588cd8407f53b7d6c49"
+    },
+    {
+      "text": "Kotak pakai ulang lebih mahal saat dibeli, tetapi bisa lebih hemat jika cukup sering dikembalikan dan dipakai lagi.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/f67c44c35858acdc55ac05b0.mp3",
+      "bytes": 44896,
+      "duration": 7.445,
+      "sha256": "bea32ceed8866d405d88005433820d7b1974f71afba36c4a996817089fab2b17"
+    },
+    {
+      "text": "Kotak pakai ulang lebih mahal saat dibeli, tetapi bisa lebih hemat jika cukup sering dikembalikan dan dipakai lagi.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/f67c44c35858acdc55ac05b0.mp3",
+      "bytes": 47874,
+      "duration": 7.941,
+      "sha256": "45a206dada64b57c0cc2f6adf59c4d4d222bea647ec963cb34b2b941c875dfcb"
+    },
+    {
+      "text": "Dalam brief tertulis bahwa katalog harus mudah dipakai. Apakah ukurannya berkaitan dengan waktu mencari produk atau jumlah langkah untuk memesan?",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/c7a0e9c40936b6e98abf557a.mp3",
+      "bytes": 53360,
+      "duration": 8.856,
+      "sha256": "9d156e05a4bf5b91dd7e486b1e785033e8311c1f548ccaa75ce7a939602264bf"
+    },
+    {
+      "text": "Dalam brief tertulis bahwa katalog harus mudah dipakai. Apakah ukurannya berkaitan dengan waktu mencari produk atau jumlah langkah untuk memesan?",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/c7a0e9c40936b6e98abf557a.mp3",
+      "bytes": 55711,
+      "duration": 9.247,
+      "sha256": "acfc2e5886328789e11332eb8d921b97f25a30f3b5a5669333097628967a67aa"
+    },
+    {
+      "text": "Kami meminta penyerahan hari Jumat karena tim pelatihan harus menyiapkan contoh untuk Senin.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/026f4f5a113dd7c8610db68f.mp3",
+      "bytes": 33455,
+      "duration": 5.538,
+      "sha256": "ac1631d308accb39ffad19db270dfa113105cc0f24e39465c7ba553bd10d325c"
+    },
+    {
+      "text": "Kami meminta penyerahan hari Jumat karena tim pelatihan harus menyiapkan contoh untuk Senin.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/026f4f5a113dd7c8610db68f.mp3",
+      "bytes": 36119,
+      "duration": 5.982,
+      "sha256": "624ccb95cb0403925f56897520bc184f42cad6265e03416b74af9c51ef1b5e2f"
+    },
+    {
+      "text": "Saya hendak mengajukan penggunaan ruang baca di luar jam reguler untuk pelatihan relawan. Perlukah suratnya dimulai dengan latar belakang panjang?",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/5c5d1623079b98bb7f3a0542.mp3",
+      "bytes": 50695,
+      "duration": 8.411,
+      "sha256": "ec7a6c09c39b1ffacc5a0aa0ef35ef1aa8445fdcbac7d914cd51c0af7be9dc8c"
+    },
+    {
+      "text": "Saya hendak mengajukan penggunaan ruang baca di luar jam reguler untuk pelatihan relawan. Perlukah suratnya dimulai dengan latar belakang panjang?",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/5c5d1623079b98bb7f3a0542.mp3",
+      "bytes": 51322,
+      "duration": 8.516,
+      "sha256": "6e45f46a3d349fcd05a90029ebf9bb626c47b6110b2f2647935a0cb7ea7053ba"
+    },
+    {
+      "text": "Saya ingin membuka presentasi dengan mengatakan bahwa sistem baru menyelesaikan semua persoalan antrean.",
+      "voice": "nina",
+      "path": "assets/audio/b2/nina/b8badfd8de0bf43c5c10aaa6.mp3",
+      "bytes": 40351,
+      "duration": 6.687,
+      "sha256": "618fcac413ed1f1d82c74bf4f921bfdd2ddeeac0f37cdfcb7107e1de090c9273"
+    },
+    {
+      "text": "Saya ingin membuka presentasi dengan mengatakan bahwa sistem baru menyelesaikan semua persoalan antrean.",
+      "voice": "omar",
+      "path": "assets/audio/b2/omar/b8badfd8de0bf43c5c10aaa6.mp3",
+      "bytes": 40351,
+      "duration": 6.687,
+      "sha256": "59cff5a7be3468115e98b7bc7bfaedbcd8aa58b38d28508bb97f89ac37362385"
+    }
+  ],
+  "units": 12,
+  "lessons": 48,
+  "vocabulary_entries": 240,
+  "dialogue_lines": 192,
+  "quiz_questions": 192,
+  "practice_tasks": 48,
+  "references": 432,
+  "unique_texts": 430,
+  "new_texts": 415,
+  "reused_texts": 15,
+  "new_clips": 830,
+  "reused_clips": 30,
+  "total_b2_clips": 860,
+  "new_bytes": 21936714,
+  "new_duration_seconds": 3624.756,
+  "b2_bytes_including_reuse": 22116868,
+  "b2_duration_seconds": 3653.649,
+  "total_physical_clips": 3452,
+  "total_physical_bytes": 55638355,
+  "coverage_percent": 100,
+  "native_speaker_review": "pending",
+  "source_commit": "4815b27deddcc2b658ca8c404e9323ea6dce145c",
+  "actions_run": "https://github.com/muhammadfahrulazwar/HaloIndo/actions/runs/49105827449",
+  "checks": [
+    "A1/A2/B1 model provenance",
+    "reused clip size and SHA-256",
+    "20-clip pilot",
+    "new MP3 decode, format, bitrate, duration, size, RMS, peak, clipping and SHA-256",
+    "exact coverage and unique physical B2 recordings"
+  ]
+}

@@ -59,7 +59,7 @@ def model_files(voice, info):
     return model, config, {"model": url, "sha256": sha(model), "config_sha256": sha(config)}
 
 
-def validate_mp3(path, text):
+def validate_mp3(path, text, *, check_encoding=False):
     import numpy as np
     info = json.loads(command("ffprobe", "-v", "error", "-show_streams",
                               "-show_format", "-of", "json", str(path)))
@@ -69,6 +69,9 @@ def validate_mp3(path, text):
         raise ValueError(f"Invalid format {path}")
     if not 0.18 <= duration <= max(8, len(text) * 0.35):
         raise ValueError(f"Invalid duration {duration:.2f}: {text}")
+    size = path.stat().st_size
+    if check_encoding and (stream.get("bit_rate") != "48000" or not 1024 <= size <= 6000 * (round(duration, 3) + 0.2)):
+        raise ValueError(f"Unexpected MP3 bitrate or size: {path}")
     pcm = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-"])
     samples = np.frombuffer(pcm, dtype="<f4")
     if not len(samples) or not np.isfinite(samples).all():
@@ -77,7 +80,7 @@ def validate_mp3(path, text):
     peak = float(np.max(np.abs(samples)))
     if rms < 0.008 or peak < 0.04 or np.mean(np.abs(samples) >= 0.999) > 0.01:
         raise ValueError(f"Silent/clipped {path}: rms={rms:.4f}, peak={peak:.4f}")
-    return {"path": path.relative_to(ROOT).as_posix(), "bytes": path.stat().st_size,
+    return {"path": path.relative_to(ROOT).as_posix(), "bytes": size,
             "duration": round(duration, 3), "sha256": sha(path)}
 
 

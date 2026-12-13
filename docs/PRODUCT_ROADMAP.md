@@ -1,18 +1,18 @@
-# Halo Indo — Product roadmap v0.5.0 candidate
+# Halo Indo — Product roadmap v0.6.0 candidate
 
 ## Vision
 Free, lightweight and accessible Indonesian learning for speakers of other languages, from beginner to advanced. Start with English explanations, then add other source languages. Indonesian must include everyday spoken and formal written registers, marked clearly, and culturally accurate examples.
 
 ## Release scope
-| Level | Units (target) | Lessons (target) | Production v0.4.1 | v0.5.0 candidate |
+| Level | Units (target) | Lessons (target) | Production v0.5.0 | v0.6.0 candidate |
 | --- | ---: | ---: | ---: | ---: |
 | A1 | 10 | 40 | 40 | 40 |
 | A2 | 10 | 40 | 40 | 40 |
-| B1 | 12 | 48 | 0 | 48 |
-| B2 | 12 | 48 | 0 | 0 |
+| B1 | 12 | 48 | 48 | 48 |
+| B2 | 12 | 48 | 0 | 48 |
 | C1 | 10 | 40 | 0 | 0 |
 | C2 | 10 | 40 | 0 | 0 |
-| Total | 64 | 256 | 80 | 128 |
+| Total | 64 | 256 | 128 | 176 |
 
 This map is a proposed product structure, not proof of alignment or actual mastery. Compare every unit against BIPA competency indicators and CEFR can-do descriptors before release. BIPA has seven levels, so the comparison is a mapping, not a claim of official equivalence.
 
@@ -27,8 +27,9 @@ This map is a proposed product structure, not proof of alignment or actual maste
 - Phase 0 (v0.1.0): responsive standalone course shell, A1 first unit, local progress, flashcards, course roadmap, planned tests.
 - Phase 1 (v0.2.0 candidate): all 40 A1 draft lessons implemented; native-speaker/educator review, curriculum mapping, listening and assessments remain. Expand task types and progress backup/restore.
 - Phase 2 (v0.4.0 candidate): 40 A2 draft lessons and A2 prerecorded audio, live in v0.4.1.
-- Phase 2.1 (v0.5.0 candidate): 48 B1 lessons across 12 units, two prerecorded voices, and a same-origin migration from v0.4.1. Production release requires owner approval. See the [B1 curriculum matrix](B1_CURRICULUM_MATRIX.md).
-- Phase 3: B2, C1, C2; advanced writing, structured speaking, authentic texts under verified licenses, and cumulative assessments.
+- Phase 2.1 (v0.5.0 production): 48 B1 lessons across 12 units, two prerecorded voices, and a same-origin migration from v0.4.1. See the [B1 curriculum matrix](B1_CURRICULUM_MATRIX.md).
+- Phase 2.2 (v0.6.0 candidate): 48 B2 lessons, two prerecorded voices, and migration from v0.5.0. See the [B2 curriculum matrix](B2_CURRICULUM_MATRIX.md).
+- Phase 3: C1 and C2, advanced writing, structured speaking, authentic texts under verified licenses, and cumulative assessments.
 - Phase 4: multilingual explanations, accessibility audits, optional installability improvements, educator review and release.
 
 ## Reference materials (research pointers, not copied content)
