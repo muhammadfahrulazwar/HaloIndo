@@ -92,16 +92,24 @@ try:
         page.set_viewport_size({'width':390,'height':844})
         for path in routes:route(page,path)
         route(page,'#home')
-        assert page.locator('.level-card img').count()==6
-        assert page.locator('.level-card img').evaluate_all("images=>images.every(i=>i.getAttribute('src').startsWith('assets/culture/'))")
+        assert page.locator('.path-stage').count()==3
+        assert page.locator('.level-card').count()==6
+        assert page.locator('.study-card .primary').count()==1
+        page.wait_for_function("document.querySelector('.home-cover').complete && document.querySelector('.home-cover').naturalWidth>0")
+        page.wait_for_function("document.fonts.check('400 16px Halo Sans')")
         page.get_by_role('link',name='Explanation language: English').click()
         page.get_by_role('heading',name='Language',exact=True).wait_for()
+        route(page,'#more')
+        page.wait_for_function("document.querySelector('.more-hero-photo img').complete && document.querySelector('.more-hero-photo img').naturalWidth>0")
         manifest=page.evaluate("async()=>await (await fetch('manifest.webmanifest')).json()")
         assert [i['sizes'] for i in manifest['icons']]==['192x192','512x512','512x512']
         assert manifest['name']=='HaloIndo — Learn Indonesian' and manifest['short_name']=='HaloIndo'
         assert manifest['icons'][-1]['purpose']=='maskable'
         # Reuse previously downloaded audio and logo with the network disabled.
         context.set_offline(True)
+        route(page,'#home')
+        page.reload()
+        page.wait_for_function("document.querySelector('.home-cover')?.complete && document.querySelector('.home-cover')?.naturalWidth>0 && document.fonts.check('400 16px Halo Sans')")
         route(page,'#lesson/a1-01-01')
         page.reload()
         page.locator('[data-lesson-id="a1-01-01"]').wait_for()
