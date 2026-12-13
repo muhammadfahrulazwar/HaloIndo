@@ -66,7 +66,11 @@ test('A2 complete manifest has verified paths, hashes and exact coverage; source
     return;
   }
   assert.equal(Object.keys(a2AudioManifest.clips).length,429);
-  assert.equal(Object.keys(audioManifest.clips).length,845);
+  const legacyClips={...a1Manifest.clips,...a2AudioManifest.clips};
+  assert.equal(Object.keys(legacyClips).length,845);
+  for(const [text,recordings] of Object.entries(legacyClips)){
+    assert.deepEqual(audioManifest.clips[text],recordings,text);
+  }
   const files=new Set();
   for(const t of newTexts)for(const voice of Object.keys(voices)){
     const clip=clipFor(t,voice);
