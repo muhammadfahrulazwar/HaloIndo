@@ -1,0 +1,214 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "attribution": "ArboTTS by ARBO-TEAM; see docs/A1_AUDIO.md",
+  "synthesis": {
+    "length_scale": 1.12,
+    "volume": 0.8
+  },
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Ketua menyebut rapat tambahan itu ibarat menambal atap bocor dengan mengecat dinding. Ia tidak sedang meremehkan kerja tim, melainkan mempertanyakan sasaran perbaikannya.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/718dd7a646389826c58eb5fa.mp3",
+      "bytes": 61510,
+      "duration": 10.214,
+      "sha256": "26154348c1feae59d856dd42ee376ca2dc90c98e194091aafce2567d91ce18bc"
+    },
+    {
+      "text": "Ketua menyebut rapat tambahan itu ibarat menambal atap bocor dengan mengecat dinding. Ia tidak sedang meremehkan kerja tim, melainkan mempertanyakan sasaran perbaikannya.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/718dd7a646389826c58eb5fa.mp3",
+      "bytes": 63077,
+      "duration": 10.475,
+      "sha256": "4f0e323e4ac6fc322041d79a6a193247aa314c8b7b8b80f3492981e0379dd2b4"
+    },
+    {
+      "text": "Dalam cerita pendek ini, Nara membiarkan mangkuk kosong di meja setiap petang. Mangkuk itu tidak pernah diisi, bahkan ketika tamu datang membawa makanan.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/73118dd59912d7081cb698aa.mp3",
+      "bytes": 64331,
+      "duration": 10.684,
+      "sha256": "d1064f6b202db38165f708883b4c9c37459c469113f853bb14d6809401db4b0f"
+    },
+    {
+      "text": "Dalam cerita pendek ini, Nara membiarkan mangkuk kosong di meja setiap petang. Mangkuk itu tidak pernah diisi, bahkan ketika tamu datang membawa makanan.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/73118dd59912d7081cb698aa.mp3",
+      "bytes": 66369,
+      "duration": 11.024,
+      "sha256": "0da07adf8fbbe03429c4d420f446d66fdb2177e740d9f45083b528db294a6d12"
+    },
+    {
+      "text": "Pedoman arsip menyatakan bahwa dokumen boleh disalin setelah izin tertulis diperoleh, kecuali salinan yang dibuat semata-mata untuk pemulihan akibat kerusakan.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/2efa7f39b42a21f085541304.mp3",
+      "bytes": 61980,
+      "duration": 10.292,
+      "sha256": "074ac2fc63494bf8cb32e82887ad86e3df124df514ecdfeb5ac02501e3255178"
+    },
+    {
+      "text": "Pedoman arsip menyatakan bahwa dokumen boleh disalin setelah izin tertulis diperoleh, kecuali salinan yang dibuat semata-mata untuk pemulihan akibat kerusakan.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/2efa7f39b42a21f085541304.mp3",
+      "bytes": 66369,
+      "duration": 11.024,
+      "sha256": "baea4ed1802df38822523e5918ed115a0403ae03a591f2aa97fae130cb114f46"
+    },
+    {
+      "text": "Dalam sesi tanya jawab, seseorang bertanya kapan panitia akan berhenti mengabaikan masukan warga. Pertanyaan itu membawa anggapan yang tidak diajukan sebagai klaim tersendiri.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/5fd9fdadf81d14a15d1eb3d8.mp3",
+      "bytes": 66839,
+      "duration": 11.102,
+      "sha256": "370c57cc47079696f6df51f87fbb44662c2d940dc06ab8bf6e64ae2a1e63c762"
+    },
+    {
+      "text": "Dalam sesi tanya jawab, seseorang bertanya kapan panitia akan berhenti mengabaikan masukan warga. Pertanyaan itu membawa anggapan yang tidak diajukan sebagai klaim tersendiri.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/5fd9fdadf81d14a15d1eb3d8.mp3",
+      "bytes": 71071,
+      "duration": 11.807,
+      "sha256": "37d8e97c21bf9832c8e5e85ca962ae9a4321d8c701a4d157dae04db68cf5dbb5"
+    },
+    {
+      "text": "Seorang anggota baru berkata ia sungkan meminta waktu tambahan, meskipun ketua telah berkali-kali mengundangnya untuk menyampaikan kebutuhan.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/dea674108b44f6d283be279c.mp3",
+      "bytes": 54927,
+      "duration": 9.117,
+      "sha256": "9d43c49ff01c60da682adc882a183655537fd9152e1b403c446a5bc6fca25127"
+    },
+    {
+      "text": "Seorang anggota baru berkata ia sungkan meminta waktu tambahan, meskipun ketua telah berkali-kali mengundangnya untuk menyampaikan kebutuhan.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/dea674108b44f6d283be279c.mp3",
+      "bytes": 55084,
+      "duration": 9.143,
+      "sha256": "15a386a6c873410bf316da15aa7ce1ad6b93cef517169844a226f71ca498951f"
+    },
+    {
+      "text": "Dalam sebuah undangan, tuan rumah berkata silakan datang kapan saja. Tamu menjawab mungkin lain kali, lalu mengalihkan percakapan ke topik keluarga.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/a49e8672946c7985a01b7347.mp3",
+      "bytes": 59472,
+      "duration": 9.874,
+      "sha256": "ff73f5e7587f95beb1f9a8d070934f0134f333d062ef70ca004bb3ae94f82a2b"
+    },
+    {
+      "text": "Dalam sebuah undangan, tuan rumah berkata silakan datang kapan saja. Tamu menjawab mungkin lain kali, lalu mengalihkan percakapan ke topik keluarga.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/a49e8672946c7985a01b7347.mp3",
+      "bytes": 62294,
+      "duration": 10.344,
+      "sha256": "690f43fca41b9f11c139f0c70074cb20a4ffec62f8f75f30d9761c2d857f62bb"
+    },
+    {
+      "text": "Draf pendahuluan menyatakan belum ada penelitian tentang ruang baca bersama. Padahal beberapa kajian membahas tata ruang, tetapi belum menghubungkannya dengan pola kunjungan sukarela.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/27a4c2c2a2135637481d3062.mp3",
+      "bytes": 69660,
+      "duration": 11.572,
+      "sha256": "4ee7b85d418664112177e7d39dbafe432d5367cfb22750870c5f03d8df24c6fd"
+    },
+    {
+      "text": "Draf pendahuluan menyatakan belum ada penelitian tentang ruang baca bersama. Padahal beberapa kajian membahas tata ruang, tetapi belum menghubungkannya dengan pola kunjungan sukarela.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/27a4c2c2a2135637481d3062.mp3",
+      "bytes": 72168,
+      "duration": 11.99,
+      "sha256": "126784e61c2a95b6b7e7fbb7f57559c34ba9b5ce089a1e281bad082a98a315c8"
+    },
+    {
+      "text": "Presentasi ini mempunyai dua kelompok pendengar: pengambil keputusan yang memerlukan pilihan tindakan dan analis yang ingin menelusuri dasar perhitungan.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/2d02b69bc1f5c41946149584.mp3",
+      "bytes": 55711,
+      "duration": 9.247,
+      "sha256": "0ed6a9029bab106e603ae44cd7ff0cc96e9683ff9ac5d9f9bc00d77aa0a0d269"
+    },
+    {
+      "text": "Presentasi ini mempunyai dua kelompok pendengar: pengambil keputusan yang memerlukan pilihan tindakan dan analis yang ingin menelusuri dasar perhitungan.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/2d02b69bc1f5c41946149584.mp3",
+      "bytes": 57592,
+      "duration": 9.561,
+      "sha256": "af97e85d0bdeaeb317b4791ed83ff43beed2f5d24766f603f57e4323b755eb30"
+    },
+    {
+      "text": "Survei daring menilai kepuasan pengguna layanan tinggi, sementara wawancara di lokasi menemukan banyak keluhan dari pengguna yang meminta bantuan secara langsung.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/32838d0c8478b3264d4e5b16.mp3",
+      "bytes": 61510,
+      "duration": 10.214,
+      "sha256": "88a9f7bf625354522625c470bcf90c64381ae0b470f338b9958facc1831e9308"
+    },
+    {
+      "text": "Survei daring menilai kepuasan pengguna layanan tinggi, sementara wawancara di lokasi menemukan banyak keluhan dari pengguna yang meminta bantuan secara langsung.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/32838d0c8478b3264d4e5b16.mp3",
+      "bytes": 61823,
+      "duration": 10.266,
+      "sha256": "0496f5fc730653f32be2faf62dd49c06f2ad136dcb78451ca4b7988aee8dd2b9"
+    },
+    {
+      "text": "Dalam prosa rekaan, tokoh berkata, rumah itu tetap menyimpan suaranya, meski tidak ada lagi orang yang memakai namanya. Kalimat tersebut menggabungkan personifikasi dan rujukan yang tidak sepenuhnya pasti.",
+      "voice": "nina",
+      "path": "assets/audio/c2/nina/e3ed7a7c40a92d7514942c82.mp3",
+      "bytes": 82983,
+      "duration": 13.793,
+      "sha256": "848909fd574e9f3f41e405f002df9ea3f97b896c17c22429f8b344da4ac021a6"
+    },
+    {
+      "text": "Dalam prosa rekaan, tokoh berkata, rumah itu tetap menyimpan suaranya, meski tidak ada lagi orang yang memakai namanya. Kalimat tersebut menggabungkan personifikasi dan rujukan yang tidak sepenuhnya pasti.",
+      "voice": "omar",
+      "path": "assets/audio/c2/omar/e3ed7a7c40a92d7514942c82.mp3",
+      "bytes": 89566,
+      "duration": 14.89,
+      "sha256": "4b49385d9e9fa743e4672dda4cfef6502865f100ea589bb0704a9db380d26b77"
+    }
+  ],
+  "units": 10,
+  "lessons": 40,
+  "vocabulary_entries": 200,
+  "dialogue_lines": 160,
+  "quiz_questions": 160,
+  "practice_tasks": 40,
+  "references": 360,
+  "unique_texts": 360,
+  "new_texts": 339,
+  "reused_texts": 21,
+  "new_clips": 678,
+  "reused_clips": 42,
+  "total_c2_clips": 720,
+  "new_bytes": 22863189,
+  "new_duration_seconds": 3784.927,
+  "c2_bytes_including_reuse": 23125055,
+  "c2_duration_seconds": 3826.984,
+  "total_physical_clips": 4792,
+  "total_physical_bytes": 98066870,
+  "coverage_percent": 100,
+  "native_speaker_review": "pending",
+  "source_commit": "aa319febf266e4d2ad92422a30db609d7714731e",
+  "actions_run": "https://github.com/muhammadfahrulazwar/HaloIndo/actions/runs/49111102532",
+  "checks": [
+    "A1/A2/B1/B2/C1 model provenance",
+    "reused clip size and SHA-256",
+    "20-clip pilot",
+    "new MP3 decode, format, bitrate, duration, size, RMS, peak, clipping and SHA-256",
+    "exact coverage and unique physical C2 recordings"
+  ]
+}
