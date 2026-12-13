@@ -40,6 +40,14 @@ try:
         assert page.locator('nav [data-view=more]').get_attribute('aria-current')=='page'
         ids=page.evaluate("""async version=>(await import('./src/indonesia.js?v='+version)).articles.map(a=>a.id)""",arg=VERSION)
         assert len(ids)>=20
+        assert page.locator('#culture-query').count()==0
+        assert page.get_by_role('link',name='Explore Indonesia →').count()==1
+        page.get_by_role('link',name='Explore Indonesia →').click()
+        page.get_by_role('heading',name='Explore Indonesia',exact=True).wait_for()
+        assert page.locator('.culture-tile img').count()>=10
+        assert page.get_by_role('link',name='Cultural Quiz',exact=False).count()==1
+        assert page.get_by_role('link',name='Indonesian Slang',exact=False).count()==1
+        assert page.get_by_text('Survival Indonesian').count()==0
         page.locator('#culture-query').fill('batik')
         page.get_by_role('button',name='Search',exact=True).click()
         page.get_by_role('heading',name='Search Indonesia').wait_for()
@@ -85,9 +93,12 @@ try:
         page.goto(base+'#lesson/a1-01-01')
         assert page.locator('#audio-voice').input_value()=='nina'
         assert page.locator('#audio-rate').input_value()=='1.25'
+        page.goto(base+'#more/language')
+        assert page.locator('input[name=more-language][value=en]').is_checked()
+        assert page.locator('input[name=more-language]:disabled').count()==6
         page.goto(base+'#more/settings')
         with page.expect_download() as saved:
-            page.get_by_role('button',name='Export culture & preferences').click()
+            page.get_by_role('button',name='Export culture, preferences & exams').click()
         assert saved.value.suggested_filename=='haloindo-culture-preferences.json'
         payload=json.loads(Path(saved.value.path()).read_text())
         assert payload['culture']['bestQuiz']==100 and 'batik' in payload['culture']['saved']
@@ -105,7 +116,7 @@ try:
         print('PASS v0.8.0 upgrade, course data/audio preservation, search, bookmarks, quiz, appearance, audio preferences, export and offline downloads')
 
         categories=page.evaluate("""async version=>(await import('./src/indonesia.js?v='+version)).categories.map(c=>c.id)""",arg=VERSION)
-        routes=['','#more/saved','#more/quiz','#more/survival','#more/slang','#more/settings','#more/audio','#more/appearance','#more/offline','#more/about','#more/feedback','#more/sources','#more/search/batik']+['#more/category/'+c for c in categories]+['#more/article/'+i for i in ids]
+        routes=['','#more/saved','#more/quiz','#more/explore','#more/language','#more/slang','#more/settings','#more/audio','#more/appearance','#more/offline','#more/about','#more/feedback','#more/sources','#more/search/batik']+['#more/category/'+c for c in categories]+['#more/article/'+i for i in ids]
         for width in (320,360,390):
             page.set_viewport_size({'width':width,'height':800})
             for slug in routes:

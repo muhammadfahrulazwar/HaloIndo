@@ -22,10 +22,20 @@ export const sources={
   komodo:['UNESCO · Komodo National Park','https://whc.unesco.org/en/list/609/'],
   world:['UNESCO · Indonesia World Heritage','https://whc.unesco.org/en/statesparties/ID/'],
   slang:['Queensland Curriculum & Assessment Authority · Indonesian syllabus','https://www.qcaa.qld.edu.au/downloads/senior-qce/syllabuses/see_indonesian_19_syll.pdf#page=16'],
+  unescoLanguage:['UNESCO · General Conference official languages','https://www.unesco.org/en/general-conference/faq-delegations?hub=420'],
+  languageNews:['ANTARA · Indonesian at UNESCO, November 2023','https://en.antaranews.com/news/299121/indonesian-recognized-as-unesco-general-conferences-official-language'],
+  regional:['Badan Bahasa · Regional language revitalization, February 2026','https://badanbahasa.kemendikdasmen.go.id/berita-detail/4803/kolaborasi-revitalisasi-bahasa-daerah-jaring-praktik-baik-bersama-pemda-guru-dan-pemuda'],
+  tempe:['UNESCO · Culture of tempe','https://ich.unesco.org/en/RL/culture-of-tempe-01970'],
+  tempeNews:['ANTARA · Tempe heritage recognition, December 2026','https://www.antaranews.com/berita/5894255/tempe-resmi-diakui-sebagai-warisan-budaya-takbenda-kemanusiaan-unesco'],
+  kebaya:['UNESCO · Kebaya knowledge, skills and traditions','https://ich.unesco.org/en/RL/kebaya-knowledge-skills-traditions-and-practices-02090'],
+  kebayaNews:['ANTARA · Kebaya heritage recognition, December 2024','https://en.antaranews.com/news/337201/kebaya-enshrined-in-unescos-intangible-heritage-list-ministry'],
+  pantun:['UNESCO · Pantun','https://ich.unesco.org/en/RL/pantun-02274'],
+  pantunDecision:['UNESCO · 2025 Pantun extension decision','https://ich.unesco.org/en/decisions/20.COM/7.B.49'],
   colloquial:['Speak Indo · Colloquial vs formal','https://speak-indo.com/grammar/colloquial']
 };
 export const categories=[
   {id:'basics',title:'Indonesia 101',glyph:'✳',description:'The essentials: identity, language and everyday life.'},
+  {id:'languages',title:'Languages of Indonesia',glyph:'Aa',description:'Bahasa Indonesia, regional languages and poetry.'},
   {id:'geography',title:'Geography & Regions',glyph:'◎',description:'Islands, regions and time zones.'},
   {id:'history',title:'History of Indonesia',glyph:'▥',description:'From historic monuments to independence.'},
   {id:'culture',title:'Culture & Traditions',glyph:'◇',description:'Local traditions and shared values.'},
@@ -136,14 +146,39 @@ export const articles=[
     'Nusantara is a term often associated with the Indonesian archipelago. You may meet it in the names of books, food businesses and cultural programs.',
     'Garuda Pancasila is the national emblem. Its ribbon bears the motto Bhinneka Tunggal Ika, and the flag is often called Merah Putih, literally red and white.',
     'Try spotting these expressions when reading Indonesian signs or descriptions. Learning the cultural meaning behind a phrase helps you understand more than its literal translation.'
-  ],[['Nusantara','archipelago / cultural term'],['merah','red'],['putih','white'],['semboyan','motto']],'Merah Putih is a common name for Indonesia’s red-and-white flag.',['identity','profile'])
+  ],[['Nusantara','archipelago / cultural term'],['merah','red'],['putih','white'],['semboyan','motto']],'Merah Putih is a common name for Indonesia’s red-and-white flag.',['identity','profile']),
+  a('indonesian-at-unesco','languages','Indonesian on the world stage','A milestone for Bahasa Indonesia in international diplomacy.',[
+    'In November 2023, UNESCO recognized Indonesian as an official language of its General Conference. The decision is a milestone for the language in international discussions about education, science and culture.',
+    'This status applies to the General Conference, not to all United Nations bodies. For Indonesian learners, the recognition illustrates how a language used in daily life can also serve formal international communication.',
+    'Indonesian has a long history as a language of connection. Learning both everyday expressions and formal registers opens doors to conversations with speakers across the country and abroad.'
+  ],[['bahasa resmi','official language'],['sidang','conference session'],['pendidikan','education'],['dunia','world']],'Indonesian is an official language of the UNESCO General Conference.',['unescoLanguage','languageNews','language']),
+  a('regional-languages','languages','Many languages, one Indonesia','Explore Javanese, Sundanese and other living languages.',[
+    'Indonesia is home to hundreds of regional languages. A February 2026 report from Badan Bahasa referred to 718 regional languages and described revitalization work involving local governments, young people and teachers.',
+    'Javanese and Sundanese are widely spoken in parts of Java; Balinese is used in Bali, and Minangkabau in West Sumatra. The Batak and Papuan language communities also contain many distinct languages, not just dialects of Indonesian.',
+    'Many people use different languages for family, school, work or traditional ceremonies. Respect local choices and remember that language preservation depends on communities continuing to learn and use their own languages.'
+  ],[['bahasa daerah','regional language'],['penutur','speaker'],['aksara','writing system'],['melestarikan','to preserve']],'A 2026 government report identified hundreds of regional languages in Indonesia.',['regional','people','language']),
+  a('pantun','languages','Pantun: poetry in conversation','A shared Malay poetic tradition that connects people.',[
+    'Pantun is a Malay verse tradition practiced across communities in Southeast Asia. A common form has four lines, with an ABAB rhyme pattern. The opening pair often sets a scene, while the final pair expresses the intended message.',
+    'Pantun may appear at ceremonies, social gatherings or friendly exchanges. It allows people to convey advice, affection or humor gracefully through rhythm, imagery and wordplay.',
+    'Indonesia and Malaysia received UNESCO intangible heritage recognition for pantun in 2020. The inscription was extended to include Brunei Darussalam in 2025, highlighting a tradition that crosses national borders.'
+  ],[['pantun','traditional verse'],['sajak','rhyme'],['baris','line'],['pesan','message']],'Pantun recognition by UNESCO was extended to Brunei Darussalam in 2025.',['pantun','pantunDecision']),
+  a('tempe','food','Tempe: a living Indonesian food tradition','Fermented soybeans, shared skills and a UNESCO milestone.',[
+    'Tempe is a fermented food commonly made from soybeans. A culture of beneficial molds binds the beans into a firm cake that can be sliced, fried, simmered or seasoned in many different ways.',
+    'On 2 December 2026, UNESCO recognized the culture of tempe on its intangible cultural heritage list. The recognition concerns the knowledge and practices around tempe, rather than a commercial brand or a single recipe.',
+    'Tempe can be found in markets, home kitchens and restaurants across Indonesia. To practice your Indonesian, try identifying how different dishes are prepared and ask a cook about their preferred seasoning.'
+  ],[['tempe','fermented soybean cake'],['kedelai','soybean'],['ragi','starter culture'],['bumbu','seasoning']],'UNESCO recognized the culture of tempe in December 2026.',['tempe','tempeNews']),
+  a('kebaya','culture','Kebaya: clothing, craft and identity','The heritage of a garment shared across Southeast Asia.',[
+    'Kebaya is a traditional garment with many regional forms. It is often worn with a sarong or other traditional cloth at celebrations and ceremonies, although designs and occasions differ among communities.',
+    'In 2024, UNESCO inscribed the knowledge, skills, traditions and practices associated with kebaya through a joint submission from Brunei Darussalam, Indonesia, Malaysia, Singapore and Thailand.',
+    'The heritage includes techniques of designing, making and wearing the garment, as well as the social connections surrounding it. A kebaya can express personal style and local identity without representing every Indonesian tradition.'
+  ],[['kebaya','traditional blouse'],['kain','cloth'],['menjahit','to sew'],['pakaian','clothing']],'Five Southeast Asian countries jointly share UNESCO recognition for kebaya traditions.',['kebaya','kebayaNews'])
 ];
-export const survival=[
-  {title:'Greetings & help',items:[['Halo.','Hello.'],['Terima kasih.','Thank you.'],['Permisi.','Excuse me.'],['Maaf.','Sorry.'],['Tolong bantu saya.','Please help me.'],['Saya tidak mengerti.','I do not understand.'],['Bisa bicara lebih pelan?','Could you speak more slowly?']]},
-  {title:'Getting around',items:[['Di mana toilet?','Where is the toilet?'],['Di mana stasiun?','Where is the station?'],['Saya mau ke hotel.','I want to go to the hotel.'],['Berapa lama?','How long does it take?'],['Tolong berhenti di sini.','Please stop here.'],['Apakah ini jalan yang benar?','Is this the right way?']]},
-  {title:'Food & shopping',items:[['Berapa harganya?','How much does it cost?'],['Saya mau pesan ini.','I would like to order this.'],['Tidak pedas, ya.','Not spicy, please.'],['Apa bahan-bahannya?','What are the ingredients?'],['Saya alergi kacang tanah.','I am allergic to peanuts.'],['Bisa bayar dengan kartu?','Can I pay by card?']]},
-  {title:'Accommodation & communication',items:[['Saya sudah memesan kamar.','I have booked a room.'],['Jam berapa check-out?','What time is check-out?'],['Apakah ada Wi-Fi?','Is there Wi-Fi?'],['Bisa tuliskan alamatnya?','Could you write down the address?'],['Apakah Anda bisa berbahasa Inggris?','Can you speak English?']]},
-  {title:'Getting assistance',items:[['Saya perlu bantuan.','I need help.'],['Saya kehilangan dompet.','I have lost my wallet.'],['Di mana kantor polisi?','Where is the police station?'],['Tolong panggil ambulans.','Please call an ambulance.'],['Saya perlu penerjemah.','I need an interpreter.']]}
+export const newsStories=[
+  {id:'tempe',date:'2 Dec 2026',publisher:'UNESCO · ANTARA',headline:'Culture of tempe receives UNESCO recognition'},
+  {id:'regional-languages',date:'19 Feb 2026',publisher:'Badan Bahasa',headline:'Preserving hundreds of regional languages'},
+  {id:'pantun',date:'2025',publisher:'UNESCO',headline:'Pantun heritage extends to Brunei Darussalam'},
+  {id:'kebaya',date:'2024',publisher:'UNESCO · ANTARA',headline:'Five countries celebrate shared kebaya heritage'},
+  {id:'indonesian-at-unesco',date:'20 Nov 2023',publisher:'UNESCO · ANTARA',headline:'Indonesian becomes an official UNESCO General Conference language'}
 ];
 export const slang=[
   ['nggak / gak','tidak','no / not','Aku nggak tahu.','I do not know.','Very common in everyday speech; use tidak in formal writing.'],

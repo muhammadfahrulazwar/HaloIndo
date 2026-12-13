@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {articles,categories,articleById,articlesFor,searchArticles,dailyArticle,culturalQuiz,survival,slang,sources} from '../src/indonesia.js';
+import {articles,categories,articleById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories} from '../src/indonesia.js';
 import {defaultMore,parseMore,loadMore,saveMore,toggleArticle,scoreCulture,MORE_KEY} from '../src/more-state.js';
 import {STORAGE_KEY} from '../src/progress.js';
 const ids=articles.map(a=>a.id);
-test('Culture guide has real, unique, sourced English articles in all nine categories',()=>{
-  assert.equal(categories.length,9);assert.equal(new Set(ids).size,articles.length);
+test('Culture guide has real, unique, sourced English articles in all ten categories',()=>{
+  assert.equal(categories.length,10);assert.equal(new Set(ids).size,articles.length);
   assert.ok(articles.length>=20);
   for(const cat of categories)assert.ok(articlesFor(cat.id).length>=2,cat.id);
   for(const a of articles){
@@ -43,15 +43,13 @@ test('All quiz items link to a real article and contain valid answers and explan
   assert.equal(scoreCulture(culturalQuiz,[]),null);
   assert.equal(scoreCulture(culturalQuiz,right.map((n,i)=>i===0?null:n)),null);
 });
-test('Survival and slang include real bilingual entries with contextual guidance',()=>{
-  assert.equal(survival.length,5);assert.ok(survival.flatMap(g=>g.items).length>=25);
-  for(const g of survival)for(const row of g.items)assert.equal(row.length,2);
+test('Slang includes real bilingual entries with contextual guidance',()=>{
   assert.ok(slang.length>=12);for(const row of slang)assert.ok(row.length===6&&row.every(Boolean));
 });
 test('Preferences default to the unchanged classic design and sanitize malformed data',()=>{
   assert.deepEqual(parseMore('bad',ids),defaultMore());
   assert.deepEqual(parseMore(JSON.stringify({version:2,theme:'night'}),ids),defaultMore());
-  assert.deepEqual(parseMore(JSON.stringify({version:1,theme:'invalid',readingSize:'large',saved:['batik','batik','invalid'],bestQuiz:101}),ids),{version:1,theme:'classic',readingSize:'large',saved:['batik'],bestQuiz:null});
+  assert.deepEqual(parseMore(JSON.stringify({version:1,theme:'invalid',readingSize:'large',saved:['batik','batik','invalid'],bestQuiz:101}),ids),{version:1,theme:'classic',readingSize:'large',language:'en',saved:['batik'],bestQuiz:null});
 });
 test('Bookmark, theme and quiz state are isolated from lesson and audio storage',()=>{
   const map=new Map([[STORAGE_KEY,'existing'],['haloindo.audio.voice','omar']]);
@@ -64,4 +62,26 @@ test('Bookmark, theme and quiz state are isolated from lesson and audio storage'
   assert.ok(map.has(MORE_KEY));
   const denied={getItem:()=>{throw Error('denied')},setItem:()=>{throw Error('denied')}};
   assert.deepEqual(loadMore(denied,ids),defaultMore());assert.equal(saveMore(denied,state),false);
+});
+
+import {photos} from '../src/culture-photos.js';
+import {locales,resolveLocale} from '../src/locales.js';
+import {renderMore} from '../src/more.js';
+import {statSync} from 'node:fs';
+test('New More home is compact and Explore contains original sourced stories and practice',()=>{
+ const home=renderMore([],defaultMore(),{}),explore=renderMore(['explore'],defaultMore(),{});
+ assert.match(home,/href="#more\/explore"/);assert.doesNotMatch(home,/culture-query|Cultural Quiz|Indonesian Slang|Survival Indonesian/);
+ assert.match(explore,/Cultural Quiz/);assert.match(explore,/Indonesian Slang/);assert.doesNotMatch(explore,/Survival Indonesian/);
+ assert.ok(newsStories.length>=5);
+ for(const n of newsStories){assert.ok(articleById(n.id));assert.ok(n.date&&n.publisher&&n.headline);}
+ assert.ok(searchArticles('UNESCO').some(x=>x.id==='indonesian-at-unesco'));
+});
+test('All photographs are local, licensed and fit a 400 KiB budget',()=>{
+ let bytes=0;for(const p of Object.values(photos)){assert.match(p.source,/^https:\/\/commons.wikimedia.org/);assert.ok(p.author&&p.caption&&p.license);assert.equal(statSync(new URL('../'+p.path,import.meta.url)).size,p.bytes);bytes+=p.bytes;}
+ assert.ok(Object.keys(photos).length>=10);assert.ok(bytes<400*1024,bytes);
+});
+test('Only English is enabled; prior preferences and planned locales fall back safely',()=>{
+ assert.equal(locales.filter(l=>l.available).length,1);assert.equal(resolveLocale('zh-Hans'),'en');assert.equal(resolveLocale('es'),'en');
+ assert.equal(parseMore(JSON.stringify({version:1,language:'xx',theme:'night'}),ids).language,'en');
+ assert.match(renderMore(['language'],defaultMore(),{}),/简体中文/);
 });

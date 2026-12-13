@@ -1,14 +1,56 @@
-import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.9.0';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.9.0';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.9.0';
-import {renderMore,displayCultureResult} from './more.js?v=0.9.0';
-import {articles,articleById,culturalQuiz} from './indonesia.js?v=0.9.0';
-import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=0.9.0';
+import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.10.0';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.10.0';
+import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.10.0';
+import {renderMore,displayCultureResult} from './more.js?v=0.10.0';
+import {articles,articleById,culturalQuiz} from './indonesia.js?v=0.10.0';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=0.10.0';
+import {examFor} from './exam-bank.js?v=0.10.0';
+import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=0.10.0';
+import {examOverview,renderExam,remainingTime} from './exams.js?v=0.10.0';
+import {resolveLocale} from './locales.js?v=0.10.0';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
 let moreState=loadMore(storage,articleIds);
+let examState=loadExams(storage),examTimer=null;
+function persistExams(){
+ const saved=saveExams(storage,examState),status=main.querySelector('#exam-persist-status');
+ if(status&&!saved)status.textContent='Exam could not be saved on this device.';
+ return saved;
+}
+function expireAttempts(){const next=expireExams(examState);if(next!==examState){examState=next;persistExams();}}
+function finishAttempt(level){
+ const active=examState.active[level];if(!active)return;
+ examState=finishExam(examState,level);persistExams();location.hash='#exam/'+level+'/result/'+active.id;
+}
+function tickExam(level){
+ const active=examState.active[level];if(!active)return;
+ if(Date.now()>=active.deadline){finishAttempt(level);return;}
+ const timer=main.querySelector('#exam-time'),count=main.querySelector('#exam-count');
+ if(timer)timer.textContent=remainingTime(active);
+ if(count)count.textContent=active.answers.filter(a=>a!==null).length+' / '+active.answers.length;
+}
+const examClips=level=>[...new Map((examFor(level)?.questions||[]).filter(q=>q.audio).flatMap(q=>['nina','omar'].map(v=>clipFor(q.audio.text,v))).filter(Boolean).map(c=>[c.path,c])).values()];
+async function refreshExamDownloads(){
+ const b=main.querySelector('[data-exam-download]'),status=main.querySelector('#exam-download-status');if(!b||!status)return;
+ const clips=examClips(b.dataset.examDownload);
+ try{const count=await cachedClips(clips);if(!b.isConnected||downloadAbort)return;
+  if(!clips.length){b.disabled=true;status.textContent='Recorded audio is unavailable in this build.';return;}
+  b.disabled=count===clips.length;b.textContent=b.disabled?'✓ Exam audio downloaded':'↓ Download exam audio';
+  status.textContent=b.disabled?'Exam audio available offline.':count+' / '+clips.length+' clips saved · '+Math.ceil(clips.reduce((n,c)=>n+c.bytes,0)/1024)+' KB total';
+ }catch{if(status.isConnected)status.textContent='Offline storage is unavailable.';}
+}
+async function downloadExam(b){
+ if(downloadAbort){downloadAbort.abort();return;}
+ const status=main.querySelector('#exam-download-status'),clips=examClips(b.dataset.examDownload),ctrl=new AbortController();
+ downloadAbort=ctrl;b.textContent='Cancel download';
+ try{await downloadClips(clips,{signal:ctrl.signal,onProgress:(n,total)=>{if(status)status.textContent='Downloading '+n+' / '+total+' clips…';}});if(status)status.textContent='Exam audio available offline.';}
+ catch(error){if(status)status.textContent=error.name==='AbortError'?'Download paused. Saved clips are kept.':'Download failed. Connect and try again.';}
+ finally{if(downloadAbort===ctrl)downloadAbort=null;if(b.isConnected)b.textContent='↓ Download exam audio';refreshExamDownloads();}
+}
+
 function applyMorePreferences(){
+  document.documentElement.lang=resolveLocale(moreState.language);
   document.documentElement.dataset.theme=moreState.theme;
   document.documentElement.dataset.readingSize=moreState.readingSize;
 }
@@ -26,10 +68,10 @@ async function refreshOfflineStatus(){
     if(!('serviceWorker' in navigator)||!('caches' in window)){
       status.textContent='Offline app storage is unavailable in this browser.';return;
     }
-    const shell='haloindo-v0.9.0';
+    const shell='haloindo-v0.10.0';
     const ready=navigator.serviceWorker.controller&&await caches.has(shell);
     const cache=ready?await caches.open(shell):null;
-    const complete=cache&&await Promise.all(['./index.html','./src/more.js?v=0.9.0','./src/indonesia.js?v=0.9.0','./src/app.js?v=0.9.0'].map(u=>cache.match(u))).then(hits=>hits.every(Boolean));
+    const complete=cache&&await Promise.all(['./index.html','./src/more.js?v=0.10.0','./src/indonesia.js?v=0.10.0','./src/app.js?v=0.10.0','./src/exams.js?v=0.10.0','./src/exam-bank.js?v=0.10.0','./src/culture-photos.js?v=0.10.0'].map(u=>cache.match(u))).then(hits=>hits.every(Boolean));
     if(status.isConnected)status.textContent=complete?'App content is available offline.':'App content is not ready offline yet. Connect, reload the app, then check again.';
   }catch{if(status.isConnected)status.textContent='Could not check offline storage.';}
 }
@@ -92,7 +134,7 @@ function persist(){if(!saveProgress(storage,progress)){const status=document.get
 function setNav(view){document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.view===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});}
 function levelCards(){return `<div class="level-grid">${levels.map(l=>`<a class="level-card ${lessonsInLevel(l.id).length?'active':''}" href="#course/${l.id}"><div class="level-top"><span class="level-no">${l.id}</span><span class="pill ${lessonsInLevel(l.id).length?'':'planned'}">${l.id==='A1'?'Start here':lessonsInLevel(l.id).length?'Available':'Planned'}</span></div><h3>${l.name}</h3><p>${l.units.length} units</p></a>`).join('')}</div>`}
 function progressBar(group=lessons){return `<div class="bar" aria-label="${completed(group)} of ${group.length} available lessons completed"><span style="width:${group.length?100*completed(group)/group.length:0}%"></span></div>`}
-function home(){let next=nextLesson();return `<section class="hero"><div><div class="eyebrow" style="color:#ffdfb0">Selamat datang</div><h1>Learn Indonesian.<br>Discover Indonesia.</h1><p>Start with everyday words, build confidence, and find your own voice in Bahasa Indonesia.</p><a class="primary" href="${lessonLink(next)}">${completed()===lessons.length?'Review lessons':completed()?'Continue learning':'Start lesson'} →</a></div><div class="hero-side"><div class="word">Halo!<br>Selamat pagi.</div><p>Good morning.</p></div></section><section><div class="section-head"><h2>Your learning path</h2><span class="small muted">A1–C2</span></div>${levelCards()}</section><section class="mar-top panel"><div class="section-head"><h2>Available now</h2><a class="text-link small" href="#course/A1">View course</a></div><h3>${availableLevels().map(l=>l.id).join("–")} · Available courses</h3><p class="muted">${completed()} of ${lessons.length} lessons completed</p>${progressBar()}<div class="stats"><div class="stat"><strong>${lessons.length}</strong><span>Available lessons</span></div><div class="stat"><strong>${allWords.length}</strong><span>Vocabulary entries</span></div><div class="stat"><strong>${totalUnits}</strong><span>Target units</span></div></div></section>`}
+function home(){let next=nextLesson();return `<section class="hero"><div><div class="eyebrow" style="color:#ffdfb0">Selamat datang</div><h1>Learn Indonesian.<br>Discover Indonesia.</h1><p>Start with everyday words, build confidence, and find your own voice in Bahasa Indonesia.</p><a class="primary" href="${lessonLink(next)}">${completed()===lessons.length?'Review lessons':completed()?'Continue learning':'Start lesson'} →</a></div><div class="hero-side"><div class="word">Halo!<br>Selamat pagi.</div><p>Good morning.</p></div></section><section><div class="section-head"><h2>Your learning path</h2><span class="small muted">A1–C2</span></div>${levelCards()}</section>${examOverview(examState)}<section class="mar-top panel"><div class="section-head"><h2>Available now</h2><a class="text-link small" href="#course/A1">View course</a></div><h3>${availableLevels().map(l=>l.id).join("–")} · Available courses</h3><p class="muted">${completed()} of ${lessons.length} lessons completed</p>${progressBar()}<div class="stats"><div class="stat"><strong>${lessons.length}</strong><span>Available lessons</span></div><div class="stat"><strong>${allWords.length}</strong><span>Vocabulary entries</span></div><div class="stat"><strong>${totalUnits}</strong><span>Target units</span></div></div></section>`}
 function course(levelId,unitNo){const l=levels.find(x=>x.id===levelId)||levels[0];const groups=l.units.map((unit,i)=>({unit,lessons:lessonsForUnit(l.id,i)}));const available=groups.filter(g=>g.lessons.length).length;const activeUnit=Number(unitNo)||Math.max(1,groups.findIndex(g=>g.lessons.some(ls=>!isComplete(progress,ls.id)))+1);return `<div class="header"><div><div class="eyebrow">Course</div><h1>${l.id} · ${l.name}</h1><p class="muted">${l.goal}</p></div></div><div class="levels" aria-label="Course levels">${levels.map(x=>`<a href="#course/${x.id}" class="${x.id===l.id?'selected':''}" ${x.id===l.id?'aria-current="page"':''}>${x.id}</a>`).join('')}</div><div class="section-head"><h2>Units</h2><span class="small muted">${available} of ${l.units.length} available</span></div><div class="unit-list">${groups.map((g,i)=>{const ready=g.lessons.length>0;const passed=g.lessons.filter(ls=>isComplete(progress,ls.id)).length;const summary=`<div class="unit-title"><span class="unit-num">${String(i+1).padStart(2,'0')}</span><div><h3>${g.unit}</h3><p class="small muted">${ready?`${passed} / ${g.lessons.length} completed`:'Not released yet'}</p></div></div><span class="pill ${ready?'':'planned'}">${ready?(passed===g.lessons.length?'Complete':'Available'):'Planned'}</span>`;return ready?`<details class="unit ready" ${activeUnit===i+1?'open':''}><summary class="unit-summary">${summary}</summary><div class="lesson-list">${g.lessons.map((ls,j)=>`<a class="lesson-row" href="${lessonLink(ls)}"><div><strong>${j+1}. ${ls.title}</strong><p class="small muted">${ls.subtitle}</p></div><span class="lesson-check" aria-label="${isComplete(progress,ls.id)?'Completed':'Open lesson'}">${isComplete(progress,ls.id)?'✓':'→'}</span></a>`).join('')}</div></details>`:`<section class="unit"><div class="unit-summary">${summary}</div></section>`}).join('')}</div>`}
 function lesson(l){const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${level.id}</a> / <a href="#course/${level.id}/${unitNo}">${unit}</a> / Lesson ${Number(lessonNo)}</div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p><section class="panel"><div class="section-head"><h2>Dialogue</h2><span class="small muted">Read & listen</span></div>${audioSettings(level.id,unitNo)}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="Speaker ${speaker}">${speaker}</div><div class="line"><strong lang="id">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div><p id="status" role="status" class="status"></p></section><section class="panel mar-top"><div class="section-head"><h2>Language notes</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}</section><section class="panel mar-top"><h2>Vocabulary</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?'✓ Saved':'+ Save'}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top"><h2>Speak or write</h2><p class="muted">Practice independently. This task is not automatically scored.</p><p lang="en" class="practice-task">${esc(l.task)}</p></section>`:''}<section class="panel mar-top"><h2>Check your understanding</h2><p class="small muted">Answer all questions. A score of 70% or higher completes the lesson.</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" required><span>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">Check answers</button></div></form><div id="quiz-result" aria-live="polite"></div></section>`}
 function cards(){const saved=vocabularyCards(progress.cards);if(!saved.length)return `<div class="header"><div><div class="eyebrow">Practice</div><h1>Your vocabulary</h1></div></div><div class="panel empty"><h2>No saved words yet</h2><p>Save words from any lesson to practice them here.</p><a class="primary" href="#course/A1">Open first unit</a></div>`;cardIndex=((cardIndex%saved.length)+saved.length)%saved.length;let c=saved[cardIndex];return `<div class="header"><div><div class="eyebrow">Practice</div><h1>Your vocabulary</h1><p class="muted">${saved.length} saved words · Flashcard practice</p></div></div><section class="panel"><div class="section-head"><h2>Review cards</h2><span class="small muted">${cardIndex+1} / ${saved.length}</span></div>${audioSettings()}<div class="card-face"><div><strong lang="${cardFlipped?'en':'id'}">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?'English meaning':'Think of the meaning'}</p></div></div><div class="actions">${audio(c.id)}<button class="secondary" data-card-prev>Previous</button><button class="primary" data-flip>${cardFlipped?'Show Indonesian':'Reveal meaning'}</button><button class="secondary" data-card-next>Next</button><button class="small-btn card-btn" data-card="${esc(c.id)}" aria-pressed="true">Remove</button></div></section>`}
@@ -104,11 +146,18 @@ function progressPage(){
       return `<details class="unit ready" ${i===0?"open":""}><summary class="unit-summary"><div class="unit-title"><div><h3>${esc(u)}</h3><p class="small muted">${completed(unit)} / ${unit.length} completed</p></div></div></summary><div class="lesson-list">${unit.map(l=>`<a class="lesson-row" href="${lessonLink(l)}"><div><strong>${esc(l.title)}</strong><p class="small muted">${progress.completed[l.id]===undefined?'Not attempted':`Best score: ${progress.completed[l.id]}%`}</p></div><span class="lesson-check">${isComplete(progress,l.id)?'✓':'→'}</span></a>`).join('')}</div></details>`;
     }).join('')}</div></section>`;
   }).join('');
-  return `<div class="header"><div><div class="eyebrow">Your learning</div><h1>Progress</h1><p class="muted">Progress is saved on this device.</p></div></div><div class="stats"><div class="stat"><strong>${completed()}/${lessons.length}</strong><span>Available lessons</span></div><div class="stat"><strong>${Object.keys(progress.cards).length}</strong><span>Saved words</span></div><div class="stat"><strong>${targetLessons}</strong><span>Target lessons</span></div></div>${sections}<section class="panel mar-top"><p id="status" role="status" class="status"></p><button class="secondary" id="export">Export progress</button></section>`;
+  return `<div class="header"><div><div class="eyebrow">Your learning</div><h1>Progress</h1><p class="muted">Progress is saved on this device.</p></div></div><div class="stats"><div class="stat"><strong>${completed()}/${lessons.length}</strong><span>Available lessons</span></div><div class="stat"><strong>${Object.keys(progress.cards).length}</strong><span>Saved words</span></div><div class="stat"><strong>${targetLessons}</strong><span>Target lessons</span></div></div>${examOverview(examState)}${sections}<section class="panel mar-top"><p id="status" role="status" class="status"></p><button class="secondary" id="export">Export progress</button></section>`;
 }
-function render({scroll=false}={}){stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');main.innerHTML=lesson(l);refreshDownloadStatus();return}else view='course';}if(view==='course')main.innerHTML=course(id,unitNo);else if(view==='cards')main.innerHTML=cards();else if(view==='progress')main.innerHTML=progressPage();else if(view==='more'){
+function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');
+ const expiredId=view==='exam'&&unitNo==='take'&&examState.active[id]?.deadline<=Date.now()?examState.active[id].id:null;
+ expireAttempts();
+ if(expiredId){location.replace('#exam/'+id+'/result/'+expiredId);return;}
+if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');main.innerHTML=lesson(l);refreshDownloadStatus();return}else view='course';}if(view==='course')main.innerHTML=course(id,unitNo);else if(view==='cards')main.innerHTML=cards();else if(view==='progress')main.innerHTML=progressPage();else if(view==='exam'){
+  main.innerHTML=renderExam(location.hash.slice(1).split('/').slice(1),examState);
+  view='home';if(main.querySelector('#level-exam')){tickExam(id);examTimer=setInterval(()=>tickExam(id),500);}else refreshExamDownloads();
+}else if(view==='more'){
   const parts=location.hash.slice(1).split('/').slice(1);
-  main.innerHTML=renderMore(parts,moreState,{levels:availableLevels(),audioSettings,phraseAudio:word=>clipFor(word,voiceFor(voiceChoice,''))?audio(word):''});
+  main.innerHTML=renderMore(parts,moreState,{levels:availableLevels(),audioSettings,});
   if(parts[0]==='offline'){refreshDownloadStatus();refreshOfflineStatus();}
 }else{view='home';main.innerHTML=home()}setNav(view);if(scroll)window.scrollTo(0,0);}
 async function speak(word,speaker,b){
@@ -126,6 +175,15 @@ async function speak(word,speaker,b){
   speechSynthesis.speak(u);setAudioStatus('Playing device-generated Indonesian speech.');
 }
 main.addEventListener('change',e=>{
+  if(e.target.name==='more-language'&&resolveLocale(e.target.value)===e.target.value){
+    moreState={...moreState,language:e.target.value};applyMorePreferences();persistMore();return;
+  }
+  if(/^exam-\d+$/.test(e.target.name)&&e.target.closest('#level-exam')){
+    const level=e.target.closest('#level-exam').dataset.level,index=Number(e.target.name.slice(5)),active=examState.active[level];
+    if(active&&Date.now()>=active.deadline){finishAttempt(level);return;}
+    examState=answerExam(examState,level,index,Number(e.target.value));persistExams();tickExam(level);return;
+  }
+
   if(e.target.name==='more-theme'&&['classic','night'].includes(e.target.value)){
     moreState={...moreState,theme:e.target.value};applyMorePreferences();persistMore();return;
   }
@@ -143,12 +201,26 @@ main.addEventListener('change',e=>{
   if(e.target.id==='audio-rate'){playRate=Number(e.target.value);audioPlayer.setRate(playRate);try{localStorage.setItem('haloindo.audio.rate',String(playRate));}catch{}}
 });
 main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.examStart&&examFor(b.dataset.examStart)){
+    expireAttempts();examState=startExam(examState,b.dataset.examStart);persistExams();location.hash='#exam/'+b.dataset.examStart+'/take';return;
+  }
+  if(b.hasAttribute('data-exam-download')){downloadExam(b);return;}
+  if(b.hasAttribute('data-exam-listen')){
+    const [,level]=location.hash.split('/'),q=examFor(level)?.questions[Number(b.dataset.examListen)];
+    if(q?.audio)speak(q.audio.text,q.audio.speaker,b);return;
+  }
+  if(b.hasAttribute('data-save-review')){
+    const [,level,,id]=location.hash.split('/');
+    examState=updateSelfReview(examState,level,id,'writing',main.querySelector('#exam-writing').value);
+    for(const field of ['writingChecks','speakingChecks'])examState=updateSelfReview(examState,level,id,field,[...main.querySelectorAll('[data-self-check="'+field+'"]')].map(c=>c.checked));
+    const saved=persistExams();main.querySelector('#review-save-status').textContent=saved?'Self-assessment saved on this device.':'Could not save self-assessment.';return;
+  }
   if(b.dataset.saveArticle&&articleById(b.dataset.saveArticle)){
     moreState=toggleArticle(moreState,b.dataset.saveArticle,articleIds);persistMore();
     const saved=moreState.saved.includes(b.dataset.saveArticle);b.setAttribute('aria-pressed',String(saved));b.textContent=saved?'✓ Saved':'+ Save';return;
   }
   if(b.hasAttribute('data-export-more')){
-    exportJson({culture:moreState,audio:{voice:voiceChoice,rate:playRate}},'haloindo-culture-preferences.json');return;
+    exportJson({culture:moreState,exams:examState,audio:{voice:voiceChoice,rate:playRate}},'haloindo-culture-preferences.json');return;
   }
   if(b.hasAttribute('data-check-offline')){refreshOfflineStatus();return;}
   if(b.hasAttribute('data-retry-culture')){
@@ -159,6 +231,8 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
   }
   if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(location.hash==='#cards'){cardFlipped=false;render()}else{b.setAttribute('aria-pressed',Boolean(progress.cards[b.dataset.card]));b.textContent=progress.cards[b.dataset.card]?'✓ Saved':'+ Save'}return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
 main.addEventListener('submit',e=>{
+  if(e.target.id==='level-exam'){e.preventDefault();finishAttempt(e.target.dataset.level);return;}
+
   if(e.target.id==='culture-search'){
     e.preventDefault();const query=String(new FormData(e.target).get('query')||'').trim().slice(0,100);
     const hash='#more/search/'+encodeURIComponent(query);

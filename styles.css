@@ -87,3 +87,29 @@ summary.unit-summary{cursor:pointer;list-style:none}summary.unit-summary::-webki
 [data-theme="night"] .pill.planned,[data-theme="night"] .bar,[data-theme="night"] .audio-settings,[data-theme="night"] .card-face{background:#353d36;color:var(--ink);border-color:var(--line)}
 [data-theme="night"] .option.wrong,[data-theme="night"] .result.fail{background:#523630;color:#ffcec7}
 [data-theme="night"] .skip:focus{background:var(--white)}
+
+/* Compact exam cards and image-led cultural stories, with the original palette. */
+.exam-intro{margin:-7px 0 12px}.exam-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.exam-card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:15px;display:grid;gap:8px;min-width:0}
+.exam-card:hover{border-color:var(--red)}.exam-card h3{font-size:15px}.exam-card .small{line-height:1.4}
+.exam-metrics{margin-top:0}.exam-timer{display:flex;justify-content:space-between;gap:10px;position:sticky;top:8px;z-index:3;background:var(--white);padding:13px 18px;box-shadow:0 5px 18px #252d2915}.exam-timer>div:last-child{text-align:right}
+.exam-timer strong{font-family:Georgia,serif;color:var(--red-dark);font-size:26px;font-variant-numeric:tabular-nums}
+.exam-question{margin:18px 0 0}.exam-passage{background:var(--paper);padding:16px;border-radius:10px;line-height:1.8;margin-top:14px;white-space:pre-line;overflow-wrap:anywhere}
+.exam-listen{margin-bottom:9px}.exam-review{border-top:1px solid var(--line);margin-top:16px;padding-top:15px;overflow-wrap:anywhere}.exam-review p{margin-top:7px}
+.exam-skill-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.exam-skill-results div{padding:10px;border:1px solid var(--line);border-radius:9px;display:flex;justify-content:space-between;gap:5px;font-size:14px}
+.exam-writing-label{display:block;font-size:14px;font-weight:700;margin:15px 0 8px}.exam-writing-label textarea{display:block;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--ink);font:inherit;resize:vertical;margin-top:7px}
+.exam-writing-label textarea:focus-visible{outline:3px solid #bf7d25;outline-offset:2px}
+.more-hero{grid-template-columns:1.2fr 1fr;align-items:center;gap:20px}
+.more-hero-photo{display:block;border-radius:13px;overflow:hidden;position:relative;background:#784744}
+.more-hero-photo img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.more-hero-photo span{display:block;color:#fff4da;padding:6px 10px;font-size:11px;background:#6c302c}
+.culture-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.culture-tile{min-width:0;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.culture-tile:hover{border-color:var(--red)}.culture-tile img{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;background:var(--line)}
+.culture-tile>div{padding:12px}.culture-tile h3{font-size:16px}.culture-tile p{line-height:1.5;margin-top:4px}
+.news-feature .culture-tile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center}.news-feature .culture-tile img{height:100%;max-height:190px;aspect-ratio:4/3}.news-feature h3{font-size:19px}
+.culture-photo{margin:0 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--white)}
+.culture-photo img{width:100%;height:auto;max-height:340px;object-fit:contain;background:var(--paper);display:block}.culture-photo figcaption{font-size:12px;color:var(--muted);padding:8px 12px;overflow-wrap:anywhere;line-height:1.5}.culture-photo figcaption a{text-decoration:underline}
+.locale-option>span:nth-child(2){flex:1;min-width:0}.locale-option:has(input:disabled){cursor:default}
+@media(max-width:850px){.culture-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.exam-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.exam-card{padding:12px}.exam-timer{top:70px}.more-hero-photo{margin-top:17px}.more-hero-photo img{aspect-ratio:16/8;max-height:172px}.more-hero h2{font-size:35px}.culture-tile>div{padding:10px}.culture-tile h3{font-size:14px}.culture-tile p{font-size:12px}.news-feature .culture-tile{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.news-feature h3{font-size:16px}.exam-skill-results div{font-size:12px;padding:8px}.exam-metrics .stat strong{font-size:20px}.locale-option{padding:10px 8px;gap:6px}.locale-option .pill{white-space:nowrap}}

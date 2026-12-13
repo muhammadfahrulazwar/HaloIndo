@@ -1,6 +1,7 @@
+import {resolveLocale} from './locales.js?v=0.10.0';
 // Separate from katanusa.progress.v1 and the existing voice/rate keys.
 export const MORE_KEY='haloindo.more.v1';
-export const defaultMore=()=>({version:1,theme:'classic',readingSize:'standard',saved:[],bestQuiz:null});
+export const defaultMore=()=>({version:1,theme:'classic',readingSize:'standard',language:'en',saved:[],bestQuiz:null});
 export function parseMore(raw,articleIds){
   try{
     const x=JSON.parse(raw);
@@ -9,6 +10,7 @@ export function parseMore(raw,articleIds){
       version:1,
       theme:['classic','night'].includes(x.theme)?x.theme:'classic',
       readingSize:['standard','large'].includes(x.readingSize)?x.readingSize:'standard',
+      language:resolveLocale(x.language),
       saved:Array.isArray(x.saved)?[...new Set(x.saved.filter(id=>articleIds.includes(id)))]:[],
       bestQuiz:Number.isInteger(x.bestQuiz)&&x.bestQuiz>=0&&x.bestQuiz<=100?x.bestQuiz:null
     };
