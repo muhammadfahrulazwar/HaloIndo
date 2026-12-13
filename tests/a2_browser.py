@@ -17,10 +17,12 @@ try:
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=["--no-sandbox","--autoplay-policy=no-user-gesture-required"])
         ctx=browser.new_context(viewport={"width":360,"height":800},is_mobile=True,has_touch=True)
+        ctx.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=ctx.new_page();errors=[];page.on("pageerror",lambda error:errors.append(str(error)))
         page.add_init_script("""const NativeAudio=window.Audio;window.Audio=function(...args){const a=new NativeAudio(...args);window.testPlayer=a;return a;};
         if(!localStorage.getItem('katanusa.progress.v1'))localStorage.setItem('katanusa.progress.v1',JSON.stringify({version:1,completed:{'a1-01-01':100},cards:{Halo:true}}));""")
         page.goto(base)
+        page.locator('.path-section summary').click()
         page.locator('.level-card[href="#course/A2"]').get_by_text("Available",exact=True).wait_for()
         assert page.locator('.level-card.active[href="#course/A1"]').count()==1
         page.locator('.level-card[href="#course/A2"]').click()
@@ -50,6 +52,7 @@ try:
         page.locator('nav a[data-view="progress"]').click()
         page.get_by_role("heading",name="A1 · Beginner course").wait_for()
         page.get_by_role("heading",name="A2 · Elementary course").wait_for()
+        page.locator(".progress-detail summary").nth(1).click()
         assert "75%" in page.locator('.lesson-list').filter(has_text="A busy weekday").first.inner_text()
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed['a1-01-01']")==100
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).cards.Halo")

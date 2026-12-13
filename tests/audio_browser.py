@@ -17,6 +17,7 @@ try:
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=['--no-sandbox','--autoplay-policy=no-user-gesture-required'])
         ctx=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
+        ctx.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=ctx.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
         page.add_init_script("""const NativeAudio=window.Audio;window.Audio=function(...args){const a=new NativeAudio(...args);window.testPlayer=a;return a;};""")
         page.goto(base+'#lesson/a1-01-01')

@@ -14,6 +14,7 @@ try:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(args=['--no-sandbox'])
         context = browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True,accept_downloads=True)
+        context.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page = context.new_page()
         errors = []
         page.on('pageerror',lambda err: errors.append(str(err)))

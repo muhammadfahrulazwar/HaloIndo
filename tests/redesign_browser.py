@@ -22,6 +22,7 @@ try:
     with sync_playwright() as playwright:
         browser=playwright.chromium.launch(args=['--no-sandbox','--autoplay-policy=no-user-gesture-required'])
         context=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
+        context.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=context.new_page();errors=[]
         page.on('pageerror',lambda error:errors.append(str(error)))
         page.goto(base)
@@ -55,9 +56,9 @@ try:
         assert all(before[k] for k in KEYS)
         directory=ROOT
         page.reload()
-        page.wait_for_function("document.querySelector('script[type=module]').src.includes('v=1.0.0')")
+        page.wait_for_function("document.querySelector('script[type=module]').src.includes('v=1.0.0-rc.5')")
         page.locator('#level-exam').wait_for()
-        page.wait_for_function("async()=> (await caches.keys()).includes('haloindo-v1.0.0') && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller")
+        page.wait_for_function("async()=> (await caches.keys()).includes('haloindo-v1.0.0-rc.5') && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller")
         assert state(page)==before
         assert cache_snapshot(page)==audio_before
         assert page.locator('html').get_attribute('data-theme')=='night'
@@ -97,7 +98,7 @@ try:
         assert page.locator('.study-card .primary').count()==1
         assert page.locator('.study-card .primary').bounding_box()['y']+page.locator('.study-card .primary').bounding_box()['height']<page.locator('nav').bounding_box()['y']
         assert page.locator('.quick-review').get_attribute('href')=='#cards'
-        assert page.locator('.overview-discovery .primary').get_attribute('href')=='#more/explore'
+        assert page.locator('.today-discover').get_attribute('href')=='#more/explore'
         assert page.locator('.home-cover').get_attribute('src').endswith('conversation-atelier.webp')
         route(page,'#progress')
         assert page.locator('.level-breakdown-list>a').count()==6
@@ -140,7 +141,7 @@ try:
                 route(page,path)
                 page.screenshot(path=str(shots/f'{w}-{name}.png'),full_page=False)
             route(page,'#home')
-            page.locator('.path-section').scroll_into_view_if_needed()
+            page.locator('.path-section summary').click(); page.locator('.path-section').scroll_into_view_if_needed()
             page.screenshot(path=str(shots/f'{w}-path.png'),full_page=False)
             route(page,'#more/appearance')
             page.locator('input[name=more-theme][value=night]').check()

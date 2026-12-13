@@ -109,6 +109,7 @@ jobs:
           path: legacy-v0100
           persist-credentials: false
       - run: python tests/redesign_browser.py legacy-v0100
+      - run: python tests/daily_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
