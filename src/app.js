@@ -1,8 +1,42 @@
-import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.8.0';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.8.0';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.8.0';
+import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.9.0';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.9.0';
+import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.9.0';
+import {renderMore,displayCultureResult} from './more.js?v=0.9.0';
+import {articles,articleById,culturalQuiz} from './indonesia.js?v=0.9.0';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=0.9.0';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const articleIds=articles.map(a=>a.id);
+let moreState=loadMore(storage,articleIds);
+function applyMorePreferences(){
+  document.documentElement.dataset.theme=moreState.theme;
+  document.documentElement.dataset.readingSize=moreState.readingSize;
+}
+applyMorePreferences();
+function persistMore(){
+  const saved=saveMore(storage,moreState);
+  const status=main.querySelector('#more-status');
+  if(status)status.textContent=saved?'Saved on this device.':'Could not save preferences on this device.';
+  return saved;
+}
+async function refreshOfflineStatus(){
+  const status=main.querySelector('#shell-cache-status');
+  if(!status)return;
+  try{
+    if(!('serviceWorker' in navigator)||!('caches' in window)){
+      status.textContent='Offline app storage is unavailable in this browser.';return;
+    }
+    const shell='haloindo-v0.9.0';
+    const ready=navigator.serviceWorker.controller&&await caches.has(shell);
+    const cache=ready?await caches.open(shell):null;
+    const complete=cache&&await Promise.all(['./index.html','./src/more.js?v=0.9.0','./src/indonesia.js?v=0.9.0','./src/app.js?v=0.9.0'].map(u=>cache.match(u))).then(hits=>hits.every(Boolean));
+    if(status.isConnected)status.textContent=complete?'App content is available offline.':'App content is not ready offline yet. Connect, reload the app, then check again.';
+  }catch{if(status.isConnected)status.textContent='Could not check offline storage.';}
+}
+function exportJson(data,filename){
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);
+  const link=document.createElement('a');link.href=url;link.download=filename;link.click();setTimeout(()=>URL.revokeObjectURL(url),0);
+}
 const availableLevels=()=>levels.filter(level=>lessons.some(l=>l.id.startsWith(level.id.toLowerCase()+'-')));
 const lessonsInLevel=id=>lessons.filter(l=>l.id.startsWith(id.toLowerCase()+'-'));
 const completed=(group=lessons)=>group.filter(l=>isComplete(progress,l.id)).length;
@@ -72,7 +106,11 @@ function progressPage(){
   }).join('');
   return `<div class="header"><div><div class="eyebrow">Your learning</div><h1>Progress</h1><p class="muted">Progress is saved on this device.</p></div></div><div class="stats"><div class="stat"><strong>${completed()}/${lessons.length}</strong><span>Available lessons</span></div><div class="stat"><strong>${Object.keys(progress.cards).length}</strong><span>Saved words</span></div><div class="stat"><strong>${targetLessons}</strong><span>Target lessons</span></div></div>${sections}<section class="panel mar-top"><p id="status" role="status" class="status"></p><button class="secondary" id="export">Export progress</button></section>`;
 }
-function render({scroll=false}={}){stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');main.innerHTML=lesson(l);refreshDownloadStatus();return}else view='course';}if(view==='course')main.innerHTML=course(id,unitNo);else if(view==='cards')main.innerHTML=cards();else if(view==='progress')main.innerHTML=progressPage();else{view='home';main.innerHTML=home()}setNav(view);if(scroll)window.scrollTo(0,0);}
+function render({scroll=false}={}){stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');main.innerHTML=lesson(l);refreshDownloadStatus();return}else view='course';}if(view==='course')main.innerHTML=course(id,unitNo);else if(view==='cards')main.innerHTML=cards();else if(view==='progress')main.innerHTML=progressPage();else if(view==='more'){
+  const parts=location.hash.slice(1).split('/').slice(1);
+  main.innerHTML=renderMore(parts,moreState,{levels:availableLevels(),audioSettings,phraseAudio:word=>clipFor(word,voiceFor(voiceChoice,''))?audio(word):''});
+  if(parts[0]==='offline'){refreshDownloadStatus();refreshOfflineStatus();}
+}else{view='home';main.innerHTML=home()}setNav(view);if(scroll)window.scrollTo(0,0);}
 async function speak(word,speaker,b){
   if(activeAudioButton===b){stopPlayback();setAudioStatus('Stopped.');return;}
   stopPlayback();
@@ -88,11 +126,55 @@ async function speak(word,speaker,b){
   speechSynthesis.speak(u);setAudioStatus('Playing device-generated Indonesian speech.');
 }
 main.addEventListener('change',e=>{
+  if(e.target.name==='more-theme'&&['classic','night'].includes(e.target.value)){
+    moreState={...moreState,theme:e.target.value};applyMorePreferences();persistMore();return;
+  }
+  if(e.target.name==='reading-size'&&['standard','large'].includes(e.target.value)){
+    moreState={...moreState,readingSize:e.target.value};applyMorePreferences();persistMore();return;
+  }
+  if(e.target.id==='offline-level'){
+    location.hash='#more/offline/'+e.target.value+'/1';return;
+  }
+  if(e.target.id==='offline-unit'){
+    const level=main.querySelector('#offline-level').value;
+    location.hash='#more/offline/'+level+'/'+e.target.value;return;
+  }
   if(e.target.id==='audio-voice'){voiceChoice=e.target.value;stopPlayback();setAudioStatus('Voice selected.');try{localStorage.setItem('haloindo.audio.voice',voiceChoice);}catch{}}
   if(e.target.id==='audio-rate'){playRate=Number(e.target.value);audioPlayer.setRate(playRate);try{localStorage.setItem('haloindo.audio.rate',String(playRate));}catch{}}
 });
-main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(location.hash==='#cards'){cardFlipped=false;render()}else{b.setAttribute('aria-pressed',Boolean(progress.cards[b.dataset.card]));b.textContent=progress.cards[b.dataset.card]?'✓ Saved':'+ Save'}return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
-main.addEventListener('submit',e=>{if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);progress=recordResult(progress,l.id,score);persist();e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${score}% · ${score>=70?'Lesson completed!':'Keep practicing. Try again.'}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?'Next lesson →':'View progress'}</a></div>`:''}`;});
+main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.saveArticle&&articleById(b.dataset.saveArticle)){
+    moreState=toggleArticle(moreState,b.dataset.saveArticle,articleIds);persistMore();
+    const saved=moreState.saved.includes(b.dataset.saveArticle);b.setAttribute('aria-pressed',String(saved));b.textContent=saved?'✓ Saved':'+ Save';return;
+  }
+  if(b.hasAttribute('data-export-more')){
+    exportJson({culture:moreState,audio:{voice:voiceChoice,rate:playRate}},'haloindo-culture-preferences.json');return;
+  }
+  if(b.hasAttribute('data-check-offline')){refreshOfflineStatus();return;}
+  if(b.hasAttribute('data-retry-culture')){
+    const form=main.querySelector('#culture-quiz');if(!form)return;
+    form.reset();form.querySelectorAll('.option').forEach(o=>o.classList.remove('correct','wrong'));
+    form.querySelectorAll('[data-explanation]').forEach(o=>{o.hidden=true;o.textContent='';});
+    main.querySelector('#culture-result').textContent='';form.querySelector('input')?.focus();return;
+  }
+  if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(location.hash==='#cards'){cardFlipped=false;render()}else{b.setAttribute('aria-pressed',Boolean(progress.cards[b.dataset.card]));b.textContent=progress.cards[b.dataset.card]?'✓ Saved':'+ Save'}return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
+main.addEventListener('submit',e=>{
+  if(e.target.id==='culture-search'){
+    e.preventDefault();const query=String(new FormData(e.target).get('query')||'').trim().slice(0,100);
+    const hash='#more/search/'+encodeURIComponent(query);
+    if(location.hash===hash)render({scroll:true});else location.hash=hash;
+    return;
+  }
+  if(e.target.id==='culture-quiz'){
+    e.preventDefault();const data=new FormData(e.target);
+    const answers=culturalQuiz.map((_,i)=>data.has('culture-'+i)?Number(data.get('culture-'+i)):null);
+    const score=scoreCulture(culturalQuiz,answers);if(!score)return;
+    moreState={...moreState,bestQuiz:Math.max(moreState.bestQuiz??0,score.percent)};
+    const saved=persistMore();displayCultureResult(e.target,answers,score,main.querySelector('#culture-result'),saved);
+    const best=main.querySelector('.more-best');if(best)best.textContent='Best score: '+moreState.bestQuiz+'%';
+    return;
+  }
+  if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);progress=recordResult(progress,l.id,score);persist();e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${score}% · ${score>=70?'Lesson completed!':'Keep practicing. Try again.'}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?'Next lesson →':'View progress'}</a></div>`:''}`;});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
 window.addEventListener('hashchange',()=>{render({scroll:true});window.scrollTo(0,0);main.focus({preventScroll:true})});render();
-if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(registration=>registration.update()).catch(()=>{});}
+if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',refreshOfflineStatus);navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(registration=>registration.update()).catch(()=>{});}
