@@ -1,5 +1,5 @@
-import {examFor,examLevels,skillLabels,writingRubric,speakingRubric} from './exam-bank.js?v=1.0.0-rc.5';
-import {examScore,bestExam} from './exam-state.js?v=1.0.0-rc.5';
+import {examFor,examLevels,skillLabels,writingRubric,speakingRubric} from './exam-bank.js?v=1.0.0-rc.6';
+import {examScore,bestExam} from './exam-state.js?v=1.0.0-rc.6';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const labels={A1:'Beginner',A2:'Elementary',B1:'Intermediate',B2:'Upper intermediate',C1:'Advanced',C2:'Proficient'};
 const date=n=>new Date(n).toLocaleString('en',{dateStyle:'medium',timeStyle:'short'});
