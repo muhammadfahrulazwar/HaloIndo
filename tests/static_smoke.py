@@ -15,6 +15,6 @@ try:
         with urllib.request.urlopen(base+asset) as r: assert r.status==200 and r.read(),asset
     for asset in re.findall(r'(?:src|href)="([^"#]+)"',html):
         assert (root/asset).exists(),asset
-    assert all('./'+f in files for f in ['src/app.js','src/progress.js','src/curriculum.js','styles.css'])
+    assert all('./'+f in files for f in ['src/app.js','src/progress.js','src/curriculum.js','src/a1-more.js','styles.css'])
     print(f'PASS manifest scope and HTTP 200 for {len(files)} offline assets; HTML references resolve')
 finally:srv.shutdown()
