@@ -1,10 +1,12 @@
-# KataNusa
+# Halo Indo
 
 **Learn Indonesian. Discover Indonesia.**
 
-KataNusa is an independent, offline-first course concept for international learners of Bahasa Indonesia. This is an original **v0.2.0 A1 curriculum candidate**, inspired by the lightweight static architecture of [Siap Ausbildung](https://github.com/muhammadfahrulazwar/siap-ausbildung), not a fork. It contains no copied German lessons or assets.
+Halo Indo is an independent, offline-first course concept for international learners of Bahasa Indonesia. This is an original **v0.2.1 A1 curriculum candidate**, inspired by the lightweight static architecture of [Siap Ausbildung](https://github.com/muhammadfahrulazwar/siap-ausbildung), not a fork. It contains no copied German lessons or assets.
 
 ## Current release
+
+Formerly named KataNusa. The rebrand preserves the existing lesson IDs and local progress schema.
 
 - Roadmap for A1–C2: 64 planned units, 256 target lessons.
 - Implemented draft: A1 Units 1–10 — 40 lessons, 279 vocabulary entries (including repeats), 141 dialogue lines, 120 quiz questions.
@@ -13,7 +15,7 @@ KataNusa is an independent, offline-first course concept for international learn
 - Manifest and scoped service worker for offline access after initial successful caching.
 - No backend, API key, registration or runtime dependency.
 
-**A2–C2 are roadmap only. A1 is a complete draft of the planned 40 lesson slots, not an independently verified proficiency course.** KataNusa is not yet a complete course, BIPA accreditation, or CEFR certification provider. Content has not undergone a professional BIPA educator review.
+**A2–C2 are roadmap only. A1 is a complete draft of the planned 40 lesson slots, not an independently verified proficiency course.** Halo Indo is not yet a complete course, BIPA accreditation, or CEFR certification provider. Content has not undergone a professional BIPA educator review.
 
 ## Run
 

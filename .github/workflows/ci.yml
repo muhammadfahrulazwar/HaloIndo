@@ -1,4 +1,4 @@
-name: KataNusa checks
+name: Halo Indo checks
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read

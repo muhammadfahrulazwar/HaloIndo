@@ -1,4 +1,4 @@
-# KataNusa v0.2.0 — A1 curriculum candidate
+# Halo Indo v0.2.0 — A1 curriculum candidate
 13 Desember 2026
 
 ## Scope

@@ -1,3 +1,4 @@
+// Keep the existing storage key so the Halo Indo rebrand does not reset saved progress.
 export const STORAGE_KEY='katanusa.progress.v1';
 export function emptyProgress(){return {version:1,completed:{},cards:{}};}
 export function parseProgress(raw){

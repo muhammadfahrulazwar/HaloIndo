@@ -1,5 +1,5 @@
 import {a1More} from './a1-more.js';
-// Original KataNusa curriculum proposal. Planned units contain no fictitious lessons.
+// Original Halo Indo curriculum proposal. Planned units contain no fictitious lessons.
 export const levels = [
   { id: 'A1', name: 'Beginner', goal: 'Introduce yourself and navigate simple everyday encounters.', units: ['First words', 'Numbers and prices', 'Family and people', 'Time and routines', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'A1 review'] },
   { id: 'A2', name: 'Elementary', goal: 'Handle familiar situations and communicate immediate needs.', units: ['Daily life', 'Health and wellbeing', 'Transport', 'At the market', 'Making plans', 'Friends and invitations', 'Past experiences', 'School and work', 'Everyday services', 'A2 review'] },

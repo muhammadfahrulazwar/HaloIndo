@@ -1,4 +1,4 @@
-# KataNusa — Product roadmap v0.2.0
+# Halo Indo — Product roadmap v0.2.0
 
 ## Vision
 Free, lightweight and accessible Indonesian learning for speakers of other languages, from beginner to advanced. Start with English explanations, then add other source languages. Indonesian must include everyday spoken and formal written registers, marked clearly, and culturally accurate examples.

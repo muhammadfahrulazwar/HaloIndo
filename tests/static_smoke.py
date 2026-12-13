@@ -8,6 +8,9 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,dire
 try:
     base=f'http://127.0.0.1:{srv.server_port}/';html=(root/'index.html').read_text();sw=(root/'sw.js').read_text();manifest=json.loads((root/'manifest.webmanifest').read_text())
     assert manifest['scope']==manifest['start_url']=='./'
+    assert manifest['name']=='Halo Indo — Learn Indonesian' and manifest['short_name']=='Halo Indo'
+    assert '<title>Halo Indo — Learn Indonesian</title>' in html
+    assert 'haloindo-v0.2.1' in sw
     assets=re.search(r'const ASSETS=\[(.*?)\];',sw).group(1)
     files=re.findall(r"'([^']+)'",assets)
     assert './' in files and './index.html' in files
