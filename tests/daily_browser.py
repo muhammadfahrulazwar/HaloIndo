@@ -55,12 +55,12 @@ try:
   page.get_by_role('link',name='Next lesson').click()
   visible_step('dialogue')
   assert page.locator('input[name=q0]:checked').count()==0
-  page.locator('[data-reader-mode]').click()
+  page.locator('button[data-reader-mode]').click()
   assert page.locator('.lesson-panel:visible').count()==4
   assert page.locator('.reader-audio').evaluate('el=>el.open')
   page.reload()
   assert page.locator('.lesson-panel:visible').count()==4
-  page.locator('[data-reader-mode]').click()
+  page.locator('button[data-reader-mode]').click()
   visible_step('dialogue')
   route('#cards')
   page.locator('[data-flip]').click()
