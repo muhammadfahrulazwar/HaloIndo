@@ -1,0 +1,44 @@
+# KataNusa
+
+**Learn Indonesian. Discover Indonesia.**
+
+KataNusa is an independent, offline-first course concept for international learners of Bahasa Indonesia. This is an original **v0.1.0 foundation**, inspired by the lightweight static architecture of [Siap Ausbildung](https://github.com/muhammadfahrulazwar/siap-ausbildung), not a fork. It contains no copied German lessons or assets.
+
+## Current release
+
+- Roadmap for A1–C2: 64 planned units, 256 target lessons.
+- Implemented: A1 Unit 1 — 4 lessons, 35 vocabulary entries, 17 dialogue lines, 12 quiz questions.
+- English-language explanations, Indonesian examples, saved vocabulary flashcards, lesson quizzes, and locally saved progress with JSON export.
+- Browser text-to-speech when an Indonesian voice is installed; no recorded audio yet.
+- Manifest and scoped service worker for offline access after initial successful caching.
+- No backend, API key, registration or runtime dependency.
+
+**A2–C2 and A1 units 2–10 are roadmap only.** KataNusa is not yet a complete course, BIPA accreditation, or CEFR certification provider. Content has not undergone a professional BIPA educator review.
+
+## Run
+
+```sh
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000`. Serve via HTTP on localhost or HTTPS (not `file://`) for ES modules and service workers. For GitHub Pages, publish the app root; all asset URLs are relative and the service worker has local scope. No build is needed.
+
+## Architecture
+
+- `index.html` / `styles.css` — semantic static application shell and responsive presentation.
+- `src/app.js` — hash routing, lesson player, quiz and vocabulary interactions.
+- `src/curriculum.js` — original curriculum roadmap and lesson content; stable lesson IDs.
+- `src/progress.js` — storage and pure assessment helpers with versioned data.
+- `manifest.webmanifest` / `sw.js` — PWA assets and scoped cache.
+- `tests/` — unit and static-distribution checks, plus optional real-browser smoke suite.
+
+```sh
+npm test
+python3 tests/static_smoke.py
+# optional: installed Python Playwright and a working Chromium binary
+python3 tests/browser_smoke.py
+```
+
+## Roadmap and sources
+
+See `docs/PRODUCT_ROADMAP.md`. Curriculum alignment will be based on publicly accessible BIPA competency descriptions and CEFR descriptors, with original lesson writing and native-speaker review. Existing repositories may be used for research only until their code/content licenses are separately verified. The proposal is to release this project as open source; final licensing and repository visibility await owner confirmation. No external code, images, or prose from those projects are included here.
