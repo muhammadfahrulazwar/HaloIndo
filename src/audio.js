@@ -1,5 +1,5 @@
-import {audioManifest as a1AudioManifest} from './audio-manifest.js';
-import {a2AudioManifest} from './audio-manifest-a2.js';
+import {audioManifest as a1AudioManifest} from './audio-manifest.js?v=0.4.1';
+import {a2AudioManifest} from './audio-manifest-a2.js?v=0.4.1';
 export const audioManifest={...a1AudioManifest,clips:{...a1AudioManifest.clips,...a2AudioManifest.clips}};
 export const AUDIO_CACHE='haloindo-audio-v1';
 export const normalizeAudioText=text=>String(text).normalize('NFC').trim().replace(/\s+/gu,' ');

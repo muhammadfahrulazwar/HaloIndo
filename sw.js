@@ -1,15 +1,27 @@
-const CACHE='haloindo-v0.4.0';
+const CACHE='haloindo-v0.4.1';
 const AUDIO_CACHE='haloindo-audio-v1';
-const ASSETS=['./','./index.html','./styles.css','./icon.svg','./manifest.webmanifest','./src/app.js','./src/curriculum.js','./src/a1-more.js','./src/a2.js','./src/progress.js','./src/audio.js','./src/audio-manifest.js','./src/audio-manifest-a2.js'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('katanusa-')||k.startsWith('haloindo-'))&&k!==CACHE&&k!==AUDIO_CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+// Every runtime module shares a release URL, so even a legacy cache-first
+// worker cannot supply older curriculum modules to the new HTML.
+const ASSETS=['./','./index.html','./styles.css?v=0.4.1','./icon.svg','./manifest.webmanifest','./src/app.js?v=0.4.1','./src/curriculum.js?v=0.4.1','./src/a1-more.js?v=0.4.1','./src/a2.js?v=0.4.1','./src/progress.js?v=0.4.1','./src/audio.js?v=0.4.1','./src/audio-manifest.js?v=0.4.1','./src/audio-manifest-a2.js?v=0.4.1'];
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  await cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));
+  // Activate only after the complete new shell is safely available offline.
+  await self.skipWaiting();
+})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  const keys=await caches.keys();
+  // Keep downloaded audio and all user data; remove only obsolete app shells.
+  await Promise.all(keys.filter(k=>(k.startsWith('katanusa-')||k.startsWith('haloindo-'))&&k!==CACHE&&k!==AUDIO_CACHE).map(k=>caches.delete(k)));
+  await self.clients.claim();
+})()));
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;
   // Audio is lazily cached in audio.js as full blobs; never precache hundreds of MP3s.
   if(new URL(e.request.url).pathname.includes('/assets/audio/'))return;
   e.respondWith((async()=>{
     const cache=await caches.open(CACHE);
-    if(e.request.mode==='navigate'){try{return await fetch(e.request)}catch{return await cache.match('./index.html')}}
+    if(e.request.mode==='navigate'){try{return await fetch(e.request,{cache:'no-cache'})}catch{return await cache.match('./index.html')}}
     return await cache.match(e.request)||fetch(e.request);
   })());
 });

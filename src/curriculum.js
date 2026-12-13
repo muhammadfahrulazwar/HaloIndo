@@ -1,5 +1,5 @@
-import {a2Lessons} from './a2.js';
-import {a1More} from './a1-more.js';
+import {a2Lessons} from './a2.js?v=0.4.1';
+import {a1More} from './a1-more.js?v=0.4.1';
 // Original Halo Indo curriculum proposal. Planned units contain no fictitious lessons.
 export const levels = [
   { id: 'A1', name: 'Beginner', goal: 'Introduce yourself and navigate simple everyday encounters.', units: ['First words', 'Numbers and prices', 'Family and people', 'Time and routines', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'A1 review'] },

@@ -30,3 +30,9 @@ jobs:
       - run: python tests/browser_smoke.py
       - run: if test -f docs/A1_AUDIO_BUILD.json; then python tests/audio_browser.py; fi
       - run: python tests/a2_browser.py
+      - uses: actions/checkout@v4
+        with:
+          ref: 8dcdbe46df24d2731218948f3324a56adc453469
+          path: legacy-v030
+          persist-credentials: false
+      - run: python tests/upgrade_browser.py legacy-v030
