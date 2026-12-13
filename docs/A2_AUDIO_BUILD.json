@@ -1,0 +1,201 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "references": 458,
+  "unique_texts": 452,
+  "new_texts": 429,
+  "reused_texts": 23,
+  "units": 10,
+  "new_clips": 858,
+  "reused_clips": 46,
+  "total_a2_clips": 904,
+  "new_bytes": 9301172,
+  "a2_bytes_including_reuse": 9539497,
+  "new_duration_seconds": 1517.8,
+  "a2_duration_seconds": 1555.8,
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Biasanya kamu bangun jam berapa?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/21dc2fb3202da69159d9f53b.mp3",
+      "bytes": 15117,
+      "duration": 2.482,
+      "sha256": "cd922330f5fcceeffd24c23e5e5f1fbf750966f6876fb7fbf7b97c2a9060203f"
+    },
+    {
+      "text": "Biasanya kamu bangun jam berapa?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/21dc2fb3202da69159d9f53b.mp3",
+      "bytes": 18095,
+      "duration": 2.978,
+      "sha256": "56191252075616ed9c3874f9be44e893f806cd065f57fc81577eee81d905eb48"
+    },
+    {
+      "text": "Apa keluhan Anda?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/53e0d26da8eea9c8fe6ec6b2.mp3",
+      "bytes": 8534,
+      "duration": 1.384,
+      "sha256": "c0190aae7f9e633438abd27c50e01c6fbe44e55bc4199bb3388ec8661af94a00"
+    },
+    {
+      "text": "Apa keluhan Anda?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/53e0d26da8eea9c8fe6ec6b2.mp3",
+      "bytes": 8690,
+      "duration": 1.411,
+      "sha256": "6ac82504dbfb2b52e623b82953b8a04d11d947af220e83c7446bf477b33cbc5b"
+    },
+    {
+      "text": "Sebaiknya kita naik bus atau kereta?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/14cc714186149b8fa91cc70c.mp3",
+      "bytes": 14960,
+      "duration": 2.456,
+      "sha256": "1d1f1988e7fbb2cb1762799c6466dce5d1149960b168a0e9227b5172b884148e"
+    },
+    {
+      "text": "Sebaiknya kita naik bus atau kereta?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/14cc714186149b8fa91cc70c.mp3",
+      "bytes": 14960,
+      "duration": 2.456,
+      "sha256": "db55078f3165dbfa6e881977f718701a742d2bf391298211f40699e461ca1a99"
+    },
+    {
+      "text": "Bu, berapa harga mangga sekilonya?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/7758710870cb1f42a8eecc71.mp3",
+      "bytes": 16370,
+      "duration": 2.691,
+      "sha256": "bbf182cf568bb2f570a2a7ac254e83a5f9603d2c8cd4af316a0da0008a7f93f4"
+    },
+    {
+      "text": "Bu, berapa harga mangga sekilonya?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/7758710870cb1f42a8eecc71.mp3",
+      "bytes": 17154,
+      "duration": 2.821,
+      "sha256": "d87dffb14197ad063601c662428aab29ff9b2980fd11cbc63a83432fb01d9c55"
+    },
+    {
+      "text": "Apakah kamu ada waktu Sabtu sore?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/30f71b60d3559ba3f63f3e12.mp3",
+      "bytes": 14960,
+      "duration": 2.456,
+      "sha256": "a14bb48c05fb87fe8e97331927a2a0ef51b2b64d7fe695272e1d892e940ce873"
+    },
+    {
+      "text": "Apakah kamu ada waktu Sabtu sore?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/30f71b60d3559ba3f63f3e12.mp3",
+      "bytes": 14019,
+      "duration": 2.299,
+      "sha256": "d62c9edd39e49f995af7f1975232132423f5858602a0f2ce9fda528e619609d7"
+    },
+    {
+      "text": "Kami akan makan bersama Jumat malam. Kamu mau ikut?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/ed6a6eeca0053bc40bdece2d.mp3",
+      "bytes": 21386,
+      "duration": 3.527,
+      "sha256": "e2584ae29dd4bbf804e69079429cf2e52be139e3effabcdb0110b9970c644635"
+    },
+    {
+      "text": "Kami akan makan bersama Jumat malam. Kamu mau ikut?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/ed6a6eeca0053bc40bdece2d.mp3",
+      "bytes": 20289,
+      "duration": 3.344,
+      "sha256": "2ec25eb0387008f326d05d79db544d7c2a603585d7aecd662a2e4fb34c345676"
+    },
+    {
+      "text": "Apakah kamu pernah berkunjung ke Yogyakarta?",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/d6677713029bee219379fa67.mp3",
+      "bytes": 16841,
+      "duration": 2.769,
+      "sha256": "c6af13f7dc4f2ffb209e9486d9969287712d148b890a62d748255e6ab0373bc0"
+    },
+    {
+      "text": "Apakah kamu pernah berkunjung ke Yogyakarta?",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/d6677713029bee219379fa67.mp3",
+      "bytes": 17311,
+      "duration": 2.847,
+      "sha256": "4c48dff3f6fafd5d5ddb801ae1ddfc2bc15900f1a6f29caa152148f2c0493a6d"
+    },
+    {
+      "text": "Tolong siapkan berkas ini sebelum rapat.",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/f50901886a766dd9e19c48be.mp3",
+      "bytes": 15273,
+      "duration": 2.508,
+      "sha256": "da195e2479f0f072561addae716220bee5d2238deb6762763984e1a4e4f7f07a"
+    },
+    {
+      "text": "Tolong siapkan berkas ini sebelum rapat.",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/f50901886a766dd9e19c48be.mp3",
+      "bytes": 14019,
+      "duration": 2.299,
+      "sha256": "1a71704baf4f1bc898ef07595067b09be4d9d4bc5ec8187e42dfec94f5d47b8c"
+    },
+    {
+      "text": "Saya ingin mengirim paket ini ke Surabaya.",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/2d1e36dd0de9b7c9cfa68622.mp3",
+      "bytes": 16370,
+      "duration": 2.691,
+      "sha256": "48de67fd644520db7bd81315568213db133b8b5504cb6775ddd3115ffce7b8b4"
+    },
+    {
+      "text": "Saya ingin mengirim paket ini ke Surabaya.",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/2d1e36dd0de9b7c9cfa68622.mp3",
+      "bytes": 18095,
+      "duration": 2.978,
+      "sha256": "2c8be9cdb4f6aa9f0fcf07d8b1158c6262e6b3c6807798518d02efe8bad9d249"
+    },
+    {
+      "text": "Mau ikut piknik Minggu pagi? Kalau cuaca bagus, kita naik kereta.",
+      "voice": "nina",
+      "path": "assets/audio/a2/nina/f92ed6a845aa3a21361185da.mp3",
+      "bytes": 28752,
+      "duration": 4.754,
+      "sha256": "4b20ec8b1771e01e0c53385dd0a573a1926a99692c81869fbd4eda1c9021d869"
+    },
+    {
+      "text": "Mau ikut piknik Minggu pagi? Kalau cuaca bagus, kita naik kereta.",
+      "voice": "omar",
+      "path": "assets/audio/a2/omar/f92ed6a845aa3a21361185da.mp3",
+      "bytes": 28596,
+      "duration": 4.728,
+      "sha256": "aa8100d6451a3cea8d50b3738fd37ce36d2dd6d018e797feb31cb7dff4c975e2"
+    }
+  ],
+  "checks": [
+    "A1 model checksum match",
+    "A1 shared asset hash verification",
+    "all new files decoded",
+    "duration bounds",
+    "non-silence",
+    "clipping",
+    "manifest coverage"
+  ],
+  "native_speaker_review": "pending"
+}
