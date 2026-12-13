@@ -47,3 +47,17 @@ python3 tests/browser_smoke.py
 ## Roadmap and sources
 
 See `docs/PRODUCT_ROADMAP.md`. Curriculum alignment will be based on publicly accessible BIPA competency descriptions and CEFR descriptors, with original lesson writing and native-speaker review. Existing repositories may be used for research only until their code/content licenses are separately verified. The proposal is to release this project as open source; final licensing and repository visibility await owner confirmation. No external code, images, or prose from those projects are included here.
+
+### A1 audio (v0.3.0)
+
+The audio candidate uses prerecorded Indonesian speech from ArboTTS Nina (female) and Omar (male), synthesized locally using their released FP32 models through Piper. Dialogue voice selection, playback speed, flashcards, and per-unit offline downloads work without a runtime API key. Audio is cached on demand, not downloaded with the entire app. Audio preferences do not change saved learning progress.
+
+The source-only branch has a device-voice fallback until the generated manifest is populated. To generate a complete candidate, install FFmpeg and the pinned Python dependencies, then run:
+
+```sh
+python -m pip install -r scripts/requirements-audio.txt
+python scripts/build_audio.py
+REQUIRE_AUDIO=1 npm test
+```
+
+See [audio design and attribution](docs/A1_AUDIO.md) and the generated `docs/A1_AUDIO_BUILD.json` for measured coverage and provenance. Synthesized pronunciation still needs native-speaker review.

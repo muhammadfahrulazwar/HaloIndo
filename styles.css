@@ -4,3 +4,14 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 summary.unit-summary{cursor:pointer;list-style:none}summary.unit-summary::-webkit-details-marker{display:none}.unit.ready summary::after{content:"＋";color:var(--red-dark);font-weight:800}.unit.ready[open] summary::after{content:"−"}.unit.ready summary .unit-title{flex:1}.unit.ready summary .pill{margin-left:auto}
+
+/* Compact audio controls on lessons and saved-word flashcards. */
+.audio-settings{padding:12px;margin:0 0 18px;border-radius:10px;background:#f7f1e6;border:1px solid var(--line)}
+.audio-options{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:9px}
+.audio-options label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700}
+.audio-options select{max-width:100%;font:inherit;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px;min-height:38px}
+.audio-options select:focus-visible{outline:3px solid #bf7d25;outline-offset:2px}
+.audio-settings p{margin-top:6px;overflow-wrap:anywhere}
+.audio-btn[aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}
+.audio-btn{min-height:36px;flex:none}
+@media(max-width:640px){.audio-options{gap:8px}.audio-options label{flex-wrap:wrap}.audio-options select{padding:7px}.audio-btn{min-height:40px}.word-row .word-copy{overflow-wrap:anywhere}}

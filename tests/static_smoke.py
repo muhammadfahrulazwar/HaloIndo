@@ -10,7 +10,7 @@ try:
     assert manifest['scope']==manifest['start_url']=='./'
     assert manifest['name']=='Halo Indo — Learn Indonesian' and manifest['short_name']=='Halo Indo'
     assert '<title>Halo Indo — Learn Indonesian</title>' in html
-    assert 'haloindo-v0.2.1' in sw
+    assert 'haloindo-v0.3.0' in sw
     assets=re.search(r'const ASSETS=\[(.*?)\];',sw).group(1)
     files=re.findall(r"'([^']+)'",assets)
     assert './' in files and './index.html' in files
