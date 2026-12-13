@@ -1,0 +1,193 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "references": 420,
+  "unique_texts": 416,
+  "units": 10,
+  "clips": 832,
+  "bytes": 6044130,
+  "duration_seconds": 975.9,
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Selamat pagi!",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/6a40e06cf2f8e23ae7fb6dbf.mp3",
+      "bytes": 7750,
+      "duration": 1.254,
+      "sha256": "b4c6531ac728894729ee43852c7bc5f459b7748b071ac77e9e3026e7e839cc4b"
+    },
+    {
+      "text": "Selamat pagi!",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/6a40e06cf2f8e23ae7fb6dbf.mp3",
+      "bytes": 6496,
+      "duration": 1.045,
+      "sha256": "1cfeb608ae9450bf101f8eb3a46937deff8535f99dd8dfaef025f49e76b8dd93"
+    },
+    {
+      "text": "Ada berapa apel?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/20f9e74ab5fcb30f62436f63.mp3",
+      "bytes": 8063,
+      "duration": 1.306,
+      "sha256": "3e65cc7ae31a2c9c7fd8f2d0a837f5d43c620884cde39afe0f22bf3651805c2b"
+    },
+    {
+      "text": "Ada berapa apel?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/20f9e74ab5fcb30f62436f63.mp3",
+      "bytes": 8377,
+      "duration": 1.358,
+      "sha256": "b0573ce4ddaf764719f42e994867c4f2006437cc2fa2ed073176dbdab513033d"
+    },
+    {
+      "text": "Ini keluarga saya.",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/fe05e42ab83547765d7aaf80.mp3",
+      "bytes": 8847,
+      "duration": 1.437,
+      "sha256": "bbb815e185eb50f316cac12ba77bafc0465089f05fb6f35319110da3775445d3"
+    },
+    {
+      "text": "Ini keluarga saya.",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/fe05e42ab83547765d7aaf80.mp3",
+      "bytes": 8847,
+      "duration": 1.437,
+      "sha256": "c2db9090628dfcc87c1b054c33c3b52fe61479c22c2f764bea382850e4496dd8"
+    },
+    {
+      "text": "Hari ini hari apa?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/ec5d24a25ebb6329078e12df.mp3",
+      "bytes": 10571,
+      "duration": 1.724,
+      "sha256": "9b22c7789e814e6277523b855f49d7de2a12c9bcef291da0f8ca1b2314db5acf"
+    },
+    {
+      "text": "Hari ini hari apa?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/ec5d24a25ebb6329078e12df.mp3",
+      "bytes": 9474,
+      "duration": 1.541,
+      "sha256": "3342f23816dad9eae31fcee3698fea82f4acad648add344867f95f11e163944d"
+    },
+    {
+      "text": "Mau makan apa?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/3e183934552c4d0d41c3eb2f.mp3",
+      "bytes": 7750,
+      "duration": 1.254,
+      "sha256": "b6963438d701c3c0fb114b5fd9d4fec927909c8672997abd8f17ddf994c46ca9"
+    },
+    {
+      "text": "Mau makan apa?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/3e183934552c4d0d41c3eb2f.mp3",
+      "bytes": 7437,
+      "duration": 1.202,
+      "sha256": "425dafebadf09dae937aedb153de936f3f721142e5e7673be26436bfb5e4491e"
+    },
+    {
+      "text": "Ada bank di sini?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/717cc585945ab7f1a790bcd6.mp3",
+      "bytes": 7750,
+      "duration": 1.254,
+      "sha256": "e127b9aced7120511385cfc33b289c6953066df1520213578d51cce571ea6cf1"
+    },
+    {
+      "text": "Ada bank di sini?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/717cc585945ab7f1a790bcd6.mp3",
+      "bytes": 7437,
+      "duration": 1.202,
+      "sha256": "5f5e1e7cf00353987d0cd41724fe1cd6f6ba977113ddd56dfb743720fb017292"
+    },
+    {
+      "text": "Permisi, ada kaus putih?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/bcbeefc3e91961c096dfcc0a.mp3",
+      "bytes": 13079,
+      "duration": 2.142,
+      "sha256": "4cd0720a44b5fd9c83fbec338b0dcca786684ddbd0c7de265b56cdd6b3c1b3fe"
+    },
+    {
+      "text": "Permisi, ada kaus putih?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/bcbeefc3e91961c096dfcc0a.mp3",
+      "bytes": 14333,
+      "duration": 2.351,
+      "sha256": "d4630e455628a3d71d64630b99f1bfeec7451b17b618eae288f705150412e7b3"
+    },
+    {
+      "text": "Rumah kamu besar?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/e19fe9d5f5e911c4de0d0f5f.mp3",
+      "bytes": 9944,
+      "duration": 1.62,
+      "sha256": "b2f690ef65c9fed8f328078767fa5efd86a8ce239ce2b4e0957fa3d8d99493b4"
+    },
+    {
+      "text": "Rumah kamu besar?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/e19fe9d5f5e911c4de0d0f5f.mp3",
+      "bytes": 9161,
+      "duration": 1.489,
+      "sha256": "c0903702772de94caf795f435f8b167b651498d7951c1aeea07b36b251777321"
+    },
+    {
+      "text": "Saya mau satu tiket ke Bandung.",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/c073750520acaffd89afd42d.mp3",
+      "bytes": 12922,
+      "duration": 2.116,
+      "sha256": "0b133871b76290bb4868fc5fb62a5cbd09a6b205c6bd16399b4e16baa6330a5e"
+    },
+    {
+      "text": "Saya mau satu tiket ke Bandung.",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/c073750520acaffd89afd42d.mp3",
+      "bytes": 11668,
+      "duration": 1.907,
+      "sha256": "5aa46687dc9451d22e6c48afe12938e550741278819edc64d1266e5e3709a193"
+    },
+    {
+      "text": "Halo, nama saya Dita. Kamu dari mana?",
+      "voice": "nina",
+      "path": "assets/audio/a1/nina/244e0f69c7565e61be5df506.mp3",
+      "bytes": 19662,
+      "duration": 3.239,
+      "sha256": "70473c10400bea16b9d27e35b7e2e7d9e2bd46b8490ef29bb72af7ca430f7254"
+    },
+    {
+      "text": "Halo, nama saya Dita. Kamu dari mana?",
+      "voice": "omar",
+      "path": "assets/audio/a1/omar/244e0f69c7565e61be5df506.mp3",
+      "bytes": 19505,
+      "duration": 3.213,
+      "sha256": "95750752ca9cd0e91b944bf178d93d89189b3af60d2bc7bf2c7f48e734f8b5d8"
+    }
+  ],
+  "checks": [
+    "all files decoded",
+    "duration bounds",
+    "non-silence",
+    "clipping",
+    "manifest coverage"
+  ],
+  "native_speaker_review": "pending"
+}
