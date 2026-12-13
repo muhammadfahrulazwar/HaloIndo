@@ -12,7 +12,16 @@ current=[LEGACY]
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self,*args,**kwargs):
         super().__init__(*args,directory=current[0],**kwargs)
-    def log_message(self,*args): pass
+    def log_message(self,*args):
+        if current[0]==ROOT and (self.path.startswith('/src/') or self.path in ('/','/sw.js','/index.html')):
+            print(args[0] % args[1:],flush=True)
+    def send_head(self):
+        # File mtimes on the two Actions checkouts are not deployment versions:
+        # the older checkout is made *later*. Do not let Python's mtime-only
+        # conditional GET return a false 304 for the new release.
+        if "If-Modified-Since" in self.headers:
+            del self.headers["If-Modified-Since"]
+        return super().send_head()
     def end_headers(self):
         self.send_header("Cache-Control","no-cache")
         super().end_headers()
@@ -48,7 +57,11 @@ try:
         current[0]=ROOT
         page.goto(base+"#course/A2")
         page.reload()
-        page.get_by_text("10 of 10 available",exact=True).wait_for()
+        try:
+            page.get_by_text("10 of 10 available",exact=True).wait_for(timeout=10000)
+        except Exception:
+            print("Upgrade diagnostics:",page.url,page.locator("script[type=module]").get_attribute("src"),page.locator("main").inner_text()[:400],errors,flush=True)
+            raise
         assert page.locator(".unit.ready").count()==10
         assert page.locator(".lesson-row").count()==40
         page.wait_for_function("""async()=>{const k=await caches.keys();return k.includes('haloindo-v0.4.1')&&!k.includes('haloindo-v0.3.0')&&!!navigator.serviceWorker.controller;}""")
