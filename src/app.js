@@ -1,6 +1,6 @@
-import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.4.1';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.4.1';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.4.1';
+import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=0.5.0';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=0.5.0';
+import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=0.5.0';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const availableLevels=()=>levels.filter(level=>lessons.some(l=>l.id.startsWith(level.id.toLowerCase()+'-')));
