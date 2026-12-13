@@ -1,9 +1,9 @@
-import {c2Lessons} from './c2.js?v=1.0.0-rc.6';
-import {c1Lessons} from './c1.js?v=1.0.0-rc.6';
-import {b2Lessons} from './b2.js?v=1.0.0-rc.6';
-import {b1Lessons} from './b1.js?v=1.0.0-rc.6';
-import {a2Lessons} from './a2.js?v=1.0.0-rc.6';
-import {a1More} from './a1-more.js?v=1.0.0-rc.6';
+import {c2Lessons} from './c2.js?v=1.0.0';
+import {c1Lessons} from './c1.js?v=1.0.0';
+import {b2Lessons} from './b2.js?v=1.0.0';
+import {b1Lessons} from './b1.js?v=1.0.0';
+import {a2Lessons} from './a2.js?v=1.0.0';
+import {a1More} from './a1-more.js?v=1.0.0';
 // Original Halo Indo curriculum proposal. Planned units contain no fictitious lessons.
 export const levels = [
   { id: 'A1', name: 'Beginner', goal: 'Introduce yourself and navigate simple everyday encounters.', units: ['First words', 'Numbers and prices', 'Family and people', 'Time and routines', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'A1 review'] },

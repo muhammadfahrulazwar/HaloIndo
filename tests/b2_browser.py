@@ -19,7 +19,7 @@ try:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(args=["--no-sandbox", "--autoplay-policy=no-user-gesture-required"])
         context = browser.new_context(viewport={"width": 360, "height": 800}, is_mobile=True, has_touch=True)
-        context.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
+        context.add_init_script("""if ((location.protocol === 'http:' || location.protocol === 'https:') && !localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         context.add_init_script("""const NativeAudio = window.Audio;
           window.Audio = function (...args) { window.testPlayer = new NativeAudio(...args); return window.testPlayer; };
           speechSynthesis.speak = () => { throw new Error('Unexpected browser speech fallback'); };

@@ -1,7 +1,7 @@
 """Default Daily Edition: one learning step at a time, navigation and actual resumable work."""
 from pathlib import Path
 import json
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 from audio_upgrade_support import serve_upgrade
 ROOT=Path(__file__).resolve().parents[1]
 VERSION=json.loads((ROOT/'package.json').read_text())['version']
@@ -15,6 +15,7 @@ try:
   page.on('pageerror',lambda error:errors.append(str(error)))
   def route(path):
    page.goto(base+path)
+   page.wait_for_function("expected=>document.querySelector('main')?.dataset.view===expected",arg=path[1:].split('/')[0])
    page.locator('main h1').wait_for()
    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),path
   def visible_step(name):
@@ -67,7 +68,7 @@ try:
   assert page.locator('.card-face [lang="en"]').count()==1
   route('#home')
   page.locator('.exam-shortcut').click()
-  assert page.locator('.exam-card:visible').count()==6
+  expect(page.locator('.exam-card:visible')).to_have_count(6)
   route('#progress')
   assert not page.locator('.progress-detail').first.evaluate('el=>el.open')
   page.locator('.progress-detail > summary').first.click()

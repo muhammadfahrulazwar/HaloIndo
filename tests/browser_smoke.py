@@ -12,7 +12,7 @@ try:
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
         ctx=browser.new_context(viewport={'width':1280,'height':850})
-        ctx.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
+        ctx.add_init_script("""if ((location.protocol === 'http:' || location.protocol === 'https:') && !localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=ctx.new_page(); errors=[];page.on('pageerror',lambda error: errors.append(str(error)))
         page.goto(base);page.get_by_role('heading',name='Selamat datang!').wait_for()
         assert page.locator('.level-card').count()==6

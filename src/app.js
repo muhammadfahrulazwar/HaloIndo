@@ -1,14 +1,14 @@
-import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=1.0.0-rc.6';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.0.0-rc.6';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=1.0.0-rc.6';
-import {renderMore,displayCultureResult} from './more.js?v=1.0.0-rc.6';
-import {articles,articleById,culturalQuiz} from './indonesia.js?v=1.0.0-rc.6';
-import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.0.0-rc.6';
-import {examFor} from './exam-bank.js?v=1.0.0-rc.6';
-import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.0.0-rc.6';
-import {examOverview,renderExam,remainingTime} from './exams.js?v=1.0.0-rc.6';
-import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.0.0-rc.6';
-import {resolveLocale} from './locales.js?v=1.0.0-rc.6';
+import {levels,lessons,lessonById,allWords,totalUnits,targetLessons,lessonsForUnit,vocabularyCards} from './curriculum.js?v=1.0.0';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.0.0';
+import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=1.0.0';
+import {renderMore,displayCultureResult} from './more.js?v=1.0.0';
+import {articles,articleById,culturalQuiz} from './indonesia.js?v=1.0.0';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.0.0';
+import {examFor} from './exam-bank.js?v=1.0.0';
+import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.0.0';
+import {examOverview,renderExam,remainingTime} from './exams.js?v=1.0.0';
+import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.0.0';
+import {resolveLocale} from './locales.js?v=1.0.0';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let reader=loadReader(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
@@ -70,10 +70,10 @@ async function refreshOfflineStatus(){
     if(!('serviceWorker' in navigator)||!('caches' in window)){
       status.textContent='Offline app storage is unavailable in this browser.';return;
     }
-    const shell='haloindo-v1.0.0-rc.6';
+    const shell='haloindo-v1.0.0';
     const ready=navigator.serviceWorker.controller&&await caches.has(shell);
     const cache=ready?await caches.open(shell):null;
-    const complete=cache&&await Promise.all(['./index.html','./src/more.js?v=1.0.0-rc.6','./src/indonesia.js?v=1.0.0-rc.6','./src/app.js?v=1.0.0-rc.6','./src/exams.js?v=1.0.0-rc.6','./src/exam-bank.js?v=1.0.0-rc.6','./src/culture-photos.js?v=1.0.0-rc.6'].map(u=>cache.match(u))).then(hits=>hits.every(Boolean));
+    const complete=cache&&await Promise.all(['./index.html','./src/more.js?v=1.0.0','./src/indonesia.js?v=1.0.0','./src/app.js?v=1.0.0','./src/exams.js?v=1.0.0','./src/exam-bank.js?v=1.0.0','./src/culture-photos.js?v=1.0.0'].map(u=>cache.match(u))).then(hits=>hits.every(Boolean));
     if(status.isConnected)status.textContent=complete?'App content is available offline.':'App content is not ready offline yet. Connect, reload the app, then check again.';
   }catch{if(status.isConnected)status.textContent='Could not check offline storage.';}
 }

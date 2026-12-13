@@ -22,7 +22,7 @@ try:
     with sync_playwright() as playwright:
         browser=playwright.chromium.launch(args=['--no-sandbox','--autoplay-policy=no-user-gesture-required'])
         context=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
-        context.add_init_script("""if (!localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
+        context.add_init_script("""if ((location.protocol === 'http:' || location.protocol === 'https:') && !localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=context.new_page();errors=[]
         page.on('pageerror',lambda error:errors.append(str(error)))
         page.goto(base)
@@ -56,9 +56,9 @@ try:
         assert all(before[k] for k in KEYS)
         directory=ROOT
         page.reload()
-        page.wait_for_function("document.querySelector('script[type=module]').src.includes('v=1.0.0-rc.6')")
+        page.wait_for_function("document.querySelector('script[type=module]').src.includes('v=1.0.0')")
         page.locator('#level-exam').wait_for()
-        page.wait_for_function("async()=> (await caches.keys()).includes('haloindo-v1.0.0-rc.6') && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller")
+        page.wait_for_function("async()=> (await caches.keys()).includes('haloindo-v1.0.0') && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller")
         assert state(page)==before
         assert cache_snapshot(page)==audio_before
         assert page.locator('html').get_attribute('data-theme')=='night'
