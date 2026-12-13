@@ -1,13 +1,27 @@
-import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories} from './indonesia.js?v=0.10.0';
-import {photos} from './culture-photos.js?v=0.10.0';
-import {locales} from './locales.js?v=0.10.0';
+import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories} from './indonesia.js?v=1.0.0';
+import {photos} from './culture-photos.js?v=1.0.0';
+import {locales} from './locales.js?v=1.0.0';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const repo='https://github.com/muhammadfahrulazwar/HaloIndo';
 const route=(id='')=>'#more'+(id?'/'+id:'');
 const external=(url,title)=>`<a class="text-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>`;
 const back=(title='More',id='')=>`<div class="breadcrumbs"><a href="${route(id)}">← ${esc(title)}</a></div>`;
 const heading=(title,description,label='')=>`<div class="header"><div>${label?`<div class="eyebrow">${esc(label)}</div>`:''}<h1>${esc(title)}</h1>${description?`<p class="muted">${esc(description)}</p>`:''}</div></div>`;
-const row=(id,title,description,glyph)=>`<a class="more-row" href="${route(id)}"><span class="more-glyph" aria-hidden="true">${glyph}</span><span class="more-row-copy"><strong>${esc(title)}</strong>${description?`<span class="muted small">${esc(description)}</span>`:''}</span><span class="more-arrow" aria-hidden="true">›</span></a>`;
+const iconPaths={
+ settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>',
+ language:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18z"/>',
+ audio:'<path d="M4 10v4h4l5 4V6L8 10H4zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+ appearance:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>',
+ offline:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
+ about:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>',
+ feedback:'<path d="M4 4h16v13H9l-5 4zM8 9h8M8 12h6"/>',
+ sources:'<path d="M13 4h7v7m0-7-9 9M10 5H4v15h15v-6"/>',
+ quiz:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="m7 11 3 3 7-7M8 18h8"/>',
+ slang:'<path d="M4 5h16v12H9l-5 4zM8 10h8M8 13h5"/>',
+ article:'<path d="M5 3h11l4 4v14H5zM16 3v5h4M9 12h7M9 16h7"/>'
+};
+const rowIcon=id=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[id.split('/')[0]]||iconPaths.article}</svg>`;
+const row=(id,title,description,glyph)=>`<a class="more-row" href="${route(id)}"><span class="more-glyph" aria-hidden="true">${rowIcon(id)}</span><span class="more-row-copy"><strong>${esc(title)}</strong>${description?`<span class="muted small">${esc(description)}</span>`:''}</span><span class="more-arrow" aria-hidden="true">›</span></a>`;
 const search=(term='')=>`<form class="more-search" id="culture-search" role="search"><label for="culture-query">Search articles</label><div><input id="culture-query" type="search" name="query" value="${esc(term)}" placeholder="Try batik or food" maxlength="100"><button class="primary" type="submit">Search</button></div></form>`;
 const articleRow=x=>row('article/'+x.id,x.title,x.summary,categoryById(x.category).glyph);
 const coverFor=id=>photos[id==='languages'?'language':id];
@@ -17,15 +31,15 @@ const categoryTile=c=>`<a class="culture-tile" href="#more/category/${c.id}">${p
 const articlePhoto=x=>photos[x.id]||(x.id==='batik'?photos.arts:x.id==='rendang-and-padang'?photos.food:x.id==='komodo-nature'?photos.facts:x.id==='temples-and-the-past'?photos.history:null);
 function home(state){
   return `${heading('More','')}
-  <section class="hero more-hero"><div><h2>Get to know Indonesia.</h2><p>Discover the country beyond its language, one story at a time.</p><a class="primary" href="#more/explore">Explore Indonesia →</a></div><a class="more-hero-photo" href="#more/explore" aria-label="Explore Indonesia">${photo(photos.geography,'',true)}<span>Raja Ampat · Southwest Papua</span></a></section>
+  <section class="hero more-hero"><div class="hero-copy"><p class="welcome">Culture & language</p><h2>Get to know <em>Indonesia.</em></h2><p class="hero-description">Discover the country beyond its language, one story at a time.</p><a class="primary" href="#more/explore">Explore Indonesia →</a></div><a class="more-hero-photo" href="#more/explore" aria-label="Explore Indonesia">${photo(photos.geography,'',true)}<span>Raja Ampat · Southwest Papua</span></a></section>
   <section class="mar-top"><h2>Preferences</h2><div class="more-group more-section">${row('settings','Settings','Manage your learning preferences.','⚙')}${row('language','Language','English','Aa')}${row('audio','Audio Preferences','Voice and playback speed.','♪')}${row('appearance','Appearance','Theme and article reading size.','◐')}${row('offline','Offline Learning','Download audio for your chosen unit.','↓')}</div></section>
   <section class="mar-top"><h2>About</h2><div class="more-group more-section">${row('about','About HaloIndo','','H.')}${row('feedback','Feedback & Support','','?')}${row('sources','Credits & Sources','','↗')}</div></section>`;
 }
 function explore(state){
  const fact=dailyArticle(),featured=newsStories[0];
- return `${back()}${heading('Explore Indonesia','Discover its languages, people, culture and places.')}<div class="section-head"><a class="text-link small" href="#more/saved">Saved (${state.saved.length}) →</a></div>${search()}
+ return `${back()}${heading('Explore Indonesia','Discover its languages, people, culture and places.')}<div class="explore-search">${search()}<a class="secondary saved-link" href="#more/saved">Saved (${state.saved.length}) →</a></div>
  <section class="panel more-fact"><div class="eyebrow">Did you know?</div><h2>${esc(fact.fact)}</h2><a href="#more/article/${esc(fact.id)}" class="text-link">Read the story →</a></section>
- <section class="mar-top"><h2>Indonesia in the news</h2><p class="small muted">Selected cultural and language milestones · dated, offline stories.</p><div class="news-feature more-section"><a href="#more/article/${featured.id}" class="culture-tile">${photo(photos.tempe)}<div><p class="small muted">${esc(featured.date)} · ${esc(featured.publisher)}</p><h3>${esc(featured.headline)}</h3></div></a></div><div class="more-group more-section">${newsStories.slice(1).map(n=>row('article/'+n.id,n.headline,n.date+' · '+n.publisher,'↗')).join('')}</div></section>
+ <section class="mar-top news-section"><h2>Indonesia in the news</h2><p class="small muted">Selected cultural and language milestones · dated, offline stories.</p><div class="news-feature more-section"><a href="#more/article/${featured.id}" class="culture-tile">${photo(photos.tempe)}<div><p class="small muted">${esc(featured.date)} · ${esc(featured.publisher)}</p><h3>${esc(featured.headline)}</h3></div></a></div><div class="more-group more-section">${newsStories.slice(1).map(n=>row('article/'+n.id,n.headline,n.date+' · '+n.publisher,'↗')).join('')}</div></section>
  <section class="mar-top"><h2>Explore by topic</h2><div class="culture-tiles more-section">${categories.map(categoryTile).join('')}</div></section>
  <section class="mar-top"><h2>Practice beyond the course</h2><div class="more-grid more-section">${row('quiz','Cultural Quiz',state.bestQuiz===null?'Test your knowledge of Indonesia.':`Best score: ${state.bestQuiz}% · Play again.`,'✓')}${row('slang','Indonesian Slang','Understand casual conversations.','☷')}</div></section>`;
 }
@@ -67,7 +81,7 @@ function settings(){
   return `${back()}${heading('Settings','Your preferences and data stay on this device.')}<div class="more-group">${row('language','Language','Choose explanation language.','Aa')}${row('audio','Audio Preferences','Voice and playback speed.','♪')}${row('appearance','Appearance','Theme and article reading size.','◐')}${row('offline','Offline Learning','Manage downloaded unit audio.','↓')}</div><section class="panel mar-top"><h2>Learning data</h2><p class="muted">Course progress and saved vocabulary are stored locally. Export a backup from Progress. Your saved articles, cultural quiz score, and level exam history are separate.</p><div class="actions"><a class="secondary" href="#progress">Course progress</a><button class="secondary" data-export-more>Export culture, preferences & exams</button></div></section>`;
 }
 function appearance(state){
-  return `${back('Settings','settings')}${heading('Appearance','The original HaloIndo design is the default.')}<section class="panel"><fieldset class="question"><legend>Theme</legend>${[['classic','Classic · Red & cream'],['night','Night · Muted red & charcoal']].map(([v,t])=>`<label class="option"><input type="radio" name="more-theme" value="${v}" ${state.theme===v?'checked':''}>${t}</label>`).join('')}</fieldset><fieldset class="question more-section"><legend>Article reading size</legend>${[['standard','Standard'],['large','Large']].map(([v,t])=>`<label class="option"><input type="radio" name="reading-size" value="${v}" ${state.readingSize===v?'checked':''}>${t}</label>`).join('')}</fieldset><div class="culture-copy appearance-preview"><p>Learn Indonesian. Discover Indonesia.</p><p class="muted">Preview your article text size here.</p></div><div id="more-status" role="status" class="small muted"></div></section>`;
+  return `${back('Settings','settings')}${heading('Appearance','Choose a theme and comfortable article text size.')}<section class="panel"><fieldset class="question"><legend>Theme</legend>${[['classic','Classic · Red & cream'],['night','Night · Charcoal & red']].map(([v,t])=>`<label class="option"><input type="radio" name="more-theme" value="${v}" ${state.theme===v?'checked':''}>${t}</label>`).join('')}</fieldset><fieldset class="question more-section"><legend>Article reading size</legend>${[['standard','Standard'],['large','Large']].map(([v,t])=>`<label class="option"><input type="radio" name="reading-size" value="${v}" ${state.readingSize===v?'checked':''}>${t}</label>`).join('')}</fieldset><div class="culture-copy appearance-preview"><p>Learn Indonesian. Discover Indonesia.</p><p class="muted">Preview your article text size here.</p></div><div id="more-status" role="status" class="small muted"></div></section>`;
 }
 function offline(parts,ctx){
   const level=ctx.levels.find(l=>l.id===parts[1])||ctx.levels[0];

@@ -93,3 +93,25 @@ jobs:
           persist-credentials: false
       - run: python tests/more_browser.py legacy-v080
       - run: python tests/exam_browser.py
+  redesign-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - uses: actions/checkout@v4
+        with:
+          ref: 827d1b35c222f0fa836f64772f0521c1a5062b95
+          path: legacy-v0100
+          persist-credentials: false
+      - run: python tests/redesign_browser.py legacy-v0100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: redesign-screenshots
+          path: redesign-screenshots/
+          if-no-files-found: ignore
