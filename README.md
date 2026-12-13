@@ -19,6 +19,12 @@ C2 completes the planned A1–C2 curriculum: 64 units and 256 lessons. It develo
 
 Nina and Omar are prerecorded ArboTTS voices, synthesized through Piper during the build. The player supports automatic dialogue voices, manual voice selection, speed controls, and per-unit offline audio downloads. The PWA caches the app shell after the initial visit. Progress and cards are stored on the device, with JSON export. The app requires no backend, runtime AI, account, or API key.
 
+## More — Learn about Indonesia (v0.9.0)
+
+The fifth navigation tab adds a culture and everyday-life guide without changing the original course or its progress storage. It includes 20 English articles across nine topics, a rotating offline daily fact, article search and bookmarks, a 16-question quiz with explanations, a 29-phrase survival guide, and 12 colloquial expressions. Articles cite their references. The quiz and bookmarks are separate from language-learning progress.
+
+More also includes voice and speed controls, the original red-and-cream Classic theme (default) and an optional Night theme, article reading size, unit-level A1–C2 offline audio downloads, and project information, feedback, and attribution. Content is available with the cached app shell; source and GitHub links require internet access. New phrasebook sentences use existing recordings only when available; no additional recordings were generated for this release.
+
 ## Run and verify
 
 ```sh
@@ -41,5 +47,6 @@ The [C2 candidate report](docs/C2_CANDIDATE_REPORT.md) documents the audio build
 - `src/curriculum.js` combines the level modules. Lesson IDs are stable.
 - `src/audio.js` looks up prerecorded clips and stores downloaded audio locally.
 - `src/progress.js` manages scores and saved cards using the existing local schema.
+- `src/indonesia.js` contains culture articles, phrases, slang and quiz content; `src/more.js` and `src/more-state.js` render and store the optional More features.
 - `sw.js` and `manifest.webmanifest` support versioned updates and offline use.
 - `scripts/`, `tests/`, and `.github/workflows/` build the audio and verify the static distribution.

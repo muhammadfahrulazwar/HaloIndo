@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: node --check src/app.js && node --check src/curriculum.js && node --check src/a1-more.js && node --check src/a2.js && node --check src/b1.js && node --check src/b2.js && node --check src/c1.js && node --check src/c2.js && node --check src/audio.js && node --check sw.js
+      - run: node --check src/app.js && node --check src/curriculum.js && node --check src/a1-more.js && node --check src/a2.js && node --check src/b1.js && node --check src/b2.js && node --check src/c1.js && node --check src/c2.js && node --check src/audio.js && node --check src/more.js && node --check src/more-state.js && node --check src/indonesia.js && node --check sw.js
       - name: Run curriculum and manifest regression tests
         run: |
           if test -f docs/B1_AUDIO_BUILD.json || test "$GITHUB_EVENT_NAME" = pull_request || test "$GITHUB_REF" = refs/heads/main; then
@@ -76,3 +76,20 @@ jobs:
           path: legacy-v070
           persist-credentials: false
       - run: python tests/c2_browser.py legacy-v070
+  more-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - uses: actions/checkout@v4
+        with:
+          ref: 50d615c710f4a63210e60f52f1c629bb45abaafe
+          path: legacy-v080
+          persist-credentials: false
+      - run: python tests/more_browser.py legacy-v080
+      - run: python tests/exam_browser.py
