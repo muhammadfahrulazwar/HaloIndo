@@ -31,6 +31,7 @@ try:
             for idx in range(1,5):
                 lesson=f"a2-{unit:02}-{idx:02}"
                 page.goto(base+"#lesson/"+lesson)
+                page.locator(f'[data-lesson-id="{lesson}"]').wait_for()
                 page.get_by_role("heading",name="Speak or write",exact=True).wait_for()
                 assert page.locator(".utterance").count()==4
                 assert page.locator(".question").count()==4

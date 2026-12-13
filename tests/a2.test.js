@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {lessons,lessonsForUnit} from '../src/curriculum.js';
+import {lessons,lessonsForUnit,vocabularyCards} from '../src/curriculum.js';
 import {audioManifest as a1Manifest} from '../src/audio-manifest.js';
 import {a2AudioManifest} from '../src/audio-manifest-a2.js';
 import {audioManifest,clipFor,unitClips,isUnitAudioReady} from '../src/audio.js';
@@ -90,4 +90,11 @@ test('A2 complete manifest has verified paths, hashes and exact coverage; source
   assert.equal(r.new_clips,858);
   assert.equal(r.reused_clips,46);
   assert.equal(r.pilot.length,20);
+});
+
+test('Saved vocabulary preserves multiple meanings across levels without duplicate cards',()=>{
+  const [card]=vocabularyCards({Pesan:true});
+  assert.equal(card.id,'Pesan');
+  assert.ok(card.en.includes('Order')&&card.en.includes('Message'));
+  assert.equal(vocabularyCards({Pesan:true}).length,1);
 });

@@ -21,3 +21,13 @@ export const totalUnits=levels.reduce((n,l)=>n+l.units.length,0);
 export const targetLessons=totalUnits*4;
 export const lessonById=id=>lessons.find(l=>l.id===id);
 export const allWords = lessons.flatMap(l=>l.words.map(([id,en])=>({id,en,lessonId:l.id})));
+// Preserve existing saved-word keys while keeping all distinct learned meanings.
+export function vocabularyCards(saved){
+  const cards=new Map();
+  for(const word of allWords){
+    if(!saved[word.id])continue;
+    if(!cards.has(word.id))cards.set(word.id,{id:word.id,meanings:new Set(),lessonId:word.lessonId});
+    cards.get(word.id).meanings.add(word.en);
+  }
+  return [...cards.values()].map(({id,meanings,lessonId})=>({id,en:[...meanings].join(' · '),lessonId}));
+}
