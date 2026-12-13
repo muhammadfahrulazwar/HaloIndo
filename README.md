@@ -61,3 +61,9 @@ REQUIRE_AUDIO=1 npm test
 ```
 
 See [audio design and attribution](docs/A1_AUDIO.md) and the generated `docs/A1_AUDIO_BUILD.json` for measured coverage and provenance. Synthesized pronunciation still needs native-speaker review.
+
+### A2 candidate (v0.4.0)
+
+The second level includes all 40 A2 draft lessons, 298 vocabulary entries, 160 dialogue lines, 160 quiz questions and 40 independent practice tasks. A1 remains intact. A2 records 429 new unique texts in the same two voices and shares 23 exact texts from A1 (904 A2 voice/text combinations once the audio generation gate passes). Offline downloads and progress tracking are level-aware.
+
+See [A2 candidate report](docs/A2_CANDIDATE_REPORT.md) and generated `docs/A2_AUDIO_BUILD.json` for verification and measured output. Educator review of curriculum and pronunciation remains a release quality gate.

@@ -1,4 +1,6 @@
-import {audioManifest} from './audio-manifest.js';
+import {audioManifest as a1AudioManifest} from './audio-manifest.js';
+import {a2AudioManifest} from './audio-manifest-a2.js';
+export const audioManifest={...a1AudioManifest,clips:{...a1AudioManifest.clips,...a2AudioManifest.clips}};
 export const AUDIO_CACHE='haloindo-audio-v1';
 export const normalizeAudioText=text=>String(text).normalize('NFC').trim().replace(/\s+/gu,' ');
 export const voiceFor=(choice,speaker)=>choice==='auto'?(speaker==='B'?'omar':'nina'):choice;
@@ -14,6 +16,10 @@ export function unitClips(lessons,manifest=audioManifest){
     }
   }
   return [...paths.values()];
+}
+export function isUnitAudioReady(lessons,manifest=audioManifest){
+  return lessons.length>0&&lessons.every(l=>[...l.words.map(w=>w[0]),...l.dialogue.map(d=>d[1])]
+    .every(text=>Object.keys(manifest.voices).every(voice=>Boolean(clipFor(text,voice,manifest)))));
 }
 const absolute=path=>new URL(path,document.baseURI).href;
 async function audioCache(){

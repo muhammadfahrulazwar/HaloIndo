@@ -10,7 +10,7 @@ try:
     assert manifest['scope']==manifest['start_url']=='./'
     assert manifest['name']=='Halo Indo — Learn Indonesian' and manifest['short_name']=='Halo Indo'
     assert '<title>Halo Indo — Learn Indonesian</title>' in html
-    assert 'haloindo-v0.3.0' in sw
+    assert 'haloindo-v0.4.0' in sw
     assets=re.search(r'const ASSETS=\[(.*?)\];',sw).group(1)
     files=re.findall(r"'([^']+)'",assets)
     assert './' in files and './index.html' in files
@@ -18,6 +18,6 @@ try:
         with urllib.request.urlopen(base+asset) as r: assert r.status==200 and r.read(),asset
     for asset in re.findall(r'(?:src|href)="([^"#]+)"',html):
         assert (root/asset).exists(),asset
-    assert all('./'+f in files for f in ['src/app.js','src/progress.js','src/curriculum.js','src/a1-more.js','styles.css'])
+    assert all('./'+f in files for f in ['src/app.js','src/progress.js','src/curriculum.js','src/a1-more.js','src/a2.js','src/audio-manifest-a2.js','styles.css'])
     print(f'PASS manifest scope and HTTP 200 for {len(files)} offline assets; HTML references resolve')
 finally:srv.shutdown()

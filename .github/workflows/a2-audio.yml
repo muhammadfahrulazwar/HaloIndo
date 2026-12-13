@@ -1,0 +1,88 @@
+name: A2 audio build and verification
+on:
+  push:
+    branches: [feature/a2-complete]
+    paths:
+      - 'scripts/**'
+      - 'src/**'
+      - 'tests/**'
+      - '.github/workflows/a2-audio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: haloindo-a2-audio-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/feature/a2-complete' && github.repository == 'muhammadfahrulazwar/HaloIndo'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python -m pip install -r scripts/requirements-audio.txt
+      - name: Generate A2 pilot and complete new recordings
+        run: python -u scripts/build_audio_a2.py
+      - name: Verify both catalogs, A1 regression and A2 integrity
+        run: |
+          REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 npm test
+          python tests/static_smoke.py
+      - run: python -m pip install playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - name: A1 and A2 browser, mobile and actual offline playback
+        run: |
+          python tests/browser_smoke.py
+          python tests/audio_browser.py
+          python tests/a2_browser.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-a2-audio
+          path: |
+            assets/audio/a2/
+            src/audio-manifest-a2.js
+            docs/A2_AUDIO_BUILD.json
+          if-no-files-found: error
+          retention-days: 14
+  publish:
+    needs: generate
+    if: github.ref == 'refs/heads/feature/a2-complete' && github.repository == 'muhammadfahrulazwar/HaloIndo'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/a2-complete
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-a2-audio
+          path: .audio-build/publish
+      - name: Publish only verified A2 recordings; retain A1
+        env:
+          START_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$START_SHA"
+          mkdir -p assets/audio
+          cp -a .audio-build/publish/assets/audio/a2 assets/audio/
+          cp .audio-build/publish/src/audio-manifest-a2.js src/audio-manifest-a2.js
+          cp .audio-build/publish/docs/A2_AUDIO_BUILD.json docs/A2_AUDIO_BUILD.json
+          test "$(find assets/audio/a1 -type f -name '*.mp3' | wc -l)" -eq 832
+          test "$(find assets/audio/a2 -type f -name '*.mp3' | wc -l)" -eq 858
+          git add -- assets/audio/a2 src/audio-manifest-a2.js docs/A2_AUDIO_BUILD.json
+          git diff --cached --stat | tail -5
+          if git diff --cached --quiet; then echo 'Already current'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'audio: publish 858 verified A2 Indonesian MP3 recordings'
+          git push origin HEAD:refs/heads/feature/a2-complete

@@ -1,4 +1,4 @@
-# Halo Indo — Product roadmap v0.2.0
+# Halo Indo — Product roadmap v0.4.0
 
 ## Vision
 Free, lightweight and accessible Indonesian learning for speakers of other languages, from beginner to advanced. Start with English explanations, then add other source languages. Indonesian must include everyday spoken and formal written registers, marked clearly, and culturally accurate examples.
@@ -7,12 +7,12 @@ Free, lightweight and accessible Indonesian learning for speakers of other langu
 | Level | Units (target) | Lessons (target) | Present |
 | --- | ---: | ---: | ---: |
 | A1 | 10 | 40 | 40 |
-| A2 | 10 | 40 | 0 |
+| A2 | 10 | 40 | 40 |
 | B1 | 12 | 48 | 0 |
 | B2 | 12 | 48 | 0 |
 | C1 | 10 | 40 | 0 |
 | C2 | 10 | 40 | 0 |
-| Total | 64 | 256 | 40 |
+| Total | 64 | 256 | 80 |
 
 This map is a proposed product structure, not proof of alignment or actual mastery. Compare every unit against BIPA competency indicators and CEFR can-do descriptors before release. BIPA has seven levels, so the comparison is a mapping, not a claim of official equivalence.
 
@@ -26,7 +26,7 @@ This map is a proposed product structure, not proof of alignment or actual maste
 ## Engineering phases
 - Phase 0 (v0.1.0): responsive standalone course shell, A1 first unit, local progress, flashcards, course roadmap, planned tests.
 - Phase 1 (v0.2.0 candidate): all 40 A1 draft lessons implemented; native-speaker/educator review, curriculum mapping, listening and assessments remain. Expand task types and progress backup/restore.
-- Phase 2: A2 then B1, each with reviewed content and release criteria.
+- Phase 2 (v0.4.0 candidate): 40 A2 draft lessons and A2 prerecorded audio; B1 is next after review and release criteria.
 - Phase 3: B2, C1, C2; advanced writing, structured speaking, authentic texts under verified licenses, and cumulative assessments.
 - Phase 4: multilingual explanations, accessibility audits, optional installability improvements, educator review and release.
 

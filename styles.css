@@ -15,3 +15,4 @@ summary.unit-summary{cursor:pointer;list-style:none}summary.unit-summary::-webki
 .audio-btn[aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}
 .audio-btn{min-height:36px;flex:none}
 @media(max-width:640px){.audio-options{gap:8px}.audio-options label{flex-wrap:wrap}.audio-options select{padding:7px}.audio-btn{min-height:40px}.word-row .word-copy{overflow-wrap:anywhere}}
+.practice-task{margin-top:12px;font-weight:600;line-height:1.7}
