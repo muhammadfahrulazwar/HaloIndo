@@ -80,6 +80,7 @@ try:
             for path in routes:
                 route(page,path)
                 assert page.locator('nav a').count()==5
+                assert page.locator('.brand-word').inner_text()=='HaloIndo.'
                 assert page.locator('.brand-mark').evaluate('el=>el.complete && el.naturalWidth===192')
                 if width<=720:
                     assert page.locator('nav a').first.bounding_box()['height']>=48
@@ -90,8 +91,14 @@ try:
         page.locator('input[name=reading-size][value=standard]').check()
         page.set_viewport_size({'width':390,'height':844})
         for path in routes:route(page,path)
+        route(page,'#home')
+        assert page.locator('.level-card img').count()==6
+        assert page.locator('.level-card img').evaluate_all("images=>images.every(i=>i.getAttribute('src').startsWith('assets/culture/'))")
+        page.get_by_role('link',name='Explanation language: English').click()
+        page.get_by_role('heading',name='Language',exact=True).wait_for()
         manifest=page.evaluate("async()=>await (await fetch('manifest.webmanifest')).json()")
         assert [i['sizes'] for i in manifest['icons']]==['192x192','512x512','512x512']
+        assert manifest['name']=='HaloIndo — Learn Indonesian' and manifest['short_name']=='HaloIndo'
         assert manifest['icons'][-1]['purpose']=='maskable'
         # Reuse previously downloaded audio and logo with the network disabled.
         context.set_offline(True)

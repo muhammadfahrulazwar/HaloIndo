@@ -15,8 +15,8 @@ try:
         page=ctx.new_page(); errors=[];page.on('pageerror',lambda error: errors.append(str(error)))
         page.goto(base);page.get_by_role('heading',name='Learn Indonesian. Discover Indonesia.').wait_for()
         assert page.locator('.level-card').count()==6
-        assert page.title()=='Halo Indo — Learn Indonesian'
-        assert page.get_by_role('link', name='Halo Indo home').is_visible()
+        assert page.title()=='HaloIndo — Learn Indonesian'
+        assert page.get_by_role('link', name='HaloIndo home').is_visible()
         page.get_by_role('link',name='Start lesson').click();page.get_by_role('heading',name='Hello!',exact=True).wait_for()
         page.locator('[data-card="Halo"]').click(); assert page.locator('[data-card="Halo"]').get_attribute('aria-pressed')=='true'
         for i,j in enumerate([0,0,2]): page.locator(f'input[name=q{i}][value="{j}"]').check()
