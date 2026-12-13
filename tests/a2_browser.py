@@ -22,7 +22,7 @@ try:
         if(!localStorage.getItem('katanusa.progress.v1'))localStorage.setItem('katanusa.progress.v1',JSON.stringify({version:1,completed:{'a1-01-01':100},cards:{Halo:true}}));""")
         page.goto(base)
         page.locator('.level-card[href="#course/A2"]').get_by_text("Available",exact=True).wait_for()
-        assert page.locator(".level-card.active").count()==2
+        assert page.locator(".level-card.active").count()==3
         page.locator('.level-card[href="#course/A2"]').click()
         page.get_by_role("heading",name="A2 · Elementary").wait_for()
         assert page.locator(".unit.ready").count()==10

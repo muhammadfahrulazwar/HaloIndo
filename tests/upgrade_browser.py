@@ -1,12 +1,14 @@
 """Upgrade an actual v0.3.0 installation in place, without clearing user data."""
 from pathlib import Path
 import http.server
+import json
 import threading
 import sys
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
 LEGACY=Path(sys.argv[1]).resolve()
+VERSION=json.loads((ROOT/'package.json').read_text())['version']
 assert "haloindo-v0.3.0" in (LEGACY/"sw.js").read_text()
 current=[LEGACY]
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -64,7 +66,7 @@ try:
             raise
         assert page.locator(".unit.ready").count()==10
         assert page.locator(".lesson-row").count()==40
-        page.wait_for_function("""async()=>{const k=await caches.keys();return k.includes('haloindo-v0.4.1')&&!k.includes('haloindo-v0.3.0')&&!!navigator.serviceWorker.controller;}""")
+        page.wait_for_function("""async version=>{const k=await caches.keys();return k.includes('haloindo-v'+version)&&!k.includes('haloindo-v0.3.0')&&!!navigator.serviceWorker.controller;}""",arg=VERSION)
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed['a1-01-01']")==100
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).cards.Halo")
         after=page.evaluate("""async()=>{const c=await caches.open('haloindo-audio-v1');const entries=await c.keys();return (await Promise.all(entries.map(async r=>[r.url,(await (await c.match(r)).arrayBuffer()).byteLength]))).sort((a,b)=>a[0].localeCompare(b[0]));}""")
@@ -78,6 +80,6 @@ try:
         page.locator('[data-download-unit]').wait_for()
         page.wait_for_function("document.body.innerText.includes('Unit audio available offline.')")
         assert not errors,errors
-        print(f"PASS real v0.3.0 → v0.4.1 mobile upgrade with legacy tab open; A2 10/10 units, 40 lessons, progress, flashcards and {len(before)} downloaded A1 clips preserved offline")
+        print(f"PASS real v0.3.0 → v{VERSION} mobile upgrade with legacy tab open; A2 10/10 units, 40 lessons, progress, flashcards and {len(before)} downloaded A1 clips preserved offline")
         browser.close()
 finally:server.shutdown()

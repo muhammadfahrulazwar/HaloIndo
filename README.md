@@ -2,68 +2,42 @@
 
 **Learn Indonesian. Discover Indonesia.**
 
-Halo Indo is an independent, offline-first course concept for international learners of Bahasa Indonesia. This is an original **v0.2.1 A1 curriculum candidate**, inspired by the lightweight static architecture of [Siap Ausbildung](https://github.com/muhammadfahrulazwar/siap-ausbildung), not a fork. It contains no copied German lessons or assets.
+Halo Indo is an independent Indonesian course for international learners, with English explanations and an offline-first web app. The static architecture was inspired by [Siap Ausbildung](https://github.com/muhammadfahrulazwar/siap-ausbildung). Halo Indo uses its own curriculum and assets.
 
-## Current release
+## Releases
 
-Formerly named KataNusa. The rebrand preserves the existing lesson IDs and local progress schema.
+| Level | Production v0.4.1 | v0.5.0 candidate |
+| --- | --- | --- |
+| A1 | 10 units, 40 lessons | 10 units, 40 lessons |
+| A2 | 10 units, 40 lessons | 10 units, 40 lessons |
+| B1 | Planned | 12 units, 48 lessons |
+| B2–C2 | Planned | Planned |
 
-- Roadmap for A1–C2: 64 planned units, 256 target lessons.
-- Implemented draft: A1 Units 1–10 — 40 lessons, 279 vocabulary entries (including repeats), 141 dialogue lines, 120 quiz questions.
-- English-language explanations, Indonesian examples, saved vocabulary flashcards, lesson quizzes, and locally saved progress with JSON export.
-- Browser text-to-speech when an Indonesian voice is installed; no recorded audio yet.
-- Manifest and scoped service worker for offline access after initial successful caching.
-- No backend, API key, registration or runtime dependency.
+B1 adds connected storytelling, travel problem-solving, workplace exchanges, reporting, and reasoned disagreement. The course provides audio dialogues, vocabulary, grammar explanations, quizzes, independent speaking or writing tasks in A2 and B1, and saved flashcards. Courses are original curriculum candidates. Formal BIPA educator and native-speaker review are pending, and Halo Indo grants no CEFR or BIPA certification.
 
-**A2–C2 are roadmap only. A1 is a complete draft of the planned 40 lesson slots, not an independently verified proficiency course.** Halo Indo is not yet a complete course, BIPA accreditation, or CEFR certification provider. Content has not undergone a professional BIPA educator review.
+Nina and Omar are prerecorded ArboTTS voices, synthesized through Piper during the build. The player supports automatic dialogue voices, manual voice selection, speed controls, and per-unit offline audio downloads. The PWA caches the app shell after the initial visit. Progress and cards are stored on the device, with JSON export. The app requires no backend, runtime AI, account, or API key.
 
-## Run
+## Run and verify
 
 ```sh
-python3 -m http.server 8000
+npm run serve
 ```
 
-Open `http://localhost:8000`. Serve via HTTP on localhost or HTTPS (not `file://`) for ES modules and service workers. For GitHub Pages, publish the app root; all asset URLs are relative and the service worker has local scope. No build is needed.
+Open `http://localhost:8000`. A static host can serve the repository root over HTTPS. Relative asset URLs also support deployment under a subdirectory.
+
+```sh
+REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 npm test
+python3 tests/static_smoke.py
+```
+
+The [B1 candidate report](docs/B1_CANDIDATE_REPORT.md) documents browser verification, the pinned audio build, and the production migration. See the [curriculum matrix](docs/B1_CURRICULUM_MATRIX.md), [audio provenance and attribution](docs/A1_AUDIO.md), and [product roadmap](docs/PRODUCT_ROADMAP.md).
 
 ## Architecture
 
-- `index.html` / `styles.css` — semantic static application shell and responsive presentation.
-- `src/app.js` — hash routing, lesson player, quiz and vocabulary interactions.
-- `src/curriculum.js` — original curriculum roadmap and first unit; stable lesson IDs.
-- `src/a1-more.js` — original A1 Units 2–10.
-- `src/progress.js` — storage and pure assessment helpers with versioned data.
-- `manifest.webmanifest` / `sw.js` — PWA assets and scoped cache.
-- `tests/` — unit and static-distribution checks, plus optional real-browser smoke suite.
-
-```sh
-npm test
-python3 tests/static_smoke.py
-# optional real browser suite
-python3 -m pip install playwright==1.55.0
-python3 -m playwright install chromium
-python3 tests/browser_smoke.py
-```
-
-## Roadmap and sources
-
-See `docs/PRODUCT_ROADMAP.md`. Curriculum alignment will be based on publicly accessible BIPA competency descriptions and CEFR descriptors, with original lesson writing and native-speaker review. Existing repositories may be used for research only until their code/content licenses are separately verified. The proposal is to release this project as open source; final licensing and repository visibility await owner confirmation. No external code, images, or prose from those projects are included here.
-
-### A1 audio (v0.3.0)
-
-The audio candidate uses prerecorded Indonesian speech from ArboTTS Nina (female) and Omar (male), synthesized locally using their released FP32 models through Piper. Dialogue voice selection, playback speed, flashcards, and per-unit offline downloads work without a runtime API key. Audio is cached on demand, not downloaded with the entire app. Audio preferences do not change saved learning progress.
-
-The source-only branch has a device-voice fallback until the generated manifest is populated. To generate a complete candidate, install FFmpeg and the pinned Python dependencies, then run:
-
-```sh
-python -m pip install -r scripts/requirements-audio.txt
-python scripts/build_audio.py
-REQUIRE_AUDIO=1 npm test
-```
-
-See [audio design and attribution](docs/A1_AUDIO.md) and the generated `docs/A1_AUDIO_BUILD.json` for measured coverage and provenance. Synthesized pronunciation still needs native-speaker review.
-
-### A2 candidate (v0.4.0)
-
-The second level includes all 40 A2 draft lessons, 298 vocabulary entries, 160 dialogue lines, 160 quiz questions and 40 independent practice tasks. A1 remains intact. A2 records 429 new unique texts in the same two voices and shares 23 exact texts from A1 (904 A2 voice/text combinations once the audio generation gate passes). Offline downloads and progress tracking are level-aware.
-
-See [A2 candidate report](docs/A2_CANDIDATE_REPORT.md) and generated `docs/A2_AUDIO_BUILD.json` for verification and measured output. Educator review of curriculum and pronunciation remains a release quality gate.
+- `index.html` and `styles.css` serve the responsive app shell.
+- `src/app.js` renders the course and handles hash navigation, lessons, quizzes, and flashcards.
+- `src/curriculum.js` combines the level modules. Lesson IDs are stable.
+- `src/audio.js` looks up prerecorded clips and stores downloaded audio locally.
+- `src/progress.js` manages scores and saved cards using the existing local schema.
+- `sw.js` and `manifest.webmanifest` support versioned updates and offline use.
+- `scripts/`, `tests/`, and `.github/workflows/` build the audio and verify the static distribution.
