@@ -52,7 +52,7 @@ try:
         page.locator('nav a[data-view="progress"]').click()
         page.get_by_role("heading",name="A1 · Beginner course").wait_for()
         page.get_by_role("heading",name="A2 · Elementary course").wait_for()
-        page.locator(".progress-detail summary").nth(1).click()
+        page.locator(".progress-detail > summary").nth(1).click()
         assert "75%" in page.locator('.lesson-list').filter(has_text="A busy weekday").first.inner_text()
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed['a1-01-01']")==100
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).cards.Halo")

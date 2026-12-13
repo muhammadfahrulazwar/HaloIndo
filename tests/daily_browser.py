@@ -70,7 +70,7 @@ try:
   assert page.locator('.exam-card:visible').count()==6
   route('#progress')
   assert not page.locator('.progress-detail').first.evaluate('el=>el.open')
-  page.locator('.progress-detail summary').first.click()
+  page.locator('.progress-detail > summary').first.click()
   assert '100%' in page.locator('.lesson-list').first.inner_text()
   page.wait_for_function('!!navigator.serviceWorker.controller')
   context.set_offline(True)
