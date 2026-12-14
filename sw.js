@@ -15,6 +15,9 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
   await Promise.all(keys.filter(k=>(k.startsWith('katanusa-')||k.startsWith('haloindo-'))&&k!==CACHE&&k!==AUDIO_CACHE).map(k=>caches.delete(k)));
   await self.clients.claim();
 })()));
+self.addEventListener('message',event=>{
+  if(event.data==='shell-version')event.ports[0]?.postMessage(CACHE);
+});
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;
   // Audio is lazily cached in audio.js as full blobs; never precache hundreds of MP3s.
