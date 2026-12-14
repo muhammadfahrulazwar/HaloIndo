@@ -1,14 +1,15 @@
-import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.1.0';
+import {label, glyph, unitIcon, illustration, refreshChrome, welcome, practiceLinks, audioControls} from './journal.js?v=1.1.1';
+import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.1.1';
 import {levels,lessons,lessonById,totalUnits,targetLessons,lessonsForUnit,vocabularyCards,
-  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.1.0';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.1.0';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=1.1.0';
-import {renderMore,displayCultureResult} from './more.js?v=1.1.0';
-import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.1.0';
-import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.1.0';
-import {examOverview,renderExam,remainingTime} from './exams.js?v=1.1.0';
-import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.1.0';
-import {locales,resolveLocale} from './locales.js?v=1.1.0';
+  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.1.1';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.1.1';
+import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=1.1.1';
+import {renderMore,displayCultureResult} from './more.js?v=1.1.1';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.1.1';
+import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.1.1';
+import {examOverview,renderExam,remainingTime} from './exams.js?v=1.1.1';
+import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.1.1';
+import {locales,resolveLocale} from './locales.js?v=1.1.1';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let reader=loadReader(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
@@ -57,6 +58,7 @@ function applyMorePreferences(){
   document.documentElement.lang=id;
   document.documentElement.dir=locale.dir||'ltr';
   updateShell(document,locale);
+  refreshChrome(moreState.theme==='night');
   document.documentElement.dataset.theme=moreState.theme;
   document.querySelector('meta[name=theme-color]')?.setAttribute('content',moreState.theme==='night'?'#241D20':'#F6F1E9');
   document.documentElement.dataset.readingSize=moreState.readingSize;
@@ -99,12 +101,12 @@ async function refreshOfflineStatus(){
     if(!('serviceWorker' in navigator)||!('caches' in window)){
       status.textContent=t("Offline app storage is unavailable in this browser.");return;
     }
-    const shell='haloindo-v1.1.0';
+    const shell='haloindo-v1.1.1';
     const ready=navigator.serviceWorker.controller&&await caches.has(shell);
     const cache=ready?await caches.open(shell):null;
     const translations=locales.filter(l=>l.available&&l.id!=='en').map(l=>localeContentURL(l.id));
-    const assets=['./index.html','./src/app.js?v=1.1.0','./src/content.js?v=1.1.0',
-      './src/ui.js?v=1.1.0','./src/ui-messages.js?v=1.1.0',...translations];
+    const assets=['./index.html','./src/app.js?v=1.1.1','./src/content.js?v=1.1.1',
+      './src/ui.js?v=1.1.1','./src/ui-messages.js?v=1.1.1',...translations];
     const complete=cache&&(await Promise.all(assets.map(url=>cache.match(url)))).every(Boolean);
     if(status.isConnected)status.textContent=complete?t("App content is available offline."):t("App content is not ready offline yet. Connect, reload the app, then check again.");
   }catch{if(status.isConnected)status.textContent=t("Could not check offline storage.");}
@@ -138,6 +140,7 @@ const audioPlayer=new AudioPlayer({status:setAudioStatus,onActive:b=>{
 }});
 const audioSettings=(levelId,unitNo)=>`<div class="audio-settings"><div class="audio-options"><label>${h("Voice")} <select id="audio-voice"><option value="auto" ${voiceChoice==='auto'?'selected':''}>${h("Auto (dialogue)")}</option><option value="nina" ${voiceChoice==='nina'?'selected':''}>${h("Nina · Female")}</option><option value="omar" ${voiceChoice==='omar'?'selected':''}>${h("Omar · Male")}</option></select></label><label>${h("Speed")} <select id="audio-rate">${[.75,1,1.25].map(r=>`<option value="${r}" ${playRate===r?'selected':''}>${r}×</option>`).join('')}</select></label></div>${unitNo?`<button class="small-btn download-audio" data-download-unit="${unitNo}" data-download-level="${esc(levelId)}" ${isUnitAudioReady(lessonsForUnit(levelId,Number(unitNo)-1))?'':'disabled'}>${h("↓ Download unit audio")}</button><p id="download-status" class="small muted" role="status"></p>`:''}<p class="small muted" id="audio-status" role="status">${unitNo&&!isUnitAudioReady(lessonsForUnit(levelId,Number(unitNo)-1))?t("Some recorded audio is pending; device voice may be available."):audioReady?t("Listen to Indonesian pronunciation."):t("Recorded audio is pending; device voice may be available.")}</p></div>`;
 function stopPlayback(){
+  clearDialogue();
   audioPlayer.stop();
   if('speechSynthesis' in window)window.speechSynthesis.cancel();
 }
@@ -169,6 +172,35 @@ async function downloadUnit(b){
   finally{downloadAbort=null;if(b.isConnected)b.textContent=t("↓ Download unit audio");refreshDownloadStatus();}
 }
 
+let dialogueQueue=[];
+function clearDialogue(){
+ dialogueQueue=[];
+ const button=main.querySelector('[data-dialogue-play]');
+ if(button){
+   button.innerHTML=glyph('play')+label('play');
+   button.setAttribute('aria-pressed','false');
+ }
+}
+async function advanceDialogue(){
+ const button=dialogueQueue.shift();
+ if(!button){clearDialogue();return;}
+ const queue=dialogueQueue;
+ const voice=voiceFor(voiceChoice,button.dataset.speaker);
+ const started=await audioPlayer.play(button.dataset.speak,voice,playRate,button);
+ if(!started&&queue===dialogueQueue)clearDialogue();
+}
+audioPlayer.audio.addEventListener('ended',advanceDialogue);
+audioPlayer.audio.addEventListener('error',clearDialogue);
+function toggleDialogue(b){
+ const stop=b.getAttribute('aria-pressed')==='true';
+ stopPlayback();
+ if(stop)return;
+ b.setAttribute('aria-pressed','true');
+ b.textContent=t('■ Stop');
+ dialogueQueue=[...main.querySelectorAll('.utterance [data-speak]')];
+ advanceDialogue();
+}
+
 function persist(){if(!saveProgress(storage,progress)){const status=document.getElementById('status');if(status)status.textContent=t("Progress could not be saved on this device.");}}
 function setNav(view){document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.view===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});}
 const stages=[
@@ -183,19 +215,97 @@ function levelCards(currentLevel){
   return `<div class="path-stages">${stages.map(stage=>`<section class="path-stage ${stage.className}"><div class="stage-heading"><h3>${h(stage.name)}</h3><span>${stage.range}</span></div><div class="level-grid">${stage.ids.map(id=>{const l=levels.find(x=>x.id===id),group=lessonsInLevel(id),done=completed(group),ready=group.length>0;return `<a class="level-card ${ready?'active':''} ${id===currentLevel?'current-level':''}" href="#course/${id}"><div class="level-top"><span class="level-no">${id}</span>${arrowIcon}</div><div class="level-body"><h3>${esc(l.name)}</h3><p>${h('{units} units · {done}/{total} lessons',{units:l.units.length,done,total:group.length})}</p><div class="level-progress">${progressBar(group)}</div><span class="pill ${ready?'':'planned'}">${done===group.length&&ready?t("Complete"):id===currentLevel?(done?t("In progress"):t("Start here")):ready?t("Available"):t("Planned")}</span></div></a>`}).join('')}</div></section>`).join('')}</div>`;
 }
 function progressBar(group=lessons){return `<div class="bar" role="progressbar" aria-label="${h("Lessons completed")}" aria-valuenow="${completed(group)}" aria-valuemin="0" aria-valuemax="${group.length||1}"><span style="width:${group.length?100*completed(group)/group.length:0}%"></span></div>`}
+function unitOf(lesson){
+ const [key,number]=lesson.id.split('-');
+ const level=levels.find(item=>item.id===key.toUpperCase());
+ const unit=Number(number)-1;
+ return {level,unit,group:lessonsForUnit(level.id,unit)};
+}
+
+function unitPanel(next){
+ const {level,unit,group}=unitOf(next);
+ const done=completed(group);
+ return `<section class="j-panel j-path">
+   <a class="j-kicker" href="#course/${level.id}/${unit+1}">${level.id} · ${h('Unit')} ${unit+1}</a>
+   <h2>${esc(level.units[unit])}</h2>
+   <div class="j-between"><span>${h('{done} of {total} lessons',{done,total:group.length})}</span><b>${percentage(done,group.length)}%</b></div>
+   ${progressBar(group)}
+   ${group.map((lesson,i)=>{
+     const done=isComplete(progress,lesson.id);
+     const active=!done&&next.id===lesson.id;
+     const status=done?'done':active?'now':'';
+     const marker=done?glyph('check'):active?glyph('play'):i+1;
+     return `<a class="j-step ${status}" href="${lessonLink(lesson)}"><span class="j-node">${marker}</span><span>${esc(lesson.title)}</span>${glyph('next')}</a>`;
+   }).join('')}
+ </section>`;
+}
+
+function storyLinks(){
+ const ids=['rice-and-street-food','islands-and-regions','temples-and-the-past'];
+ return `<section><div class="j-between"><h2>${h("Explore Indonesia")}</h2><a class="j-link" href="#more/explore">${label('all')}</a></div>
+ <div class="j-places">${ids.map((id,i)=>`<a class="j-place" href="#more/article/${id}"><img src="${illustration(i+1)}" alt=""><b>${esc(articleById(id).title)}</b></a>`).join('')}</div></section>`;
+}
+
+function dailyWord(next){
+ const {group}=unitOf(next);
+ const date=new Date();
+ const days=Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000;
+ const words=group.flatMap(item=>item.words);
+ const [word,meaning]=words[days%words.length];
+ const saved=Boolean(progress.cards[word]);
+ return `<section class="j-panel j-note">
+ <div class="j-between"><span class="j-kicker">${label('daily')}</span>
+ <button class="j-bookmark" data-card="${esc(word)}" aria-label="${h('Saved words')}" aria-pressed="${saved}">${glyph('bookmark')}</button></div>
+ <h3 lang="id" dir="ltr">${esc(word)}</h3><p>${esc(meaning)}</p>
+ ${audio(word)}<div id="audio-status" class="small muted" role="status"></div>
+ </section>`;
+}
+
 function home(){
- const next=nextLesson(),done=completed(),[lev,unitNo,lessonNo]=next.id.split('-'),level=levels.find(l=>l.id===lev.toUpperCase()),group=lessonsInLevel(level.id);
- const unit=level.units[Number(unitNo)-1],allDone=done===lessons.length,hasResume=reader.lesson===next.id&&!isComplete(progress,next.id),savedWords=Object.keys(progress.cards).length;
- return `<div class="today-header"><div><div class="today-context"><span class="welcome-flag" aria-hidden="true"></span> Bahasa Indonesia</div><h1 lang="id" dir="ltr">Selamat datang<span class="brand-dot">!</span></h1><p>${h("Learn Indonesian, at your pace.")}</p></div><a class="today-level" href="#course/${level.id}"><strong>${level.id}</strong><span>${esc(level.name)}</span>${arrowIcon}</a></div>
- <div class="today-layout"><section class="study-card calm-study" aria-label="${h("Next lesson")}"><div class="signature-cover"><img class="home-cover" src="assets/brand/conversation-atelier.webp" alt="${h("Editorial illustration of a conversation over coffee")}" width="1536" height="1024" decoding="async" fetchpriority="high"><p class="section-kicker">${allDone?t("Review a lesson"):hasResume?t("Pick up where you left off"):t("Your next lesson")}</p><a class="art-info" href="#more/sources" aria-label="${h("About the editorial artwork")}">${h("Artwork")} <span aria-hidden="true">ⓘ</span></a></div><div class="signature-study-body"><p class="study-unit">${h('{unit} · Lesson {number} of 4',{unit,number:Number(lessonNo)})}</p><h2>${esc(next.title)}</h2><p class="study-goal">${esc(next.subtitle)}</p><div class="calm-progress"><div><span>${h("Level")} ${level.id}</span><span>${h('{done} of {total} lessons',{done:completed(group),total:group.length})}</span></div>${progressBar(group)}</div><a class="primary" href="${lessonLink(next)}">${allDone?t("Review lessons"):hasResume?t("Resume lesson"):done?t("Continue learning"):t("Start lesson")} ${arrowIcon}</a></div></section>
- <div class="today-secondary"><div class="section-head"><h2>${h("Your practice")}</h2></div><div class="signature-shortcuts"><a class="today-row quick-review" href="#cards"><span class="today-icon review-icon" aria-hidden="true">Aa</span><span><strong>${h("Review words")}</strong><small>${savedWords?h(savedWords===1?'{count} saved word':'{count} saved words',{count:savedWords}):t("Save words as you learn")}</small></span>${arrowIcon}</a><a class="today-row" href="#progress"><span class="today-icon progress-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19h16M7 15v-4m5 4V7m5 8V4" stroke-linecap="round"/></svg></span><span><strong>${h("Your progress")}</strong><small>${h('{done} of {total} lessons complete',{done,total:lessons.length})}</small></span>${arrowIcon}</a></div>
- <a class="today-discover overview-discovery" href="#more/explore"><img src="assets/brand/archipelago-atelier.webp" alt="" width="1536" height="1024" loading="lazy"><span><strong>${h("Explore Indonesia")}</strong><small>${h("Culture, stories & everyday language")}</small></span><span class="discover-arrow">${arrowIcon}</span></a></div></div>
+ const next=nextLesson();
+ const {level,unit}=unitOf(next);
+ const lessonNo=Number(next.id.split('-')[2]);
+ const done=completed();
+ const hasResume=reader.lesson===next.id&&!isComplete(progress,next.id);
+ const start=done===lessons.length?t('Review lessons'):hasResume?t('Resume lesson'):done?t('Continue learning'):t('Start lesson');
+ return `<div class="j-home">
+ <div class="j-top">
+  <a href="#course/${level.id}"><span class="welcome-flag" aria-hidden="true"></span> Bahasa Indonesia <b>${level.id}</b></a>
+ </div>
+ ${welcome()}
+ <div class="j-dashboard">
+  <div class="j-content">
+   <section class="j-feature study-card ${next.id==='a1-01-01'?'first':''}">
+    ${next.id==="a1-01-01"?'<img src="assets/journal/scene0.webp" alt="" fetchpriority="high">':unitIcon(level.id,unit)}
+    <div class="j-copy">
+      <div class="j-kicker">${h('Unit')} ${unit+1} · ${h('Lesson {number}',{number:lessonNo})}</div>
+      <h2>${esc(next.title)}</h2><p>${esc(next.subtitle)}</p>
+      <a class="primary" href="${lessonLink(next)}">${glyph('play')}${start}</a>
+    </div>
+   </section>
+   ${practiceLinks(next.id)}
+   ${storyLinks()}
+  </div>
+  <div class="j-right">${unitPanel(next)}${dailyWord(next)}</div>
+ </div></div>
  <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("A1–C2 · 64 units")}</small></span></span></summary>${levelCards(level.id)}</details><a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("A1–C2 practice assessments")}</small></span>${arrowIcon}</a></section>`
 }
-function course(levelId,unitNo){const l=levels.find(x=>x.id===levelId)||levels[0];const groups=l.units.map((unit,i)=>({unit,lessons:lessonsForUnit(l.id,i)}));const available=groups.filter(g=>g.lessons.length).length;const activeUnit=Number(unitNo)||Math.max(1,groups.findIndex(g=>g.lessons.some(ls=>!isComplete(progress,ls.id)))+1);return `<div class="header course-header" data-level="${l.id}"><div><div class="eyebrow">${h("Course")}</div><h1>${l.id} · ${esc(l.name)}</h1><p class="muted">${esc(l.goal)}</p></div><div class="course-count"><strong>${completed(lessonsInLevel(l.id))}/${lessonsInLevel(l.id).length}</strong><span class="small muted">${h("Lessons completed")}</span>${progressBar(lessonsInLevel(l.id))}</div></div><div class="levels" aria-label="${h("Course levels")}">${levels.map(x=>`<a href="#course/${x.id}" class="${x.id===l.id?'selected':''}" ${x.id===l.id?'aria-current="page"':''}>${x.id}</a>`).join('')}</div><div class="section-head"><h2>${h("Units")}</h2><span class="small muted">${h('{count} of {total} available',{count:available,total:l.units.length})}</span></div><div class="unit-list">${groups.map((g,i)=>{const ready=g.lessons.length>0;const passed=g.lessons.filter(ls=>isComplete(progress,ls.id)).length;const summary=`<div class="unit-title"><span class="unit-num">${String(i+1).padStart(2,'0')}</span><div><h3>${esc(g.unit)}</h3><p class="small muted">${ready?h('{done} / {total} completed',{done:passed,total:g.lessons.length}):t("Not released yet")}</p></div></div><span class="pill ${ready?'':'planned'}">${ready?(passed===g.lessons.length?t("Complete"):t("Available")):t("Planned")}</span>`;return ready?`<details class="unit ready ${activeUnit===i+1?'current-unit':''}" ${activeUnit===i+1?'open':''}><summary class="unit-summary">${summary}</summary><div class="lesson-list">${g.lessons.map((ls,j)=>`<a class="lesson-row" href="${lessonLink(ls)}"><div><strong>${j+1}. ${esc(ls.title)}</strong><p class="small muted">${esc(ls.subtitle)}</p></div><span class="lesson-check" aria-label="${isComplete(progress,ls.id)?h("Completed"):h("Open lesson")}">${isComplete(progress,ls.id)?'✓':'→'}</span></a>`).join('')}</div></details>`:`<section class="unit"><div class="unit-summary">${summary}</div></section>`}).join('')}</div>`}
+function course(levelId,unitNo){const l=levels.find(x=>x.id===levelId)||levels[0];const groups=l.units.map((unit,i)=>({unit,lessons:lessonsForUnit(l.id,i)}));const available=groups.filter(g=>g.lessons.length).length;const activeUnit=Number(unitNo)||Math.max(1,groups.findIndex(g=>g.lessons.some(ls=>!isComplete(progress,ls.id)))+1);return `<div class="header course-header" data-level="${l.id}"><div><div class="eyebrow">${h("Course")}</div><h1>${l.id} · ${esc(l.name)}</h1><p class="muted">${esc(l.goal)}</p></div><div class="course-count"><strong>${completed(lessonsInLevel(l.id))}/${lessonsInLevel(l.id).length}</strong><span class="small muted">${h("Lessons completed")}</span>${progressBar(lessonsInLevel(l.id))}</div></div><div class="levels" aria-label="${h("Course levels")}">${levels.map(x=>`<a href="#course/${x.id}" class="${x.id===l.id?'selected':''}" ${x.id===l.id?'aria-current="page"':''}>${x.id}</a>`).join('')}</div><div class="section-head"><h2>${h("Units")}</h2><span class="small muted">${h('{count} of {total} available',{count:available,total:l.units.length})}</span></div><div class="unit-list">${groups.map((g,i)=>{const ready=g.lessons.length>0;const passed=g.lessons.filter(ls=>isComplete(progress,ls.id)).length;const summary=`<div class="unit-title">${unitIcon(l.id,i)}<span class="unit-num">${String(i+1).padStart(2,'0')}</span><div><h3>${esc(g.unit)}</h3><p class="small muted">${ready?h('{done} / {total} completed',{done:passed,total:g.lessons.length}):t("Not released yet")}</p></div></div><span class="pill ${ready?'':'planned'}">${ready?(passed===g.lessons.length?t("Complete"):t("Available")):t("Planned")}</span>`;return ready?`<details class="unit ready ${activeUnit===i+1?'current-unit':''}" ${activeUnit===i+1?'open':''}><summary class="unit-summary">${summary}</summary><div class="lesson-list">${g.lessons.map((ls,j)=>`<a class="lesson-row" href="${lessonLink(ls)}"><div><strong>${j+1}. ${esc(ls.title)}</strong><p class="small muted">${esc(ls.subtitle)}</p></div><span class="lesson-check" aria-label="${isComplete(progress,ls.id)?h("Completed"):h("Open lesson")}">${isComplete(progress,ls.id)?'✓':'→'}</span></a>`).join('')}</div></details>`:`<section class="unit"><div class="unit-summary">${summary}</div></section>`}).join('')}</div>`}
 function lesson(l){const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${level.id}</a> / <a href="#course/${level.id}/${unitNo}">${esc(unit)}</a> / ${h('Lesson {number}',{number:Number(lessonNo)})}</div><div class="lesson-heading reader-heading"><div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p></div>${isComplete(progress,l.id)?`<span class="pill">${h("✓ Completed")}</span>`:''}</div>
- <div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span>${i+1}</span><span>${h(studyLabels[step])}</span></button>`).join('')}</div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div><div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="${h('Speaker {speaker}',{speaker})}">${speaker}</div><div class="line"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div><p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}<section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section><p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
-function cards(){const saved=vocabularyCards(progress.cards);if(!saved.length)return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div><div class="panel empty"><div class="empty-icon" aria-hidden="true">Aa</div><h2>${h("No saved words yet")}</h2><p>${h("Save words from any lesson to practice them here.")}</p><a class="primary" href="#course/A1">${h("Open first unit")}</a></div>`;cardIndex=((cardIndex%saved.length)+saved.length)%saved.length;let c=saved[cardIndex];return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1><p class="muted">${h('{count} saved words · Flashcard practice',{count:saved.length})}</p></div></div><section class="panel vocabulary-workspace"><div class="section-head"><h2>${h("Review cards")}</h2><span class="small muted">${cardIndex+1} / ${saved.length}</span></div><div class="card-face"><div><span class="card-language">${cardFlipped?h(locales.find(entry=>entry.id===getUiLocale()).native):'Bahasa Indonesia'}</span><strong lang="${cardFlipped?getUiLocale():'id'}" dir="auto">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?h("Meaning"):t("Think of the meaning")}</p></div></div><div class="flashcard-actions"><button class="primary" data-flip>${cardFlipped?t("Show Indonesian"):t("Reveal meaning")}</button><div class="flashcard-controls"><button class="secondary" data-card-prev>${h("Previous")}</button>${audio(c.id)}<button class="secondary" data-card-next>${h("Next")}</button></div><button class="small-btn card-btn flashcard-remove" data-card="${esc(c.id)}" aria-pressed="true">${h("Remove")}</button></div>${audioSettings()}</section>`}
+ ${l.id==="a1-01-01"?'<img class="j-lesson-art" src="assets/journal/scene0.webp" alt="">':""}
+ <div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span>${i+1}</span><span>${h(studyLabels[step])}</span></button>`).join('')}</div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div>${audioControls()}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="${h('Speaker {speaker}',{speaker})}">${speaker}</div><div class="line"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div><p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}<section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section><p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
+function cards(unitLesson){
+ const current=unitLesson||nextLesson();
+ const {level,unit,group}=unitOf(current);
+ const allUrl='#cards/unit/'+current.id;
+ const choose=`<div class="j-decks">
+  <a class="${unitLesson?'primary':'secondary'}" href="${allUrl}">${level.id} · ${h('Unit')} ${unit+1}</a>
+  <a class="${unitLesson?'secondary':'primary'}" href="#cards">${h('Saved words')} · <span data-saved-count aria-live="polite">${Object.keys(progress.cards).length}</span></a>
+ </div>`;
+ const saved=unitLesson
+  ?group.flatMap(item=>item.words.map(([id,en])=>({id,en})))
+  :vocabularyCards(progress.cards);
+ if(!saved.length)return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div>${choose}<div class="panel empty"><div class="empty-icon" aria-hidden="true">Aa</div><h2>${h("No saved words yet")}</h2><p>${h("Save words from any lesson to practice them here.")}</p><a class="primary" href="#course/A1">${h("Open first unit")}</a></div>`;cardIndex=((cardIndex%saved.length)+saved.length)%saved.length;let c=saved[cardIndex];return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1><p class="muted">${unitLesson?esc(level.units[unit]):h('{count} saved words · Flashcard practice',{count:saved.length})}</p></div></div>${choose}<section class="panel vocabulary-workspace"><div class="section-head"><h2>${h("Review cards")}</h2><span class="small muted">${cardIndex+1} / ${saved.length}</span></div><div class="card-face"><div><span class="card-language">${cardFlipped?h(locales.find(entry=>entry.id===getUiLocale()).native):'Bahasa Indonesia'}</span><strong lang="${cardFlipped?getUiLocale():'id'}" dir="auto">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?h("Meaning"):t("Think of the meaning")}</p></div></div><div class="flashcard-actions"><button class="primary" data-flip>${cardFlipped?t("Show Indonesian"):t("Reveal meaning")}</button><div class="flashcard-controls"><button class="secondary" data-card-prev>${h("Previous")}</button>${audio(c.id)}<button class="secondary" data-card-next>${h("Next")}</button></div><button class="small-btn card-btn flashcard-remove" data-card="${esc(c.id)}" aria-pressed="${Boolean(progress.cards[c.id])}">${unitLesson?(progress.cards[c.id]?h('✓ Saved'):h('+ Save')):h('Remove')}</button></div>${audioSettings()}</section>`}
 function progressPage(){
   const sections=availableLevels().map(level=>{
     const group=lessonsInLevel(level.id);
@@ -208,6 +318,7 @@ function progressPage(){
 }
 function syncReader({focus=false}={}){
  if(main.dataset.view!=='lesson')return;
+ main.dataset.step=reader.step;
  const guided=reader.mode==='guided',step=reader.step,index=STUDY_STEPS.indexOf(step);
  main.dataset.readerMode=reader.mode;
  for(const part of STUDY_STEPS){const panel=document.getElementById('lesson-'+part);if(panel)panel.hidden=guided&&part!==step;}
@@ -224,7 +335,15 @@ function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopP
  const expiredId=view==='exam'&&unitNo==='take'&&examState.active[id]?.deadline<=Date.now()?examState.active[id].id:null;
  expireAttempts();
  if(expiredId){location.replace('#exam/'+id+'/result/'+expiredId);return;}
-if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');reader=enterLesson(reader,l.id);persistReader();main.innerHTML=lesson(l);syncReader();refreshDownloadStatus();if(scroll)window.scrollTo(0,0);return}else view='course';}if(view==='course'){const level=levels.find(l=>l.id===id)||(id?levels[0]:levels.find(l=>l.id===nextLesson().id.slice(0,2).toUpperCase())||levels[0]);main.innerHTML=course(level.id,unitNo)+`<a class='today-row exam-shortcut' href='#exam/${esc(level.id)}'><span><strong>${h("Practice exam")}</strong><small>${h("Test your understanding of this level")}</small></span>${arrowIcon}</a>`;}else if(view==='cards')main.innerHTML=cards();else if(view==='progress')main.innerHTML=progressPage();else if(view==='exam'){
+if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');reader=enterLesson(reader,l.id);
+  if(['dialogue','check'].includes(unitNo)){
+    reader={...reader,step:unitNo,mode:'guided'};
+    history.replaceState(null,'',lessonLink(l));
+  }
+  persistReader();main.innerHTML=lesson(l);syncReader();refreshDownloadStatus();if(scroll)window.scrollTo(0,0);return}else view='course';}if(view==='course'){const level=levels.find(l=>l.id===id)||(id?levels[0]:levels.find(l=>l.id===nextLesson().id.slice(0,2).toUpperCase())||levels[0]);main.innerHTML=course(level.id,unitNo)+`<a class='today-row exam-shortcut' href='#exam/${esc(level.id)}'><span><strong>${h("Practice exam")}</strong><small>${h("Test your understanding of this level")}</small></span>${arrowIcon}</a>`;}else if(view==='cards'){
+  if(scroll){cardIndex=0;cardFlipped=false;}
+  main.innerHTML=cards(id==='unit'?lessonById(unitNo):null);
+ }else if(view==='progress')main.innerHTML=progressPage();else if(view==='exam'){
   main.innerHTML=renderExam(location.hash.slice(1).split('/').slice(1),examState);
   view='home';if(main.querySelector('#level-exam')){tickExam(id);examTimer=setInterval(()=>tickExam(id),500);}else refreshExamDownloads();
 }else if(view==='more'){
@@ -276,6 +395,14 @@ main.addEventListener('change',e=>{
   if(e.target.id==='audio-rate'){playRate=Number(e.target.value);audioPlayer.setRate(playRate);try{localStorage.setItem('haloindo.audio.rate',String(playRate));}catch{}}
 });
 main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.hasAttribute('data-dialogue-play')){toggleDialogue(b);return;}
+  if(b.hasAttribute('data-translation')){
+    const hidden=b.getAttribute('aria-pressed')!=='true';
+    b.setAttribute('aria-pressed',String(hidden));
+    b.textContent=label(hidden?'show':'hide');
+    main.querySelectorAll('.utterance .line p').forEach(line=>line.hidden=hidden);
+    return;
+  }
   if(b.hasAttribute('data-reader-mode')){reader={...reader,mode:reader.mode==='guided'?'full':'guided'};persistReader();syncReader({focus:false});return;}
   if(b.hasAttribute('data-reader-next')||b.hasAttribute('data-reader-prev')){const index=STUDY_STEPS.indexOf(reader.step)+(b.hasAttribute('data-reader-next')?1:-1);selectReaderStep(STUDY_STEPS[index]);return;}
   if(b.dataset.jump){if(reader.mode==='guided'){selectReaderStep(b.dataset.jump.replace('lesson-',''));return;}const target=document.getElementById(b.dataset.jump);if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}return;}
@@ -307,7 +434,16 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
     form.querySelectorAll('[data-explanation]').forEach(o=>{o.hidden=true;o.textContent='';});
     main.querySelector('#culture-result').textContent='';form.querySelector('input')?.focus();return;
   }
-  if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(location.hash==='#cards'){cardFlipped=false;render()}else{b.setAttribute('aria-pressed',Boolean(progress.cards[b.dataset.card]));b.textContent=progress.cards[b.dataset.card]?t("✓ Saved"):t("+ Save")}return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
+  if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(main.dataset.view==='cards'&&!location.hash.startsWith('#cards/unit/')){
+    cardFlipped=false;
+    render();
+  }else{
+    const saved=Boolean(progress.cards[b.dataset.card]);
+    const count=main.querySelector('[data-saved-count]');
+    if(count) count.textContent=String(Object.keys(progress.cards).length);
+    b.setAttribute('aria-pressed',String(saved));
+    if(!b.classList.contains('j-bookmark'))b.textContent=saved?t('✓ Saved'):t('+ Save');
+  }return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
 main.addEventListener('submit',e=>{
   if(e.target.id==='level-exam'){e.preventDefault();finishAttempt(e.target.dataset.level);return;}
 

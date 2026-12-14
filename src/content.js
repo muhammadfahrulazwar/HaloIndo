@@ -1,8 +1,8 @@
-import * as curriculum from './curriculum.js?v=1.1.0';
-import * as bank from './exam-bank.js?v=1.1.0';
-import * as culture from './indonesia.js?v=1.1.0';
-import {photos as sourcePhotos} from './culture-photos.js?v=1.1.0';
-import {resolveLocale} from './locales.js?v=1.1.0';
+import * as curriculum from './curriculum.js?v=1.1.1';
+import * as bank from './exam-bank.js?v=1.1.1';
+import * as culture from './indonesia.js?v=1.1.1';
+import {photos as sourcePhotos} from './culture-photos.js?v=1.1.1';
+import {resolveLocale} from './locales.js?v=1.1.1';
 
 const source={
   levels:curriculum.levels,lessons:curriculum.lessons,
@@ -30,7 +30,7 @@ export const dailyArticle=date=>culture.dailyArticle(date,articles);
 export const choiceAttributes=key=>indonesianChoices.has(key)?' lang="id" dir="ltr"':'';
 
 export function localeContentURL(locale){
-  return new URL('../localization/runtime/'+encodeURIComponent(locale)+'.json?v=1.1.0',import.meta.url);
+  return new URL('../localization/runtime/'+encodeURIComponent(locale)+'.json?v=1.1.1',import.meta.url);
 }
 
 export async function loadLocaleContent(requested,fetchContent=fetch){

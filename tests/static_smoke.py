@@ -21,10 +21,10 @@ try:
         with urllib.request.urlopen(base+asset) as r: assert r.status==200 and r.read(),asset
     for asset in re.findall(r'(?:src|href)="([^"#]+)"',html):
         assert (root/urlsplit(asset).path).exists(),asset
-    runtime = ['src/'+file.name for file in (root/'src').glob('*.js')] + ['styles.css']
+    runtime = ['src/'+file.name for file in (root/'src').glob('*.js')] + ['styles.css','journal.css']
     runtime += ['localization/runtime/'+file.name for file in (root/'localization/runtime').glob('*.json')]
     assert {f'./{asset}?v={version}' for asset in runtime} == {asset for asset in files if '?v=' in asset}
-    for asset in ['src/app.js','styles.css']:
+    for asset in ['src/app.js','styles.css','journal.css']:
         assert f'"{asset}?v={version}"' in html
     assert 'self.skipWaiting()' in sw and "cache:'reload'" in sw
     assert 'self.clients.claim()' in sw

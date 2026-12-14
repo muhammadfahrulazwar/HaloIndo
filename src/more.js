@@ -1,6 +1,6 @@
-import {t,h} from './ui.js?v=1.1.0';
-import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories,photos,choiceAttributes} from './content.js?v=1.1.0';
-import {locales} from './locales.js?v=1.1.0';
+import {t,h} from './ui.js?v=1.1.1';
+import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories,photos,choiceAttributes} from './content.js?v=1.1.1';
+import {locales} from './locales.js?v=1.1.1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const repo='https://github.com/muhammadfahrulazwar/HaloIndo';
 const route=(id='')=>'#more'+(id?'/'+id:'');
@@ -31,7 +31,7 @@ const categoryTile=c=>`<a class="culture-tile" href="#more/category/${c.id}">${p
 const articlePhoto=x=>photos[x.id]||(x.id==='batik'?photos.arts:x.id==='rendang-and-padang'?photos.food:x.id==='komodo-nature'?photos.facts:x.id==='temples-and-the-past'?photos.history:null);
 function home(state){
   return `${heading(t("More"),'')}
-  <section class="more-hero"><div class="hero-copy"><p class="welcome">${h("Culture & language")}</p><h2>${h('Get to know <em>Indonesia.</em>').replace('&lt;em&gt;','<em>').replace('&lt;/em&gt;','</em>')}</h2><p class="hero-description">${h("Discover the country beyond its language, one story at a time.")}</p><a class="primary" href="#more/explore">${h("Explore Indonesia →")}</a></div><figure class="more-hero-photo"><img src="assets/brand/archipelago-atelier.webp" alt="${h("Editorial artwork inspired by a pinisi sailing through the Indonesian archipelago")}" width="1536" height="1024" decoding="async" fetchpriority="high"><figcaption>${h("Indonesian archipelago · Editorial artwork")}</figcaption></figure></section>
+  <section class="more-hero"><div class="hero-copy"><p class="welcome">${h("Culture & language")}</p><h2>${h('Get to know <em>Indonesia.</em>').replace('&lt;em&gt;','<em>').replace('&lt;/em&gt;','</em>')}</h2><p class="hero-description">${h("Discover the country beyond its language, one story at a time.")}</p><a class="primary" href="#more/explore">${h("Explore Indonesia →")}</a></div><figure class="more-hero-photo"><img src="assets/journal/scene2.webp" alt="${h("Editorial artwork inspired by a pinisi sailing through the Indonesian archipelago")}" width="1536" height="1024" decoding="async" fetchpriority="high"><figcaption>${h("Indonesian archipelago · Editorial artwork")}</figcaption></figure></section>
   <div class="more-home-settings"><section class="mar-top"><h2>${h("Preferences")}</h2><div class="more-group more-section">${row('settings',t("Settings"),t("Manage your learning preferences."),'⚙')}${row('language',t('Language'),locales.find(l=>l.id===state.language)?.native||'English','Aa')}${row('audio',t("Audio Preferences"),t("Voice and playback speed."),'♪')}${row('appearance',t("Appearance"),t("Theme and article reading size."),'◐')}${row('offline',t("Offline Learning"),t("Download audio for your chosen unit."),'↓')}</div></section>
   <section class="mar-top"><h2>${h("About")}</h2><div class="more-group more-section">${row('about',t("About HaloIndo"),'','H.')}${row('feedback',t("Feedback & Support"),'','?')}${row('sources',t("Credits & Sources"),'','↗')}</div></section></div>`;
 }
