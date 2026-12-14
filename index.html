@@ -1,30 +1,113 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#F6F1E9"><meta name="description" content="HaloIndo — learn Indonesian, from first words to advanced fluency. Free, open source, and designed for everyday life.">
-<title>HaloIndo — Learn Indonesian</title>
-<link rel="preload" href="assets/fonts/dm-sans-regular.woff" as="font" type="font/woff" crossorigin><link rel="preload" href="assets/fonts/dm-sans-bold.woff" as="font" type="font/woff" crossorigin><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="styles.css?v=1.1.1">
-<link rel="stylesheet" href="journal.css?v=1.1.1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fdf9f0">
+<title>HaloIndo — Learn Indonesian, one word at a time</title>
+<meta name="description" content="Learn Indonesian for free with 256 lessons, audio dialogues, flashcards and stories of everyday life in Indonesia. Try your first conversation with HaloIndo.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="shell">
-<aside class="side">
-<a class="brand" href="#home" aria-label="HaloIndo home"><img class="brand-mark" src="icon-192.png" alt="" width="42" height="42"><span class="brand-word">HaloIndo<span class="brand-dot">.</span></span></a>
-<a class="language-shortcut" href="#more/language" aria-label="Explanation language: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18-4-4-4-14 0-18z"/></svg><span>English</span></a>
-<nav aria-label="Main navigation" id="nav">
-<a href="#home" data-view="home"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg></span><span class="nav-label">Today</span></a>
-<a href="#course" data-view="course"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h15v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM3 17h17M7 7h9M7 11h7"/></svg></span><span class="nav-label">Course</span></a>
-<a href="#cards" data-view="cards"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="15" height="16" rx="2"/><path d="M3 7v13a2 2 0 0 0 2 2M10 9h7M10 13h5"/></svg></span><span class="nav-label">Review</span></a>
-<a href="#progress" data-view="progress"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8 16v-4M13 16V8M18 16V5"/></svg></span><span class="nav-label">Progress</span></a>
-<a href="#more" data-view="more"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></span><span class="nav-label">More</span></a>
+<body id="home">
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor" stroke-width="1.5"/><path d="M16 8q3 4 0 8m3-11q6 7 0 14"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6q-5-3-10-1v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M20 11c0 4.5-4 8-9 8q-1.5 0-3-.5L3 21l1.2-5.2A7 7 0 0 1 2 11c0-4.4 4-8 9-8s9 3.6 9 8zM7 10h8m-8 4h4"/></symbol>
+<symbol id="cards" viewBox="0 0 24 24"><rect x="8" y="4" width="13" height="17" rx="2"/><path d="M5 18 2 5q0-1 1-1l5-1m4 7h5m-5 4h3"/></symbol>
+<symbol id="quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+</svg>
+<a class="skip" href="#main" data-t="Skip to content"></a>
+<header>
+<div class="wrap top">
+<a class="brand" href="#home"><img src="assets/stupa.svg" width="39" height="39" alt="">HaloIndo</a>
+<nav id="menu" aria-label="Menu">
+<a href="#home" class="current" data-t="Home">Home</a>
+<a href="#features" data-t="How it works">How it works</a>
+<a href="#levels" data-t="Levels">Levels</a>
+<a href="#faq" data-t="FAQ">FAQ</a>
 </nav>
-<div class="j-stamp"><img src="assets/journal/ride.webp" alt=""><b lang="id">Selamat belajar!</b></div>
-<a class="j-settings" href="#more/settings"></a>
-<div class="side-foot"><span class="side-flag" aria-hidden="true"></span><span>Bahasa Indonesia</span><small>A1–C2 · 64 units</small></div>
-</aside>
-<main id="main" tabindex="-1"><p class="loading-state" role="status">Loading HaloIndo…</p></main>
+<div class="tools">
+<label class="language">
+<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></svg>
+<span id="locale">EN</span><svg class="ico" aria-hidden="true"><use href="#down"/></svg>
+<select aria-label="Website language / Bahasa situs"><option lang="en" value="en">English</option><option lang="id" value="id">Bahasa Indonesia</option></select>
+</label>
+<a class="btn compact" href="https://haloindo.vercel.app/" data-t="Open app">Open app</a>
+<button class="hamburger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i><i></i></button>
 </div>
-<script type="module" src="src/app.js?v=1.1.1"></script>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div class="intro">
+<div class="hello" lang="id">
+<svg aria-hidden="true" width="42" height="36" viewBox="0 0 42 36"><g transform="rotate(-10 21 18)"><path d="M6 6q7-5 16-1t15 0v20q-7 4-15 0T6 26z" fill="#fff" stroke="#dfd6c6"/><path d="M6 6q7-5 16-1t15 0v10q-7 4-15 0T6 16z" fill="#dc3236"/><path d="M5.7 4v28" stroke="#39342b" stroke-width="2.3" stroke-linecap="round"/></g></svg>
+Selamat datang!
+<svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="m4 12 4-9m1 14 12-8m-9 14 10-1" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>
+</div>
+<h1><span data-t="Learn Indonesian,">Learn Indonesian,</span> <strong><span data-t="one word">one word</span> <span class="swash"><span data-t="at a time.">at a time.</span><svg viewBox="0 0 300 23" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M2 18Q111 -10 273 8L300 14L289 15L295 19Q130 6 4 23L12 19Z"/></svg></span></strong></h1>
+<p class="lead" data-t="Build confidence in everyday conversations with bite-sized lessons, audio practice, and stories from across Indonesia.">Build confidence in everyday conversations with bite-sized lessons, audio practice, and stories from across Indonesia.</p>
+<div class="actions">
+<a class="btn" href="https://haloindo.vercel.app/#course/A1" data-t="Start learning">Start learning</a>
+<a class="btn outline" href="#features" id="try"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8.4 5.5 3.6-5.5 3.6z" fill="currentColor" stroke-width="1.4"/></svg><span data-t="Try a lesson">Try a lesson</span></a>
+</div>
+<div class="perks"><span><svg class="ico"><use href="#check"/></svg><span data-t="100% free">100% free</span></span><span><svg class="ico"><use href="#check"/></svg><span data-t="No sign-up required">No sign-up required</span></span></div>
+</div>
+<div class="scenery">
+<img src="assets/java.webp" width="1402" height="1122" fetchpriority="high" alt="A morning scooter ride past Borobudur and the rice fields of Java">
+<button class="bubble" data-audio="0"><span class="listen"><svg aria-hidden="true" class="ico"><use href="#sound"/></svg></span><span><b lang="id">Selamat pagi!</b><small data-t="Good morning!">Good morning!</small></span></button>
+</div>
+</section>
+<div class="ribbon">
+<ul class="wrap highlights">
+<li><img src="assets/book.webp" alt=""><div><b data-t="256 lessons"></b><span data-t="From A1 to C2"></span></div></li>
+<li><img src="assets/talk.webp" alt=""><div><b data-t="Real conversations"></b><span data-t="Everyday situations"></span></div></li>
+<li><img src="assets/audio.webp" alt=""><div><b data-t="Audio practice"></b><span data-t="Listen and repeat"></span></div></li>
+<li><img src="assets/earth.webp" alt=""><div><b data-t="10 languages"></b><span data-t="Learn in your language"></span></div></li>
+</ul>
+</div>
+<section class="wrap block practice" id="features">
+<div class="learning">
+<div class="caption" data-t="How it works"></div>
+<h2 data-t="Your first conversation"></h2>
+<p data-t="Meet someone on a morning walk. What do you say?"></p>
+<div id="steps">
+<button data-mode="listen"><svg class="ico"><use href="#chat"/></svg><span data-t="Listen to the dialogue"></span></button>
+<button data-mode="review"><svg class="ico"><use href="#cards"/></svg><span data-t="Review the phrases"></span></button>
+<button data-mode="quiz"><svg class="ico"><use href="#quiz"/></svg><span data-t="Take a quick quiz"></span></button>
+</div>
+</div>
+<div class="demo-back"><div class="sample" id="demo" role="region" aria-label="Demo" tabindex="-1"></div></div>
+</section>
+<section id="levels">
+<div class="wrap block">
+<div class="caption" data-t="Course levels"></div>
+<h2 data-t="Where will you start?"></h2>
+<div id="choices" aria-label="Level"></div>
+<div class="level-details" aria-live="polite"></div>
+</div>
+</section>
+<section id="faq" class="wrap block">
+<div><div class="caption" data-t="FAQ"></div><h2 data-t="Common questions"></h2></div>
+<div id="questions"></div>
+</section>
+<section class="last">
+<img width="52" height="52" src="assets/stupa.svg" alt="">
+<h2 data-t="Ready to say halo?"></h2>
+<a class="btn" href="https://haloindo.vercel.app/#course/A1" data-t="Start learning">Start learning</a>
+</section>
+</main>
+<footer class="wrap">
+<a class="brand" href="#home"><img src="assets/stupa.svg" alt="" width="30" height="30">HaloIndo</a>
+<span data-t="Made in Indonesia"></span>
+<a href="https://github.com/muhammadfahrulazwar/HaloIndo">GitHub</a>
+<a href="assets/audio-license.txt" data-t="Audio credits"></a>
+</footer>
+<div role="status" id="notice"></div>
 </body>
 </html>
