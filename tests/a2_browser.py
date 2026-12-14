@@ -4,7 +4,7 @@ import functools
 import http.server
 import json
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT=Path(__file__).resolve().parents[1]
 FULL=(ROOT/"docs/A2_AUDIO_BUILD.json").is_file()
@@ -45,10 +45,10 @@ try:
         page.locator('[data-card="Biasanya"]').click()
         for i,j in enumerate([2,0,0,0]):page.locator(f'input[name=q{i}][value="{j}"]').check()
         page.get_by_role('button',name='Check answers').click()
-        assert '50%' in page.locator('#quiz-result').inner_text()
+        expect(page.locator('#quiz-result')).to_contain_text('50%')
         page.locator('input[name=q2][value="1"]').check()
         page.get_by_role('button',name='Check answers').click()
-        assert '75%' in page.locator('#quiz-result').inner_text()
+        expect(page.locator('#quiz-result')).to_contain_text('75%')
         page.locator('nav a[data-view="progress"]').click()
         page.get_by_role("heading",name="A1 · Beginner course").wait_for()
         page.get_by_role("heading",name="A2 · Elementary course").wait_for()

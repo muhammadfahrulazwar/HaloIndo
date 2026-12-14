@@ -1,6 +1,6 @@
-import {t,h,getUiLocale} from './ui.js?v=1.1.1';
-import {examFor,examLevels,skillLabels,writingRubric,speakingRubric,choiceAttributes} from './content.js?v=1.1.1';
-import {examScore,bestExam} from './exam-state.js?v=1.1.1';
+import {t,h,getUiLocale} from './ui.js?v=1.1.2';
+import {examFor,examLevels,skillLabels,writingRubric,speakingRubric,choiceAttributes} from './content.js?v=1.1.2';
+import {examScore,bestExam} from './exam-state.js?v=1.1.2';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const labels={A1:'Beginner',A2:'Elementary',B1:'Intermediate',B2:'Upper intermediate',C1:'Advanced',C2:'Proficient'};
 const date=n=>new Date(n).toLocaleString(getUiLocale(),{dateStyle:'medium',timeStyle:'short'});

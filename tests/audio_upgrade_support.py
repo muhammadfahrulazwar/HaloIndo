@@ -1,3 +1,4 @@
+from playwright.sync_api import expect
 """Shared browser server and actions for same-origin release migration tests."""
 import http.server
 import threading
@@ -51,7 +52,7 @@ def save_lesson(page, route, word):
     for index, answer in enumerate(answers):
         page.locator(f'input[name=q{index}][value="{answer}"]').check()
     page.get_by_role("button", name="Check answers").click()
-    assert "100%" in page.locator("#quiz-result").inner_text()
+    expect(page.locator('#quiz-result')).to_contain_text('100%')
 
 
 def download_unit(page):

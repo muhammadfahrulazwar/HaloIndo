@@ -1,7 +1,7 @@
 """Optional smoke suite: Python Playwright + installed Chromium. Run from repository root."""
 from pathlib import Path
 import http.server, threading, functools, tempfile, shutil
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[1]
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
@@ -19,10 +19,10 @@ try:
         assert page.title()=='HaloIndo — Learn Indonesian'
         assert page.get_by_role('link', name='HaloIndo home').is_visible()
         page.get_by_role('link',name='Start lesson').click();page.get_by_role('heading',name='Hello!',exact=True).wait_for()
-        page.locator('[data-card="Halo"]').click(); assert page.locator('[data-card="Halo"]').get_attribute('aria-pressed')=='true'
+        page.locator('[data-card="Halo"]').click(); expect(page.locator('[data-card="Halo"]')).to_have_attribute('aria-pressed','true')
         for i,j in enumerate([0,0,2]): page.locator(f'input[name=q{i}][value="{j}"]').check()
-        page.get_by_role('button',name='Check answers').click();assert '67%' in page.locator('#quiz-result').inner_text()
-        page.locator('input[name=q0][value="1"]').check();page.get_by_role('button',name='Check answers').click();assert '100%' in page.locator('#quiz-result').inner_text()
+        page.get_by_role('button',name='Check answers').click();expect(page.locator('#quiz-result')).to_contain_text('67%')
+        page.locator('input[name=q0][value="1"]').check();page.get_by_role('button',name='Check answers').click();expect(page.locator('#quiz-result')).to_contain_text('100%')
         page.get_by_role('link',name='Next lesson').click();page.get_by_role('heading',name='My name is…',exact=True).wait_for()
         page.locator('nav a[data-view="cards"]').click();page.get_by_text('Halo',exact=True).wait_for();page.get_by_role('button',name='Reveal meaning').click();page.get_by_text('Hello',exact=True).wait_for()
         page.locator('nav a[data-view="progress"]').click();page.locator('.progress-detail > summary').first.click();assert '100%' in page.locator('.lesson-list').first.inner_text();page.reload();page.locator('.progress-detail > summary').first.click();assert '100%' in page.locator('.lesson-list').first.inner_text();assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed['a1-01-01']")==100
@@ -38,5 +38,37 @@ try:
             mp.goto(base+route);mp.wait_for_timeout(150);assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth'),route
         mp.screenshot(path='/tmp/haloindo-mobile.png',full_page=True)
         print('PASS 6 mobile routes: no horizontal overflow')
+        # Two already-open views share storage but initialize independently.
+        shared=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,device_scale_factor=2,has_touch=True)
+        a,z=shared.new_page(),shared.new_page()
+        for view in (a,z):
+            view.goto(base+'#lesson/a1-01-01')
+            expect(view.locator('.lesson-title')).to_have_text('Hello!')
+        assert a.evaluate('!!navigator.locks')
+        a.locator('[data-jump="lesson-check"]').click()
+        z.locator('[data-jump="lesson-vocabulary"]').click()
+        word=z.locator('#lesson-vocabulary [data-card="Halo"]')
+        for i,answer in enumerate([1,0,2]):
+            a.locator(f'input[name=q{i}][value="{answer}"]').check()
+        a.get_by_role('button',name='Check answers').click()
+        expect(a.locator('#quiz-result')).to_contain_text('100%')
+        word.click()
+        expect(word).to_have_attribute('aria-pressed','true')
+        key="JSON.parse(localStorage.getItem('katanusa.progress.v1'))"
+        a.reload()
+        expect(a.locator('.lesson-heading')).to_contain_text('Completed')
+        assert a.evaluate(key)=={'version':1,'completed':{'a1-01-01':100},'cards':{'Halo':True}}
+        # A subsequent score must keep the best score and must not restore a removed word.
+        word.click()
+        expect(word).to_have_attribute('aria-pressed','false')
+        a.locator('[data-jump="lesson-check"]').click()
+        for i,answer in enumerate([0,0,2]):
+            a.locator(f'input[name=q{i}][value="{answer}"]').check()
+        a.get_by_role('button',name='Check answers').click()
+        expect(a.locator('#quiz-result')).to_contain_text('67%')
+        z.reload()
+        expect(z.locator('.lesson-heading')).to_contain_text('Completed')
+        assert z.evaluate(key)=={'version':1,'completed':{'a1-01-01':100},'cards':{}}
+        print('PASS two open mobile tabs preserve best quiz score and saved/removed vocabulary')
         browser.close()
 finally:server.shutdown()

@@ -4,7 +4,7 @@ import http.server
 import json
 import threading
 import sys
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT=Path(__file__).resolve().parents[1]
 LEGACY=Path(sys.argv[1]).resolve()
@@ -49,7 +49,7 @@ try:
         page.locator('[data-card="Halo"]').click()
         for i,j in enumerate([1,0,2]):page.locator(f'input[name=q{i}][value="{j}"]').check()
         page.get_by_role('button',name='Check answers').click()
-        assert '100%' in page.locator('#quiz-result').inner_text()
+        expect(page.locator('#quiz-result')).to_contain_text('100%')
         page.locator('[data-download-unit]').click()
         page.wait_for_function("document.querySelector('[data-download-unit]').disabled && document.body.innerText.includes('Unit audio available offline.')",timeout=60000)
         before=page.evaluate("""async()=>{const c=await caches.open('haloindo-audio-v1');const entries=await c.keys();return (await Promise.all(entries.map(async r=>[r.url,(await (await c.match(r)).arrayBuffer()).byteLength]))).sort((a,b)=>a[0].localeCompare(b[0]));}""")

@@ -9,4 +9,25 @@ export function saveProgress(storage,p){try{storage.setItem(STORAGE_KEY,JSON.str
 export function calculateScore(quiz,answers){return quiz.length?Math.round(100*quiz.filter((q,i)=>answers[i]===q.answer).length/quiz.length):0;}
 export function recordResult(progress,id,score){return {...progress,completed:{...progress.completed,[id]:Math.max(progress.completed[id]??0,score)}};}
 export function isComplete(progress,id){return (progress.completed[id]??0)>=70;}
-export function toggleCard(progress,word){const cards={...progress.cards};if(cards[word])delete cards[word];else cards[word]=true;return {...progress,cards};}
+export function toggleCard(progress,word){return setCard(progress,word,!Object.hasOwn(progress.cards,word));}
+
+export function setCard(progress,word,saved){
+  const cards={...progress.cards};
+  if(saved)return {...progress,cards:{...cards,[word]:true}};
+  delete cards[word];
+  return {...progress,cards};
+}
+
+// Serialize read-modify-write across cooperating views on this origin. On
+// browsers without Web Locks, still read just before the synchronous write.
+export async function updateProgress(storage,change,{locks,fallback=emptyProgress()}={}){
+  const write=()=>{
+    let current;
+    try{current=parseProgress(storage.getItem(STORAGE_KEY));}
+    catch{return {progress:change(fallback),saved:false};}
+    const progress=change(current);
+    return {progress,saved:saveProgress(storage,progress)};
+  };
+  if(!locks?.request)return write();
+  return locks.request(STORAGE_KEY,write);
+}

@@ -1,4 +1,4 @@
-import {resolveLocale} from './locales.js?v=1.1.1';
+import {resolveLocale} from './locales.js?v=1.1.2';
 // Separate from katanusa.progress.v1 and the existing voice/rate keys.
 export const MORE_KEY='haloindo.more.v1';
 export const defaultMore=()=>({version:1,theme:'classic',readingSize:'standard',language:'en',saved:[],bestQuiz:null});
