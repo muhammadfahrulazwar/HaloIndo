@@ -47537,6 +47537,719 @@
       "source": "10 November",
       "text": "10 november",
       "action": "translate"
+    },
+    "cultureQuiz.6.question": {
+      "source": "What does gotong royong describe?",
+      "text": "Wat betekent gotong royong?",
+      "action": "translate"
+    },
+    "cultureQuiz.6.explanation": {
+      "source": "It describes community cooperation and mutual help.",
+      "text": "Het betekent dat mensen binnen een gemeenschap samenwerken en elkaar helpen.",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.0": {
+      "source": "Individual competition",
+      "text": "Individuele competitie",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.1": {
+      "source": "Working together to help",
+      "text": "Samenwerken om elkaar te helpen",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.2": {
+      "source": "An instrument",
+      "text": "Een instrument",
+      "action": "translate"
+    },
+    "cultureQuiz.7.question": {
+      "source": "Which tradition is associated with silence and reflection in Bali?",
+      "text": "Welke Balinese traditie staat in het teken van stilte en bezinning?",
+      "action": "translate"
+    },
+    "cultureQuiz.7.explanation": {
+      "source": "Nyepi marks the Balinese Hindu New Year.",
+      "text": "Nyepi markeert het Balinese hindoeïstische nieuwjaar.",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.0": {
+      "source": "Rendang",
+      "text": "Rendang",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.7.option.1": {
+      "source": "Wayang",
+      "text": "Wayang",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.7.option.2": {
+      "source": "Nyepi",
+      "text": "Nyepi",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.8.question": {
+      "source": "Which regional food tradition is associated with rendang?",
+      "text": "Bij welke streekkeuken hoort rendang?",
+      "action": "translate"
+    },
+    "cultureQuiz.8.explanation": {
+      "source": "Rendang is closely connected with Minangkabau cooking.",
+      "text": "Rendang is nauw verbonden met de Minangkabause keuken.",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.0": {
+      "source": "Minangkabau",
+      "text": "Minangkabau",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.8.option.1": {
+      "source": "Papuan",
+      "text": "Papoea",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.2": {
+      "source": "Balinese",
+      "text": "Balinees",
+      "action": "translate"
+    },
+    "cultureQuiz.9.question": {
+      "source": "What is a polite way to say excuse me?",
+      "text": "Hoe zeg je beleefd ‘pardon’ in het Indonesisch?",
+      "action": "translate"
+    },
+    "cultureQuiz.9.explanation": {
+      "source": "Permisi is useful to get attention or pass someone.",
+      "text": "Permisi komt van pas als je iemands aandacht wilt trekken of ergens langs wilt.",
+      "action": "translate"
+    },
+    "cultureQuiz.9.option.0": {
+      "source": "Goreng",
+      "text": "Goreng",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.9.option.1": {
+      "source": "Permisi",
+      "text": "Permisi",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.9.option.2": {
+      "source": "Laut",
+      "text": "Laut",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.10.question": {
+      "source": "What is Komodo National Park known for protecting?",
+      "text": "Welk dier wordt in Nationaal Park Komodo in het bijzonder beschermd?",
+      "action": "translate"
+    },
+    "cultureQuiz.10.explanation": {
+      "source": "The park protects wild Komodo dragons and other wildlife.",
+      "text": "Het park beschermt wilde komodovaranen en andere wilde dieren.",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.0": {
+      "source": "Polar bears",
+      "text": "IJsberen",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.1": {
+      "source": "Penguins",
+      "text": "Pinguïns",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.2": {
+      "source": "Komodo dragons",
+      "text": "Komodovaranen",
+      "action": "translate"
+    },
+    "cultureQuiz.11.question": {
+      "source": "What is applied to resist dye in traditional batik?",
+      "text": "Wat breng je aan om de kleurstof bij traditionele batik tegen te houden?",
+      "action": "translate"
+    },
+    "cultureQuiz.11.explanation": {
+      "source": "Wax protects areas of the fabric from dye.",
+      "text": "Was voorkomt dat de kleurstof in bepaalde delen van de stof trekt.",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.0": {
+      "source": "Wax",
+      "text": "Was",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.1": {
+      "source": "Salt",
+      "text": "Zout",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.2": {
+      "source": "Sand",
+      "text": "Zand",
+      "action": "translate"
+    },
+    "cultureQuiz.12.question": {
+      "source": "What material is used for the sounding tubes of angklung?",
+      "text": "Van welk materiaal zijn de klankbuizen van een angklung gemaakt?",
+      "action": "translate"
+    },
+    "cultureQuiz.12.explanation": {
+      "source": "Angklung uses bamboo tubes.",
+      "text": "Een angklung heeft bamboebuizen.",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.0": {
+      "source": "Glass",
+      "text": "Glas",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.1": {
+      "source": "Bamboo",
+      "text": "Bamboe",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.2": {
+      "source": "Marble",
+      "text": "Marmer",
+      "action": "translate"
+    },
+    "cultureQuiz.13.question": {
+      "source": "Who directs a traditional wayang puppet performance?",
+      "text": "Wie leidt een traditionele wayangpoppenvoorstelling?",
+      "action": "translate"
+    },
+    "cultureQuiz.13.explanation": {
+      "source": "Dalang is the puppeteer and storyteller.",
+      "text": "De dalang is de poppenspeler en verteller.",
+      "action": "translate"
+    },
+    "cultureQuiz.13.option.0": {
+      "source": "Tamu",
+      "text": "Tamu",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.13.option.1": {
+      "source": "Pemandu",
+      "text": "Pemandu",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.13.option.2": {
+      "source": "Dalang",
+      "text": "Dalang",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.14.question": {
+      "source": "Which religious tradition is Borobudur associated with?",
+      "text": "Bij welke religieuze traditie hoort Borobudur?",
+      "action": "translate"
+    },
+    "cultureQuiz.14.explanation": {
+      "source": "Borobudur is a Buddhist monument.",
+      "text": "Borobudur is een boeddhistisch monument.",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.0": {
+      "source": "Buddhist",
+      "text": "Boeddhistisch",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.1": {
+      "source": "Hindu",
+      "text": "Hindoeïstisch",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.2": {
+      "source": "Islamic",
+      "text": "Islamitisch",
+      "action": "translate"
+    },
+    "cultureQuiz.15.question": {
+      "source": "Which is an example of intangible cultural heritage?",
+      "text": "Wat is een voorbeeld van immaterieel cultureel erfgoed?",
+      "action": "translate"
+    },
+    "cultureQuiz.15.explanation": {
+      "source": "Intangible heritage concerns living skills, knowledge and traditions.",
+      "text": "Immaterieel erfgoed gaat over levende vaardigheden, kennis en tradities.",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.0": {
+      "source": "A mountain",
+      "text": "Een berg",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.1": {
+      "source": "The practice of making batik",
+      "text": "De kunst van het batikken",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.2": {
+      "source": "A stone tower",
+      "text": "Een stenen toren",
+      "action": "translate"
+    },
+    "news.tempe.headline": {
+      "source": "Culture of tempe receives UNESCO recognition",
+      "text": "UNESCO erkent de cultuur rond tempe",
+      "action": "translate"
+    },
+    "news.tempe.date": {
+      "source": "2 Dec 2026",
+      "text": "2 dec. 2026",
+      "action": "translate"
+    },
+    "news.regional-languages.headline": {
+      "source": "Preserving hundreds of regional languages",
+      "text": "Honderden regionale talen behouden",
+      "action": "translate"
+    },
+    "news.regional-languages.date": {
+      "source": "19 Feb 2026",
+      "text": "19 feb. 2026",
+      "action": "translate"
+    },
+    "news.pantun.headline": {
+      "source": "Pantun heritage extends to Brunei Darussalam",
+      "text": "Het pantunerfgoed strekt zich uit tot Brunei Darussalam",
+      "action": "translate"
+    },
+    "news.pantun.date": {
+      "source": "2025",
+      "text": "2025",
+      "action": "unchanged",
+      "reason": "The year uses the same numerical notation in this locale."
+    },
+    "news.kebaya.headline": {
+      "source": "Five countries celebrate shared kebaya heritage",
+      "text": "Vijf landen vieren hun gedeelde kebaya-erfgoed",
+      "action": "translate"
+    },
+    "news.kebaya.date": {
+      "source": "2024",
+      "text": "2024",
+      "action": "unchanged",
+      "reason": "The year uses the same numerical notation in this locale."
+    },
+    "news.indonesian-at-unesco.headline": {
+      "source": "Indonesian becomes an official UNESCO General Conference language",
+      "text": "Indonesisch wordt een officiële taal van de Algemene Conferentie van UNESCO",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.date": {
+      "source": "20 Nov 2023",
+      "text": "20 nov. 2023",
+      "action": "translate"
+    },
+    "slang.0.2": {
+      "source": "no / not",
+      "text": "nee / niet",
+      "action": "translate"
+    },
+    "slang.0.4": {
+      "source": "I do not know.",
+      "text": "Ik weet het niet.",
+      "action": "translate"
+    },
+    "slang.0.5": {
+      "source": "Very common in everyday speech; use tidak in formal writing.",
+      "text": "Heel gebruikelijk in de omgangstaal. Gebruik tidak in formele teksten.",
+      "action": "translate"
+    },
+    "slang.1.2": {
+      "source": "already",
+      "text": "al",
+      "action": "translate"
+    },
+    "slang.1.4": {
+      "source": "I have already eaten.",
+      "text": "Ik heb al gegeten.",
+      "action": "translate"
+    },
+    "slang.1.5": {
+      "source": "Informal shortening.",
+      "text": "Informele verkorting.",
+      "action": "translate"
+    },
+    "slang.2.2": {
+      "source": "just / only",
+      "text": "gewoon / alleen",
+      "action": "translate"
+    },
+    "slang.2.4": {
+      "source": "Just here.",
+      "text": "Gewoon hier.",
+      "action": "translate"
+    },
+    "slang.2.5": {
+      "source": "Common in relaxed conversation.",
+      "text": "Komt vaak voor in informele gesprekken.",
+      "action": "translate"
+    },
+    "slang.3.2": {
+      "source": "very / really",
+      "text": "heel / echt",
+      "action": "translate"
+    },
+    "slang.3.4": {
+      "source": "Really delicious!",
+      "text": "Echt lekker!",
+      "action": "translate"
+    },
+    "slang.3.5": {
+      "source": "Usually follows the adjective.",
+      "text": "Staat meestal na het bijvoeglijk naamwoord.",
+      "action": "translate"
+    },
+    "slang.4.2": {
+      "source": "how",
+      "text": "hoe",
+      "action": "translate"
+    },
+    "slang.4.4": {
+      "source": "How are you?",
+      "text": "Hoe gaat het?",
+      "action": "translate"
+    },
+    "slang.4.5": {
+      "source": "Informal question form.",
+      "text": "Informele vraagvorm.",
+      "action": "translate"
+    },
+    "slang.5.2": {
+      "source": "like / similar to",
+      "text": "zoals / net als",
+      "action": "translate"
+    },
+    "slang.5.4": {
+      "source": "It looks like rain.",
+      "text": "Het ziet eruit alsof het gaat regenen.",
+      "action": "translate"
+    },
+    "slang.5.5": {
+      "source": "Use seperti for formal writing.",
+      "text": "Gebruik seperti in formele teksten.",
+      "action": "translate"
+    },
+    "slang.6.2": {
+      "source": "I",
+      "text": "ik",
+      "action": "translate"
+    },
+    "slang.6.4": {
+      "source": "I want to go home.",
+      "text": "Ik wil naar huis.",
+      "action": "translate"
+    },
+    "slang.6.5": {
+      "source": "Associated with Jakarta and familiar peer groups; not for every relationship.",
+      "text": "Komt vaak voor in Jakarta en onder goede bekenden. Of het past, hangt af van je relatie tot de ander.",
+      "action": "translate"
+    },
+    "slang.7.2": {
+      "source": "you",
+      "text": "je / jij",
+      "action": "translate"
+    },
+    "slang.7.4": {
+      "source": "Have you eaten?",
+      "text": "Heb je al gegeten?",
+      "action": "translate"
+    },
+    "slang.7.5": {
+      "source": "Familiar speech, particularly around Jakarta; avoid with strangers or elders unless invited.",
+      "text": "Informeel taalgebruik, vooral in en rond Jakarta. Vermijd het bij onbekenden of ouderen, tenzij zij aangeven dat het gepast is.",
+      "action": "translate"
+    },
+    "slang.8.2": {
+      "source": "it is okay",
+      "text": "het geeft niet",
+      "action": "translate"
+    },
+    "slang.8.4": {
+      "source": "It is okay, just relax.",
+      "text": "Het geeft niet, doe maar rustig.",
+      "action": "translate"
+    },
+    "slang.8.5": {
+      "source": "Informal text-message spelling.",
+      "text": "Informele spelling in appjes.",
+      "action": "translate"
+    },
+    "slang.9.2": {
+      "source": "understand",
+      "text": "begrijpen",
+      "action": "translate"
+    },
+    "slang.9.4": {
+      "source": "I only just understood.",
+      "text": "Ik snap het nu pas.",
+      "action": "translate"
+    },
+    "slang.9.5": {
+      "source": "Common colloquial shortening.",
+      "text": "Een veelgebruikte verkorting in de omgangstaal.",
+      "action": "translate"
+    },
+    "slang.10.2": {
+      "source": "a moment",
+      "text": "een ogenblik / even",
+      "action": "translate"
+    },
+    "slang.10.4": {
+      "source": "Wait a moment.",
+      "text": "Wacht even.",
+      "action": "translate"
+    },
+    "slang.10.5": {
+      "source": "Use sebentar in more careful speech.",
+      "text": "Gebruik sebentar als je zorgvuldiger wilt spreken.",
+      "action": "translate"
+    },
+    "slang.11.2": {
+      "source": "thanks",
+      "text": "bedankt",
+      "action": "translate"
+    },
+    "slang.11.4": {
+      "source": "Thanks!",
+      "text": "Bedankt!",
+      "action": "translate"
+    },
+    "slang.11.5": {
+      "source": "Relaxed alternative; terima kasih is safer with unfamiliar people.",
+      "text": "Een informele variant. Bij mensen die je minder goed kent, is terima kasih een veiligere keuze.",
+      "action": "translate"
+    },
+    "source.profile.label": {
+      "source": "Ministry of Foreign Affairs · About Indonesia",
+      "text": "Ministerie van Buitenlandse Zaken · Over Indonesië",
+      "action": "translate"
+    },
+    "source.identity.label": {
+      "source": "Ministry of Foreign Affairs · National identity",
+      "text": "Ministerie van Buitenlandse Zaken · Nationale identiteit",
+      "action": "translate"
+    },
+    "source.history.label": {
+      "source": "Ministry of Foreign Affairs · Indonesia in a nutshell",
+      "text": "Ministerie van Buitenlandse Zaken · Indonesië in het kort",
+      "action": "translate"
+    },
+    "source.language.label": {
+      "source": "Indonesia Travel · Indonesian language",
+      "text": "Indonesia Travel · Indonesische taal",
+      "action": "translate"
+    },
+    "source.people.label": {
+      "source": "Indonesia Travel · People & culture",
+      "text": "Indonesia Travel · Bevolking en cultuur",
+      "action": "translate"
+    },
+    "source.time.label": {
+      "source": "Indonesia Travel · Time differences",
+      "text": "Indonesia Travel · Tijdsverschillen",
+      "action": "translate"
+    },
+    "source.currency.label": {
+      "source": "Indonesia Travel · Currency",
+      "text": "Indonesia Travel · Munteenheid",
+      "action": "translate"
+    },
+    "source.batik.label": {
+      "source": "UNESCO · Indonesian Batik",
+      "text": "UNESCO · Indonesische batik",
+      "action": "translate"
+    },
+    "source.angklung.label": {
+      "source": "UNESCO · Indonesian Angklung",
+      "text": "UNESCO · Indonesische angklung",
+      "action": "translate"
+    },
+    "source.wayang.label": {
+      "source": "UNESCO · Wayang puppet theatre",
+      "text": "UNESCO · Wayangpoppentheater",
+      "action": "translate"
+    },
+    "source.gamelan.label": {
+      "source": "UNESCO · Gamelan",
+      "text": "UNESCO · Gamelan",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.heritage.label": {
+      "source": "UNESCO · Indonesian cultural heritage",
+      "text": "UNESCO · Indonesisch cultureel erfgoed",
+      "action": "translate"
+    },
+    "source.rendang.label": {
+      "source": "Indonesia Travel · Rendang",
+      "text": "Indonesia Travel · Rendang",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.cuisine.label": {
+      "source": "Indonesia Travel · Indonesian cuisine",
+      "text": "Indonesia Travel · Indonesische keuken",
+      "action": "translate"
+    },
+    "source.temple.label": {
+      "source": "Indonesia Travel · Responsible cultural travel",
+      "text": "Indonesia Travel · Verantwoord cultureel toerisme",
+      "action": "translate"
+    },
+    "source.nyepi.label": {
+      "source": "Indonesia Travel · Nyepi",
+      "text": "Indonesia Travel · Nyepi",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.borobudur.label": {
+      "source": "UNESCO · Borobudur",
+      "text": "UNESCO · Borobudur",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.prambanan.label": {
+      "source": "UNESCO · Prambanan",
+      "text": "UNESCO · Prambanan",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.komodo.label": {
+      "source": "UNESCO · Komodo National Park",
+      "text": "UNESCO · Nationaal Park Komodo",
+      "action": "translate"
+    },
+    "source.world.label": {
+      "source": "UNESCO · Indonesia World Heritage",
+      "text": "UNESCO · Werelderfgoed in Indonesië",
+      "action": "translate"
+    },
+    "source.slang.label": {
+      "source": "Queensland Curriculum & Assessment Authority · Indonesian syllabus",
+      "text": "Queensland Curriculum & Assessment Authority · Leerplan Indonesisch",
+      "action": "translate"
+    },
+    "source.unescoLanguage.label": {
+      "source": "UNESCO · General Conference official languages",
+      "text": "UNESCO · Officiële talen van de Algemene Conferentie",
+      "action": "translate"
+    },
+    "source.languageNews.label": {
+      "source": "ANTARA · Indonesian at UNESCO, November 2023",
+      "text": "ANTARA · Indonesisch bij UNESCO, november 2023",
+      "action": "translate"
+    },
+    "source.regional.label": {
+      "source": "Badan Bahasa · Regional language revitalization, February 2026",
+      "text": "Badan Bahasa · Regionale talen nieuw leven inblazen, februari 2026",
+      "action": "translate"
+    },
+    "source.tempe.label": {
+      "source": "UNESCO · Culture of tempe",
+      "text": "UNESCO · Cultuur rond tempe",
+      "action": "translate"
+    },
+    "source.tempeNews.label": {
+      "source": "ANTARA · Tempe heritage recognition, December 2026",
+      "text": "ANTARA · Erkenning van tempe-erfgoed, december 2026",
+      "action": "translate"
+    },
+    "source.kebaya.label": {
+      "source": "UNESCO · Kebaya knowledge, skills and traditions",
+      "text": "UNESCO · Kennis, vaardigheden en tradities rond de kebaya",
+      "action": "translate"
+    },
+    "source.kebayaNews.label": {
+      "source": "ANTARA · Kebaya heritage recognition, December 2024",
+      "text": "ANTARA · Erkenning van kebaya-erfgoed, december 2024",
+      "action": "translate"
+    },
+    "source.pantun.label": {
+      "source": "UNESCO · Pantun",
+      "text": "UNESCO · Pantun",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "source.pantunDecision.label": {
+      "source": "UNESCO · 2025 Pantun extension decision",
+      "text": "UNESCO · Besluit over uitbreiding van de pantun-erkenning, 2025",
+      "action": "translate"
+    },
+    "source.colloquial.label": {
+      "source": "Speak Indo · Colloquial vs formal",
+      "text": "Speak Indo · Omgangstaal en formele taal",
+      "action": "translate"
+    },
+    "photo.basics.caption": {
+      "source": "Jakarta city skyline",
+      "text": "De skyline van Jakarta",
+      "action": "translate"
+    },
+    "photo.geography.caption": {
+      "source": "The islands of Misool, Raja Ampat",
+      "text": "De eilanden van Misool, Raja Ampat",
+      "action": "translate"
+    },
+    "photo.history.caption": {
+      "source": "Borobudur temple in Central Java",
+      "text": "De Borobudurtempel in Midden-Java",
+      "action": "translate"
+    },
+    "photo.culture.caption": {
+      "source": "Saman dance from Aceh",
+      "text": "Samandans uit Atjeh",
+      "action": "translate"
+    },
+    "photo.etiquette.caption": {
+      "source": "A market in Java",
+      "text": "Een markt op Java",
+      "action": "translate"
+    },
+    "photo.travel.caption": {
+      "source": "Mount Bromo at sunrise",
+      "text": "De Bromo bij zonsopkomst",
+      "action": "translate"
+    },
+    "photo.arts.caption": {
+      "source": "A batik artisan in Cirebon",
+      "text": "Een batikmaker in Cirebon",
+      "action": "translate"
+    },
+    "photo.facts.caption": {
+      "source": "A Komodo dragon on Komodo Island",
+      "text": "Een komodovaraan op het eiland Komodo",
+      "action": "translate"
+    },
+    "photo.language.caption": {
+      "source": "A manuscript in Javanese script",
+      "text": "Een handschrift in Javaans schrift",
+      "action": "translate"
+    },
+    "photo.food.caption": {
+      "source": "West Sumatran rendang",
+      "text": "Rendang uit West-Sumatra",
+      "action": "translate"
+    },
+    "photo.tempe.caption": {
+      "source": "Tempe mendoan with sweet soy sauce",
+      "text": "Tempe mendoan met zoete ketjap",
+      "action": "translate"
+    },
+    "photo.kebaya.caption": {
+      "source": "Indonesian kebaya",
+      "text": "Indonesische kebaya",
+      "action": "translate"
     }
   }
 }

@@ -46454,6 +46454,1775 @@
       "source": "heritage",
       "text": "Kulturerbe",
       "action": "translate"
+    },
+    "article.unity-in-diversity.title": {
+      "source": "Living with diversity",
+      "text": "Mit Vielfalt leben",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.summary": {
+      "source": "A shared identity with many local practices.",
+      "text": "Eine gemeinsame Identität mit vielen lokalen Bräuchen.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.fact": {
+      "source": "Gotong royong describes cooperative community work.",
+      "text": "Gotong royong bezeichnet die gemeinschaftliche Arbeit für das Gemeinwohl.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.0": {
+      "source": "Indonesia’s motto, Bhinneka Tunggal Ika, emphasizes belonging across differences. Many communities have distinctive local languages, ceremonies, clothing and social practices.",
+      "text": "Der Wahlspruch Indonesiens, Bhinneka Tunggal Ika, betont die Zusammengehörigkeit trotz aller Unterschiede. Viele Gemeinschaften haben eigene Sprachen, Zeremonien, Kleidungsstile und soziale Bräuche.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.1": {
+      "source": "Gotong royong is a useful expression for working together to help a community. It can describe neighbors cleaning a shared space or people collaborating on a local event.",
+      "text": "Gotong royong ist ein gebräuchlicher Ausdruck für die gemeinsame Arbeit zum Wohl einer Gemeinschaft. Er kann beschreiben, wie Nachbarn einen gemeinsam genutzten Platz reinigen oder wie Menschen eine lokale Veranstaltung organisieren.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.2": {
+      "source": "Not everyone observes the same traditions. When you visit, ask about the particular setting and follow the guidance of the people who host you.",
+      "text": "Die Traditionen unterscheiden sich je nach Gemeinschaft. Frage bei einem Besuch nach den Gepflogenheiten vor Ort und folge den Hinweisen deiner Gastgeber.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.0": {
+      "source": "mutual help",
+      "text": "gegenseitige Hilfe",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.1": {
+      "source": "local custom",
+      "text": "örtlicher Brauch",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.2": {
+      "source": "community",
+      "text": "Gemeinschaft",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.3": {
+      "source": "different",
+      "text": "unterschiedlich",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.title": {
+      "source": "Nyepi and local celebrations",
+      "text": "Nyepi und lokale Feste",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.summary": {
+      "source": "Understand one of Bali’s important traditions.",
+      "text": "Lerne eine der wichtigen Traditionen Balis kennen.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.fact": {
+      "source": "Balinese Hindu communities welcome their New Year with a period of quiet reflection.",
+      "text": "Balinesische Hindus begrüßen ihr Neujahr mit einer Zeit der Stille und Besinnung.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.0": {
+      "source": "Nyepi is the Balinese Hindu New Year and is associated with silence and reflection. It is very different from a festive countdown with fireworks.",
+      "text": "Nyepi ist das balinesische hinduistische Neujahrsfest und steht im Zeichen der Stille und Besinnung. Es unterscheidet sich deutlich von einem ausgelassenen Countdown mit Feuerwerk.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.1": {
+      "source": "On Nyepi, people in Bali observe restrictions on normal public activity. If visiting the island around the holiday, consult local guidance and your accommodation about arrangements.",
+      "text": "An Nyepi gelten auf Bali Einschränkungen für das öffentliche Leben. Wenn du rund um den Feiertag auf die Insel reist, lies die Hinweise vor Ort und erkundige dich bei deiner Unterkunft nach den Regelungen.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.2": {
+      "source": "Religious and cultural holidays across Indonesia reflect local traditions and different faiths. Learn the meaning of an occasion before joining or taking photographs.",
+      "text": "Religiöse und kulturelle Feiertage in Indonesien spiegeln unterschiedliche lokale Traditionen und Glaubensrichtungen wider. Informiere dich über die Bedeutung eines Anlasses, bevor du daran teilnimmst oder Fotos machst.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.0": {
+      "source": "religious holiday",
+      "text": "religiöser Feiertag",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.1": {
+      "source": "quiet",
+      "text": "ruhig",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.2": {
+      "source": "tradition",
+      "text": "tradition",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "article.nyepi-and-celebrations.word.3": {
+      "source": "to respect",
+      "text": "respektieren",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.title": {
+      "source": "Rendang and Minangkabau food",
+      "text": "Rendang und die Küche der Minangkabau",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.summary": {
+      "source": "Discover the flavors of West Sumatra.",
+      "text": "Entdecke die Aromen Westsumatras.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.fact": {
+      "source": "Rendang is closely associated with the Minangkabau culinary tradition.",
+      "text": "Rendang ist eng mit der Kochtradition der Minangkabau verbunden.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.0": {
+      "source": "Rendang is associated with Minangkabau cooking from West Sumatra. Meat is traditionally simmered with coconut milk and spices until it takes on the rich flavor of the seasoning.",
+      "text": "Rendang ist Teil der Küche der Minangkabau aus Westsumatra. Traditionell köchelt Fleisch in Kokosmilch und Gewürzen, bis es deren kräftiges Aroma aufgenommen hat.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.1": {
+      "source": "Minangkabau restaurants are familiar far beyond their home region. They offer a variety of dishes that can include vegetables, fish and different preparations of meat.",
+      "text": "Die Restaurants der Minangkabau sind weit über ihre Heimatregion hinaus bekannt. Sie bieten eine Vielfalt an Gerichten, darunter Gemüse, Fisch und verschiedene Fleischzubereitungen.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.2": {
+      "source": "When ordering, ask about ingredients and the level of chili. The same dish may have different recipes, so do not infer ingredients from a dish name alone.",
+      "text": "Frage beim Bestellen nach den Zutaten und dem Schärfegrad. Die Rezepte für ein Gericht können variieren. Frage im Zweifel gezielt nach, denn der Name allein verrät die Zutaten nicht.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.0": {
+      "source": "coconut milk",
+      "text": "Kokosmilch",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.1": {
+      "source": "spice",
+      "text": "Gewürz",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.2": {
+      "source": "meat",
+      "text": "Fleisch",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.3": {
+      "source": "spicy",
+      "text": "scharf",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.title": {
+      "source": "Everyday meals and street food",
+      "text": "Alltagsgerichte und Streetfood",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.summary": {
+      "source": "Recognize common dish names.",
+      "text": "Lerne die Namen verbreiteter Gerichte kennen.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.fact": {
+      "source": "Soto is not one fixed recipe: different regions have their own styles.",
+      "text": "Von Soto gibt es zahlreiche Varianten, die sich je nach Region unterscheiden.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.0": {
+      "source": "Nasi goreng is fried rice, usually seasoned and served with additions chosen by the cook. Sate refers to skewered food; sauces and ingredients vary from place to place.",
+      "text": "Nasi goreng ist gebratener Reis. Meist ist er gewürzt und wird mit Zutaten nach Wahl des Kochs serviert. Sate bezeichnet Speisen am Spieß. Soßen und Zutaten unterscheiden sich von Ort zu Ort.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.1": {
+      "source": "Gado-gado combines vegetables with a peanut-based dressing. Soto refers to a family of soups with distinctive regional styles.",
+      "text": "Gado-gado besteht aus Gemüse mit einem Erdnussdressing. Soto ist der Sammelbegriff für eine Reihe von Suppen mit ganz eigenen regionalen Varianten.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.2": {
+      "source": "A warung is a small local shop or eatery. Try using the phrase Saya mau pesan… (I would like to order…). Ask about allergens or dietary requirements explicitly rather than relying on a general translation.",
+      "text": "Ein warung ist ein kleiner Laden oder Imbiss. Versuche es mit Saya mau pesan… (Ich möchte bestellen…). Frage bei Allergien oder bestimmten Ernährungsanforderungen ausdrücklich nach, da eine allgemeine Übersetzung zu ungenau sein kann.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.0": {
+      "source": "cooked rice",
+      "text": "gekochter Reis",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.1": {
+      "source": "fried",
+      "text": "gebraten",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.2": {
+      "source": "small shop or eatery",
+      "text": "kleiner Laden oder Imbiss",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.3": {
+      "source": "to order",
+      "text": "bestellen",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.title": {
+      "source": "Greetings and respectful address",
+      "text": "Begrüßungen und höfliche Anrede",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.summary": {
+      "source": "Choose words for the relationship.",
+      "text": "Wähle eine Anrede, die zu eurem Verhältnis passt.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.fact": {
+      "source": "Pak and Bu are useful respectful forms of address, not only family words.",
+      "text": "Pak und Bu sind gebräuchliche Höflichkeitsformen und werden auch außerhalb der Familie verwendet.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.0": {
+      "source": "Selamat pagi is a morning greeting. Permisi is helpful when passing someone or getting their attention. Saying terima kasih makes a simple transaction feel more considerate.",
+      "text": "Selamat pagi ist ein Morgengruß. Permisi hilft, wenn man an jemandem vorbeigehen oder auf sich aufmerksam machen möchte. Terima kasih drückt auch bei einer einfachen alltäglichen Begegnung Wertschätzung aus.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.1": {
+      "source": "Pak (from Bapak) and Bu (from Ibu) are polite forms of address often used for adults. Kak can be used in some familiar service or social situations. Names and forms of address depend on the relationship.",
+      "text": "Pak (von Bapak) und Bu (von Ibu) sind höfliche Anredeformen, die häufig für Erwachsene verwendet werden. Kak hört man in manchen ungezwungenen Dienstleistungs- oder Alltagssituationen. Welche Namen und Anreden passen, hängt vom Verhältnis der Personen ab.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.2": {
+      "source": "When uncertain, begin with a polite form and let the other person guide you. A friendly tone and respectful distance matter as much as the exact expression.",
+      "text": "Wenn du unsicher bist, beginne mit einer höflichen Form und orientiere dich an deinem Gegenüber. Ein freundlicher Ton und respektvolle Distanz sind ebenso wichtig wie der genaue Ausdruck.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.0": {
+      "source": "excuse me",
+      "text": "Entschuldigung",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.1": {
+      "source": "thank you",
+      "text": "danke",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.2": {
+      "source": "Mr / respectful address",
+      "text": "Herr / höfliche Anrede",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.3": {
+      "source": "Ms / respectful address",
+      "text": "Frau / höfliche Anrede",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.title": {
+      "source": "Being a considerate guest",
+      "text": "Rücksichtsvoll zu Gast sein",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.summary": {
+      "source": "Small habits for visiting homes and sacred places.",
+      "text": "Kleine Gewohnheiten beim Besuch in Privathäusern und an heiligen Orten.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.fact": {
+      "source": "Boleh saya…? is an easy way to ask permission politely.",
+      "text": "Mit Boleh saya…? kann man leicht und höflich um Erlaubnis bitten.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.0": {
+      "source": "Observe how your host handles shoes before entering their home, and ask if you are unsure. Customs differ between households and locations.",
+      "text": "Achte darauf, wie dein Gastgeber es mit den Schuhen hält, bevor du sein Zuhause betrittst. Frage nach, wenn du unsicher bist. Die Bräuche unterscheiden sich je nach Haushalt und Ort.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.1": {
+      "source": "At sacred sites, follow posted clothing, access and photography instructions. In many Balinese temples, modest clothing and attention to ceremonies are especially important.",
+      "text": "Beachte an heiligen Orten die ausgehängten Hinweise zu Kleidung, Zugang und Fotografieren. In vielen balinesischen Tempeln sind bedeckende Kleidung und Rücksicht auf Zeremonien besonders wichtig.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.2": {
+      "source": "A useful phrase is Boleh saya…? (May I…?). Use it to ask permission rather than treating a person or a ceremony as a tourist attraction.",
+      "text": "Eine nützliche Wendung ist Boleh saya…? (Darf ich…?). Bitte damit um Erlaubnis und begegne Menschen und Zeremonien mit dem gebotenen Respekt.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.0": {
+      "source": "guest",
+      "text": "Gast",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.1": {
+      "source": "shoes",
+      "text": "Schuhe",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.2": {
+      "source": "may / allowed",
+      "text": "dürfen / erlaubt sein",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.3": {
+      "source": "permission",
+      "text": "Erlaubnis",
+      "action": "translate"
+    },
+    "article.central-java-heritage.title": {
+      "source": "Borobudur and Prambanan",
+      "text": "Borobudur und Prambanan",
+      "action": "translate"
+    },
+    "article.central-java-heritage.summary": {
+      "source": "Explore heritage with attention to its meaning.",
+      "text": "Erkunde das Kulturerbe und achte auf seine Bedeutung.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.fact": {
+      "source": "Borobudur is Buddhist, while the central Prambanan complex is Hindu.",
+      "text": "Borobudur ist buddhistisch, die zentrale Tempelanlage von Prambanan ist hinduistisch.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.0": {
+      "source": "Borobudur is a Buddhist monument in Central Java. Its terraces and stone reliefs form a carefully planned journey through Buddhist imagery.",
+      "text": "Borobudur ist ein buddhistisches Bauwerk in Zentraljava. Seine Terrassen und Steinreliefs führen auf einem sorgfältig gestalteten Weg durch die buddhistische Bilderwelt.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.1": {
+      "source": "Prambanan is another important temple complex in Java, known for Hindu architecture. Visiting the two sites can help you recognize distinct historical traditions.",
+      "text": "Prambanan ist eine weitere bedeutende Tempelanlage auf Java, die für ihre hinduistische Architektur bekannt ist. An den beiden Stätten lassen sich unterschiedliche historische Traditionen entdecken.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.2": {
+      "source": "Access rules, tickets and opening times can change. Check the site operator’s current information before travel, and observe directions intended to protect the monuments.",
+      "text": "Zugangsregeln, Tickets und Öffnungszeiten können sich ändern. Informiere dich vor der Reise beim Betreiber über den aktuellen Stand und beachte die Hinweise zum Schutz der Denkmäler.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.0": {
+      "source": "carved relief",
+      "text": "gemeißeltes Relief",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.1": {
+      "source": "tourism",
+      "text": "Tourismus",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.2": {
+      "source": "visitor",
+      "text": "Besucher",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.3": {
+      "source": "guide",
+      "text": "Reiseführer",
+      "action": "translate"
+    },
+    "article.komodo-nature.title": {
+      "source": "Komodo and island nature",
+      "text": "Komodo und die Natur der Inseln",
+      "action": "translate"
+    },
+    "article.komodo-nature.summary": {
+      "source": "Meet an exceptional island ecosystem.",
+      "text": "Entdecke ein außergewöhnliches Inselökosystem.",
+      "action": "translate"
+    },
+    "article.komodo-nature.fact": {
+      "source": "Wild Komodo dragons live on several islands in eastern Indonesia.",
+      "text": "Wilde Komodowarane leben auf mehreren Inseln im Osten Indonesiens.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.0": {
+      "source": "Komodo National Park lies between Sumbawa and Flores. Its islands include Komodo, Rinca and Padar, with dry landscapes as well as marine habitats.",
+      "text": "Der Komodo-Nationalpark liegt zwischen Sumbawa und Flores. Zu seinen Inseln gehören Komodo, Rinca und Padar. Er umfasst sowohl trockene Landschaften als auch Lebensräume im Meer.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.1": {
+      "source": "The park protects wild Komodo dragons and other wildlife. Reef ecosystems are an important part of the surrounding waters.",
+      "text": "Der Park schützt wilde Komodowarane und andere Wildtiere. Riffe spielen in den umliegenden Gewässern eine wichtige Rolle.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.2": {
+      "source": "Respect conservation restrictions and the instructions of local guides. Nature travel is an opportunity to learn about a place, not a reason to disturb its wildlife.",
+      "text": "Beachte die Naturschutzvorschriften und die Hinweise der örtlichen Reiseführer. Nutze die Reise, um den Ort kennenzulernen und die Tierwelt ungestört zu beobachten.",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.0": {
+      "source": "national park",
+      "text": "Nationalpark",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.1": {
+      "source": "wildlife",
+      "text": "Wildtiere",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.2": {
+      "source": "coral reef",
+      "text": "Korallenriff",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.3": {
+      "source": "nature",
+      "text": "Natur",
+      "action": "translate"
+    },
+    "article.batik.title": {
+      "source": "Batik: stories in cloth",
+      "text": "Batik: Geschichten auf Stoff",
+      "action": "translate"
+    },
+    "article.batik.summary": {
+      "source": "Learn how a traditional textile is made.",
+      "text": "Erfahre, wie ein traditioneller Stoff entsteht.",
+      "action": "translate"
+    },
+    "article.batik.fact": {
+      "source": "Wax is used to resist dye when making traditional batik.",
+      "text": "Bei traditioneller Batik verhindert Wachs, dass bestimmte Stellen die Farbe aufnehmen.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.0": {
+      "source": "Batik artists control which areas of fabric receive color by applying wax before dyeing. Repeating this process can produce designs with several colors.",
+      "text": "Beim Batiken wird vor dem Färben Wachs aufgetragen. So lässt sich steuern, welche Stellen des Stoffes Farbe aufnehmen. Durch mehrmaliges Wiederholen entstehen mehrfarbige Muster.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.1": {
+      "source": "Different communities and workshops have developed their own pattern traditions. Some designs have ceremonial meanings; others are used in ordinary clothing.",
+      "text": "Verschiedene Gemeinschaften und Werkstätten haben ihre eigenen Mustertraditionen entwickelt. Manche Muster haben zeremonielle Bedeutungen, andere werden für Alltagskleidung verwendet.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.2": {
+      "source": "UNESCO inscribed Indonesian Batik as intangible cultural heritage in 2009. That recognition concerns the knowledge, practice and meanings of the craft, not just the finished fabric.",
+      "text": "Die UNESCO nahm indonesische Batik 2009 in die Liste des immateriellen Kulturerbes auf. Die Anerkennung gilt dem Wissen, der Praxis und den Bedeutungen des Handwerks ebenso wie dem fertigen Stoff.",
+      "action": "translate"
+    },
+    "article.batik.word.0": {
+      "source": "cloth",
+      "text": "Stoff",
+      "action": "translate"
+    },
+    "article.batik.word.1": {
+      "source": "wax",
+      "text": "Wachs",
+      "action": "translate"
+    },
+    "article.batik.word.2": {
+      "source": "color",
+      "text": "Farbe",
+      "action": "translate"
+    },
+    "article.batik.word.3": {
+      "source": "pattern",
+      "text": "Muster",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.title": {
+      "source": "Making music together",
+      "text": "Gemeinsam musizieren",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.summary": {
+      "source": "Two important Indonesian music traditions.",
+      "text": "Zwei wichtige indonesische Musiktraditionen.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.fact": {
+      "source": "Angklung ensembles depend on players coordinating individual musical parts.",
+      "text": "In Angklung-Ensembles müssen die Musiker ihre einzelnen Stimmen aufeinander abstimmen.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.0": {
+      "source": "An angklung uses bamboo tubes that sound when the frame moves. In an ensemble, players coordinate the different pitches to make music together.",
+      "text": "Ein Angklung besteht aus Bambusröhren, die erklingen, wenn der Rahmen bewegt wird. Im Ensemble stimmen die Musiker unterschiedliche Tonhöhen aufeinander ab, um gemeinsam zu musizieren.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.1": {
+      "source": "Gamelan is a musical ensemble with instruments including gongs and tuned percussion. Styles, instruments and occasions vary among communities.",
+      "text": "Ein Gamelan ist ein Musikensemble, zu dessen Instrumenten Gongs und gestimmte Schlaginstrumente gehören. Stile, Instrumente und Anlässe unterscheiden sich je nach Gemeinschaft.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.2": {
+      "source": "Both traditions involve knowledge handed from musicians to learners. Listen for the way individual parts fit together rather than focusing only on a single melody.",
+      "text": "In beiden Traditionen geben Musiker ihr Wissen an Lernende weiter. Achte beim Hören darauf, wie die einzelnen Stimmen ineinandergreifen und zusammen die Melodie bilden.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.0": {
+      "source": "bamboo",
+      "text": "Bambus",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.1": {
+      "source": "musical instrument",
+      "text": "Musikinstrument",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.2": {
+      "source": "pitch",
+      "text": "Tonhöhe",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.3": {
+      "source": "together",
+      "text": "gemeinsam",
+      "action": "translate"
+    },
+    "article.wayang.title": {
+      "source": "Wayang and storytelling",
+      "text": "Wayang und die Erzählkunst",
+      "action": "translate"
+    },
+    "article.wayang.summary": {
+      "source": "More than a puppet show.",
+      "text": "Mehr als ein Puppenspiel.",
+      "action": "translate"
+    },
+    "article.wayang.fact": {
+      "source": "Wayang kulit uses shadows created with flat leather puppets.",
+      "text": "Beim Wayang kulit erzeugen flache Lederfiguren die Schatten.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.0": {
+      "source": "Wayang is a family of performance traditions involving puppets and storytelling. Wayang kulit uses flat leather puppets, while other styles use carved wooden figures.",
+      "text": "Wayang umfasst verschiedene Aufführungstraditionen, in denen Geschichten mit Puppen erzählt werden. Beim Wayang kulit kommen flache Lederfiguren zum Einsatz, andere Formen verwenden geschnitzte Holzfiguren.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.1": {
+      "source": "A dalang directs the performance and brings the characters to life. Music and local performance conventions contribute to the experience.",
+      "text": "Ein dalang leitet die Aufführung und erweckt die Figuren zum Leben. Musik und lokale Aufführungstraditionen prägen das Erlebnis mit.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.2": {
+      "source": "Wayang can communicate humor, moral questions and social commentary. The tradition has developed different forms as it has spread across communities.",
+      "text": "Wayang kann Humor, moralische Fragen und gesellschaftliche Kritik vermitteln. Die Tradition hat mit ihrer Verbreitung in verschiedenen Gemeinschaften unterschiedliche Formen entwickelt.",
+      "action": "translate"
+    },
+    "article.wayang.word.0": {
+      "source": "traditional puppet theatre",
+      "text": "traditionelles Puppentheater",
+      "action": "translate"
+    },
+    "article.wayang.word.1": {
+      "source": "puppeteer",
+      "text": "Puppenspieler",
+      "action": "translate"
+    },
+    "article.wayang.word.2": {
+      "source": "story",
+      "text": "Geschichte",
+      "action": "translate"
+    },
+    "article.wayang.word.3": {
+      "source": "shadow",
+      "text": "Schatten",
+      "action": "translate"
+    },
+    "article.intangible-heritage.title": {
+      "source": "Heritage that people practice",
+      "text": "Gelebtes Kulturerbe",
+      "action": "translate"
+    },
+    "article.intangible-heritage.summary": {
+      "source": "Understand a different kind of heritage.",
+      "text": "Entdecke eine andere Art von Kulturerbe.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.fact": {
+      "source": "World Heritage places and intangible heritage practices are distinct UNESCO recognition systems.",
+      "text": "Für Welterbestätten und immaterielle Kulturformen gibt es unterschiedliche UNESCO-Listen.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.0": {
+      "source": "Cultural heritage includes more than buildings and objects. It can also consist of skills, knowledge and practices carried on by communities.",
+      "text": "Zum Kulturerbe gehören neben Gebäuden und Gegenständen auch Fertigkeiten, Wissen und Bräuche, die Gemeinschaften weitergeben.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.1": {
+      "source": "UNESCO’s intangible heritage listings for Indonesia include traditions such as batik, angklung and gamelan. Each represents practices whose continuity depends on people learning and sharing them.",
+      "text": "Die UNESCO-Liste des immateriellen Kulturerbes umfasst für Indonesien unter anderem Batik, Angklung und Gamelan. Diese Traditionen bleiben lebendig, wenn Menschen sie erlernen und weitergeben.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.2": {
+      "source": "Compare this with a World Heritage property such as Borobudur. One emphasis is on living cultural practices; the other concerns an internationally significant place.",
+      "text": "Vergleiche das mit einer Welterbestätte wie Borobudur. Im einen Fall stehen lebendige kulturelle Praktiken im Mittelpunkt, im anderen ein Ort von weltweiter Bedeutung.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.0": {
+      "source": "cultural heritage",
+      "text": "Kulturerbe",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.1": {
+      "source": "skill",
+      "text": "Fertigkeit",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.2": {
+      "source": "knowledge",
+      "text": "Wissen",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.3": {
+      "source": "to preserve",
+      "text": "bewahren",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.title": {
+      "source": "Words you will encounter",
+      "text": "Wörter, die dir begegnen werden",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.summary": {
+      "source": "Recognize names and expressions connected with Indonesia.",
+      "text": "Lerne Namen und Ausdrücke mit Bezug zu Indonesien kennen.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.fact": {
+      "source": "Merah Putih is a common name for Indonesia’s red-and-white flag.",
+      "text": "Merah Putih ist eine verbreitete Bezeichnung für die rot-weiße Flagge Indonesiens.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.0": {
+      "source": "Nusantara is a term often associated with the Indonesian archipelago. You may meet it in the names of books, food businesses and cultural programs.",
+      "text": "Der Begriff Nusantara wird oft mit dem indonesischen Archipel in Verbindung gebracht. Er kann dir in Buchtiteln, Namen von Gastronomiebetrieben und Kulturprogrammen begegnen.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.1": {
+      "source": "Garuda Pancasila is the national emblem. Its ribbon bears the motto Bhinneka Tunggal Ika, and the flag is often called Merah Putih, literally red and white.",
+      "text": "Garuda Pancasila ist das Staatswappen. Auf seinem Spruchband steht Bhinneka Tunggal Ika, und die Flagge wird oft Merah Putih genannt, wörtlich Rot und Weiß.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.2": {
+      "source": "Try spotting these expressions when reading Indonesian signs or descriptions. Learning the cultural meaning behind a phrase helps you understand more than its literal translation.",
+      "text": "Achte beim Lesen indonesischer Schilder oder Beschreibungen auf diese Ausdrücke. Wenn du ihren kulturellen Hintergrund kennst, verstehst du auch, was über die wörtliche Bedeutung hinausgeht.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.0": {
+      "source": "archipelago / cultural term",
+      "text": "Archipel / kultureller Begriff",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.1": {
+      "source": "red",
+      "text": "rot",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.2": {
+      "source": "white",
+      "text": "weiß",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.3": {
+      "source": "motto",
+      "text": "Wahlspruch",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.title": {
+      "source": "Indonesian on the world stage",
+      "text": "Indonesisch auf der Weltbühne",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.summary": {
+      "source": "A milestone for Bahasa Indonesia in international diplomacy.",
+      "text": "Ein Meilenstein für Bahasa Indonesia in der internationalen Diplomatie.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.fact": {
+      "source": "Indonesian is an official language of the UNESCO General Conference.",
+      "text": "Indonesisch ist eine Amtssprache der UNESCO-Generalkonferenz.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.0": {
+      "source": "In November 2023, UNESCO recognized Indonesian as an official language of its General Conference. The decision is a milestone for the language in international discussions about education, science and culture.",
+      "text": "Im November 2023 erkannte die UNESCO Indonesisch als Amtssprache ihrer Generalkonferenz an. Der Beschluss ist ein Meilenstein für die Verwendung der Sprache in internationalen Diskussionen über Bildung, Wissenschaft und Kultur.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.1": {
+      "source": "This status applies to the General Conference, not to all United Nations bodies. For Indonesian learners, the recognition illustrates how a language used in daily life can also serve formal international communication.",
+      "text": "Der Status ist auf die Generalkonferenz der UNESCO beschränkt. Für Indonesischlernende zeigt diese Anerkennung, wie eine Alltagssprache auch der formellen internationalen Verständigung dienen kann.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.2": {
+      "source": "Indonesian has a long history as a language of connection. Learning both everyday expressions and formal registers opens doors to conversations with speakers across the country and abroad.",
+      "text": "Indonesisch hat eine lange Geschichte als Sprache, die Menschen verbindet. Wenn du sowohl alltägliche Ausdrücke als auch formelle Register lernst, kannst du dich mit Menschen im ganzen Land und darüber hinaus austauschen.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.0": {
+      "source": "official language",
+      "text": "Amtssprache",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.1": {
+      "source": "conference session",
+      "text": "Konferenzsitzung",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.2": {
+      "source": "education",
+      "text": "Bildung",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.3": {
+      "source": "world",
+      "text": "Welt",
+      "action": "translate"
+    },
+    "article.regional-languages.title": {
+      "source": "Many languages, one Indonesia",
+      "text": "Viele Sprachen, ein Indonesien",
+      "action": "translate"
+    },
+    "article.regional-languages.summary": {
+      "source": "Explore Javanese, Sundanese and other living languages.",
+      "text": "Erkunde Javanisch, Sundanesisch und andere lebendige Sprachen.",
+      "action": "translate"
+    },
+    "article.regional-languages.fact": {
+      "source": "A 2026 government report identified hundreds of regional languages in Indonesia.",
+      "text": "Ein Regierungsbericht aus dem Jahr 2026 erfasste Hunderte Regionalsprachen in Indonesien.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.0": {
+      "source": "Indonesia is home to hundreds of regional languages. A February 2026 report from Badan Bahasa referred to 718 regional languages and described revitalization work involving local governments, young people and teachers.",
+      "text": "In Indonesien gibt es Hunderte von Regionalsprachen. Ein Bericht der Sprachbehörde Badan Bahasa vom Februar 2026 nannte 718 Regionalsprachen und beschrieb Bemühungen um ihre Wiederbelebung, an denen lokale Behörden, junge Menschen und Lehrkräfte beteiligt waren.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.1": {
+      "source": "Javanese and Sundanese are widely spoken in parts of Java; Balinese is used in Bali, and Minangkabau in West Sumatra. The Batak and Papuan language communities also contain many distinct languages, not just dialects of Indonesian.",
+      "text": "Javanisch und Sundanesisch sind in Teilen Javas weit verbreitet. Auf Bali spricht man Balinesisch, in Westsumatra Minangkabau. Auch in den Batak- und Papua-Sprachgemeinschaften gibt es viele eigenständige Sprachen, die sich vom Indonesischen unterscheiden.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.2": {
+      "source": "Many people use different languages for family, school, work or traditional ceremonies. Respect local choices and remember that language preservation depends on communities continuing to learn and use their own languages.",
+      "text": "Viele Menschen nutzen je nach Umfeld unterschiedliche Sprachen, etwa in der Familie, in der Schule, am Arbeitsplatz oder bei traditionellen Zeremonien. Respektiere die Sprachwahl vor Ort und bedenke, dass Sprachen fortbestehen, wenn Gemeinschaften sie weiterhin erlernen und verwenden.",
+      "action": "translate"
+    },
+    "article.regional-languages.word.0": {
+      "source": "regional language",
+      "text": "Regionalsprache",
+      "action": "translate"
+    },
+    "article.regional-languages.word.1": {
+      "source": "speaker",
+      "text": "Sprecher",
+      "action": "translate"
+    },
+    "article.regional-languages.word.2": {
+      "source": "writing system",
+      "text": "Schriftsystem",
+      "action": "translate"
+    },
+    "article.regional-languages.word.3": {
+      "source": "to preserve",
+      "text": "bewahren",
+      "action": "translate"
+    },
+    "article.pantun.title": {
+      "source": "Pantun: poetry in conversation",
+      "text": "Pantun: Dichtung im Gespräch",
+      "action": "translate"
+    },
+    "article.pantun.summary": {
+      "source": "A shared Malay poetic tradition that connects people.",
+      "text": "Eine gemeinsame malaiische Dichtungstradition, die Menschen verbindet.",
+      "action": "translate"
+    },
+    "article.pantun.fact": {
+      "source": "Pantun recognition by UNESCO was extended to Brunei Darussalam in 2025.",
+      "text": "Die UNESCO-Anerkennung von Pantun wurde 2025 auf Brunei Darussalam ausgeweitet.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.0": {
+      "source": "Pantun is a Malay verse tradition practiced across communities in Southeast Asia. A common form has four lines, with an ABAB rhyme pattern. The opening pair often sets a scene, while the final pair expresses the intended message.",
+      "text": "Pantun ist eine malaiische Verstradition, die in Gemeinschaften in ganz Südostasien gepflegt wird. Eine verbreitete Form hat vier Zeilen mit dem Reimschema ABAB. Die ersten beiden Zeilen entwerfen oft eine Szene, die letzten beiden übermitteln die eigentliche Botschaft.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.1": {
+      "source": "Pantun may appear at ceremonies, social gatherings or friendly exchanges. It allows people to convey advice, affection or humor gracefully through rhythm, imagery and wordplay.",
+      "text": "Pantun kommen bei Zeremonien, geselligen Zusammenkünften oder im freundschaftlichen Austausch vor. Mit Rhythmus, Bildern und Wortspielen lassen sich Ratschläge, Zuneigung oder Humor auf elegante Weise ausdrücken.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.2": {
+      "source": "Indonesia and Malaysia received UNESCO intangible heritage recognition for pantun in 2020. The inscription was extended to include Brunei Darussalam in 2025, highlighting a tradition that crosses national borders.",
+      "text": "2020 erkannte die UNESCO Pantun in Indonesien und Malaysia als immaterielles Kulturerbe an. 2025 wurde der Eintrag auf Brunei Darussalam ausgeweitet, was den grenzüberschreitenden Charakter der Tradition unterstreicht.",
+      "action": "translate"
+    },
+    "article.pantun.word.0": {
+      "source": "traditional verse",
+      "text": "traditioneller Vers",
+      "action": "translate"
+    },
+    "article.pantun.word.1": {
+      "source": "rhyme",
+      "text": "Reim",
+      "action": "translate"
+    },
+    "article.pantun.word.2": {
+      "source": "line",
+      "text": "Verszeile",
+      "action": "translate"
+    },
+    "article.pantun.word.3": {
+      "source": "message",
+      "text": "Botschaft",
+      "action": "translate"
+    },
+    "article.tempe.title": {
+      "source": "Tempe: a living Indonesian food tradition",
+      "text": "Tempe: gelebte indonesische Esskultur",
+      "action": "translate"
+    },
+    "article.tempe.summary": {
+      "source": "Fermented soybeans, shared skills and a UNESCO milestone.",
+      "text": "Fermentierte Sojabohnen, weitergegebenes Wissen und ein UNESCO-Meilenstein.",
+      "action": "translate"
+    },
+    "article.tempe.fact": {
+      "source": "UNESCO recognized the culture of tempe in December 2026.",
+      "text": "Die UNESCO erkannte die Tempe-Kultur im Dezember 2026 an.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.0": {
+      "source": "Tempe is a fermented food commonly made from soybeans. A culture of beneficial molds binds the beans into a firm cake that can be sliced, fried, simmered or seasoned in many different ways.",
+      "text": "Tempe ist ein fermentiertes Lebensmittel, das meist aus Sojabohnen besteht. Eine Kultur aus nützlichen Schimmelpilzen verbindet die Bohnen zu einem festen Block, der sich auf vielfältige Weise schneiden, braten, köcheln oder würzen lässt.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.1": {
+      "source": "On 2 December 2026, UNESCO recognized the culture of tempe on its intangible cultural heritage list. The recognition concerns the knowledge and practices around tempe, rather than a commercial brand or a single recipe.",
+      "text": "Am 2. Dezember 2026 nahm die UNESCO die Tempe-Kultur in ihre Liste des immateriellen Kulturerbes auf. Die Anerkennung gilt dem Wissen und den Praktiken rund um Tempe und ist unabhängig von Marken oder einzelnen Rezepten.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.2": {
+      "source": "Tempe can be found in markets, home kitchens and restaurants across Indonesia. To practice your Indonesian, try identifying how different dishes are prepared and ask a cook about their preferred seasoning.",
+      "text": "Tempe findest du in ganz Indonesien auf Märkten, in Haushalten und in Restaurants. Um dein Indonesisch zu üben, versuche herauszufinden, wie verschiedene Gerichte zubereitet werden, und frage einen Koch nach seiner bevorzugten Würzung.",
+      "action": "translate"
+    },
+    "article.tempe.word.0": {
+      "source": "fermented soybean cake",
+      "text": "Block aus fermentierten Sojabohnen",
+      "action": "translate"
+    },
+    "article.tempe.word.1": {
+      "source": "soybean",
+      "text": "Sojabohne",
+      "action": "translate"
+    },
+    "article.tempe.word.2": {
+      "source": "starter culture",
+      "text": "Starterkultur",
+      "action": "translate"
+    },
+    "article.tempe.word.3": {
+      "source": "seasoning",
+      "text": "Würzung",
+      "action": "translate"
+    },
+    "article.kebaya.title": {
+      "source": "Kebaya: clothing, craft and identity",
+      "text": "Kebaya: Kleidung, Handwerk und Identität",
+      "action": "translate"
+    },
+    "article.kebaya.summary": {
+      "source": "The heritage of a garment shared across Southeast Asia.",
+      "text": "Das Erbe eines in Südostasien verbreiteten Kleidungsstücks.",
+      "action": "translate"
+    },
+    "article.kebaya.fact": {
+      "source": "Five Southeast Asian countries jointly share UNESCO recognition for kebaya traditions.",
+      "text": "Die UNESCO-Anerkennung der Kebaya-Traditionen gilt gemeinsam für fünf südostasiatische Länder.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.0": {
+      "source": "Kebaya is a traditional garment with many regional forms. It is often worn with a sarong or other traditional cloth at celebrations and ceremonies, although designs and occasions differ among communities.",
+      "text": "Die Kebaya ist ein traditionelles Kleidungsstück mit vielen regionalen Formen. Bei Festen und Zeremonien wird sie oft mit einem Sarong oder einem anderen traditionellen Stoff getragen. Muster, Schnitte und Anlässe unterscheiden sich je nach Gemeinschaft.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.1": {
+      "source": "In 2024, UNESCO inscribed the knowledge, skills, traditions and practices associated with kebaya through a joint submission from Brunei Darussalam, Indonesia, Malaysia, Singapore and Thailand.",
+      "text": "2024 nahm die UNESCO die Kenntnisse, Fertigkeiten, Traditionen und Praktiken rund um die Kebaya auf gemeinsamen Antrag von Brunei Darussalam, Indonesien, Malaysia, Singapur und Thailand in ihre Liste auf.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.2": {
+      "source": "The heritage includes techniques of designing, making and wearing the garment, as well as the social connections surrounding it. A kebaya can express personal style and local identity without representing every Indonesian tradition.",
+      "text": "Zum Kulturerbe gehören Techniken des Entwerfens, Herstellens und Tragens der Kebaya ebenso wie die sozialen Beziehungen rund um das Kleidungsstück. Eine Kebaya kann persönlichen Stil und lokale Identität ausdrücken und steht für einen Teil der vielfältigen Traditionen Indonesiens.",
+      "action": "translate"
+    },
+    "article.kebaya.word.0": {
+      "source": "traditional blouse",
+      "text": "traditionelle Bluse",
+      "action": "translate"
+    },
+    "article.kebaya.word.1": {
+      "source": "cloth",
+      "text": "Stoff",
+      "action": "translate"
+    },
+    "article.kebaya.word.2": {
+      "source": "to sew",
+      "text": "nähen",
+      "action": "translate"
+    },
+    "article.kebaya.word.3": {
+      "source": "clothing",
+      "text": "Kleidung",
+      "action": "translate"
+    },
+    "cultureQuiz.0.question": {
+      "source": "What colors are on the Indonesian flag?",
+      "text": "Welche Farben hat die indonesische Flagge?",
+      "action": "translate"
+    },
+    "cultureQuiz.0.explanation": {
+      "source": "Red is the upper band and white is the lower band.",
+      "text": "Der obere Streifen ist rot, der untere weiß.",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.0": {
+      "source": "Blue and white",
+      "text": "Blau und Weiß",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.1": {
+      "source": "Red and white",
+      "text": "Rot und Weiß",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.2": {
+      "source": "Green and red",
+      "text": "Grün und Rot",
+      "action": "translate"
+    },
+    "cultureQuiz.1.question": {
+      "source": "What is the national language?",
+      "text": "Wie heißt die Nationalsprache?",
+      "action": "translate"
+    },
+    "cultureQuiz.1.explanation": {
+      "source": "Indonesian connects people across language communities.",
+      "text": "Indonesisch verbindet Menschen aus verschiedenen Sprachgemeinschaften.",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.0": {
+      "source": "Javanese",
+      "text": "Javanisch",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.1": {
+      "source": "Sundanese",
+      "text": "Sundanesisch",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.2": {
+      "source": "Indonesian",
+      "text": "Indonesisch",
+      "action": "translate"
+    },
+    "cultureQuiz.2.question": {
+      "source": "What does Rp stand for?",
+      "text": "Wofür steht Rp?",
+      "action": "translate"
+    },
+    "cultureQuiz.2.explanation": {
+      "source": "Rupiah is the currency of Indonesia.",
+      "text": "Die Rupiah ist die Währung Indonesiens.",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.0": {
+      "source": "Rupiah",
+      "text": "Rupiah",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.2.option.1": {
+      "source": "Regional passport",
+      "text": "Regionaler Reisepass",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.2": {
+      "source": "Rice portion",
+      "text": "Portion Reis",
+      "action": "translate"
+    },
+    "cultureQuiz.3.question": {
+      "source": "Kalimantan is the Indonesian part of which island?",
+      "text": "Zu welcher Insel gehört der indonesische Teil namens Kalimantan?",
+      "action": "translate"
+    },
+    "cultureQuiz.3.explanation": {
+      "source": "Kalimantan is the Indonesian part of Borneo.",
+      "text": "Kalimantan ist der indonesische Teil Borneos.",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.0": {
+      "source": "Java",
+      "text": "Java",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.3.option.1": {
+      "source": "Borneo",
+      "text": "Borneo",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.3.option.2": {
+      "source": "Bali",
+      "text": "Bali",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.4.question": {
+      "source": "When it is noon in Jakarta, what time is it in Bali?",
+      "text": "Wie spät ist es auf Bali, wenn es in Jakarta zwölf Uhr mittags ist?",
+      "action": "translate"
+    },
+    "cultureQuiz.4.explanation": {
+      "source": "Bali uses WITA, one hour ahead of WIB.",
+      "text": "Auf Bali gilt WITA, eine Stunde vor WIB.",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.0": {
+      "source": "11 a.m.",
+      "text": "11 Uhr",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.1": {
+      "source": "Noon",
+      "text": "12 Uhr mittags",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.2": {
+      "source": "1 p.m.",
+      "text": "13 Uhr",
+      "action": "translate"
+    },
+    "cultureQuiz.5.question": {
+      "source": "When is Indonesian Independence Day?",
+      "text": "Wann ist der indonesische Unabhängigkeitstag?",
+      "action": "translate"
+    },
+    "cultureQuiz.5.explanation": {
+      "source": "Indonesia proclaimed independence on 17 August 1945.",
+      "text": "Indonesien erklärte am 17. August 1945 seine Unabhängigkeit.",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.0": {
+      "source": "17 August",
+      "text": "17. August",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.1": {
+      "source": "1 January",
+      "text": "1. Januar",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.2": {
+      "source": "10 November",
+      "text": "10. November",
+      "action": "translate"
+    },
+    "cultureQuiz.6.question": {
+      "source": "What does gotong royong describe?",
+      "text": "Was bezeichnet gotong royong?",
+      "action": "translate"
+    },
+    "cultureQuiz.6.explanation": {
+      "source": "It describes community cooperation and mutual help.",
+      "text": "Es bezeichnet Zusammenarbeit in der Gemeinschaft und gegenseitige Hilfe.",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.0": {
+      "source": "Individual competition",
+      "text": "Wettbewerb zwischen Einzelpersonen",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.1": {
+      "source": "Working together to help",
+      "text": "Gemeinsam anpacken und helfen",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.2": {
+      "source": "An instrument",
+      "text": "Ein Instrument",
+      "action": "translate"
+    },
+    "cultureQuiz.7.question": {
+      "source": "Which tradition is associated with silence and reflection in Bali?",
+      "text": "Welche Tradition ist auf Bali mit Stille und Besinnung verbunden?",
+      "action": "translate"
+    },
+    "cultureQuiz.7.explanation": {
+      "source": "Nyepi marks the Balinese Hindu New Year.",
+      "text": "Nyepi ist das balinesische hinduistische Neujahrsfest.",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.0": {
+      "source": "Rendang",
+      "text": "Rendang",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.7.option.1": {
+      "source": "Wayang",
+      "text": "Wayang",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.7.option.2": {
+      "source": "Nyepi",
+      "text": "Nyepi",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.8.question": {
+      "source": "Which regional food tradition is associated with rendang?",
+      "text": "Welcher regionalen Kochtradition gehört Rendang an?",
+      "action": "translate"
+    },
+    "cultureQuiz.8.explanation": {
+      "source": "Rendang is closely connected with Minangkabau cooking.",
+      "text": "Rendang ist eng mit der Küche der Minangkabau verbunden.",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.0": {
+      "source": "Minangkabau",
+      "text": "Minangkabau",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.8.option.1": {
+      "source": "Papuan",
+      "text": "Papuanisch",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.2": {
+      "source": "Balinese",
+      "text": "Balinesisch",
+      "action": "translate"
+    },
+    "cultureQuiz.9.question": {
+      "source": "What is a polite way to say excuse me?",
+      "text": "Wie sagt man höflich „Entschuldigung“?",
+      "action": "translate"
+    },
+    "cultureQuiz.9.explanation": {
+      "source": "Permisi is useful to get attention or pass someone.",
+      "text": "Permisi ist nützlich, wenn man auf sich aufmerksam machen oder an jemandem vorbeigehen möchte.",
+      "action": "translate"
+    },
+    "cultureQuiz.9.option.0": {
+      "source": "Goreng",
+      "text": "Goreng",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.9.option.1": {
+      "source": "Permisi",
+      "text": "Permisi",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.9.option.2": {
+      "source": "Laut",
+      "text": "Laut",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.10.question": {
+      "source": "What is Komodo National Park known for protecting?",
+      "text": "Welche Tiere schützt der Komodo-Nationalpark besonders?",
+      "action": "translate"
+    },
+    "cultureQuiz.10.explanation": {
+      "source": "The park protects wild Komodo dragons and other wildlife.",
+      "text": "Der Park schützt wilde Komodowarane und andere Wildtiere.",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.0": {
+      "source": "Polar bears",
+      "text": "Eisbären",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.1": {
+      "source": "Penguins",
+      "text": "Pinguine",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.2": {
+      "source": "Komodo dragons",
+      "text": "Komodowarane",
+      "action": "translate"
+    },
+    "cultureQuiz.11.question": {
+      "source": "What is applied to resist dye in traditional batik?",
+      "text": "Was wird bei traditioneller Batik aufgetragen, um Farbe abzuhalten?",
+      "action": "translate"
+    },
+    "cultureQuiz.11.explanation": {
+      "source": "Wax protects areas of the fabric from dye.",
+      "text": "Wachs verhindert, dass bestimmte Stellen des Stoffs Farbe aufnehmen.",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.0": {
+      "source": "Wax",
+      "text": "Wachs",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.1": {
+      "source": "Salt",
+      "text": "Salz",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.2": {
+      "source": "Sand",
+      "text": "Sand",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "cultureQuiz.12.question": {
+      "source": "What material is used for the sounding tubes of angklung?",
+      "text": "Aus welchem Material bestehen die Klangröhren des Angklung?",
+      "action": "translate"
+    },
+    "cultureQuiz.12.explanation": {
+      "source": "Angklung uses bamboo tubes.",
+      "text": "Ein Angklung hat Bambusröhren.",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.0": {
+      "source": "Glass",
+      "text": "Glas",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.1": {
+      "source": "Bamboo",
+      "text": "Bambus",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.2": {
+      "source": "Marble",
+      "text": "Marmor",
+      "action": "translate"
+    },
+    "cultureQuiz.13.question": {
+      "source": "Who directs a traditional wayang puppet performance?",
+      "text": "Wer leitet eine traditionelle Wayang-Puppenaufführung?",
+      "action": "translate"
+    },
+    "cultureQuiz.13.explanation": {
+      "source": "Dalang is the puppeteer and storyteller.",
+      "text": "Der dalang führt die Puppen und erzählt die Geschichte.",
+      "action": "translate"
+    },
+    "cultureQuiz.13.option.0": {
+      "source": "Tamu",
+      "text": "Tamu",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.13.option.1": {
+      "source": "Pemandu",
+      "text": "Pemandu",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.13.option.2": {
+      "source": "Dalang",
+      "text": "Dalang",
+      "action": "keep",
+      "reason": "Indonesische Antwortoption für die Prüfung unverändert beibehalten."
+    },
+    "cultureQuiz.14.question": {
+      "source": "Which religious tradition is Borobudur associated with?",
+      "text": "Mit welcher religiösen Tradition ist Borobudur verbunden?",
+      "action": "translate"
+    },
+    "cultureQuiz.14.explanation": {
+      "source": "Borobudur is a Buddhist monument.",
+      "text": "Borobudur ist ein buddhistisches Bauwerk.",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.0": {
+      "source": "Buddhist",
+      "text": "Buddhistisch",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.1": {
+      "source": "Hindu",
+      "text": "Hinduistisch",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.2": {
+      "source": "Islamic",
+      "text": "Islamisch",
+      "action": "translate"
+    },
+    "cultureQuiz.15.question": {
+      "source": "Which is an example of intangible cultural heritage?",
+      "text": "Welches Beispiel gehört zum immateriellen Kulturerbe?",
+      "action": "translate"
+    },
+    "cultureQuiz.15.explanation": {
+      "source": "Intangible heritage concerns living skills, knowledge and traditions.",
+      "text": "Immaterielles Kulturerbe umfasst lebendige Fertigkeiten, Wissen und Traditionen.",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.0": {
+      "source": "A mountain",
+      "text": "Ein Berg",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.1": {
+      "source": "The practice of making batik",
+      "text": "Das Batikhandwerk",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.2": {
+      "source": "A stone tower",
+      "text": "Ein Steinturm",
+      "action": "translate"
+    },
+    "news.tempe.headline": {
+      "source": "Culture of tempe receives UNESCO recognition",
+      "text": "UNESCO erkennt die Tempe-Kultur an",
+      "action": "translate"
+    },
+    "news.tempe.date": {
+      "source": "2 Dec 2026",
+      "text": "2. Dez. 2026",
+      "action": "translate"
+    },
+    "news.regional-languages.headline": {
+      "source": "Preserving hundreds of regional languages",
+      "text": "Hunderte Regionalsprachen bewahren",
+      "action": "translate"
+    },
+    "news.regional-languages.date": {
+      "source": "19 Feb 2026",
+      "text": "19. Feb. 2026",
+      "action": "translate"
+    },
+    "news.pantun.headline": {
+      "source": "Pantun heritage extends to Brunei Darussalam",
+      "text": "Pantun-Kulturerbe um Brunei Darussalam erweitert",
+      "action": "translate"
+    },
+    "news.pantun.date": {
+      "source": "2025",
+      "text": "2025",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "news.kebaya.headline": {
+      "source": "Five countries celebrate shared kebaya heritage",
+      "text": "Fünf Länder feiern ihr gemeinsames Kebaya-Erbe",
+      "action": "translate"
+    },
+    "news.kebaya.date": {
+      "source": "2024",
+      "text": "2024",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "news.indonesian-at-unesco.headline": {
+      "source": "Indonesian becomes an official UNESCO General Conference language",
+      "text": "Indonesisch wird Amtssprache der UNESCO-Generalkonferenz",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.date": {
+      "source": "20 Nov 2023",
+      "text": "20. Nov. 2023",
+      "action": "translate"
+    },
+    "slang.0.2": {
+      "source": "no / not",
+      "text": "nein / nicht",
+      "action": "translate"
+    },
+    "slang.0.4": {
+      "source": "I do not know.",
+      "text": "Ich weiß es nicht.",
+      "action": "translate"
+    },
+    "slang.0.5": {
+      "source": "Very common in everyday speech; use tidak in formal writing.",
+      "text": "Sehr häufig in der Alltagssprache. Verwende tidak in formellen Texten.",
+      "action": "translate"
+    },
+    "slang.1.2": {
+      "source": "already",
+      "text": "schon",
+      "action": "translate"
+    },
+    "slang.1.4": {
+      "source": "I have already eaten.",
+      "text": "Ich habe schon gegessen.",
+      "action": "translate"
+    },
+    "slang.1.5": {
+      "source": "Informal shortening.",
+      "text": "Umgangssprachliche Kurzform.",
+      "action": "translate"
+    },
+    "slang.2.2": {
+      "source": "just / only",
+      "text": "bloß / nur",
+      "action": "translate"
+    },
+    "slang.2.4": {
+      "source": "Just here.",
+      "text": "Nur hier.",
+      "action": "translate"
+    },
+    "slang.2.5": {
+      "source": "Common in relaxed conversation.",
+      "text": "Häufig in lockeren Gesprächen.",
+      "action": "translate"
+    },
+    "slang.3.2": {
+      "source": "very / really",
+      "text": "sehr / wirklich",
+      "action": "translate"
+    },
+    "slang.3.4": {
+      "source": "Really delicious!",
+      "text": "Richtig lecker!",
+      "action": "translate"
+    },
+    "slang.3.5": {
+      "source": "Usually follows the adjective.",
+      "text": "Steht meist nach dem Adjektiv.",
+      "action": "translate"
+    },
+    "slang.4.2": {
+      "source": "how",
+      "text": "wie",
+      "action": "translate"
+    },
+    "slang.4.4": {
+      "source": "How are you?",
+      "text": "Wie geht es dir?",
+      "action": "translate"
+    },
+    "slang.4.5": {
+      "source": "Informal question form.",
+      "text": "Umgangssprachliche Frageform.",
+      "action": "translate"
+    },
+    "slang.5.2": {
+      "source": "like / similar to",
+      "text": "wie / ähnlich wie",
+      "action": "translate"
+    },
+    "slang.5.4": {
+      "source": "It looks like rain.",
+      "text": "Es sieht nach Regen aus.",
+      "action": "translate"
+    },
+    "slang.5.5": {
+      "source": "Use seperti for formal writing.",
+      "text": "Verwende seperti in formellen Texten.",
+      "action": "translate"
+    },
+    "slang.6.2": {
+      "source": "I",
+      "text": "ich",
+      "action": "translate"
+    },
+    "slang.6.4": {
+      "source": "I want to go home.",
+      "text": "Ich möchte nach Hause gehen.",
+      "action": "translate"
+    },
+    "slang.6.5": {
+      "source": "Associated with Jakarta and familiar peer groups; not for every relationship.",
+      "text": "Besonders in Jakarta und unter vertrauten Gleichaltrigen gebräuchlich. Verwende es je nach Verhältnis zu deinem Gegenüber.",
+      "action": "translate"
+    },
+    "slang.7.2": {
+      "source": "you",
+      "text": "du",
+      "action": "translate"
+    },
+    "slang.7.4": {
+      "source": "Have you eaten?",
+      "text": "Hast du gegessen?",
+      "action": "translate"
+    },
+    "slang.7.5": {
+      "source": "Familiar speech, particularly around Jakarta; avoid with strangers or elders unless invited.",
+      "text": "Vertraute Anrede, besonders im Raum Jakarta. Verwende sie gegenüber Fremden oder Älteren nur, wenn sie dir diese Anrede anbieten.",
+      "action": "translate"
+    },
+    "slang.8.2": {
+      "source": "it is okay",
+      "text": "schon in Ordnung",
+      "action": "translate"
+    },
+    "slang.8.4": {
+      "source": "It is okay, just relax.",
+      "text": "Schon gut, entspann dich.",
+      "action": "translate"
+    },
+    "slang.8.5": {
+      "source": "Informal text-message spelling.",
+      "text": "Informelle Schreibweise für Kurznachrichten.",
+      "action": "translate"
+    },
+    "slang.9.2": {
+      "source": "understand",
+      "text": "verstehen",
+      "action": "translate"
+    },
+    "slang.9.4": {
+      "source": "I only just understood.",
+      "text": "Ich habe es gerade erst verstanden.",
+      "action": "translate"
+    },
+    "slang.9.5": {
+      "source": "Common colloquial shortening.",
+      "text": "Verbreitete umgangssprachliche Kurzform.",
+      "action": "translate"
+    },
+    "slang.10.2": {
+      "source": "a moment",
+      "text": "einen Moment",
+      "action": "translate"
+    },
+    "slang.10.4": {
+      "source": "Wait a moment.",
+      "text": "Warte einen Moment.",
+      "action": "translate"
+    },
+    "slang.10.5": {
+      "source": "Use sebentar in more careful speech.",
+      "text": "Verwende sebentar, wenn du dich etwas gewählter ausdrücken möchtest.",
+      "action": "translate"
+    },
+    "slang.11.2": {
+      "source": "thanks",
+      "text": "danke",
+      "action": "translate"
+    },
+    "slang.11.4": {
+      "source": "Thanks!",
+      "text": "Danke!",
+      "action": "translate"
+    },
+    "slang.11.5": {
+      "source": "Relaxed alternative; terima kasih is safer with unfamiliar people.",
+      "text": "Lockere Variante. Bei Menschen, die du noch nicht kennst, ist terima kasih die bessere Wahl.",
+      "action": "translate"
+    },
+    "source.profile.label": {
+      "source": "Ministry of Foreign Affairs · About Indonesia",
+      "text": "Außenministerium · Über Indonesien",
+      "action": "translate"
+    },
+    "source.identity.label": {
+      "source": "Ministry of Foreign Affairs · National identity",
+      "text": "Außenministerium · Nationale Identität",
+      "action": "translate"
+    },
+    "source.history.label": {
+      "source": "Ministry of Foreign Affairs · Indonesia in a nutshell",
+      "text": "Außenministerium · Indonesien im Überblick",
+      "action": "translate"
+    },
+    "source.language.label": {
+      "source": "Indonesia Travel · Indonesian language",
+      "text": "Indonesia Travel · Indonesische Sprache",
+      "action": "translate"
+    },
+    "source.people.label": {
+      "source": "Indonesia Travel · People & culture",
+      "text": "Indonesia Travel · Bevölkerung und Kultur",
+      "action": "translate"
+    },
+    "source.time.label": {
+      "source": "Indonesia Travel · Time differences",
+      "text": "Indonesia Travel · Zeitunterschiede",
+      "action": "translate"
+    },
+    "source.currency.label": {
+      "source": "Indonesia Travel · Currency",
+      "text": "Indonesia Travel · Währung",
+      "action": "translate"
+    },
+    "source.batik.label": {
+      "source": "UNESCO · Indonesian Batik",
+      "text": "UNESCO · Indonesische Batik",
+      "action": "translate"
+    },
+    "source.angklung.label": {
+      "source": "UNESCO · Indonesian Angklung",
+      "text": "UNESCO · Indonesisches Angklung",
+      "action": "translate"
+    },
+    "source.wayang.label": {
+      "source": "UNESCO · Wayang puppet theatre",
+      "text": "UNESCO · Wayang-Puppentheater",
+      "action": "translate"
+    },
+    "source.gamelan.label": {
+      "source": "UNESCO · Gamelan",
+      "text": "UNESCO · Gamelan",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.heritage.label": {
+      "source": "UNESCO · Indonesian cultural heritage",
+      "text": "UNESCO · Indonesisches Kulturerbe",
+      "action": "translate"
+    },
+    "source.rendang.label": {
+      "source": "Indonesia Travel · Rendang",
+      "text": "Indonesia Travel · Rendang",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.cuisine.label": {
+      "source": "Indonesia Travel · Indonesian cuisine",
+      "text": "Indonesia Travel · Indonesische Küche",
+      "action": "translate"
+    },
+    "source.temple.label": {
+      "source": "Indonesia Travel · Responsible cultural travel",
+      "text": "Indonesia Travel · Verantwortungsbewusstes Reisen zu Kulturstätten",
+      "action": "translate"
+    },
+    "source.nyepi.label": {
+      "source": "Indonesia Travel · Nyepi",
+      "text": "Indonesia Travel · Nyepi",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.borobudur.label": {
+      "source": "UNESCO · Borobudur",
+      "text": "UNESCO · Borobudur",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.prambanan.label": {
+      "source": "UNESCO · Prambanan",
+      "text": "UNESCO · Prambanan",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.komodo.label": {
+      "source": "UNESCO · Komodo National Park",
+      "text": "UNESCO · Komodo-Nationalpark",
+      "action": "translate"
+    },
+    "source.world.label": {
+      "source": "UNESCO · Indonesia World Heritage",
+      "text": "UNESCO · Welterbe in Indonesien",
+      "action": "translate"
+    },
+    "source.slang.label": {
+      "source": "Queensland Curriculum & Assessment Authority · Indonesian syllabus",
+      "text": "Queensland Curriculum & Assessment Authority · Lehrplan für Indonesisch",
+      "action": "translate"
+    },
+    "source.unescoLanguage.label": {
+      "source": "UNESCO · General Conference official languages",
+      "text": "UNESCO · Amtssprachen der Generalkonferenz",
+      "action": "translate"
+    },
+    "source.languageNews.label": {
+      "source": "ANTARA · Indonesian at UNESCO, November 2023",
+      "text": "ANTARA · Indonesisch bei der UNESCO, November 2023",
+      "action": "translate"
+    },
+    "source.regional.label": {
+      "source": "Badan Bahasa · Regional language revitalization, February 2026",
+      "text": "Badan Bahasa · Wiederbelebung der Regionalsprachen, Februar 2026",
+      "action": "translate"
+    },
+    "source.tempe.label": {
+      "source": "UNESCO · Culture of tempe",
+      "text": "UNESCO · Tempe-Kultur",
+      "action": "translate"
+    },
+    "source.tempeNews.label": {
+      "source": "ANTARA · Tempe heritage recognition, December 2026",
+      "text": "ANTARA · Anerkennung der Tempe-Kultur als Kulturerbe, Dezember 2026",
+      "action": "translate"
+    },
+    "source.kebaya.label": {
+      "source": "UNESCO · Kebaya knowledge, skills and traditions",
+      "text": "UNESCO · Kenntnisse, Fertigkeiten und Traditionen rund um die Kebaya",
+      "action": "translate"
+    },
+    "source.kebayaNews.label": {
+      "source": "ANTARA · Kebaya heritage recognition, December 2024",
+      "text": "ANTARA · Anerkennung der Kebaya-Tradition als Kulturerbe, Dezember 2024",
+      "action": "translate"
+    },
+    "source.pantun.label": {
+      "source": "UNESCO · Pantun",
+      "text": "UNESCO · Pantun",
+      "action": "unchanged",
+      "reason": "Die Bezeichnung ist auch im Deutschen unverändert gebräuchlich."
+    },
+    "source.pantunDecision.label": {
+      "source": "UNESCO · 2025 Pantun extension decision",
+      "text": "UNESCO · Beschluss zur Erweiterung des Pantun-Eintrags, 2025",
+      "action": "translate"
+    },
+    "source.colloquial.label": {
+      "source": "Speak Indo · Colloquial vs formal",
+      "text": "Speak Indo · Umgangssprachlich und formell",
+      "action": "translate"
+    },
+    "photo.basics.caption": {
+      "source": "Jakarta city skyline",
+      "text": "Skyline von Jakarta",
+      "action": "translate"
+    },
+    "photo.geography.caption": {
+      "source": "The islands of Misool, Raja Ampat",
+      "text": "Die Inseln von Misool, Raja Ampat",
+      "action": "translate"
+    },
+    "photo.history.caption": {
+      "source": "Borobudur temple in Central Java",
+      "text": "Borobudur-Tempel in Zentraljava",
+      "action": "translate"
+    },
+    "photo.culture.caption": {
+      "source": "Saman dance from Aceh",
+      "text": "Saman-Tanz aus Aceh",
+      "action": "translate"
+    },
+    "photo.etiquette.caption": {
+      "source": "A market in Java",
+      "text": "Ein Markt auf Java",
+      "action": "translate"
+    },
+    "photo.travel.caption": {
+      "source": "Mount Bromo at sunrise",
+      "text": "Der Vulkan Bromo bei Sonnenaufgang",
+      "action": "translate"
+    },
+    "photo.arts.caption": {
+      "source": "A batik artisan in Cirebon",
+      "text": "Ein Batikhandwerker in Cirebon",
+      "action": "translate"
+    },
+    "photo.facts.caption": {
+      "source": "A Komodo dragon on Komodo Island",
+      "text": "Ein Komodowaran auf der Insel Komodo",
+      "action": "translate"
+    },
+    "photo.language.caption": {
+      "source": "A manuscript in Javanese script",
+      "text": "Ein Manuskript in javanischer Schrift",
+      "action": "translate"
+    },
+    "photo.food.caption": {
+      "source": "West Sumatran rendang",
+      "text": "Rendang aus Westsumatra",
+      "action": "translate"
+    },
+    "photo.tempe.caption": {
+      "source": "Tempe mendoan with sweet soy sauce",
+      "text": "Tempe mendoan mit süßer Sojasoße",
+      "action": "translate"
+    },
+    "photo.kebaya.caption": {
+      "source": "Indonesian kebaya",
+      "text": "Indonesische Kebaya",
+      "action": "translate"
     }
   }
 }
