@@ -47320,6 +47320,857 @@
       "source": "clothing",
       "text": "衣服",
       "action": "translate"
+    },
+    "cultureQuiz.0.question": {
+      "source": "What colors are on the Indonesian flag?",
+      "text": "インドネシアの国旗には何色が使われていますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.0.explanation": {
+      "source": "Red is the upper band and white is the lower band.",
+      "text": "上の帯は赤、下の帯は白です。",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.0": {
+      "source": "Blue and white",
+      "text": "青と白",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.1": {
+      "source": "Red and white",
+      "text": "赤と白",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.2": {
+      "source": "Green and red",
+      "text": "緑と赤",
+      "action": "translate"
+    },
+    "cultureQuiz.1.question": {
+      "source": "What is the national language?",
+      "text": "インドネシアの国語は何ですか？",
+      "action": "translate"
+    },
+    "cultureQuiz.1.explanation": {
+      "source": "Indonesian connects people across language communities.",
+      "text": "インドネシア語は、異なる言語を使う人々をつないでいます。",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.0": {
+      "source": "Javanese",
+      "text": "ジャワ語",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.1": {
+      "source": "Sundanese",
+      "text": "スンダ語",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.2": {
+      "source": "Indonesian",
+      "text": "インドネシア語",
+      "action": "translate"
+    },
+    "cultureQuiz.2.question": {
+      "source": "What does Rp stand for?",
+      "text": "「Rp」は何を表していますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.2.explanation": {
+      "source": "Rupiah is the currency of Indonesia.",
+      "text": "ルピアはインドネシアの通貨です。",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.0": {
+      "source": "Rupiah",
+      "text": "ルピア",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.1": {
+      "source": "Regional passport",
+      "text": "地域用パスポート",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.2": {
+      "source": "Rice portion",
+      "text": "ご飯一人前",
+      "action": "translate"
+    },
+    "cultureQuiz.3.question": {
+      "source": "Kalimantan is the Indonesian part of which island?",
+      "text": "カリマンタンは、どの島のインドネシア領を指しますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.3.explanation": {
+      "source": "Kalimantan is the Indonesian part of Borneo.",
+      "text": "カリマンタンは、ボルネオ島のインドネシア領を指します。",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.0": {
+      "source": "Java",
+      "text": "ジャワ島",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.1": {
+      "source": "Borneo",
+      "text": "ボルネオ島",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.2": {
+      "source": "Bali",
+      "text": "バリ島",
+      "action": "translate"
+    },
+    "cultureQuiz.4.question": {
+      "source": "When it is noon in Jakarta, what time is it in Bali?",
+      "text": "ジャカルタが正午のとき、バリ島は何時ですか？",
+      "action": "translate"
+    },
+    "cultureQuiz.4.explanation": {
+      "source": "Bali uses WITA, one hour ahead of WIB.",
+      "text": "バリ島はWITA（インドネシア中部時間）を採用しており、WIB（インドネシア西部時間）より1時間進んでいます。",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.0": {
+      "source": "11 a.m.",
+      "text": "午前11時",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.1": {
+      "source": "Noon",
+      "text": "正午",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.2": {
+      "source": "1 p.m.",
+      "text": "午後1時",
+      "action": "translate"
+    },
+    "cultureQuiz.5.question": {
+      "source": "When is Indonesian Independence Day?",
+      "text": "インドネシアの独立記念日はいつですか？",
+      "action": "translate"
+    },
+    "cultureQuiz.5.explanation": {
+      "source": "Indonesia proclaimed independence on 17 August 1945.",
+      "text": "インドネシアは1945年8月17日に独立を宣言しました。",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.0": {
+      "source": "17 August",
+      "text": "8月17日",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.1": {
+      "source": "1 January",
+      "text": "1月1日",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.2": {
+      "source": "10 November",
+      "text": "11月10日",
+      "action": "translate"
+    },
+    "cultureQuiz.6.question": {
+      "source": "What does gotong royong describe?",
+      "text": "gotong royong は何を意味しますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.6.explanation": {
+      "source": "It describes community cooperation and mutual help.",
+      "text": "地域の人々が協力し、助け合うことを意味します。",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.0": {
+      "source": "Individual competition",
+      "text": "個人同士の競争",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.1": {
+      "source": "Working together to help",
+      "text": "協力して助け合うこと",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.2": {
+      "source": "An instrument",
+      "text": "楽器",
+      "action": "translate"
+    },
+    "cultureQuiz.7.question": {
+      "source": "Which tradition is associated with silence and reflection in Bali?",
+      "text": "バリ島で静けさと内省を大切にする伝統行事はどれですか？",
+      "action": "translate"
+    },
+    "cultureQuiz.7.explanation": {
+      "source": "Nyepi marks the Balinese Hindu New Year.",
+      "text": "ニュピはバリ・ヒンドゥー教の新年を祝う日です。",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.0": {
+      "source": "Rendang",
+      "text": "ルンダン",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.1": {
+      "source": "Wayang",
+      "text": "ワヤン",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.2": {
+      "source": "Nyepi",
+      "text": "ニュピ",
+      "action": "translate"
+    },
+    "cultureQuiz.8.question": {
+      "source": "Which regional food tradition is associated with rendang?",
+      "text": "ルンダンはどの地域の食文化と関わりがありますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.8.explanation": {
+      "source": "Rendang is closely connected with Minangkabau cooking.",
+      "text": "ルンダンはミナンカバウの料理と深く結び付いています。",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.0": {
+      "source": "Minangkabau",
+      "text": "ミナンカバウ",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.1": {
+      "source": "Papuan",
+      "text": "パプア",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.2": {
+      "source": "Balinese",
+      "text": "バリ",
+      "action": "translate"
+    },
+    "cultureQuiz.9.question": {
+      "source": "What is a polite way to say excuse me?",
+      "text": "インドネシア語で「すみません」と丁寧に声をかけるとき、どの言葉を使いますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.9.explanation": {
+      "source": "Permisi is useful to get attention or pass someone.",
+      "text": "Permisi は、相手に声をかけたり、人のそばを通り抜けたりするときに使えます。",
+      "action": "translate"
+    },
+    "cultureQuiz.9.option.0": {
+      "source": "Goreng",
+      "text": "Goreng",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.9.option.1": {
+      "source": "Permisi",
+      "text": "Permisi",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.9.option.2": {
+      "source": "Laut",
+      "text": "Laut",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.10.question": {
+      "source": "What is Komodo National Park known for protecting?",
+      "text": "コモド国立公園は、何を保護していることで知られていますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.10.explanation": {
+      "source": "The park protects wild Komodo dragons and other wildlife.",
+      "text": "この公園では、野生のコモドオオトカゲやその他の野生生物を保護しています。",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.0": {
+      "source": "Polar bears",
+      "text": "ホッキョクグマ",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.1": {
+      "source": "Penguins",
+      "text": "ペンギン",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.2": {
+      "source": "Komodo dragons",
+      "text": "コモドオオトカゲ",
+      "action": "translate"
+    },
+    "cultureQuiz.11.question": {
+      "source": "What is applied to resist dye in traditional batik?",
+      "text": "伝統的なバティックで、染料が染み込まないように何を塗りますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.11.explanation": {
+      "source": "Wax protects areas of the fabric from dye.",
+      "text": "ろうを塗った部分には染料が染み込みません。",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.0": {
+      "source": "Wax",
+      "text": "ろう",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.1": {
+      "source": "Salt",
+      "text": "塩",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.2": {
+      "source": "Sand",
+      "text": "砂",
+      "action": "translate"
+    },
+    "cultureQuiz.12.question": {
+      "source": "What material is used for the sounding tubes of angklung?",
+      "text": "アンクルンの音を鳴らす管には、何が使われていますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.12.explanation": {
+      "source": "Angklung uses bamboo tubes.",
+      "text": "アンクルンには竹の管が使われています。",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.0": {
+      "source": "Glass",
+      "text": "ガラス",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.1": {
+      "source": "Bamboo",
+      "text": "竹",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.2": {
+      "source": "Marble",
+      "text": "大理石",
+      "action": "translate"
+    },
+    "cultureQuiz.13.question": {
+      "source": "Who directs a traditional wayang puppet performance?",
+      "text": "伝統的なワヤン人形劇を取り仕切る人を何と呼びますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.13.explanation": {
+      "source": "Dalang is the puppeteer and storyteller.",
+      "text": "Dalang は人形を操り、物語を語る人です。",
+      "action": "translate"
+    },
+    "cultureQuiz.13.option.0": {
+      "source": "Tamu",
+      "text": "Tamu",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.13.option.1": {
+      "source": "Pemandu",
+      "text": "Pemandu",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.13.option.2": {
+      "source": "Dalang",
+      "text": "Dalang",
+      "action": "keep",
+      "reason": "This Indonesian choice is part of the question and must remain in the original language."
+    },
+    "cultureQuiz.14.question": {
+      "source": "Which religious tradition is Borobudur associated with?",
+      "text": "ボロブドゥールはどの宗教にゆかりがありますか？",
+      "action": "translate"
+    },
+    "cultureQuiz.14.explanation": {
+      "source": "Borobudur is a Buddhist monument.",
+      "text": "ボロブドゥールは仏教の建造物です。",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.0": {
+      "source": "Buddhist",
+      "text": "仏教",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.1": {
+      "source": "Hindu",
+      "text": "ヒンドゥー教",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.2": {
+      "source": "Islamic",
+      "text": "イスラム教",
+      "action": "translate"
+    },
+    "cultureQuiz.15.question": {
+      "source": "Which is an example of intangible cultural heritage?",
+      "text": "無形文化遺産の例はどれですか？",
+      "action": "translate"
+    },
+    "cultureQuiz.15.explanation": {
+      "source": "Intangible heritage concerns living skills, knowledge and traditions.",
+      "text": "無形文化遺産には、人々の暮らしの中で受け継がれる技術、知識、伝統などが含まれます。",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.0": {
+      "source": "A mountain",
+      "text": "山",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.1": {
+      "source": "The practice of making batik",
+      "text": "バティックを作る技法",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.2": {
+      "source": "A stone tower",
+      "text": "石の塔",
+      "action": "translate"
+    },
+    "news.tempe.headline": {
+      "source": "Culture of tempe receives UNESCO recognition",
+      "text": "テンペの食文化がユネスコに認められる",
+      "action": "translate"
+    },
+    "news.tempe.date": {
+      "source": "2 Dec 2026",
+      "text": "2026年12月2日",
+      "action": "translate"
+    },
+    "news.regional-languages.headline": {
+      "source": "Preserving hundreds of regional languages",
+      "text": "数百に及ぶ地域言語を守る",
+      "action": "translate"
+    },
+    "news.regional-languages.date": {
+      "source": "19 Feb 2026",
+      "text": "2026年2月19日",
+      "action": "translate"
+    },
+    "news.pantun.headline": {
+      "source": "Pantun heritage extends to Brunei Darussalam",
+      "text": "パントゥンの文化遺産登録がブルネイ・ダルサラームにも拡大",
+      "action": "translate"
+    },
+    "news.pantun.date": {
+      "source": "2025",
+      "text": "2025年",
+      "action": "translate"
+    },
+    "news.kebaya.headline": {
+      "source": "Five countries celebrate shared kebaya heritage",
+      "text": "5か国が共通の文化遺産クバヤを祝う",
+      "action": "translate"
+    },
+    "news.kebaya.date": {
+      "source": "2024",
+      "text": "2024年",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.headline": {
+      "source": "Indonesian becomes an official UNESCO General Conference language",
+      "text": "インドネシア語がユネスコ総会の公用語に",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.date": {
+      "source": "20 Nov 2023",
+      "text": "2023年11月20日",
+      "action": "translate"
+    },
+    "slang.0.2": {
+      "source": "no / not",
+      "text": "いいえ／～ない",
+      "action": "translate"
+    },
+    "slang.0.4": {
+      "source": "I do not know.",
+      "text": "知らないよ。",
+      "action": "translate"
+    },
+    "slang.0.5": {
+      "source": "Very common in everyday speech; use tidak in formal writing.",
+      "text": "日常会話でよく使います。改まった文章では tidak を使います。",
+      "action": "translate"
+    },
+    "slang.1.2": {
+      "source": "already",
+      "text": "もう／すでに",
+      "action": "translate"
+    },
+    "slang.1.4": {
+      "source": "I have already eaten.",
+      "text": "もう食べたよ。",
+      "action": "translate"
+    },
+    "slang.1.5": {
+      "source": "Informal shortening.",
+      "text": "くだけた言い方で使われる短縮形です。",
+      "action": "translate"
+    },
+    "slang.2.2": {
+      "source": "just / only",
+      "text": "ただ～だけ／～だけ",
+      "action": "translate"
+    },
+    "slang.2.4": {
+      "source": "Just here.",
+      "text": "ここだけでいいよ。",
+      "action": "translate"
+    },
+    "slang.2.5": {
+      "source": "Common in relaxed conversation.",
+      "text": "気軽な会話でよく使います。",
+      "action": "translate"
+    },
+    "slang.3.2": {
+      "source": "very / really",
+      "text": "とても／本当に",
+      "action": "translate"
+    },
+    "slang.3.4": {
+      "source": "Really delicious!",
+      "text": "すごくおいしい！",
+      "action": "translate"
+    },
+    "slang.3.5": {
+      "source": "Usually follows the adjective.",
+      "text": "ふつうは形容詞の後に置きます。",
+      "action": "translate"
+    },
+    "slang.4.2": {
+      "source": "how",
+      "text": "どう／どのように",
+      "action": "translate"
+    },
+    "slang.4.4": {
+      "source": "How are you?",
+      "text": "元気？",
+      "action": "translate"
+    },
+    "slang.4.5": {
+      "source": "Informal question form.",
+      "text": "くだけた疑問の言い方です。",
+      "action": "translate"
+    },
+    "slang.5.2": {
+      "source": "like / similar to",
+      "text": "～みたい／～のように",
+      "action": "translate"
+    },
+    "slang.5.4": {
+      "source": "It looks like rain.",
+      "text": "雨が降りそうだね。",
+      "action": "translate"
+    },
+    "slang.5.5": {
+      "source": "Use seperti for formal writing.",
+      "text": "改まった文章では seperti を使います。",
+      "action": "translate"
+    },
+    "slang.6.2": {
+      "source": "I",
+      "text": "私／僕",
+      "action": "translate"
+    },
+    "slang.6.4": {
+      "source": "I want to go home.",
+      "text": "家に帰りたい。",
+      "action": "translate"
+    },
+    "slang.6.5": {
+      "source": "Associated with Jakarta and familiar peer groups; not for every relationship.",
+      "text": "ジャカルタや親しい仲間内でよく聞く言い方です。相手との関係によって使い分けます。",
+      "action": "translate"
+    },
+    "slang.7.2": {
+      "source": "you",
+      "text": "あなた／君",
+      "action": "translate"
+    },
+    "slang.7.4": {
+      "source": "Have you eaten?",
+      "text": "もう食べた？",
+      "action": "translate"
+    },
+    "slang.7.5": {
+      "source": "Familiar speech, particularly around Jakarta; avoid with strangers or elders unless invited.",
+      "text": "特にジャカルタ周辺で親しい間柄に使う言い方です。初対面の人や年長者には、相手から勧められない限り避けましょう。",
+      "action": "translate"
+    },
+    "slang.8.2": {
+      "source": "it is okay",
+      "text": "大丈夫／気にしない",
+      "action": "translate"
+    },
+    "slang.8.4": {
+      "source": "It is okay, just relax.",
+      "text": "大丈夫、気楽にいこう。",
+      "action": "translate"
+    },
+    "slang.8.5": {
+      "source": "Informal text-message spelling.",
+      "text": "くだけたメッセージでよく使う表記です。",
+      "action": "translate"
+    },
+    "slang.9.2": {
+      "source": "understand",
+      "text": "分かる／理解する",
+      "action": "translate"
+    },
+    "slang.9.4": {
+      "source": "I only just understood.",
+      "text": "今やっと分かった。",
+      "action": "translate"
+    },
+    "slang.9.5": {
+      "source": "Common colloquial shortening.",
+      "text": "日常会話でよく使う短縮形です。",
+      "action": "translate"
+    },
+    "slang.10.2": {
+      "source": "a moment",
+      "text": "少しの間／ちょっと",
+      "action": "translate"
+    },
+    "slang.10.4": {
+      "source": "Wait a moment.",
+      "text": "ちょっと待って。",
+      "action": "translate"
+    },
+    "slang.10.5": {
+      "source": "Use sebentar in more careful speech.",
+      "text": "丁寧に話す場面では sebentar を使います。",
+      "action": "translate"
+    },
+    "slang.11.2": {
+      "source": "thanks",
+      "text": "ありがとう",
+      "action": "translate"
+    },
+    "slang.11.4": {
+      "source": "Thanks!",
+      "text": "ありがとう！",
+      "action": "translate"
+    },
+    "slang.11.5": {
+      "source": "Relaxed alternative; terima kasih is safer with unfamiliar people.",
+      "text": "くだけた言い方です。親しくない相手には terima kasih の方が無難です。",
+      "action": "translate"
+    },
+    "source.profile.label": {
+      "source": "Ministry of Foreign Affairs · About Indonesia",
+      "text": "インドネシア外務省 · インドネシアについて",
+      "action": "translate"
+    },
+    "source.identity.label": {
+      "source": "Ministry of Foreign Affairs · National identity",
+      "text": "インドネシア外務省 · 国のアイデンティティー",
+      "action": "translate"
+    },
+    "source.history.label": {
+      "source": "Ministry of Foreign Affairs · Indonesia in a nutshell",
+      "text": "インドネシア外務省 · インドネシアの概要",
+      "action": "translate"
+    },
+    "source.language.label": {
+      "source": "Indonesia Travel · Indonesian language",
+      "text": "Indonesia Travel · インドネシア語",
+      "action": "translate"
+    },
+    "source.people.label": {
+      "source": "Indonesia Travel · People & culture",
+      "text": "Indonesia Travel · 人々と文化",
+      "action": "translate"
+    },
+    "source.time.label": {
+      "source": "Indonesia Travel · Time differences",
+      "text": "Indonesia Travel · 時差",
+      "action": "translate"
+    },
+    "source.currency.label": {
+      "source": "Indonesia Travel · Currency",
+      "text": "Indonesia Travel · 通貨",
+      "action": "translate"
+    },
+    "source.batik.label": {
+      "source": "UNESCO · Indonesian Batik",
+      "text": "ユネスコ · インドネシアのバティック",
+      "action": "translate"
+    },
+    "source.angklung.label": {
+      "source": "UNESCO · Indonesian Angklung",
+      "text": "ユネスコ · インドネシアのアンクルン",
+      "action": "translate"
+    },
+    "source.wayang.label": {
+      "source": "UNESCO · Wayang puppet theatre",
+      "text": "ユネスコ · ワヤン人形劇",
+      "action": "translate"
+    },
+    "source.gamelan.label": {
+      "source": "UNESCO · Gamelan",
+      "text": "ユネスコ · ガムラン",
+      "action": "translate"
+    },
+    "source.heritage.label": {
+      "source": "UNESCO · Indonesian cultural heritage",
+      "text": "ユネスコ · インドネシアの文化遺産",
+      "action": "translate"
+    },
+    "source.rendang.label": {
+      "source": "Indonesia Travel · Rendang",
+      "text": "Indonesia Travel · ルンダン",
+      "action": "translate"
+    },
+    "source.cuisine.label": {
+      "source": "Indonesia Travel · Indonesian cuisine",
+      "text": "Indonesia Travel · インドネシア料理",
+      "action": "translate"
+    },
+    "source.temple.label": {
+      "source": "Indonesia Travel · Responsible cultural travel",
+      "text": "Indonesia Travel · 文化を尊重する旅",
+      "action": "translate"
+    },
+    "source.nyepi.label": {
+      "source": "Indonesia Travel · Nyepi",
+      "text": "Indonesia Travel · ニュピ",
+      "action": "translate"
+    },
+    "source.borobudur.label": {
+      "source": "UNESCO · Borobudur",
+      "text": "ユネスコ · ボロブドゥール",
+      "action": "translate"
+    },
+    "source.prambanan.label": {
+      "source": "UNESCO · Prambanan",
+      "text": "ユネスコ · プランバナン",
+      "action": "translate"
+    },
+    "source.komodo.label": {
+      "source": "UNESCO · Komodo National Park",
+      "text": "ユネスコ · コモド国立公園",
+      "action": "translate"
+    },
+    "source.world.label": {
+      "source": "UNESCO · Indonesia World Heritage",
+      "text": "ユネスコ · インドネシアの世界遺産",
+      "action": "translate"
+    },
+    "source.slang.label": {
+      "source": "Queensland Curriculum & Assessment Authority · Indonesian syllabus",
+      "text": "Queensland Curriculum & Assessment Authority · インドネシア語の学習指導要領",
+      "action": "translate"
+    },
+    "source.unescoLanguage.label": {
+      "source": "UNESCO · General Conference official languages",
+      "text": "ユネスコ · 総会の公用語",
+      "action": "translate"
+    },
+    "source.languageNews.label": {
+      "source": "ANTARA · Indonesian at UNESCO, November 2023",
+      "text": "ANTARA · ユネスコでのインドネシア語、2023年11月",
+      "action": "translate"
+    },
+    "source.regional.label": {
+      "source": "Badan Bahasa · Regional language revitalization, February 2026",
+      "text": "Badan Bahasa · 地域言語の復興、2026年2月",
+      "action": "translate"
+    },
+    "source.tempe.label": {
+      "source": "UNESCO · Culture of tempe",
+      "text": "ユネスコ · テンペの食文化",
+      "action": "translate"
+    },
+    "source.tempeNews.label": {
+      "source": "ANTARA · Tempe heritage recognition, December 2026",
+      "text": "ANTARA · テンペ文化の遺産登録、2026年12月",
+      "action": "translate"
+    },
+    "source.kebaya.label": {
+      "source": "UNESCO · Kebaya knowledge, skills and traditions",
+      "text": "ユネスコ · クバヤの知識、技術、伝統",
+      "action": "translate"
+    },
+    "source.kebayaNews.label": {
+      "source": "ANTARA · Kebaya heritage recognition, December 2024",
+      "text": "ANTARA · クバヤ文化の遺産登録、2024年12月",
+      "action": "translate"
+    },
+    "source.pantun.label": {
+      "source": "UNESCO · Pantun",
+      "text": "ユネスコ · パントゥン",
+      "action": "translate"
+    },
+    "source.pantunDecision.label": {
+      "source": "UNESCO · 2025 Pantun extension decision",
+      "text": "ユネスコ · 2025年のパントゥン登録拡大の決定",
+      "action": "translate"
+    },
+    "source.colloquial.label": {
+      "source": "Speak Indo · Colloquial vs formal",
+      "text": "Speak Indo · くだけた言葉遣いと改まった言葉遣い",
+      "action": "translate"
+    },
+    "photo.basics.caption": {
+      "source": "Jakarta city skyline",
+      "text": "ジャカルタの街並み",
+      "action": "translate"
+    },
+    "photo.geography.caption": {
+      "source": "The islands of Misool, Raja Ampat",
+      "text": "ラジャ・アンパットのミソール諸島",
+      "action": "translate"
+    },
+    "photo.history.caption": {
+      "source": "Borobudur temple in Central Java",
+      "text": "中部ジャワのボロブドゥール寺院",
+      "action": "translate"
+    },
+    "photo.culture.caption": {
+      "source": "Saman dance from Aceh",
+      "text": "アチェのサマン舞踊",
+      "action": "translate"
+    },
+    "photo.etiquette.caption": {
+      "source": "A market in Java",
+      "text": "ジャワ島の市場",
+      "action": "translate"
+    },
+    "photo.travel.caption": {
+      "source": "Mount Bromo at sunrise",
+      "text": "日の出のブロモ山",
+      "action": "translate"
+    },
+    "photo.arts.caption": {
+      "source": "A batik artisan in Cirebon",
+      "text": "チルボンのバティック職人",
+      "action": "translate"
+    },
+    "photo.facts.caption": {
+      "source": "A Komodo dragon on Komodo Island",
+      "text": "コモド島にいるコモドオオトカゲ",
+      "action": "translate"
+    },
+    "photo.language.caption": {
+      "source": "A manuscript in Javanese script",
+      "text": "ジャワ文字で書かれた写本",
+      "action": "translate"
+    },
+    "photo.food.caption": {
+      "source": "West Sumatran rendang",
+      "text": "西スマトラのルンダン",
+      "action": "translate"
+    },
+    "photo.tempe.caption": {
+      "source": "Tempe mendoan with sweet soy sauce",
+      "text": "甘口しょうゆを添えたテンペ・ムンドアン",
+      "action": "translate"
+    },
+    "photo.kebaya.caption": {
+      "source": "Indonesian kebaya",
+      "text": "インドネシアのクバヤ",
+      "action": "translate"
     }
   }
 }
