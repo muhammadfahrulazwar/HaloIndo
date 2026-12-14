@@ -34220,6 +34220,3218 @@
       "source": "Draft a public correction with precise scope, a dated verified source and an update strategy that reaches readers without foregrounding the incorrect claim.",
       "text": "صغ تصحيحًا عامًا ذا نطاق دقيق ومصدر مؤرخ متحقق منه واستراتيجية تحديث تصل إلى القراء دون إبراز الادعاء الخاطئ.",
       "action": "translate"
+    },
+    "lesson.c1-09-01.title": {
+      "source": "Retaining voice while mediating accessible wording",
+      "text": "الحفاظ على صوت المتحدث عند تقديم صياغة سهلة الفهم",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.subtitle": {
+      "source": "Keep a regional phrase when its social or rhetorical effect matters and explain it without prejudice.",
+      "text": "أبقِ على التعبير الإقليمي حين يكون لأثره الاجتماعي أو البلاغي أهمية، واشرحه دون تحيز.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.0": {
+      "source": "The interviewee uses a regional expression conveying both respectful reluctance and appreciation. The standard equivalent I found captures only one nuance.",
+      "text": "يستخدم الشخص الذي أجرينا معه المقابلة تعبيراً إقليمياً يوحي في آنٍ واحد بالتحفظ احتراماً وبالتقدير. والمقابل المعياري الذي وجدته لا ينقل سوى أحد هذين المعنيين.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.1": {
+      "source": "If we replace the expression outright, readers may lose how the speaker positions themselves in relation to their interlocutor.",
+      "text": "إذا استبدلنا التعبير كلياً، فقد لا يدرك القراء كيف يحدد المتحدث موقعه في علاقته بمخاطبه.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.2": {
+      "source": "I can retain the original phrase, add a concise paraphrase, and describe its context without claiming every speaker from that region always uses it.",
+      "text": "يمكنني الإبقاء على العبارة الأصلية وإضافة صياغة موجزة لمعناها وشرح سياقها دون الادعاء بأن كل متحدث من تلك المنطقة يستخدمها دائماً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.3": {
+      "source": "Good. For general readers, keep the explanation near the expression rather than burying it in an endnote.",
+      "text": "جيد. ضع الشرح بجوار التعبير للقارئ العام كيلا يضيع في حاشية ختامية.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.0.title": {
+      "source": "Identity and context",
+      "text": "الهوية والسياق",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.0.body": {
+      "source": "Sungkan can carry deference, reluctance or social consideration. Attribute the interpretation to this interaction.",
+      "text": "قد تدل Sungkan على التوقير أو التحفظ أو مراعاة الآخرين. انسب التأويل إلى هذا التفاعل تحديداً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.1.title": {
+      "source": "Mediation choice",
+      "text": "اختيار أسلوب الوساطة",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.1.body": {
+      "source": "Mempertahankan … dan memberikan parafrasa preserves voice while helping a wider audience.",
+      "text": "تحافظ صيغة «Mempertahankan … dan memberikan parafrasa» على صوت المتحدث وتيسّر فهمه لجمهور أوسع.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.0": {
+      "source": "Respectful reluctance",
+      "text": "التحفظ احتراماً",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.1": {
+      "source": "Nuance",
+      "text": "دلالة دقيقة",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.2": {
+      "source": "Standard equivalent",
+      "text": "مقابل معياري",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.3": {
+      "source": "Interlocutor",
+      "text": "مخاطَب",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.4": {
+      "source": "Endnote",
+      "text": "حاشية ختامية",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.question": {
+      "source": "What might a plain replacement lose?",
+      "text": "ما الذي قد يضيع عند استبدال التعبير مباشرةً؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.0": {
+      "source": "The fact the interview was recorded.",
+      "text": "حقيقة أن المقابلة سُجّلت.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.1": {
+      "source": "The relationship conveyed by the speaker’s wording.",
+      "text": "العلاقة التي توحي بها صياغة المتحدث.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.2": {
+      "source": "Every piece of factual content in the interview.",
+      "text": "جميع المعلومات الواردة في المقابلة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.question": {
+      "source": "How can both accessibility and voice be kept?",
+      "text": "كيف نحافظ على سهولة الفهم وصوت المتحدث معاً؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.0": {
+      "source": "Replace it with a stereotype.",
+      "text": "باستبداله بصورة نمطية.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.1": {
+      "source": "Leave it unexplained in a general publication.",
+      "text": "بتركه بلا شرح في مطبوعة للجمهور العام.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.2": {
+      "source": "Retain the expression and explain it near the text.",
+      "text": "بالإبقاء عليه وشرحه بجوار النص.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.question": {
+      "source": "Which generalisation should be avoided?",
+      "text": "ما التعميم الذي ينبغي تجنبه؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.0": {
+      "source": "Every regional speaker uses this wording in the same way.",
+      "text": "كل متحدث من المنطقة يستخدم الصياغة بالطريقة نفسها.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.1": {
+      "source": "The expression carries nuance here.",
+      "text": "يحمل التعبير هنا دلالة دقيقة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.2": {
+      "source": "Some readers may need a paraphrase.",
+      "text": "قد يحتاج بعض القراء إلى إعادة صياغة للمعنى.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.question": {
+      "source": "Why explain where it appears?",
+      "text": "لماذا نشرح التعبير في موضعه؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.0": {
+      "source": "The single phrase proves the speaker’s entire identity.",
+      "text": "تثبت العبارة وحدها هوية المتحدث كاملةً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.1": {
+      "source": "Context helps readers recover its interactional meaning.",
+      "text": "يساعد السياق القراء على فهم دلالته في التفاعل.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.2": {
+      "source": "A dictionary gloss removes all ambiguity.",
+      "text": "يزيل التعريف المعجمي كل غموض.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.task": {
+      "source": "Prepare an annotated quotation with a regional phrase. Preserve the wording, explain both nuances and distinguish your contextual interpretation from a claim about a whole community.",
+      "text": "أعدّ اقتباساً مشروحاً يتضمن عبارة إقليمية. حافظ على صياغتها واشرح الدلالتين، وميّز بين تأويلك بحسب السياق وإطلاق حكم على مجتمع كامل.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.title": {
+      "source": "Negotiating an address term across settings",
+      "text": "اختيار صيغة المخاطبة بين سياقات مختلفة",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.subtitle": {
+      "source": "Evaluate a form of address using relationship and setting rather than a universal rule.",
+      "text": "قيّم صيغة المخاطبة في ضوء العلاقة والمقام دون افتراض قاعدة عامة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.0": {
+      "source": "At a customary forum, the host used a form of address marking the guest’s standing. In an informal workshop, the same guest asked to be called by their first name.",
+      "text": "في ملتقى يُقام وفق الأعراف المحلية، استخدم المضيف صيغة مخاطبة تدل على مكانة الضيف. وفي ورشة غير رسمية طلب الضيف نفسه أن يُنادى باسمه الأول.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.1": {
+      "source": "For newcomers this difference may be confusing. Does the first form become inappropriate after the guest states a preference?",
+      "text": "قد يربك هذا الفرق الوافدين الجدد. هل تصبح الصيغة الأولى غير ملائمة بعد أن يصرّح الضيف بما يفضله؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.2": {
+      "source": "Not necessarily. In the first forum, the form serves a ceremonial function. In the workshop, personal preference can reduce social distance.",
+      "text": "ليس بالضرورة. تؤدي الصيغة وظيفة مراسمية في الملتقى الأول. وفي الورشة، قد يساعد الأخذ بالتفضيل الشخصي على تقليل المسافة الاجتماعية.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.3": {
+      "source": "If the setting changes again, ask the preference and explain any conventions participants need to know.",
+      "text": "إذا تغيّر السياق مجدداً، فاسأل عن الصيغة المفضلة ووضّح الأعراف التي يحتاج المشاركون إلى معرفتها.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.0.title": {
+      "source": "Contextual value",
+      "text": "القيمة في السياق",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.0.body": {
+      "source": "Menjalankan fungsi seremonial explains a role within a particular setting. It does not impose it in another.",
+      "text": "توضح «Menjalankan fungsi seremonial» وظيفةً في مقام محدد دون أن تفرضها في مقام آخر.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.1.title": {
+      "source": "Respect personal preference",
+      "text": "احترام التفضيل الشخصي",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.1.body": {
+      "source": "Jarak sosial can be increased or reduced by language depending on the interaction.",
+      "text": "يمكن للغة أن تزيد Jarak sosial أو تقلله بحسب طبيعة التفاعل.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.0": {
+      "source": "Standing / status",
+      "text": "مكانة",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.1": {
+      "source": "Ceremonial",
+      "text": "مراسمي",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.2": {
+      "source": "Social distance",
+      "text": "المسافة الاجتماعية",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.3": {
+      "source": "Convention / procedure",
+      "text": "عرف أو إجراء",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.4": {
+      "source": "Form of address",
+      "text": "صيغة مخاطبة",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.question": {
+      "source": "What differs across settings?",
+      "text": "ما الذي يختلف بين المقامين؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.0": {
+      "source": "The person’s identity.",
+      "text": "هوية الشخص.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.1": {
+      "source": "Whether the person is a guest in either setting.",
+      "text": "كون الشخص ضيفاً في أي من المقامين.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.2": {
+      "source": "The purpose of the address term.",
+      "text": "الغرض من صيغة المخاطبة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.question": {
+      "source": "What may the ceremonial form show?",
+      "text": "إلامَ قد تشير الصيغة المراسمية؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.0": {
+      "source": "Standing in that specific forum.",
+      "text": "إلى مكانة الضيف في ذلك الملتقى تحديداً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.1": {
+      "source": "A requirement to use it everywhere.",
+      "text": "إلى وجوب استعمالها في كل مكان.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.2": {
+      "source": "An objection to being treated respectfully.",
+      "text": "إلى رفض المعاملة باحترام.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.question": {
+      "source": "What may the first name achieve?",
+      "text": "ما الأثر الذي قد يحققه استعمال الاسم الأول؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.0": {
+      "source": "Erase the earlier ceremonial setting.",
+      "text": "محو السياق المراسمي السابق.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.1": {
+      "source": "Reduce social distance in the workshop.",
+      "text": "تقليل المسافة الاجتماعية في الورشة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.2": {
+      "source": "Make other preferences irrelevant.",
+      "text": "جعل التفضيلات الأخرى غير ذات صلة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.question": {
+      "source": "What should happen when context changes?",
+      "text": "ما الذي ينبغي فعله عند تغيّر السياق؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.0": {
+      "source": "Always impose the first form.",
+      "text": "فرض الصيغة الأولى دائماً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.1": {
+      "source": "Prohibit discussion of address terms.",
+      "text": "حظر الحديث عن صيغ المخاطبة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.2": {
+      "source": "Ask the preference and clarify relevant conventions.",
+      "text": "السؤال عن التفضيل وتوضيح الأعراف ذات الصلة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.task": {
+      "source": "Analyse two forms of address for the same person. Explain each setting and role, propose a respectful clarification, and avoid treating either form as universally preferred.",
+      "text": "حلّل صيغتين لمخاطبة الشخص نفسه. اشرح مقام كل منهما ووظيفتها، واقترح طريقة مهذبة للاستفسار، وتجنّب التعامل مع أي منهما بوصفها المفضلة دائماً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.title": {
+      "source": "Plain language with technical precision",
+      "text": "لغة واضحة تحافظ على الدقة الاصطلاحية",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.subtitle": {
+      "source": "Adapt expert language for a public reader while preserving a term required for action.",
+      "text": "كيّف لغة الخبراء للقارئ العام مع الحفاظ على المصطلح اللازم لاتخاذ الإجراء.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.0": {
+      "source": "The guide says applicants can submit an administrative objection within the period stated in the letter. A general reader may not know what action that means.",
+      "text": "يذكر الدليل أن بإمكان مقدّمي الطلبات تقديم اعتراض إداري خلال المدة المحددة في الخطاب. وقد لا يعرف القارئ العام ما يعنيه هذا الإجراء.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.1": {
+      "source": "Removing the official term entirely could make it hard to find the form that uses it.",
+      "text": "حذف المصطلح الرسمي كلياً قد يصعّب العثور على النموذج الذي يستخدمه.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.2": {
+      "source": "We can keep “administrative objection” and immediately explain it as a request to review a decision. Then put the first action in a short sentence.",
+      "text": "يمكننا الإبقاء على «اعتراض إداري» وشرحه فوراً بأنه طلب مراجعة قرار. ثم نبيّن الخطوة الأولى في جملة قصيرة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.3": {
+      "source": "Make sure the paraphrase does not add rights or deadlines that are not stated. Direct readers back to their letter for applicable details.",
+      "text": "تأكد من أن إعادة الصياغة لا تضيف حقوقاً أو مواعيد غير مذكورة. أحِل القراء إلى الخطاب الذي تلقّوه لمعرفة التفاصيل المنطبقة عليهم.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.0.title": {
+      "source": "Bridge a specialist term",
+      "text": "شرح المصطلح التخصصي",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.0.body": {
+      "source": "Istilah resmi plus a nearby explanation makes it recognisable on forms and understandable in prose.",
+      "text": "إيراد Istilah resmi بجوار الشرح يساعد على التعرّف إليه في النماذج وفهمه في النص.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.1.title": {
+      "source": "Keep operational limits",
+      "text": "الحفاظ على حدود الإجراء",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.1.body": {
+      "source": "Yang tercantum constrains the paraphrase to the source. Rincian yang berlaku may be case-specific.",
+      "text": "تقيّد «Yang tercantum» إعادة الصياغة بما ورد في المصدر. وقد تختلف «Rincian yang berlaku» من حالة إلى أخرى.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.0": {
+      "source": "Applicant",
+      "text": "مقدّم الطلب",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.1": {
+      "source": "Administrative objection",
+      "text": "اعتراض إداري",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.2": {
+      "source": "Review",
+      "text": "مراجعة",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.3": {
+      "source": "Deadline",
+      "text": "موعد نهائي",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.4": {
+      "source": "Stated / listed",
+      "text": "مذكور أو مدرج",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.question": {
+      "source": "Why retain the official term?",
+      "text": "لماذا نُبقي على المصطلح الرسمي؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.0": {
+      "source": "It helps readers identify the matching form.",
+      "text": "يساعد القراء على التعرّف إلى النموذج المعنيّ.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.1": {
+      "source": "The term is already familiar to all readers.",
+      "text": "المصطلح مألوف أصلاً لجميع القراء.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.2": {
+      "source": "Every alternative expression has a different deadline.",
+      "text": "لكل تعبير بديل موعد نهائي مختلف.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.question": {
+      "source": "What does the explanation add?",
+      "text": "ماذا يضيف الشرح؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.0": {
+      "source": "A new right to unlimited review.",
+      "text": "حقاً جديداً في مراجعة غير محدودة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.1": {
+      "source": "The practical meaning of the request.",
+      "text": "المعنى العملي للطلب.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.2": {
+      "source": "A single deadline for every letter.",
+      "text": "موعداً نهائياً واحداً لجميع الخطابات.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.question": {
+      "source": "What should come after the explanation?",
+      "text": "ماذا ينبغي أن يأتي بعد الشرح؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.0": {
+      "source": "Several unfamiliar synonyms.",
+      "text": "عدة مرادفات غير مألوفة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.1": {
+      "source": "The entire legal background in one sentence.",
+      "text": "الخلفية القانونية كاملةً في جملة واحدة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.2": {
+      "source": "A clear first action.",
+      "text": "خطوة أولى واضحة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.question": {
+      "source": "Where should readers check applicable details?",
+      "text": "أين يتحقق القراء من التفاصيل المنطبقة عليهم؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.0": {
+      "source": "Their own decision letter.",
+      "text": "في الخطاب الذي أُبلغوا فيه بالقرار.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.1": {
+      "source": "An inferred generic deadline.",
+      "text": "في موعد عام مستنتَج.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.2": {
+      "source": "A comment by an unidentified reader.",
+      "text": "في تعليق لقارئ مجهول.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.task": {
+      "source": "Produce expert and plain-language versions of a fictional instruction. Keep one official term searchable, preserve the source conditions, and test whether an inexperienced reader can identify the first action.",
+      "text": "اكتب نسختين من تعليمة افتراضية، إحداهما للخبراء والأخرى بلغة واضحة. أبقِ على مصطلح رسمي يسهل البحث عنه، وحافظ على شروط المصدر، واختبر ما إذا كان قارئ قليل الخبرة يستطيع تحديد الخطوة الأولى.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.title": {
+      "source": "Describing variation without stigma",
+      "text": "وصف التنوع اللغوي دون وصم",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.subtitle": {
+      "source": "Compare styles of Indonesian without treating one community’s usage as a measure of intelligence.",
+      "text": "قارن بين أساليب الإندونيسية دون اتخاذ استعمال جماعة بعينها مقياساً للذكاء.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.0": {
+      "source": "The report describes students’ conversational variety as lower quality because it differs from the language of school assignments.",
+      "text": "يصف التقرير أسلوب الطلاب في المحادثة بأنه أقل جودة لأنه يختلف عن اللغة المستخدمة في الواجبات المدرسية.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.1": {
+      "source": "The difference may instead reflect the ability to adapt style to an interlocutor. What can be examined is how appropriate each variety is for a given purpose.",
+      "text": "قد يعكس هذا الاختلاف القدرة على تكييف الأسلوب بحسب المخاطَب. ويمكن دراسة مدى ملاءمة كل أسلوب لغرض محدد.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.2": {
+      "source": "So we explain that academic writing requires certain conventions, while recognising that familiar speech has a different social function.",
+      "text": "إذن نوضّح أن الكتابة الأكاديمية تقتضي مراعاة أعراف معينة، ونقرّ بأن الحديث المألوف يؤدي وظيفة اجتماعية مختلفة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.3": {
+      "source": "Yes. Use examples from explicit contexts and avoid treating variation as evidence about a person’s reasoning ability.",
+      "text": "نعم. استخدم أمثلةً واضحة السياقات وتجنّب اتخاذ التنوع اللغوي دليلاً على قدرة المرء على الاستدلال.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.0.title": {
+      "source": "Appropriateness",
+      "text": "الملاءمة",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.0.body": {
+      "source": "Sesuai untuk tujuan tertentu compares fit to a context rather than ranking communities.",
+      "text": "عبارة «Sesuai untuk tujuan tertentu» تقيس الملاءمة للسياق دون ترتيب الجماعات في مراتب.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.1.title": {
+      "source": "From observation to judgment",
+      "text": "من الملاحظة إلى الحكم",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.1.body": {
+      "source": "Berbeda is descriptive. Kurang bermutu is evaluative and requires an explicit criterion.",
+      "text": "تعبير Berbeda وصفي. أما «Kurang bermutu» فتعبير تقييمي يتطلب معياراً صريحاً.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.0": {
+      "source": "Familiar register",
+      "text": "أسلوب مألوف",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.1": {
+      "source": "Lower quality",
+      "text": "أقل جودة",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.2": {
+      "source": "To adapt style",
+      "text": "تكييف الأسلوب",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.3": {
+      "source": "Convention",
+      "text": "عرف",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.4": {
+      "source": "Social function",
+      "text": "وظيفة اجتماعية",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.question": {
+      "source": "What is wrong with the report’s inference?",
+      "text": "أين الخلل في استنتاج التقرير؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.0": {
+      "source": "It acknowledges more than one variety.",
+      "text": "يقرّ بوجود أكثر من أسلوب.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.1": {
+      "source": "It treats difference as evidence of inferior quality.",
+      "text": "يعدّ الاختلاف دليلاً على تدنّي الجودة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.2": {
+      "source": "It cites examples from school.",
+      "text": "يستشهد بأمثلة من المدرسة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.question": {
+      "source": "What alternative is proposed?",
+      "text": "ما البديل المقترح؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.0": {
+      "source": "Ban conversational styles everywhere.",
+      "text": "حظر أساليب المحادثة في كل مكان.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.1": {
+      "source": "Make academic writing unstructured.",
+      "text": "جعل الكتابة الأكاديمية بلا بنية.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.2": {
+      "source": "Assess appropriateness for particular communicative purposes.",
+      "text": "تقييم الملاءمة لأغراض تواصلية محددة.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.question": {
+      "source": "What can shifts in style demonstrate?",
+      "text": "ماذا يمكن أن تُظهر التحولات في الأسلوب؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.0": {
+      "source": "Adaptation to interlocutors and contexts.",
+      "text": "التكيّف مع المخاطَبين والسياقات.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.1": {
+      "source": "A proven loss of reasoning ability.",
+      "text": "فقداناً مثبتاً للقدرة على الاستدلال.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.2": {
+      "source": "A fixed hierarchy of communities.",
+      "text": "تراتبية ثابتة للجماعات.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.question": {
+      "source": "What should a fair analysis include?",
+      "text": "ماذا ينبغي أن يتضمن التحليل المنصف؟",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.0": {
+      "source": "Only judgments about speakers’ intelligence.",
+      "text": "أحكاماً على ذكاء المتحدثين فحسب.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.1": {
+      "source": "Contexts, criteria and examples of functions.",
+      "text": "السياقات والمعايير وأمثلة توضح الوظائف.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.2": {
+      "source": "One unchanging standard for all interactions.",
+      "text": "معياراً ثابتاً لكل التفاعلات.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.task": {
+      "source": "Write a balanced analysis of two varieties used by the same speaker. Compare their functions, state criteria for appropriateness and revise one stigmatising generalisation.",
+      "text": "اكتب تحليلاً متوازناً لأسلوبين يستعملهما المتحدث نفسه. قارن بين وظيفتيهما وحدد معايير الملاءمة وأعد صياغة تعميم وصمي واحد.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.title": {
+      "source": "Synthesizing conflicting evidence for a committee",
+      "text": "توليف أدلة متعارضة لرفعها إلى لجنة",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.subtitle": {
+      "source": "Integrate two measures and note a possible trade-off without erasing disagreement.",
+      "text": "اجمع بين مقياسين وأشر إلى مفاضلة محتملة مع إبراز مواضع الاختلاف.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.dialogue.0": {
+      "source": "Phone records show shorter waits, whereas the visitor survey reports more people repeating requests. Both cover the same period.",
+      "text": "تُظهر سجلات الهاتف تقلص مدة الانتظار، بينما يفيد استطلاع الزوار بأن عدداً أكبر منهم يكررون طلباتهم. ويغطي المصدران الفترة نفسها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.dialogue.1": {
+      "source": "Initial handling may have become faster while full resolution requires more contacts. That remains a hypothesis to test.",
+      "text": "قد تكون المعالجة الأولية أسرع بينما يتطلب الحل الكامل مزيداً من الاتصالات. وتظل هذه فرضية تحتاج إلى اختبار.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.dialogue.2": {
+      "source": "My briefing will separate initial access from resolution and describe how to trace repeat contacts for the same case.",
+      "text": "سأميّز في الإحاطة بين الوصول الأولي والحل، وأبيّن كيفية تتبّع الاتصالات المتكررة المتعلقة بالحالة نفسها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.dialogue.3": {
+      "source": "End with what is known, what remains unknown, and the decision that should wait until tracing results are available.",
+      "text": "اختم ببيان ما نعرفه وما يبقى مجهولاً والقرار الذي ينبغي تأجيله حتى تظهر نتائج التتبّع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.notes.0.title": {
+      "source": "Cross-source synthesis",
+      "text": "توليف المعلومات من مصادر متعددة",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.notes.0.body": {
+      "source": "Sedangkan contrasts outcomes that can coexist. Jangan compress access and resolution into one undefined quality score.",
+      "text": "تُبرز Sedangkan الفرق بين نتائج يمكن أن تجتمع. استعمل Jangan للتحذير من اختزال الوصول والحل في درجة واحدة للجودة بلا تعريف.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.notes.1.title": {
+      "source": "Conditional judgment",
+      "text": "حكم مشروط",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.notes.1.body": {
+      "source": "Masih hipotesis keeps mechanism distinct from result. Sampai … tersedia marks a proportionate decision gate.",
+      "text": "تُبقي «Masih hipotesis» الآلية المحتملة منفصلة عن النتيجة. وتشير «Sampai … tersedia» إلى شرط متناسب لتوقيت اتخاذ القرار.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.words.0": {
+      "source": "Sequence of contacts",
+      "text": "تسلسل الاتصالات",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.words.1": {
+      "source": "Initial access",
+      "text": "الوصول الأولي",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.words.2": {
+      "source": "Full resolution",
+      "text": "الحل الكامل",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.words.3": {
+      "source": "Hypothesis",
+      "text": "فرضية",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.words.4": {
+      "source": "Tracing",
+      "text": "تتبّع",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.0.question": {
+      "source": "Which measures differ?",
+      "text": "ما المقياسان المختلفان؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.0.option.0": {
+      "source": "Two identical reports of waiting time.",
+      "text": "تقريران متطابقان عن مدة الانتظار.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.0.option.1": {
+      "source": "Cost per passenger and vehicle age.",
+      "text": "تكلفة الراكب الواحد وعمر المركبة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.0.option.2": {
+      "source": "Waiting time and repeat requests.",
+      "text": "مدة الانتظار وتكرار الطلبات.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.1.question": {
+      "source": "What remains hypothetical?",
+      "text": "ما الذي لا يزال فرضية؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.1.option.0": {
+      "source": "That faster initial handling may contribute to more contacts.",
+      "text": "أن سرعة المعالجة الأولية قد تسهم في زيادة الاتصالات.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.1.option.1": {
+      "source": "That the two reports cover the same period.",
+      "text": "أن التقريرين يغطيان الفترة نفسها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.1.option.2": {
+      "source": "That the survey describes repeat requests.",
+      "text": "أن الاستطلاع يصف طلبات متكررة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.2.question": {
+      "source": "What would test the mechanism?",
+      "text": "ما الذي قد يختبر الآلية المحتملة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.2.option.0": {
+      "source": "Ignore cases that needed follow-up.",
+      "text": "تجاهل الحالات التي احتاجت إلى متابعة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.2.option.1": {
+      "source": "Trace repeated contacts at case level.",
+      "text": "تتبّع الاتصالات المتكررة على مستوى كل حالة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.2.option.2": {
+      "source": "Compare the popularity of both reports.",
+      "text": "مقارنة رواج التقريرين.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.3.question": {
+      "source": "What should the briefing distinguish?",
+      "text": "بين أي أمور يجب أن تميّز الإحاطة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.3.option.0": {
+      "source": "A certain cause and a guaranteed solution.",
+      "text": "سبب مؤكد وحل مضمون.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.3.option.1": {
+      "source": "Positive evidence only.",
+      "text": "الأدلة الإيجابية وحدها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.quiz.3.option.2": {
+      "source": "Known outcomes, uncertainty and the decision to defer.",
+      "text": "النتائج المعروفة وما يظل غير مؤكد والقرار المؤجّل.",
+      "action": "translate"
+    },
+    "lesson.c1-10-01.task": {
+      "source": "Write a 200-word committee briefing synthesising two sources. Attribute each measure, qualify the possible mechanism, and state what evidence a later decision requires.",
+      "text": "اكتب إحاطة من 200 كلمة للجنة تجمع فيها نتائج مصدرين. انسب كل مقياس إلى مصدره، وبيّن أن الآلية المحتملة غير مؤكدة، وحدد الأدلة اللازمة للقرار اللاحق.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.title": {
+      "source": "Defending a conditional public policy",
+      "text": "الدفاع عن سياسة عامة مشروطة",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.subtitle": {
+      "source": "Recognise an equity objection and build revision thresholds into a proposal.",
+      "text": "اعترف بالاعتراض المتعلق بالإنصاف وأدرج في المقترح حدوداً تستدعي مراجعته.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.dialogue.0": {
+      "source": "The initial policy proposes online registration as the default. Record-keeping might become more efficient, but residents with limited connectivity could lose access.",
+      "text": "تقترح السياسة الأولية اعتماد التسجيل عبر الإنترنت طريقةً افتراضية. وقد تصبح إدارة السجلات أكفأ، لكن بعض السكان قد يفقدون إمكانية الاستفادة بسبب ضعف اتصالهم بالإنترنت.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.dialogue.1": {
+      "source": "In-person assistance should remain. However, if queues are long, merely having that option does not establish equitable access.",
+      "text": "ينبغي استمرار تقديم المساعدة حضورياً. لكن إذا طالت الطوابير، فمجرد وجود هذا الخيار لا يكفل تكافؤ الوصول.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.dialogue.2": {
+      "source": "I propose a limited trial measuring time and completion by channel. If the gap exceeds an agreed threshold, full rollout will wait.",
+      "text": "أقترح تجربة محدودة تقيس الوقت ومعدل إتمام التسجيل لكل قناة. وإذا تجاوز الفارق حداً متفقاً عليه فسيتأخر التنفيذ الكامل.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.dialogue.3": {
+      "source": "In the presentation, say who sets that threshold and how residents’ experiences are gathered.",
+      "text": "وضّح في العرض من يحدد ذلك الحد وكيف تُجمع تجارب السكان.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.notes.0.title": {
+      "source": "Concession with an equity condition",
+      "text": "الإقرار بالاعتراض مع اشتراط الإنصاف",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.notes.0.body": {
+      "source": "Namun introduces a requirement beyond nominal availability. Tidak cukup … mengatakan challenges a conclusion.",
+      "text": "تمهّد Namun لشرط يتجاوز مجرد وجود الخيار. وتشكك صيغة «Tidak cukup … mengatakan» في كفاية ما يدعم الاستنتاج.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.notes.1.title": {
+      "source": "Decision threshold",
+      "text": "الحد الذي يُبنى عليه القرار",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.notes.1.body": {
+      "source": "Melewati ambang names a rule for reconsidering. Preserve who decides and whose evidence counts.",
+      "text": "تحدد «Melewati ambang» قاعدة لإعادة النظر. وضّح من يقرر والأدلة التي يؤخذ بها ومَن يقدمها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.words.0": {
+      "source": "Online registration",
+      "text": "التسجيل عبر الإنترنت",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.words.1": {
+      "source": "Equitable / equal",
+      "text": "منصف أو متكافئ",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.words.2": {
+      "source": "Support channel",
+      "text": "قناة الدعم",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.words.3": {
+      "source": "Completion rate",
+      "text": "معدل الإتمام",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.words.4": {
+      "source": "Threshold",
+      "text": "حد",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.0.question": {
+      "source": "What objection remains even with an in-person desk?",
+      "text": "ما الاعتراض الذي يبقى قائماً حتى مع وجود مكتب للمساعدة الحضورية؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.0.option.0": {
+      "source": "Queues may make that option substantially less accessible.",
+      "text": "قد تجعل الطوابير هذا الخيار أصعب استخداماً بكثير.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.0.option.1": {
+      "source": "Every resident will use the online route.",
+      "text": "سيستخدم جميع السكان طريقة التسجيل عبر الإنترنت.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.0.option.2": {
+      "source": "The desk proves equitable access in all cases.",
+      "text": "يثبت وجود المكتب تكافؤ الوصول في كل الحالات.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.1.question": {
+      "source": "What does the trial compare?",
+      "text": "ماذا تقارن التجربة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.1.option.0": {
+      "source": "Only total logins.",
+      "text": "إجمالي عدد عمليات تسجيل الدخول وحده.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.1.option.1": {
+      "source": "Time and completion by channel.",
+      "text": "الوقت ومعدل الإتمام لكل قناة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.1.option.2": {
+      "source": "Only costs with no access measures.",
+      "text": "التكاليف وحدها بلا مقاييس للوصول.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.2.question": {
+      "source": "What delays full adoption?",
+      "text": "ما الذي يؤخر الاعتماد الكامل؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.2.option.0": {
+      "source": "Any attendance at the support desk.",
+      "text": "أي حضور في مكتب الدعم.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.2.option.1": {
+      "source": "An early draft of the proposal.",
+      "text": "مسودة أولية للمقترح.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.2.option.2": {
+      "source": "A gap beyond the agreed threshold.",
+      "text": "فارق أكبر من الحد المتفق عليه.",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.3.question": {
+      "source": "What process question should be addressed?",
+      "text": "ما السؤال المتعلق بالإجراءات الذي ينبغي تناوله؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.3.option.0": {
+      "source": "Who sets criteria and how resident input is collected.",
+      "text": "من يضع المعايير وكيف تُجمع آراء السكان؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.3.option.1": {
+      "source": "How to remove the need for evaluation.",
+      "text": "كيف نلغي الحاجة إلى التقييم؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.quiz.3.option.2": {
+      "source": "Which channel sounds best in publicity.",
+      "text": "أي قناة تبدو أفضل في المواد الدعائية؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-02.task": {
+      "source": "Deliver a three-minute defense of a conditional policy. State the best counterargument, an equity safeguard, two metrics and a rule for delaying or revising implementation.",
+      "text": "قدّم دفاعاً مدته ثلاث دقائق عن سياسة مشروطة. اذكر أقوى حجة مضادة، وضمانة للإنصاف، ومقياسين، وقاعدة لتأجيل التنفيذ أو تعديله.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.title": {
+      "source": "One report, two levels of certainty",
+      "text": "تقرير واحد ومستويان من اليقين",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.subtitle": {
+      "source": "Adapt technical findings for specialists and the public while retaining a material caveat.",
+      "text": "كيّف النتائج الفنية للمتخصصين والجمهور مع الإبقاء على تحفظ جوهري.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.dialogue.0": {
+      "source": "The technical memo says results from two districts look promising, but cannot yet be applied directly to other districts.",
+      "text": "تذكر المذكرة الفنية أن نتائج منطقتين تبدو واعدة، لكن لا يمكن بعد تطبيقها مباشرة على مناطق أخرى.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.dialogue.1": {
+      "source": "For the public summary I can omit detailed tables. But should we still specify the number of districts and the limit on applicability?",
+      "text": "يمكنني حذف الجداول المفصلة من الملخص العام. لكن هل ينبغي أن نحدد عدد المناطق وحدود انطباق النتائج؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.dialogue.2": {
+      "source": "Yes. Change how uncertainty is explained while preserving the uncertainty itself. Public readers still need to know that only two districts were tested.",
+      "text": "نعم. غيّر طريقة شرح عدم اليقين مع الحفاظ عليه. ما زال الجمهور بحاجة إلى معرفة أن الاختبار اقتصر على منطقتين.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.dialogue.3": {
+      "source": "I will add a concrete example of why other districts might differ, then link the memo for readers who want the method.",
+      "text": "سأضيف مثالاً ملموساً يوضح سبب احتمال اختلاف مناطق أخرى، ثم أضع رابط المذكرة لمن يرغب في معرفة المنهجية.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.notes.0.title": {
+      "source": "Register and certainty",
+      "text": "مستوى اللغة واليقين",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.notes.0.body": {
+      "source": "Ketidakpastian is part of the finding. Simplification can remove method detail without altering evidentiary scope.",
+      "text": "تشكل Ketidakpastian جزءاً من النتيجة. ويمكن للتبسيط حذف تفاصيل المنهج دون تغيير نطاق الأدلة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.notes.1.title": {
+      "source": "Transparency",
+      "text": "الشفافية",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.notes.1.body": {
+      "source": "Menautkan memo provides access to methods, while the public version still states the key caveat.",
+      "text": "تتيح «Menautkan memo» الاطلاع على المنهجية، فيما تُبقي النسخة العامة على التحفظ الأساسي.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.words.0": {
+      "source": "Scope of applicability",
+      "text": "نطاق الانطباق",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.words.1": {
+      "source": "Promising",
+      "text": "واعد",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.words.2": {
+      "source": "Detailed table",
+      "text": "جدول مفصل",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.words.3": {
+      "source": "Uncertainty",
+      "text": "عدم اليقين",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.words.4": {
+      "source": "To link",
+      "text": "إدراج رابط",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.0.question": {
+      "source": "What must survive the rewrite?",
+      "text": "ما الذي يجب أن يبقى بعد إعادة الصياغة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.0.option.0": {
+      "source": "Every row of the technical table.",
+      "text": "كل صف من الجدول الفني.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.0.option.1": {
+      "source": "Evidence from only two districts and limited transferability.",
+      "text": "اقتصار الأدلة على منطقتين ومحدودية تعميمها.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.0.option.2": {
+      "source": "A claim that all districts benefit.",
+      "text": "ادعاء استفادة جميع المناطق.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.1.question": {
+      "source": "What can reasonably change?",
+      "text": "ما الذي يمكن تغييره بصورة معقولة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.1.option.0": {
+      "source": "The amount of uncertainty supported by evidence.",
+      "text": "درجة عدم اليقين المستندة إلى الأدلة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.1.option.1": {
+      "source": "The number of districts in the trial.",
+      "text": "عدد المناطق المشاركة في التجربة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.1.option.2": {
+      "source": "Detail and register used to explain uncertainty.",
+      "text": "مقدار التفصيل ومستوى اللغة المستخدمان لشرح عدم اليقين.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.2.question": {
+      "source": "Why link the memo?",
+      "text": "لماذا نضع رابط المذكرة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.2.option.0": {
+      "source": "For readers seeking the underlying method.",
+      "text": "للقراء المهتمين بالمنهجية.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.2.option.1": {
+      "source": "To excuse omitting all public caveats.",
+      "text": "لتبرير حذف كل التحفظات من الملخص العام.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.2.option.2": {
+      "source": "To certify a wider rollout.",
+      "text": "لإقرار تطبيق أوسع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.3.question": {
+      "source": "Which public wording is faithful?",
+      "text": "أي صياغة للجمهور تحافظ على المعنى الأصلي؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-03.quiz.3.option.0": {
+      "source": "Hasilnya terbukti berlaku di semua kawasan.",
+      "text": "Hasilnya terbukti berlaku di semua kawasan.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c1-10-03.quiz.3.option.1": {
+      "source": "Di dua kawasan uji, hasilnya menjanjikan. Kawasan lain masih perlu diuji.",
+      "text": "Di dua kawasan uji, hasilnya menjanjikan. Kawasan lain masih perlu diuji.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c1-10-03.quiz.3.option.2": {
+      "source": "Sudah pasti tidak akan berguna di tempat lain.",
+      "text": "Sudah pasti tidak akan berguna di tempat lain.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c1-10-03.task": {
+      "source": "Write paired technical and public summaries. Maintain the same claim, scope and caveat, and explain two language choices you changed for the second audience.",
+      "text": "اكتب ملخصين متوازيين، أحدهما فنّي والآخر للجمهور. حافظ على الادعاء والنطاق والتحفظ، واشرح خيارين لغويين غيّرتهما لملاءمة الجمهور الثاني.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.title": {
+      "source": "Revising a decision after a challenge",
+      "text": "مراجعة القرار بعد الاعتراض عليه",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.subtitle": {
+      "source": "Present a defensible recommendation, reconsider one premise and close with a revised decision.",
+      "text": "اعرض توصية قابلة للدفاع عنها، وأعد النظر في إحدى مقدماتها، واختم بقرار منقح.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.dialogue.0": {
+      "source": "I recommend extending hours because waiting lists have grown, especially at month-end. I originally assumed the growth occurred in every branch.",
+      "text": "أوصي بتمديد ساعات العمل لأن قوائم الانتظار طالت، ولا سيما في نهاية الشهر. وقد افترضت في البداية أن الزيادة حدثت في كل الفروع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.dialogue.1": {
+      "source": "Data sent this morning show growth at only two branches, one of which closed temporarily. Does that change your recommendation?",
+      "text": "تُظهر البيانات التي وردت اليوم صباحاً زيادةً في فرعين فقط، أحدهما أغلق مؤقتاً. هل يغير ذلك توصيتك؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.dialogue.2": {
+      "source": "Yes. I will narrow the proposal to a trial at the branch that stayed open and saw growth. For the branch that closed, we should check whether its waiting list returns to normal.",
+      "text": "نعم. سأقصر المقترح على تجربة في الفرع الذي ظل مفتوحاً وشهد زيادة. وأما الفرع الذي أغلق، فعلينا أن نتحقق مما إذا كانت قائمة الانتظار تعود فيه إلى مستواها المعتاد.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.dialogue.3": {
+      "source": "Close the presentation by explaining the changed premise, the new evidence behind the change, and when both branches will be reviewed.",
+      "text": "اختم العرض بتوضيح الافتراض الذي تغير، والأدلة الجديدة التي دفعت إلى تغييره، وموعد مراجعة حال الفرعين.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.notes.0.title": {
+      "source": "Visible revision",
+      "text": "إظهار المراجعة بوضوح",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.notes.0.body": {
+      "source": "Semula … lalu … makes a prior assumption and revision explicit. Mempersempit usulan adjusts the scope to fit evidence.",
+      "text": "تظهر صيغة «Semula … lalu …» الافتراض السابق وما طرأ عليه من مراجعة. وتضيّق «Mempersempit usulan» نطاق المقترح ليلائم الأدلة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.notes.1.title": {
+      "source": "Keep comparators separate",
+      "text": "الفصل بين الحالات محل المقارنة",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.notes.1.body": {
+      "source": "Sempat tutup names an alternative explanation that needs its own follow-up.",
+      "text": "تشير «Sempat tutup» إلى تفسير بديل يحتاج إلى متابعة خاصة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.words.0": {
+      "source": "To narrow",
+      "text": "تضييق النطاق",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.words.1": {
+      "source": "Premise",
+      "text": "افتراض تقوم عليه الحجة",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.words.2": {
+      "source": "Was closed for a time",
+      "text": "أُغلق لفترة",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.words.3": {
+      "source": "To return to normal",
+      "text": "العودة إلى الوضع المعتاد",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.words.4": {
+      "source": "Reviewed again",
+      "text": "خضع للمراجعة مرة أخرى",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.0.question": {
+      "source": "Which premise changed?",
+      "text": "أي افتراض تغير؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.0.option.0": {
+      "source": "No waiting lists existed anywhere.",
+      "text": "لم تكن هناك قوائم انتظار في أي مكان.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.0.option.1": {
+      "source": "Every branch had shut down.",
+      "text": "أغلقت جميع الفروع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.0.option.2": {
+      "source": "Growth was assumed to occur in all branches.",
+      "text": "كان يُفترض أن الزيادة حدثت في جميع الفروع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.1.question": {
+      "source": "Why treat the closed branch separately?",
+      "text": "لماذا يُعالج وضع الفرع الذي أغلق على حدة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.1.option.0": {
+      "source": "Closure is a plausible alternative reason for its backlog.",
+      "text": "قد يكون الإغلاق سبباً بديلاً لتراكم الطلبات فيه.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.1.option.1": {
+      "source": "It must have no backlog.",
+      "text": "من المؤكد أنه لا توجد فيه طلبات متراكمة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.1.option.2": {
+      "source": "Its data are guaranteed to match the open branch.",
+      "text": "ستتطابق بياناته حتماً مع بيانات الفرع المفتوح.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.2.question": {
+      "source": "What is the revised recommendation?",
+      "text": "ما التوصية المنقحة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.2.option.0": {
+      "source": "Extend hours equally in every branch immediately.",
+      "text": "تمديد ساعات العمل بالتساوي فوراً في كافة الفروع.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.2.option.1": {
+      "source": "A targeted trial at the still-open branch with growth.",
+      "text": "إجراء تجربة محددة في الفرع الذي بقي مفتوحاً وشهد زيادة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.2.option.2": {
+      "source": "Eliminate all waiting lists from reporting.",
+      "text": "حذف كل قوائم الانتظار من التقارير.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.3.question": {
+      "source": "What makes the revised close accountable?",
+      "text": "ما الذي يجعل الخاتمة المنقحة قابلة للمساءلة؟",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.3.option.0": {
+      "source": "Hiding the original assumption.",
+      "text": "إخفاء الافتراض الأصلي.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.3.option.1": {
+      "source": "Repeating the original recommendation verbatim.",
+      "text": "تكرار التوصية الأصلية حرفياً.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.quiz.3.option.2": {
+      "source": "Naming changed evidence, altered scope and follow-up points.",
+      "text": "توضيح الدليل الجديد والنطاق المعدّل ونقاط المتابعة.",
+      "action": "translate"
+    },
+    "lesson.c1-10-04.task": {
+      "source": "Present a three-minute recommendation and respond to a new finding. Record the changed premise, revised decision, and two distinct follow-up actions with dates.",
+      "text": "اعرض توصية في ثلاث دقائق وردّ على نتيجة جديدة. دوّن الافتراض المتغيّر والقرار المنقّح وإجراءين مختلفين للمتابعة مع مواعيدهما.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.title": {
+      "source": "The force behind an idiom",
+      "text": "القوة الدلالية وراء التعبير الاصطلاحي",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.subtitle": {
+      "source": "Distinguish an accusation of misplaced effort from a neutral description of effort.",
+      "text": "ميّز بين انتقاد الجهد الموجّه إلى غير موضعه ووصف الجهد بعبارات محايدة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.dialogue.0": {
+      "source": "The chair likened the extra meeting to fixing a leaking roof by painting the wall. She was not belittling the team’s work but questioning what the remedy targets.",
+      "text": "شبّهت رئيسة الاجتماع عقد اجتماع إضافي بإصلاح سقف يسرّب الماء عن طريق طلاء الجدار. كانت تتساءل عن المشكلة التي يستهدفها الحل، ولم تكن تقلل من شأن عمل الفريق.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.dialogue.1": {
+      "source": "If I render it as wasting time, does a criticism of the wrong target not become a judgment on the entire activity?",
+      "text": "إذا ترجمتها بـ«إضاعة الوقت»، أفلا يحوّل ذلك نقد الهدف الخاطئ إلى حكم على النشاط برمته؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.dialogue.2": {
+      "source": "Exactly. The expression implies that visible work may not address the root cause; it could still have other benefits.",
+      "text": "بالضبط. يوحي التعبير بأن العمل الظاهر قد لا يعالج السبب الجذري، مع احتمال أن يحقق منافع أخرى.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.dialogue.3": {
+      "source": "I will use an equivalent that preserves the contrast between symptom and cause rather than add condemnation the speaker did not express.",
+      "text": "سأستخدم مقابلاً يحافظ على الفرق بين العَرَض والسبب دون إضافة إدانة لم تعبر عنها المتحدثة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.notes.0.title": {
+      "source": "Scope of criticism",
+      "text": "نطاق النقد",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.notes.0.body": {
+      "source": "Melainkan redirects the objection from effort to relevance. An image can carry a judgment narrower than a general negative verdict.",
+      "text": "تحوّل Melainkan الاعتراض من الجهد إلى صلته بالمشكلة. وقد تحمل الصورة المجازية حكماً أضيق من التقييم السلبي العام.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.notes.1.title": {
+      "source": "Pragmatic equivalence",
+      "text": "التكافؤ التداولي",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.notes.1.body": {
+      "source": "Pangkal persoalan names the underlying cause. Preserve what the idiom targets and its degree of hostility.",
+      "text": "تشير «Pangkal persoalan» إلى السبب الكامن. حافظ على الهدف الذي ينقده التعبير وعلى درجة حدته.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.words.0": {
+      "source": "Root of the problem",
+      "text": "جذر المشكلة",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.words.1": {
+      "source": "Misalignment of the target",
+      "text": "عدم توجيه الجهد إلى الهدف الصحيح",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.words.2": {
+      "source": "To belittle",
+      "text": "التقليل من الشأن",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.words.3": {
+      "source": "Condemnation",
+      "text": "إدانة",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.words.4": {
+      "source": "To address the root",
+      "text": "معالجة السبب من جذوره",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.0.question": {
+      "source": "What is criticised?",
+      "text": "ما موضع النقد؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.0.option.0": {
+      "source": "The team is incapable of useful work.",
+      "text": "الفريق عاجز عن إنجاز عمل مفيد.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.0.option.1": {
+      "source": "Every additional meeting is pointless.",
+      "text": "كل اجتماع إضافي عديم الجدوى.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.0.option.2": {
+      "source": "The remedy targets the wrong problem.",
+      "text": "يستهدف الحل مشكلة غير المشكلة المقصودة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.1.question": {
+      "source": "What would “wasting time” lose?",
+      "text": "ماذا تُغفل صياغة «إضاعة الوقت»؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.1.option.0": {
+      "source": "The symptom-versus-cause distinction.",
+      "text": "الفرق بين العَرَض والسبب.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.1.option.1": {
+      "source": "The negative evaluation alone.",
+      "text": "التقييم السلبي وحده.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.1.option.2": {
+      "source": "The reference to the team’s schedule.",
+      "text": "الإشارة إلى جدول الفريق.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.2.question": {
+      "source": "What does melainkan accomplish?",
+      "text": "ما وظيفة melainkan؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.2.option.0": {
+      "source": "It makes the first allegation stronger.",
+      "text": "تزيد الاتهام الأول قوةً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.2.option.1": {
+      "source": "It redirects the objection.",
+      "text": "تعيد توجيه الاعتراض.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.2.option.2": {
+      "source": "It introduces a second independent allegation.",
+      "text": "تضيف اتهاماً آخر مستقلاً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.3.question": {
+      "source": "Which paraphrase best keeps the force?",
+      "text": "أي إعادة صياغة تحافظ على قوة التعبير؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.3.option.0": {
+      "source": "There is no benefit in trying.",
+      "text": "لا فائدة من المحاولة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.3.option.1": {
+      "source": "The team deliberately concealed the problem.",
+      "text": "أخفى الفريق المشكلة عمداً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.quiz.3.option.2": {
+      "source": "Visible effort may miss the underlying cause.",
+      "text": "قد لا يعالج الجهد الظاهر السبب الكامن.",
+      "action": "translate"
+    },
+    "lesson.c2-01-01.task": {
+      "source": "Compare three Indonesian idioms or novel figurative expressions in context. Explain the target, evaluative strength and suitable English paraphrase for each.",
+      "text": "قارن في سياقها بين ثلاثة تعابير اصطلاحية إندونيسية أو تعابير مجازية مبتكرة. اشرح موضوع كل تعبير وقوة حكمه وأعطِ إعادة صياغة إنجليزية مناسبة له.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.title": {
+      "source": "Polysemy and deliberate wordplay",
+      "text": "تعدد الدلالة والتلاعب المقصود بالألفاظ",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.subtitle": {
+      "source": "Recover two readings of a word and decide how to retain the joke in translation.",
+      "text": "استخرج قراءتين للكلمة نفسها وقرّر كيف تحافظ على الطرفة في الترجمة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.dialogue.0": {
+      "source": "The library notice says, books may be borrowed, but do not borrow your reasons from others. Borrow operates in two domains at once.",
+      "text": "يقول إعلان المكتبة: يمكنكم استعارة الكتب، لكن لا تستعيروا حججكم من الآخرين. يعمل فعل «استعار» في مجالين في آنٍ واحد.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.dialogue.1": {
+      "source": "In the first occurrence, borrow refers to an object to be returned; the second highlights dependence on other people’s thinking.",
+      "text": "تشير «الاستعارة» في الموضع الأول إلى شيء يُعاد، ويبرز الموضع الثاني الاتكال على تفكير الآخرين.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.dialogue.2": {
+      "source": "We could replace the second word with imitate, but semantic equivalence would come at the cost of the repetition that makes the wordplay work.",
+      "text": "يمكن أن نستبدل الكلمة الثانية بـ«تقلّدوا»، لكن التكافؤ في المعنى سيأتي على حساب التكرار الذي يحقق التلاعب اللفظي.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.dialogue.3": {
+      "source": "If the target version cannot repeat the word naturally, I will compensate elsewhere without altering the message of independent thinking.",
+      "text": "إن تعذّر تكرار الكلمة طبيعياً في الترجمة، فسأعوّض الأثر في موضع آخر مع الحفاظ على رسالة التفكير المستقل.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.notes.0.title": {
+      "source": "Polysemy",
+      "text": "تعدد الدلالة",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.notes.0.body": {
+      "source": "Ranah identifies a semantic domain. A repeated word can shift from literal transfer to figurative dependence.",
+      "text": "تحدد Ranah المجال الدلالي. وقد تنتقل الكلمة المكررة من نقل شيء بالمعنى الحرفي إلى الاتكال مجازاً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.notes.1.title": {
+      "source": "Compensation",
+      "text": "التعويض",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.notes.1.body": {
+      "source": "Dibayar dengan marks a trade-off. Translation can recover an effect in another place while preserving the message.",
+      "text": "تشير «Dibayar dengan» إلى مفاضلة. وقد تستعيد الترجمة أثراً في موضع آخر مع المحافظة على الرسالة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.words.0": {
+      "source": "Semantic domain",
+      "text": "مجال دلالي",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.words.1": {
+      "source": "Occurrence",
+      "text": "موضع ورود",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.words.2": {
+      "source": "Wordplay",
+      "text": "تلاعب بالألفاظ",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.words.3": {
+      "source": "Equivalence",
+      "text": "تكافؤ",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.words.4": {
+      "source": "To compensate for",
+      "text": "التعويض عن",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.0.question": {
+      "source": "What produces the joke?",
+      "text": "من أين تنشأ الطرفة؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.0.option.0": {
+      "source": "One word is used literally and figuratively.",
+      "text": "تُستخدم كلمة واحدة بمعنيين، حرفي ومجازي.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.0.option.1": {
+      "source": "Two unrelated words have the same spelling by accident.",
+      "text": "تتطابق كتابة كلمتين لا رابط بينهما مصادفة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.0.option.2": {
+      "source": "The notice contradicts its lending policy.",
+      "text": "يتناقض الإعلان مع سياسة الإعارة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.1.question": {
+      "source": "What is sacrificed by using meniru?",
+      "text": "ما الذي نفقده باستعمال meniru؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.1.option.0": {
+      "source": "All of the message.",
+      "text": "الرسالة كاملةً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.1.option.1": {
+      "source": "The repeated verbal pattern.",
+      "text": "النمط اللفظي المتكرر.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.1.option.2": {
+      "source": "The difference between languages.",
+      "text": "الفرق بين اللغتين.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.2.question": {
+      "source": "What is compensation here?",
+      "text": "ما المقصود بالتعويض هنا؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.2.option.0": {
+      "source": "Invent a new borrowing rule.",
+      "text": "ابتكار قاعدة جديدة للاستعارة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.2.option.1": {
+      "source": "Repeat a word even if the translation is incoherent.",
+      "text": "تكرار كلمة حتى لو صارت الترجمة غير مترابطة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.2.option.2": {
+      "source": "Recover the lost effect elsewhere.",
+      "text": "استعادة الأثر المفقود في موضع آخر.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.3.question": {
+      "source": "Which content must survive?",
+      "text": "ما المضمون الذي يجب الحفاظ عليه؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.3.option.0": {
+      "source": "Independent thinking rather than copying reasons.",
+      "text": "التفكير باستقلالية وتجنّب نسخ حجج الآخرين.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.3.option.1": {
+      "source": "A prohibition against library loans.",
+      "text": "حظر استعارة كتب المكتبة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.quiz.3.option.2": {
+      "source": "The exact number of words in the notice.",
+      "text": "عدد كلمات الإعلان بالضبط.",
+      "action": "translate"
+    },
+    "lesson.c2-01-02.task": {
+      "source": "Invent a short Indonesian slogan using polysemy. Translate it in two ways and annotate which semantic or stylistic effects are preserved, lost or compensated.",
+      "text": "ابتكر شعاراً قصيراً بالإندونيسية يعتمد على تعدد الدلالة. ترجمه بطريقتين وعلّق على الآثار الدلالية أو الأسلوبية التي بقيت أو ضاعت أو عُوّضت.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.title": {
+      "source": "Reading irony without overreaching",
+      "text": "فهم السخرية دون تجاوز الأدلة",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.subtitle": {
+      "source": "Separate an ironic implication from a literal compliment using the surrounding evidence.",
+      "text": "ميز بين التلميح الساخر والمديح الحرفي مستعيناً بالقرائن المحيطة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.dialogue.0": {
+      "source": "After the same attachment was requested for a third time, the department head ended her message with “How streamlined our procedure is.” There was no exclamation mark or emoji.",
+      "text": "بعد طلب المرفق نفسه للمرة الثالثة، ختمت رئيسة القسم رسالتها بقولها «ما أسلس إجراءاتنا». ولم تضع علامة تعجب أو رمزاً تعبيرياً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.dialogue.1": {
+      "source": "Literally it is praise, but the repeated requests create a contrast between “streamlined” and the recent experience.",
+      "text": "العبارة مديح بالمعنى الحرفي، لكن تكرار الطلب يناقض وصف الإجراءات بالسلاسة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.dialogue.2": {
+      "source": "The irony can be inferred from that contrast, although we cannot conclude that the speaker intended to humiliate a particular employee.",
+      "text": "يمكن استنتاج السخرية من هذا التناقض، لكن لا يمكن الجزم بأن المتحدثة أرادت إذلال موظف بعينه.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.dialogue.3": {
+      "source": "In the minutes I will state that the process was questioned because of repetition, neither report literal praise nor guess a private intention.",
+      "text": "سأذكر في المحضر أن التكرار دفع إلى التشكيك في الإجراء. وسأتجنب تسجيل مديح حرفي أو تخمين نية شخصية.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.notes.0.title": {
+      "source": "Irony",
+      "text": "السخرية",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.notes.0.body": {
+      "source": "Betapa + adjective can sound admiring in isolation. Discrepancy with shared events supports a nonliteral interpretation.",
+      "text": "قد توحي صيغة «Betapa + صفة» بالإعجاب حين ترد منفردة. ويدعم تعارضها مع أحداث يعرفها الطرفان قراءة غير حرفية.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.notes.1.title": {
+      "source": "Evidence and intention",
+      "text": "الدليل والنية",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.notes.1.body": {
+      "source": "Belum berhak states a limit on inference. Distinguish communicative implication from an unsupported claim about motives.",
+      "text": "تضع «Belum berhak» حداً للاستنتاج. ميّز بين ما توحي به العبارة في التواصل وبين ادعاء لا دليل عليه بشأن الدوافع.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.words.0": {
+      "source": "Literally",
+      "text": "حرفياً",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.words.1": {
+      "source": "Contrast",
+      "text": "تعارض",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.words.2": {
+      "source": "Ironic tone",
+      "text": "نبرة ساخرة",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.words.3": {
+      "source": "Meeting minutes",
+      "text": "محضر اجتماع",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.words.4": {
+      "source": "Private intention",
+      "text": "نية خاصة",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.0.question": {
+      "source": "What licenses the ironic reading?",
+      "text": "ما الذي يسوّغ القراءة الساخرة؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.0.option.0": {
+      "source": "The absence of punctuation alone.",
+      "text": "غياب الترقيم وحده.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.0.option.1": {
+      "source": "The contradiction with repeated requests.",
+      "text": "تعارض العبارة مع تكرار الطلب.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.0.option.2": {
+      "source": "The speaker’s job title.",
+      "text": "المسمى الوظيفي للمتحدثة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.1.question": {
+      "source": "What cannot be inferred confidently?",
+      "text": "ما الذي لا يمكن استنتاجه بثقة؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.1.option.0": {
+      "source": "That attachments were requested repeatedly.",
+      "text": "تكرر طلب المرفقات.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.1.option.1": {
+      "source": "That the wording sounds positive literally.",
+      "text": "تبدو الصياغة إيجابية بالمعنى الحرفي.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.1.option.2": {
+      "source": "A wish to humiliate a named employee.",
+      "text": "الرغبة في إذلال موظف بعينه.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.2.question": {
+      "source": "Which is suitable for the minutes?",
+      "text": "ما العبارة المناسبة للمحضر؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.2.option.0": {
+      "source": "Repeated requests prompted criticism of the procedure.",
+      "text": "أدى تكرار الطلب إلى انتقاد الإجراء.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.2.option.1": {
+      "source": "The chair praised the process without reservation.",
+      "text": "أشادت الرئيسة بالإجراء دون أي تحفظ.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.2.option.2": {
+      "source": "The chair hates the employee.",
+      "text": "تكره الرئيسة الموظف.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.3.question": {
+      "source": "What would a literal-only reading miss?",
+      "text": "ماذا يفوت من يقرأ العبارة حرفياً فقط؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.3.option.0": {
+      "source": "The spelling of the phrase.",
+      "text": "طريقة كتابة العبارة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.3.option.1": {
+      "source": "A contextual criticism under the praise.",
+      "text": "انتقاد يتضح من السياق وراء صيغة المديح.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.quiz.3.option.2": {
+      "source": "Whether an emoji was used.",
+      "text": "ما إذا استُخدم رمز تعبيري.",
+      "action": "translate"
+    },
+    "lesson.c2-01-03.task": {
+      "source": "Write a short exchange whose literal wording conflicts with its context. Provide a neutral minutes-style interpretation and identify a plausible alternative reading if the context changes.",
+      "text": "اكتب حواراً قصيراً يتعارض لفظه الحرفي مع سياقه. قدّم تفسيراً محايداً يصلح للمحضر وحدد قراءة أخرى معقولة إذا تغير السياق.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.title": {
+      "source": "Matching idiomatic force to register",
+      "text": "ملاءمة قوة التعبير الاصطلاحي لمستوى اللغة",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.subtitle": {
+      "source": "Choose between colloquial and institutional paraphrases without exaggerating agency.",
+      "text": "اختر بين صياغة محادثية وصياغة مؤسسية دون المبالغة في نسبة الفعل إلى طرف بعينه.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.dialogue.0": {
+      "source": "In conversation, the organizer said the proposal was still left hanging. The formal draft then stated that the recipient deliberately stalled the decision.",
+      "text": "قال المنظم في الحديث إن المقترح ما زال معلقاً. ثم ذكرت المسودة الرسمية أن الجهة المتلقية تعمدت المماطلة في اتخاذ القرار.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.dialogue.1": {
+      "source": "But left hanging describes the proposal’s uncertain fate; deliberately adds a conclusion about intent not yet supported by evidence.",
+      "text": "يصف «معلّق» مصير المقترح غير الواضح. وتضيف كلمة «تعمّدت» استنتاجاً عن النية لم تدعمه الأدلة بعد.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.dialogue.2": {
+      "source": "For the letter, “has not yet received confirmation of follow-up” is firm enough without alleging a planned delay.",
+      "text": "عبارة «لم يتلقَّ المقترح بعد تأكيداً على متابعته» حازمة بما يكفي للخطاب من دون اتهام بتأخير متعمد.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.dialogue.3": {
+      "source": "That way, we retain the demand for clarity while adjusting the tone and limiting the statement to what can be verified.",
+      "text": "هكذا نحافظ على طلب الوضوح مع تعديل النبرة وحصر القول فيما يمكن إثباته.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.notes.0.title": {
+      "source": "Register and agency",
+      "text": "مستوى اللغة ونسبة الفعل",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.notes.0.body": {
+      "source": "Digantung can imply uncertainty or neglect, without necessarily identifying an intentional actor.",
+      "text": "قد توحي Digantung بعدم اليقين أو بالإهمال، دون أن تحدد بالضرورة طرفاً تعمد ذلك.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.notes.1.title": {
+      "source": "Institutional paraphrase",
+      "text": "صياغة ملائمة للمؤسسات",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.notes.1.body": {
+      "source": "Belum memperoleh kepastian keeps a firm request factual. Sambil allows two simultaneous communication aims.",
+      "text": "تجعل «Belum memperoleh kepastian» الطلب حازماً مع تقيده بالوقائع. وتتيح Sambil الجمع بين هدفين في التواصل.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.words.0": {
+      "source": "To keep putting off",
+      "text": "المماطلة",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.words.1": {
+      "source": "Confirmation of follow-up",
+      "text": "تأكيد المتابعة",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.words.2": {
+      "source": "To allege",
+      "text": "الادعاء",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.words.3": {
+      "source": "Lack of clarity",
+      "text": "غياب الوضوح",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.words.4": {
+      "source": "Fate of a proposal",
+      "text": "مصير المقترح",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.0.question": {
+      "source": "What does the draft improperly add?",
+      "text": "ما الذي تضيفه المسودة دون مسوّغ؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.0.option.0": {
+      "source": "A demand for a decision.",
+      "text": "طلب قرار.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.0.option.1": {
+      "source": "The existence of the proposal.",
+      "text": "وجود المقترح.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.0.option.2": {
+      "source": "A deliberate motive for delaying.",
+      "text": "قصد المماطلة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.1.question": {
+      "source": "Which is firm but evidenced?",
+      "text": "أي صياغة حازمة وتستند إلى الأدلة؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.1.option.0": {
+      "source": "Usul belum memperoleh kepastian tindak lanjut.",
+      "text": "Usul belum memperoleh kepastian tindak lanjut.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-01-04.quiz.1.option.1": {
+      "source": "Penerima sengaja menyabotase usul.",
+      "text": "Penerima sengaja menyabotase usul.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-01-04.quiz.1.option.2": {
+      "source": "Usul pasti telah disetujui diam-diam.",
+      "text": "Usul pasti telah disetujui diam-diam.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-01-04.quiz.2.question": {
+      "source": "Why avoid sengaja?",
+      "text": "لماذا نتجنب sengaja؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.2.option.0": {
+      "source": "It is always grammatically incorrect.",
+      "text": "هي غير صحيحة نحوياً دائماً.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.2.option.1": {
+      "source": "Intent has not been established.",
+      "text": "لم تثبت النية.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.2.option.2": {
+      "source": "It never appears in formal writing.",
+      "text": "لا ترد مطلقاً في الكتابة الرسمية.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.3.question": {
+      "source": "What is retained after adaptation?",
+      "text": "ما الذي يبقى بعد تكييف الصياغة؟",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.3.option.0": {
+      "source": "An accusation of intentional stalling.",
+      "text": "اتهام بالمماطلة المتعمدة.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.3.option.1": {
+      "source": "The exact conversational wording.",
+      "text": "صياغة الحديث بحذافيرها.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.quiz.3.option.2": {
+      "source": "The request for clarity.",
+      "text": "طلب الوضوح.",
+      "action": "translate"
+    },
+    "lesson.c2-01-04.task": {
+      "source": "Turn two colloquial complaints into a professional letter. Explain which implications are retained, which require proof, and how your wording invites a concrete response.",
+      "text": "حوّل شكويين بأسلوب محادثي إلى خطاب مهني. وضّح ما أبقيت عليه من الدلالات وما يحتاج إلى إثبات، وكيف تطلب صياغتك ردّاً ملموساً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.title": {
+      "source": "Two defensible readings",
+      "text": "قراءتان يمكن الدفاع عنهما",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.subtitle": {
+      "source": "Ground competing interpretations of an original image in textual evidence.",
+      "text": "أسند التأويلات المتنافسة لصورة مبتكرة إلى شواهد نصية.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.dialogue.0": {
+      "source": "In this short story Nara leaves an empty bowl on the table each evening. It is never filled, even when a guest brings food.",
+      "text": "في هذه القصة القصيرة تترك نارا وعاءً فارغاً على الطاولة كل مساء. ولا يُملأ حتى عندما يجلب ضيف طعاماً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.dialogue.1": {
+      "source": "I read the bowl as a place for someone who never returns, but another reader calls it a refusal of the obligation to accept gifts.",
+      "text": "أقرأ الوعاء على أنه مكان لشخص لا يعود أبداً، لكن قارئاً آخر يراه رفضاً للالتزام بقبول الهدايا.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.dialogue.2": {
+      "source": "Both readings should be tested against the ending: Nara washes the bowl and puts it away when the guest asks permission to stay.",
+      "text": "ينبغي اختبار القراءتين بالنهاية: تغسل نارا الوعاء وتضعه جانباً عندما يطلب الضيف الإذن بالبقاء.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.dialogue.3": {
+      "source": "The changed action could support the idea that emptiness was preserved deliberately until a relationship took a new form.",
+      "text": "قد يدعم تغيّر الفعل فكرة أن الفراغ حُفظ عمداً حتى اتخذت العلاقة شكلاً جديداً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.notes.0.title": {
+      "source": "Interpretive warrant",
+      "text": "مسوّغ التأويل",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.notes.0.body": {
+      "source": "Membaca X sebagai Y marks an interpretive claim, not a literal identity. Tie symbols to recurrence and change.",
+      "text": "تدل صيغة «Membaca X sebagai Y» على دعوى تأويلية دون تطابق حرفي. اربط الرموز بتكرارها وتحولها.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.notes.1.title": {
+      "source": "Precision",
+      "text": "الدقة",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.notes.1.body": {
+      "source": "Dapat mendukung marks support rather than definitive proof; alternative readings may explain different details.",
+      "text": "تفيد «Dapat mendukung» الترجيح دون الإثبات القاطع. وقد تفسر القراءات البديلة تفاصيل مختلفة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.words.0": {
+      "source": "Interpretive reading",
+      "text": "قراءة تأويلية",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.words.1": {
+      "source": "Emptiness",
+      "text": "فراغ",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.words.2": {
+      "source": "Gift / giving",
+      "text": "هدية أو عطاء",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.words.3": {
+      "source": "Maintained",
+      "text": "تم الحفاظ عليه",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.words.4": {
+      "source": "Ending",
+      "text": "خاتمة",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.0.question": {
+      "source": "What detail helps test both readings?",
+      "text": "ما التفصيل الذي يساعد على اختبار القراءتين؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.0.option.0": {
+      "source": "The bowl is put away when the guest asks to stay.",
+      "text": "يوضع الوعاء جانباً عندما يطلب الضيف البقاء.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.0.option.1": {
+      "source": "The bowl never appears after the first sentence.",
+      "text": "لا يظهر الوعاء أبداً بعد الجملة الأولى.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.0.option.2": {
+      "source": "The guest refuses all food.",
+      "text": "يرفض الضيف كل الطعام.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.1.question": {
+      "source": "Why avoid naming one definitive meaning?",
+      "text": "لماذا نتجنب تحديد معنى قاطع واحد؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.1.option.0": {
+      "source": "Symbols never carry meaning.",
+      "text": "لا تحمل الرموز أي معنى أبداً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.1.option.1": {
+      "source": "The image admits competing evidence-based readings.",
+      "text": "تقبل الصورة قراءات متنافسة تسندها شواهد.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.1.option.2": {
+      "source": "The narrator states an explicit answer.",
+      "text": "يصرح الراوي بجواب واضح.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.2.question": {
+      "source": "Which claim is warranted?",
+      "text": "ما القول الذي تسنده القرائن؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.2.option.0": {
+      "source": "The story proves someone died.",
+      "text": "تثبت القصة وفاة شخص.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.2.option.1": {
+      "source": "The bowl is merely a defective kitchen object.",
+      "text": "الوعاء مجرد أداة مطبخ معيبة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.2.option.2": {
+      "source": "The change may mark a new relational arrangement.",
+      "text": "قد يدل التغيير على شكل جديد للعلاقة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.3.question": {
+      "source": "What does membaca sebagai mark?",
+      "text": "إلى ماذا تشير «membaca sebagai»؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.3.option.0": {
+      "source": "An interpretive mapping.",
+      "text": "إلى ربط تأويلي.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.3.option.1": {
+      "source": "A direct quotation.",
+      "text": "إلى اقتباس مباشر.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.quiz.3.option.2": {
+      "source": "A factual correction.",
+      "text": "إلى تصحيح معلومة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-01.task": {
+      "source": "Write a comparative close reading of the bowl motif. Cite three textual details and explain which each interpretation accounts for, including one unresolved ambiguity.",
+      "text": "اكتب قراءة مقارنة متأنية لصورة الوعاء المتكررة. استشهد بثلاث تفاصيل نصية وبيّن كيف يفسّرها كل تأويل، واذكر وجهاً واحداً من الغموض يبقى دون حسم.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.title": {
+      "source": "Perspective and withheld knowledge",
+      "text": "وجهة النظر والمعلومات المحجوبة",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.subtitle": {
+      "source": "Distinguish a character’s perceptions from the narrator’s factual commitments.",
+      "text": "ميّز بين تصورات الشخصية والوقائع التي يؤكدها الراوي.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.dialogue.0": {
+      "source": "The story follows Raka’s thoughts: from the window he sees a red umbrella stop at the gate and assumes someone has come with bad news.",
+      "text": "تتبع القصة أفكار راكا. يرى من النافذة مظلة حمراء تقف عند البوابة ويفترض أن أحداً جاء حاملاً أخباراً سيئة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.dialogue.1": {
+      "source": "The narrator does not state that the news is bad. “He assumed” locates the judgment in the character, although readers share his anxiety.",
+      "text": "لا يصرّح الراوي بأن الأخبار سيئة. وتُسند عبارة «افترض» الحكم إلى الشخصية، وإن شارك القراء راكا قلقه.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.dialogue.2": {
+      "source": "Later the perspective shifts to the umbrella owner, who was merely looking for an address. The shift corrects the reader’s knowledge without erasing Raka’s feelings.",
+      "text": "تنتقل وجهة النظر لاحقاً إلى صاحب المظلة الذي كان يبحث عن عنوان فحسب. ويصحح هذا الانتقال ما يعرفه القارئ مع الحفاظ على مشاعر راكا.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.dialogue.3": {
+      "source": "A summary saying a bearer of bad news arrived would confuse the character’s assumption with events the text confirms.",
+      "text": "لو ذكر الملخص أن شخصاً جاء بأخبار سيئة لخلط بين افتراض الشخصية والأحداث التي يؤكدها النص.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.notes.0.title": {
+      "source": "Focalization",
+      "text": "التبئير السردي",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.notes.0.body": {
+      "source": "Ia menyangka assigns knowledge to a perspective. Do not turn a character’s thought into a narrator-certified fact.",
+      "text": "تسند «Ia menyangka» ما يُعرف إلى زاوية نظر بعينها. لا تحول فكرة الشخصية إلى واقعة يؤكدها الراوي.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.notes.1.title": {
+      "source": "Perspective shift",
+      "text": "تحول وجهة النظر",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.notes.1.body": {
+      "source": "Ternyata introduces a correction in what becomes known. Emotional credibility can coexist with factual error.",
+      "text": "تمهد Ternyata لتصحيح ما يتضح للقارئ. وقد تكون المشاعر مقنعة مع خطأ التصور عن الوقائع.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.words.0": {
+      "source": "Point of view",
+      "text": "وجهة نظر",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.words.1": {
+      "source": "To assume",
+      "text": "يفترض",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.words.2": {
+      "source": "Shift",
+      "text": "تحول",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.words.3": {
+      "source": "Character’s assumption",
+      "text": "افتراض الشخصية",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.words.4": {
+      "source": "To blur a boundary",
+      "text": "طمس الحدود الفاصلة",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.0.question": {
+      "source": "Whose judgment is “bad news”?",
+      "text": "من الذي حكم بأن الخبر سيئ؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.0.option.0": {
+      "source": "The umbrella owner’s.",
+      "text": "صاحب المظلة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.0.option.1": {
+      "source": "Raka’s.",
+      "text": "راكا.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.0.option.2": {
+      "source": "An explicitly omniscient narrator’s.",
+      "text": "راوٍ كليّ العلم يصرّح به.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.1.question": {
+      "source": "What does the later shift establish?",
+      "text": "ما الذي يثبته التحول اللاحق؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.1.option.0": {
+      "source": "Raka had fabricated the umbrella.",
+      "text": "اختلق راكا قصة المظلة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.1.option.1": {
+      "source": "The news had already been announced.",
+      "text": "أُعلن الخبر سلفاً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.1.option.2": {
+      "source": "The visitor was looking for an address.",
+      "text": "كان الزائر يبحث عن عنوان.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.2.question": {
+      "source": "What can remain true despite the correction?",
+      "text": "ما الذي يمكن أن يظل صحيحاً رغم التصحيح؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.2.option.0": {
+      "source": "Raka experienced anxiety.",
+      "text": "شعر راكا بالقلق.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.2.option.1": {
+      "source": "The visitor brought bad news.",
+      "text": "جلب الزائر أخباراً سيئة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.2.option.2": {
+      "source": "The narrator certified the original assumption.",
+      "text": "أكّد الراوي صحة الافتراض الأصلي.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.3.question": {
+      "source": "Which summary is precise?",
+      "text": "أي ملخص دقيق؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.3.option.0": {
+      "source": "Bad news arrives, but nobody reacts.",
+      "text": "تصل أخبار سيئة، لكن لا يتفاعل معها أحد.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.3.option.1": {
+      "source": "Raka fears bad news; the visitor has another purpose.",
+      "text": "يخشى راكا خبراً سيئاً؛ وللزائر غرض آخر.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.quiz.3.option.2": {
+      "source": "The visitor intends to frighten Raka.",
+      "text": "ينوي الزائر إخافة راكا.",
+      "action": "translate"
+    },
+    "lesson.c2-02-02.task": {
+      "source": "Draft a two-perspective micro-story, then summarize it twice: once carelessly and once with accurate attribution. Annotate the difference in what each narrator warrants.",
+      "text": "اكتب قصة بالغة القصر بمنظورين، ثم لخصها مرتين: مرة بلا تدقيق، ومرة مع إسناد التصورات بدقة. علّق على الفرق بين ما يؤكده الراوي في كل صياغة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.title": {
+      "source": "Form as an argument",
+      "text": "الشكل بوصفه حجة",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.subtitle": {
+      "source": "Analyze how a broken pattern can perform a literary meaning.",
+      "text": "حلل كيف يجسّد كسر النمط معنىً أدبياً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.dialogue.0": {
+      "source": "The fictional poem repeats “we count windows” three times. In the final recurrence, windows is replaced with the name of someone whose house no longer exists.",
+      "text": "تكرر القصيدة المتخيلة عبارة «نعد النوافذ» ثلاث مرات. وفي التكرار الأخير يحل اسم شخص لم يعد منزله قائماً محل كلمة «النوافذ».",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.dialogue.1": {
+      "source": "The small change moves the counting from architecture to remembering a person. The previously regular form highlights what cannot be treated as equivalent.",
+      "text": "ينقل التغيير الطفيف العدّ من المباني إلى استحضار ذكرى شخص. ويبرز انتظام الشكل حتى تلك اللحظة ما لا يصح التعامل معه على أنه مكافئ لما سبقه.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.dialogue.2": {
+      "source": "If we merely name loss as the theme, we miss how repetition builds an expectation and deviation then breaks it.",
+      "text": "إذا اكتفينا بتسمية الفقد موضوعاً للقصيدة، فاتنا كيف يخلق التكرار توقعاً ثم يخيّبه الخروج عن النمط.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.dialogue.3": {
+      "source": "I will retain the syntactic pattern in translation, including the point of deviation, so readers experience the change before it is explained.",
+      "text": "سأحافظ في الترجمة على النمط النحوي وموضع الخروج عنه كي يشعر القارئ بالتغير قبل شرحه.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.notes.0.title": {
+      "source": "Formal evidence",
+      "text": "دليل من الشكل",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.notes.0.body": {
+      "source": "Menyiapkan harapan dan mematahkannya describes the reader’s experience of pattern and rupture.",
+      "text": "تصف «Menyiapkan harapan dan mematahkannya» تجربة القارئ مع النمط وانكساره.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.notes.1.title": {
+      "source": "Translation of form",
+      "text": "ترجمة الشكل",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.notes.1.body": {
+      "source": "Pola sintaksis may carry meaning independently of individual vocabulary. A paraphrase can destroy the contrast.",
+      "text": "قد ينقل «Pola sintaksis» معنى مستقلاً عن المفردات المفردة. وقد تزيل إعادة الصياغة هذا التباين.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.words.0": {
+      "source": "Repetition",
+      "text": "تكرار",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.words.1": {
+      "source": "Deviation",
+      "text": "خروج عن النمط",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.words.2": {
+      "source": "Syntactic pattern",
+      "text": "نمط نحوي",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.words.3": {
+      "source": "To foreground",
+      "text": "إبراز",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.words.4": {
+      "source": "Patterned / regular",
+      "text": "منتظم أو جارٍ على نمط",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.0.question": {
+      "source": "What changes at the last recurrence?",
+      "text": "ما الذي يتغير عند التكرار الأخير؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.0.option.0": {
+      "source": "The speaker stops counting altogether.",
+      "text": "يتوقف المتحدث عن العد كلياً.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.0.option.1": {
+      "source": "The rhyme changes while the nouns stay identical.",
+      "text": "تتغير القافية فيما تبقى الأسماء على حالها.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.0.option.2": {
+      "source": "A person’s name replaces windows.",
+      "text": "يحل اسم شخص محل كلمة «النوافذ».",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.1.question": {
+      "source": "Why is the change meaningful?",
+      "text": "لماذا يكتسب التغيير دلالة؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.1.option.0": {
+      "source": "It disrupts an expected equivalence.",
+      "text": "يخلّ بالتكافؤ المتوقع.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.1.option.1": {
+      "source": "It proves the poem has no form.",
+      "text": "يثبت أن القصيدة بلا شكل.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.1.option.2": {
+      "source": "It explains the architect’s measurements.",
+      "text": "يشرح قياسات المهندس المعماري.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.2.question": {
+      "source": "What is lost by naming only the theme?",
+      "text": "ما الذي يضيع إذا اكتفينا بتسمية الموضوع؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.2.option.0": {
+      "source": "The meaning of all nouns.",
+      "text": "معنى الأسماء جميعها.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.2.option.1": {
+      "source": "The mechanism by which form stages loss.",
+      "text": "الكيفية التي يجسّد بها الشكل تجربة الفقد.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.2.option.2": {
+      "source": "The number of repetitions alone.",
+      "text": "عدد مرات التكرار وحده.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.3.question": {
+      "source": "What should translation preserve?",
+      "text": "ما الذي ينبغي أن تحافظ عليه الترجمة؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.3.option.0": {
+      "source": "Only the final name.",
+      "text": "الاسم الأخير وحده.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.3.option.1": {
+      "source": "A perfectly regular pattern throughout.",
+      "text": "انتظام النمط من البداية إلى النهاية.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.quiz.3.option.2": {
+      "source": "The pattern and its rupture.",
+      "text": "النمط ولحظة انكساره.",
+      "action": "translate"
+    },
+    "lesson.c2-02-03.task": {
+      "source": "Compose a short repeating passage with one meaningful break in its form. Translate it and write a paragraph explaining how the formal deviation changes the reader’s interpretation.",
+      "text": "ألّف مقطعاً قصيراً يكرر صيغة تتغير مرة واحدة تغييراً ذا دلالة. ترجمه واكتب فقرة تشرح كيف يؤثر الخروج عن النمط الشكلي في تأويل القارئ.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.title": {
+      "source": "Echo, allusion and transformation",
+      "text": "الصدى والتلميح والتحول",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.subtitle": {
+      "source": "Recognize an echo between fictional texts without treating resemblance as proof of influence.",
+      "text": "تعرّف إلى صدى نص تخييلي في نص آخر دون عدّ التشابه دليلاً على التأثير.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.dialogue.0": {
+      "source": "In the first story a caretaker shuts a door to keep the house safe. The second repeats the closing of a door, but the person meant to be protected is left outside.",
+      "text": "في القصة الأولى يغلق القائم على رعاية المنزل الباب لحمايته. وتكرر القصة الثانية مشهد إغلاق الباب، لكن الشخص الذي يُراد حمايته يبقى في الخارج.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.dialogue.1": {
+      "source": "The similar scene invites a side-by-side reading. Without further evidence, however, we cannot establish that the second author deliberately referred to the first.",
+      "text": "يدعو التشابه إلى قراءة القصتين جنباً إلى جنب. لكن من دون أدلة إضافية، لا يمكن إثبات أن المؤلف الثاني تعمد الإشارة إلى الأول.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.dialogue.2": {
+      "source": "What comparison can establish is the reversal of function: an initially protective act becomes an excluding act.",
+      "text": "ما تستطيع المقارنة إثباته هو انقلاب الوظيفة، إذ يتحول فعل كان يهدف إلى الحماية إلى فعل إقصائي.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.dialogue.3": {
+      "source": "I will call it a thematic echo, then distinguish intertextual interpretation from a historical claim about the two authors’ relationship.",
+      "text": "سأصفه بأنه صدى على مستوى الموضوع، ثم أميز بين التأويل التناصي والادعاء التاريخي المتعلق بعلاقة المؤلفين.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.notes.0.title": {
+      "source": "Allusion and evidence",
+      "text": "التلميح والدليل",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.notes.0.body": {
+      "source": "Mengundang pembacaan does not certify intention. Distinguish textual comparison from historical attribution.",
+      "text": "لا تثبت «Mengundang pembacaan» القصد. ميّز بين المقارنة النصية ونسبة التأثير تاريخياً إلى مصدر.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.notes.1.title": {
+      "source": "Transformation",
+      "text": "التحوّل",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.notes.1.body": {
+      "source": "Pembalikan fungsi names how a shared action changes in significance across contexts.",
+      "text": "تسمّي «Pembalikan fungsi» تغيّر دلالة فعل مشترك باختلاف السياق.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.words.0": {
+      "source": "Thematic echo",
+      "text": "صدى موضوعي",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.words.1": {
+      "source": "Reversal of function",
+      "text": "انقلاب الوظيفة",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.words.2": {
+      "source": "Intertextual",
+      "text": "تناصي",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.words.3": {
+      "source": "Side by side",
+      "text": "جنباً إلى جنب",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.words.4": {
+      "source": "To exclude",
+      "text": "يُقصي",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.0.question": {
+      "source": "What is directly comparable?",
+      "text": "ما الذي يمكن مقارنته مباشرة؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.0.option.0": {
+      "source": "One protective act becomes exclusionary.",
+      "text": "تحوّل فعل من الحماية إلى الإقصاء.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.0.option.1": {
+      "source": "The authors’ private correspondence.",
+      "text": "المراسلات الخاصة بين المؤلفين.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.0.option.2": {
+      "source": "The exact publication dates.",
+      "text": "تواريخ النشر الدقيقة.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.1.question": {
+      "source": "Which claim needs external evidence?",
+      "text": "أي قول يحتاج إلى دليل خارجي؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.1.option.0": {
+      "source": "Both stories involve closing a door.",
+      "text": "تنطوي القصتان على إغلاق باب.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.1.option.1": {
+      "source": "The second author deliberately alluded to the first.",
+      "text": "تعمد المؤلف الثاني التلميح إلى الأول.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.1.option.2": {
+      "source": "The protective function changes.",
+      "text": "تتغير وظيفة الحماية.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.2.question": {
+      "source": "Why call it a thematic echo?",
+      "text": "لماذا نصِفه بأنه صدى على مستوى الموضوع؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.2.option.0": {
+      "source": "It proves identical authorship.",
+      "text": "يثبت أن مؤلف العملين واحد.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.2.option.1": {
+      "source": "It prevents any interpretation of similarity.",
+      "text": "يحول دون أي تأويل للتشابه.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.2.option.2": {
+      "source": "It enables comparison without asserting proven influence.",
+      "text": "يتيح المقارنة دون ادّعاء ثبوت التأثير.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.3.question": {
+      "source": "What is the analytical distinction?",
+      "text": "ما التمييز المطلوب في التحليل؟",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.3.option.0": {
+      "source": "Textual resonance versus historical attribution.",
+      "text": "التمييز بين الصدى النصي ونسبة التأثير تاريخياً إلى مصدر.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.3.option.1": {
+      "source": "First-person versus third-person grammar alone.",
+      "text": "التمييز النحوي بين ضميري المتكلم والغائب وحده.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.quiz.3.option.2": {
+      "source": "Fiction versus nonfiction only.",
+      "text": "التمييز بين النص التخييلي وغير التخييلي فقط.",
+      "action": "translate"
+    },
+    "lesson.c2-02-04.task": {
+      "source": "Compare two original or lawfully available passages with a shared motif. Distinguish observable textual relations, interpretive implications and evidence needed to establish deliberate allusion.",
+      "text": "قارن بين مقطعين أصليين أو متاحين قانونياً يتشاركان عنصراً متكرراً. ميّز بين أوجه الصلة النصية التي يمكن ملاحظتها، ودلالاتها التأويلية، والأدلة اللازمة لإثبات التلميح المتعمد.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.title": {
+      "source": "Reading the scope of an exception",
+      "text": "قراءة نطاق الاستثناء",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.subtitle": {
+      "source": "Translate a fictional access rule without broadening its exception.",
+      "text": "ترجم قاعدة افتراضية للوصول دون توسيع استثنائها.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.dialogue.0": {
+      "source": "The archive policy says documents may be copied after written permission is obtained, except copies made solely for recovery from damage.",
+      "text": "تنص سياسة الأرشيف على جواز نسخ الوثائق بعد الحصول على إذن خطي، ويُستثنى من ذلك النسخ لغرض التعافي من التلف حصراً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.dialogue.1": {
+      "source": "The exception attaches to the permission requirement for a particular purpose, not a blanket exemption for everyone involved in recovery.",
+      "text": "يتعلق الاستثناء باشتراط الإذن لغرض محدد، ولا يعفي جميع المشاركين في عملية التعافي إعفاءً عاماً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.dialogue.2": {
+      "source": "If a recovery copy is later distributed publicly, its purpose changes; the policy does not automatically authorize distribution.",
+      "text": "إذا وزعت نسخة أُعدت لغرض التعافي على الجمهور لاحقاً، تغير غرضها. ولا تأذن السياسة تلقائياً بهذا التوزيع.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.dialogue.3": {
+      "source": "I will state the scope, the exemption condition and the activity not addressed, without treating this fictional policy as legal advice.",
+      "text": "سأبيّن النطاق وشرط الإعفاء والنشاط الذي لا تتناوله السياسة، دون أن أقدّم هذه السياسة الافتراضية على أنها مشورة قانونية.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.notes.0.title": {
+      "source": "Scope",
+      "text": "النطاق",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.notes.0.body": {
+      "source": "Semata-mata restricts the purpose to recovery alone; kecuali introduces a bounded exception.",
+      "text": "تحصر Semata-mata الغرض في التعافي وحده. وتقدم kecuali استثناءً محدود النطاق.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.notes.1.title": {
+      "source": "Unstated cases",
+      "text": "الحالات غير المنصوص عليها",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.notes.1.body": {
+      "source": "Tidak otomatis provides a limit on inference. Silence about another activity is not permission or prohibition.",
+      "text": "تضع «Tidak otomatis» حداً للاستنتاج. وسكوت النص عن نشاط آخر لا يعني الإذن به أو حظره.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.words.0": {
+      "source": "Scope",
+      "text": "نطاق",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.words.1": {
+      "source": "Solely",
+      "text": "حصراً",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.words.2": {
+      "source": "Conditional exception",
+      "text": "استثناء مشروط",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.words.3": {
+      "source": "Blanket exemption",
+      "text": "إعفاء شامل",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.words.4": {
+      "source": "Distribution",
+      "text": "توزيع",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.0.question": {
+      "source": "What is the exception tied to?",
+      "text": "بماذا يرتبط الاستثناء؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.0.option.0": {
+      "source": "All copying by archive employees.",
+      "text": "بكل نسخ يجريه موظفو الأرشيف.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.0.option.1": {
+      "source": "Copying solely for damage recovery.",
+      "text": "بالنسخ لغرض التعافي من التلف حصراً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.0.option.2": {
+      "source": "Publication of every restored document.",
+      "text": "بنشر كل وثيقة مرممة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.1.question": {
+      "source": "What remains unstated?",
+      "text": "ما الذي لم يرد في النص؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.1.option.0": {
+      "source": "The need for written permission in ordinary cases.",
+      "text": "اشتراط الإذن الخطي في الحالات العادية.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.1.option.1": {
+      "source": "The special recovery purpose.",
+      "text": "الغرض الخاص المتعلق بالتعافي.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.1.option.2": {
+      "source": "Permission for later public distribution.",
+      "text": "الإذن بالتوزيع على الجمهور لاحقاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.2.question": {
+      "source": "What does semata-mata restrict?",
+      "text": "ماذا تقيّد semata-mata؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.2.option.0": {
+      "source": "Purpose, not the identity of the person alone.",
+      "text": "تقيّد الغرض، فلا يقتصر الشرط على هوية الشخص.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.2.option.1": {
+      "source": "The duration of written permission.",
+      "text": "تقيّد مدة الإذن الخطي.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.2.option.2": {
+      "source": "All future uses of the archive.",
+      "text": "تقيّد جميع الاستخدامات اللاحقة للأرشيف.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.3.question": {
+      "source": "Which summary avoids scope inflation?",
+      "text": "أي ملخص يتجنب التوسع في النطاق؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.3.option.0": {
+      "source": "Anyone involved in recovery can distribute anything.",
+      "text": "يستطيع كل من يعمل في التعافي توزيع أي شيء.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.3.option.1": {
+      "source": "A narrow recovery exception does not settle later dissemination.",
+      "text": "لا يحسم الاستثناء الضيق المتعلق بالتعافي مسألة النشر اللاحق.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.quiz.3.option.2": {
+      "source": "The policy bans even recovery copies.",
+      "text": "تحظر السياسة حتى نسخ التعافي.",
+      "action": "translate"
+    },
+    "lesson.c2-03-01.task": {
+      "source": "Annotate the scope of two conditions in a fictional institutional rule. Paraphrase the rule precisely and list two borderline cases that require clarification.",
+      "text": "علّق على نطاق شرطين في قاعدة مؤسسية افتراضية. أعد صياغة القاعدة بدقة واذكر حالتين حدّيتين تتطلبان التوضيح.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.title": {
+      "source": "Reading an indicator versus an outcome",
+      "text": "التمييز بين المؤشر والنتيجة",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.subtitle": {
+      "source": "Interpret a specialist performance claim by examining its denominator.",
+      "text": "فسّر ادعاءً تخصصياً عن الأداء من خلال فحص مقام النسبة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.dialogue.0": {
+      "source": "The technical summary reports a rising percentage of requests processed on time while the total number completed actually fell.",
+      "text": "يفيد الملخص الفني بارتفاع نسبة الطلبات التي عولجت في الموعد، في حين انخفض العدد الكلي للطلبات المنجزة فعلاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.dialogue.1": {
+      "source": "The first metric uses completed requests as the denominator. If pending cases are excluded, that indicator does not represent the entire service workload.",
+      "text": "يستخدم المقياس الأول الطلبات المنجزة مقاماً للنسبة. وإذا استُبعدت الحالات المعلّقة، فلن يمثّل المؤشر عبء الخدمة كاملاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.dialogue.2": {
+      "source": "We need not deny the percentage increase. We must distinguish timeliness among completed cases from the capacity to complete incoming requests.",
+      "text": "لا داعي إلى إنكار ارتفاع النسبة. يلزم التمييز بين الالتزام بالمواعيد في الحالات المنجزة والقدرة على إنجاز الطلبات الواردة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.dialogue.3": {
+      "source": "In the note to nontechnical readers, I will identify the measured population and request backlog figures before judging the program’s success.",
+      "text": "سأحدد في المذكرة لغير المتخصصين مجموعة الحالات المقيسة وأطلب أرقام الطلبات المتراكمة قبل الحكم على نجاح البرنامج.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.notes.0.title": {
+      "source": "Technical precision",
+      "text": "الدقة الفنية",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.notes.0.body": {
+      "source": "Sebagai penyebut defines a denominator. A change of denominator changes the population a claim describes.",
+      "text": "تحدد عبارة «Sebagai penyebut» مقام النسبة. ويغير تبديل المقام مجموعة الحالات التي يصفها الادعاء.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.notes.1.title": {
+      "source": "Qualified interpretation",
+      "text": "تفسير مقيّد",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.notes.1.body": {
+      "source": "Di antara cases identifies the subset; justru emphasizes an outcome contrary to an expectation.",
+      "text": "تحدد Di antara مجموعة الحالات الفرعية. وتبرز justru نتيجةً تخالف ما كان متوقعاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.words.0": {
+      "source": "Denominator",
+      "text": "المقام",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.words.1": {
+      "source": "Backlog",
+      "text": "طلبات متراكمة",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.words.2": {
+      "source": "Timeliness",
+      "text": "الإنجاز في الموعد",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.words.3": {
+      "source": "Service workload",
+      "text": "عبء الخدمة",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.words.4": {
+      "source": "Measured population",
+      "text": "مجموعة الحالات المقيسة",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.0.question": {
+      "source": "What does the percentage cover?",
+      "text": "ماذا تشمل النسبة؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.0.option.0": {
+      "source": "All requests received, including unresolved ones.",
+      "text": "كل الطلبات الواردة، بما فيها الحالات غير المحسومة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.0.option.1": {
+      "source": "Only requests that arrived late.",
+      "text": "الطلبات التي وردت متأخرة فقط.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.0.option.2": {
+      "source": "Requests that were completed.",
+      "text": "الطلبات التي أُنجزت.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.1.question": {
+      "source": "Why can both figures be true?",
+      "text": "كيف يمكن أن يصح الرقمان معاً؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.1.option.0": {
+      "source": "They use different populations or absolute counts.",
+      "text": "يستخدمان مجموعات مختلفة من الحالات أو أعداداً مطلقة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.1.option.1": {
+      "source": "One figure must be false.",
+      "text": "لا بد أن يكون أحدهما خاطئاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.1.option.2": {
+      "source": "Percentages always equal counts.",
+      "text": "النسب المئوية تساوي دائماً الأعداد المطلقة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.2.question": {
+      "source": "What further data matters?",
+      "text": "ما البيانات الإضافية المهمة؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.2.option.0": {
+      "source": "A rewording of the title.",
+      "text": "إعادة صياغة العنوان.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.2.option.1": {
+      "source": "Pending and incoming request counts.",
+      "text": "أعداد الطلبات المعلّقة والواردة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.2.option.2": {
+      "source": "Only the most favourable percentage.",
+      "text": "النسبة الأكثر إيجابية فقط.",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.3.question": {
+      "source": "Which phrase preserves the denominator?",
+      "text": "أي عبارة تحافظ على مقام النسبة؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-02.quiz.3.option.0": {
+      "source": "Semua pemohon menerima pelayanan lebih cepat.",
+      "text": "Semua pemohon menerima pelayanan lebih cepat.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-02.quiz.3.option.1": {
+      "source": "Tidak ada permohonan tertunda.",
+      "text": "Tidak ada permohonan tertunda.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-02.quiz.3.option.2": {
+      "source": "Ketepatan waktu di antara kasus yang selesai.",
+      "text": "Ketepatan waktu di antara kasus yang selesai.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-02.task": {
+      "source": "Create a fictional pair of performance figures with different denominators. Write a specialist note and a plain-language explanation that neither denies nor overstates the improvement.",
+      "text": "ابتكر رقمين افتراضيين للأداء بمقامين مختلفين. اكتب مذكرة للمتخصصين وشرحاً بلغة واضحة يورد التحسن دون إنكاره أو المبالغة فيه.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.title": {
+      "source": "Resolving technical ambiguity in instructions",
+      "text": "حل الغموض النحوي في التعليمات الفنية",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.subtitle": {
+      "source": "Find two plausible attachment readings and obtain an unambiguous clarification.",
+      "text": "اعثر على قراءتين محتملتين لنطاق العبارة الوصفية واستوضح المقصود بشكل لا يحتمل اللبس.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.dialogue.0": {
+      "source": "The storage instruction says to put report files and attachments that have been verified in the shared folder. The scope of the relative phrase is unclear.",
+      "text": "تطلب تعليمات التخزين وضع ملفات التقارير والمرفقات التي تم التحقق منها في المجلد المشترك. نطاق الاسم الموصول غير واضح.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.dialogue.1": {
+      "source": "Must only attachments be verified, or does verification apply to reports and attachments together? The wording allows both readings.",
+      "text": "هل يجب التحقق من المرفقات وحدها، أم ينطبق التحقق على التقارير والمرفقات معاً؟ تحتمل الصياغة القراءتين.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.dialogue.2": {
+      "source": "If both file types are intended, write that reports as well as attachments must be verified before being placed in the shared folder.",
+      "text": "إذا كان المقصود النوعين، فاكتب أنه يجب التحقق من التقارير ومن المرفقات جميعاً قبل وضعها في المجلد المشترك.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.dialogue.3": {
+      "source": "Before changing the operational document I will ask the responsible person to confirm the intended condition and record agreement on the wording.",
+      "text": "قبل تغيير الوثيقة الإجرائية سأطلب من المسؤول تأكيد الشرط المقصود وأوثّق الاتفاق على الصياغة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.notes.0.title": {
+      "source": "Attachment ambiguity",
+      "text": "غموض إسناد العبارة الوصفية",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.notes.0.body": {
+      "source": "Yang telah diverifikasi may modify the nearest noun or a coordinated phrase. The intended scope needs confirmation.",
+      "text": "قد تصف «Yang telah diverifikasi» الاسم الأقرب أو مجموعة الأسماء المعطوفة. يحتاج النطاق المقصود إلى تأكيد.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.notes.1.title": {
+      "source": "Disambiguation",
+      "text": "إزالة الالتباس",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.notes.1.body": {
+      "source": "Baik X maupun Y explicitly applies the predicate to both items; sebelum orders verification before storage.",
+      "text": "تطبّق صيغة «Baik X maupun Y» الحكم على العنصرين صراحةً، وترتّب sebelum التحقق قبل التخزين.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.words.0": {
+      "source": "Relative phrase",
+      "text": "عبارة موصولة",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.words.1": {
+      "source": "Wording",
+      "text": "صياغة",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.words.2": {
+      "source": "Responsible person",
+      "text": "الشخص المسؤول",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.words.3": {
+      "source": "File / document",
+      "text": "ملف أو وثيقة",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.words.4": {
+      "source": "Two possible readings",
+      "text": "قراءتان محتملتان",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.0.question": {
+      "source": "What is ambiguous?",
+      "text": "ما الذي يكتنفه الغموض؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.0.option.0": {
+      "source": "Whether verification applies to one or both file types.",
+      "text": "انطباق التحقق على نوع واحد من الملفات أو كليهما.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.0.option.1": {
+      "source": "Whether the shared folder exists.",
+      "text": "وجود المجلد المشترك.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.0.option.2": {
+      "source": "Whether the files are electronic.",
+      "text": "كون الملفات إلكترونية.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.1.question": {
+      "source": "Which wording applies the rule to both?",
+      "text": "أي صياغة تطبق القاعدة على النوعين؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.1.option.0": {
+      "source": "Simpan laporan dan lampiran terverifikasi.",
+      "text": "Simpan laporan dan lampiran terverifikasi.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-03.quiz.1.option.1": {
+      "source": "Laporan maupun lampiran harus diverifikasi.",
+      "text": "Laporan maupun lampiran harus diverifikasi.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-03.quiz.1.option.2": {
+      "source": "Lampiran saja boleh disimpan.",
+      "text": "Lampiran saja boleh disimpan.",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "lesson.c2-03-03.quiz.2.question": {
+      "source": "Why seek clarification?",
+      "text": "لماذا نطلب التوضيح؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.2.option.0": {
+      "source": "All original wording is necessarily invalid.",
+      "text": "كل صياغة أصلية باطلة بالضرورة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.2.option.1": {
+      "source": "Technical instructions cannot be revised.",
+      "text": "التعليمات الفنية لا يمكن تنقيحها.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.2.option.2": {
+      "source": "Rewording could silently change the requirement.",
+      "text": "قد تغير إعادة الصياغة الشرط دون أن يظهر ذلك.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.3.question": {
+      "source": "What does sebelum clarify?",
+      "text": "ماذا توضح sebelum؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.3.option.0": {
+      "source": "Verification precedes storage.",
+      "text": "التحقق يسبق التخزين.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.3.option.1": {
+      "source": "Reports are exempt from verification.",
+      "text": "التقارير معفاة من التحقق.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.quiz.3.option.2": {
+      "source": "Both events must happen simultaneously.",
+      "text": "يجب أن يحدث الإجراءان في الوقت نفسه.",
+      "action": "translate"
+    },
+    "lesson.c2-03-03.task": {
+      "source": "Find or invent three safe, ambiguous technical instructions. Provide both readings, a question to clarify intention, and separate unambiguous rewrites for each possible answer.",
+      "text": "اعثر على ثلاث تعليمات فنية آمنة وملتبسة أو ابتكرها. اعرض القراءتين لكل منها، وسؤالاً لاستيضاح القصد، وصياغتين واضحتين تلائمان كل جواب محتمل.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.title": {
+      "source": "Mediating definitions across disciplines",
+      "text": "الوساطة بين تعريفات من تخصصات مختلفة",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.subtitle": {
+      "source": "Explain how a specialist term changes with the criterion used.",
+      "text": "اشرح تغير معنى المصطلح التخصصي باختلاف المعيار المستخدم.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.dialogue.0": {
+      "source": "In the conservation report, recovered means a plant population grows again without further planting. In the park report, recovered means green cover meets a visual target.",
+      "text": "في تقرير الحفظ البيئي تعني «التعافي» عودة تجمع نباتي للنمو دون غرس إضافي. وفي تقرير المتنزه تعني أن الغطاء الأخضر يحقق هدفاً بصرياً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.dialogue.1": {
+      "source": "The two authors need not contradict each other because they use different criteria. Recovery could be high visually but low ecologically.",
+      "text": "ليس المؤلفان متناقضين بالضرورة لأنهما يستخدمان معيارين مختلفين. وقد يكون التعافي كبيراً بصرياً وضعيفاً بيئياً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.dialogue.2": {
+      "source": "Rather than selecting one definition as correct, we should name the indicator, its purpose, and the limits of cross-report comparison.",
+      "text": "الأجدى أن نذكر المؤشر وغرضه وحدود المقارنة بين التقريرين بدلاً من اعتبار أحد التعريفين هو الصحيح.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.dialogue.3": {
+      "source": "For general readers, I will give a case that meets the first criterion without meeting the second, and a case for the reverse.",
+      "text": "سأعرض للقارئ العام حالة تحقق المعيار الأول دون الثاني، وحالةً معاكسة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.notes.0.title": {
+      "source": "Operational definition",
+      "text": "التعريف الإجرائي",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.notes.0.body": {
+      "source": "Berarti in a report defines a measurable criterion, rather than every possible meaning of the word.",
+      "text": "تحدد Berarti في التقرير معياراً يمكن قياسه دون أن تحصر كل المعاني الممكنة للكلمة.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.notes.1.title": {
+      "source": "Alternating cases",
+      "text": "حالات متقابلة",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.notes.1.body": {
+      "source": "Alih-alih proposes a substitute strategy. Keadaan sebaliknya provides a contrast useful for testing equivalence.",
+      "text": "تقترح Alih-alih أسلوباً بديلاً. وتقدم «Keadaan sebaliknya» مقابلة مفيدة لاختبار التكافؤ.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.words.0": {
+      "source": "Conservation",
+      "text": "حفظ البيئة",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.words.1": {
+      "source": "Green cover",
+      "text": "غطاء أخضر",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.words.2": {
+      "source": "Operational criterion",
+      "text": "معيار إجرائي",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.words.3": {
+      "source": "Across reports",
+      "text": "عبر التقارير",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.words.4": {
+      "source": "Rather than",
+      "text": "بدلاً من",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.0.question": {
+      "source": "Why are the reports not necessarily inconsistent?",
+      "text": "لماذا قد يكون التقريران متسقين؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.0.option.0": {
+      "source": "Both reports use exactly the same measure.",
+      "text": "يستخدم التقريران المقياس نفسه تماماً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.0.option.1": {
+      "source": "Recovery is operationalized differently.",
+      "text": "يُعرَّف التعافي إجرائياً بطريقة مختلفة في كل تقرير.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.0.option.2": {
+      "source": "Visual outcomes never matter.",
+      "text": "النتائج البصرية لا تهم أبداً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.1.question": {
+      "source": "What could meet only the park criterion?",
+      "text": "ما الحالة التي قد تحقق معيار المتنزه وحده؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.1.option.0": {
+      "source": "Self-sustaining growth that also meets the visual target.",
+      "text": "نمو يستمر ذاتياً ويحقق الهدف البصري أيضاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.1.option.1": {
+      "source": "A site with neither plants nor green cover.",
+      "text": "موقع بلا نباتات أو غطاء أخضر.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.1.option.2": {
+      "source": "Extensive planted cover that cannot yet sustain itself.",
+      "text": "غطاء نباتي مزروع واسع لا يستطيع أن يستمر ذاتياً بعد.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.2.question": {
+      "source": "What is the mediator’s best choice?",
+      "text": "ما الاختيار الأنسب للوسيط؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.2.option.0": {
+      "source": "Name both definitions and their purposes.",
+      "text": "ذكر التعريفين والغرض من كل منهما.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.2.option.1": {
+      "source": "Average the scores without explaining them.",
+      "text": "حساب متوسط الدرجات دون شرحها.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.2.option.2": {
+      "source": "Delete the less familiar definition.",
+      "text": "حذف التعريف الأقل شيوعاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.3.question": {
+      "source": "What do contrasting cases test?",
+      "text": "ما الذي تختبره الحالات المتقابلة؟",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.3.option.0": {
+      "source": "Which author wrote earlier.",
+      "text": "أي المؤلفين كتب أولاً.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.3.option.1": {
+      "source": "Whether the criteria are equivalent.",
+      "text": "مدى تكافؤ المعيارين.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.quiz.3.option.2": {
+      "source": "Whether the word is grammatically a verb.",
+      "text": "ما إذا كانت الكلمة فعلاً من الناحية النحوية.",
+      "action": "translate"
+    },
+    "lesson.c2-03-04.task": {
+      "source": "Select a term with different meanings in two disciplines. Write a two-column definition and two counterexamples, then prepare a concise explanation for a mixed audience.",
+      "text": "اختر مصطلحاً يختلف معناه بين تخصصين. اعرض التعريفين في عمودين واكتب مثالين ناقضين، ثم أعد شرحاً موجزاً لجمهور متعدد الخلفيات.",
+      "action": "translate"
     }
   }
 }

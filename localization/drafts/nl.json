@@ -45967,6 +45967,1576 @@
       "text": "Keterbukaan memperluas akses, tetapi tidak dengan sendirinya menjamin keterwakilan.",
       "action": "keep",
       "reason": "Indonesische antwoordoptie, eigennaam of getal behouden voor deze oefening."
+    },
+    "skill.reading": {
+      "source": "Reading",
+      "text": "Lezen",
+      "action": "translate"
+    },
+    "skill.listening": {
+      "source": "Listening",
+      "text": "Luisteren",
+      "action": "translate"
+    },
+    "skill.vocabulary": {
+      "source": "Vocabulary",
+      "text": "Woordenschat",
+      "action": "translate"
+    },
+    "skill.grammar": {
+      "source": "Grammar",
+      "text": "Grammatica",
+      "action": "translate"
+    },
+    "writingRubric.0": {
+      "source": "Responds to the complete task",
+      "text": "Gaat op alle onderdelen van de opdracht in",
+      "action": "translate"
+    },
+    "writingRubric.1": {
+      "source": "Ideas are clearly organised",
+      "text": "De ideeën zijn helder geordend",
+      "action": "translate"
+    },
+    "writingRubric.2": {
+      "source": "Appropriate vocabulary and register",
+      "text": "Woordkeus en taalregister zijn passend",
+      "action": "translate"
+    },
+    "writingRubric.3": {
+      "source": "Grammar and spelling support meaning",
+      "text": "Grammatica en spelling maken de boodschap duidelijk",
+      "action": "translate"
+    },
+    "speakingRubric.0": {
+      "source": "Covers every required point",
+      "text": "Behandelt alle vereiste punten",
+      "action": "translate"
+    },
+    "speakingRubric.1": {
+      "source": "Ideas connect clearly",
+      "text": "De ideeën sluiten duidelijk op elkaar aan",
+      "action": "translate"
+    },
+    "speakingRubric.2": {
+      "source": "Pronunciation is understandable",
+      "text": "De uitspraak is verstaanbaar",
+      "action": "translate"
+    },
+    "speakingRubric.3": {
+      "source": "Vocabulary and grammar support meaning",
+      "text": "Woordenschat en grammatica maken de boodschap duidelijk",
+      "action": "translate"
+    },
+    "category.basics.title": {
+      "source": "Indonesia 101",
+      "text": "De basis over Indonesië",
+      "action": "translate"
+    },
+    "category.basics.description": {
+      "source": "The essentials: identity, language and everyday life.",
+      "text": "Een kennismaking met de identiteit, taal en het dagelijks leven.",
+      "action": "translate"
+    },
+    "category.languages.title": {
+      "source": "Languages of Indonesia",
+      "text": "Talen van Indonesië",
+      "action": "translate"
+    },
+    "category.languages.description": {
+      "source": "Bahasa Indonesia, regional languages and poetry.",
+      "text": "Bahasa Indonesia, regionale talen en poëzie.",
+      "action": "translate"
+    },
+    "category.geography.title": {
+      "source": "Geography & Regions",
+      "text": "Geografie en regio’s",
+      "action": "translate"
+    },
+    "category.geography.description": {
+      "source": "Islands, regions and time zones.",
+      "text": "Eilanden, regio’s en tijdzones.",
+      "action": "translate"
+    },
+    "category.history.title": {
+      "source": "History of Indonesia",
+      "text": "Geschiedenis van Indonesië",
+      "action": "translate"
+    },
+    "category.history.description": {
+      "source": "From historic monuments to independence.",
+      "text": "Van historische monumenten tot de onafhankelijkheid.",
+      "action": "translate"
+    },
+    "category.culture.title": {
+      "source": "Culture & Traditions",
+      "text": "Cultuur en tradities",
+      "action": "translate"
+    },
+    "category.culture.description": {
+      "source": "Local traditions and shared values.",
+      "text": "Plaatselijke tradities en gedeelde waarden.",
+      "action": "translate"
+    },
+    "category.food.title": {
+      "source": "Indonesian Cuisine",
+      "text": "De Indonesische keuken",
+      "action": "translate"
+    },
+    "category.food.description": {
+      "source": "Regional flavors and everyday meals.",
+      "text": "Regionale smaken en alledaagse maaltijden.",
+      "action": "translate"
+    },
+    "category.etiquette.title": {
+      "source": "Etiquette & Daily Life",
+      "text": "Omgangsvormen en dagelijks leven",
+      "action": "translate"
+    },
+    "category.etiquette.description": {
+      "source": "Communicate with care and respect.",
+      "text": "Communiceer zorgvuldig en met respect.",
+      "action": "translate"
+    },
+    "category.travel.title": {
+      "source": "Travel & Destinations",
+      "text": "Reizen en bestemmingen",
+      "action": "translate"
+    },
+    "category.travel.description": {
+      "source": "Heritage sites, nature and visiting responsibly.",
+      "text": "Erfgoedlocaties, natuur en verantwoord op bezoek gaan.",
+      "action": "translate"
+    },
+    "category.arts.title": {
+      "source": "Arts & Entertainment",
+      "text": "Kunst en vermaak",
+      "action": "translate"
+    },
+    "category.arts.description": {
+      "source": "Textiles, music and storytelling.",
+      "text": "Textiel, muziek en vertelkunst.",
+      "action": "translate"
+    },
+    "category.facts.title": {
+      "source": "Interesting Facts",
+      "text": "Opmerkelijke feiten",
+      "action": "translate"
+    },
+    "category.facts.description": {
+      "source": "Small discoveries about a diverse country.",
+      "text": "Kleine ontdekkingen over een veelzijdig land.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.title": {
+      "source": "Indonesia at a glance",
+      "text": "Indonesië in vogelvlucht",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.summary": {
+      "source": "Meet the country behind the language.",
+      "text": "Maak kennis met het land achter de taal.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.fact": {
+      "source": "Indonesia’s national motto celebrates unity while recognizing differences.",
+      "text": "Het nationale motto van Indonesië benadrukt eenheid en erkent tegelijk de onderlinge verschillen.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.0": {
+      "source": "Indonesia is a Southeast Asian archipelago lying between the Indian Ocean and the Pacific Ocean. Its many islands connect communities through trade, migration and shared public institutions.",
+      "text": "Indonesië is een Zuidoost-Aziatische eilandengroep tussen de Indische en de Stille Oceaan. De gemeenschappen op de vele eilanden zijn met elkaar verbonden door handel, migratie en gedeelde publieke instellingen.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.1": {
+      "source": "The national flag is red above white, and the currency is the rupiah. Bahasa Indonesia is the common national language. The motto on the Garuda emblem, Bhinneka Tunggal Ika, invites people to see diversity as part of a shared identity.",
+      "text": "De nationale vlag is boven rood en onder wit, en de munteenheid is de roepia. Bahasa Indonesia is de gemeenschappelijke nationale taal. Het motto op het Garuda-wapen, Bhinneka Tunggal Ika, nodigt mensen uit om diversiteit als onderdeel van een gedeelde identiteit te zien.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.2": {
+      "source": "There is no single Indonesian way of life. Food, home languages, clothing and customs can change considerably between places. Approach each new community with curiosity rather than assumptions.",
+      "text": "Er is geen vaste Indonesische manier van leven. Eten, thuistalen, kleding en gebruiken kunnen per plaats sterk verschillen. Benader iedere nieuwe gemeenschap met nieuwsgierigheid en laat je verrassen.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.0": {
+      "source": "country",
+      "text": "land",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.1": {
+      "source": "flag",
+      "text": "vlag",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.2": {
+      "source": "island",
+      "text": "eiland",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.3": {
+      "source": "Indonesian currency",
+      "text": "Indonesische munteenheid",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.title": {
+      "source": "One language, many voices",
+      "text": "Eén taal, vele stemmen",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.summary": {
+      "source": "How Indonesian connects multilingual communities.",
+      "text": "Hoe het Indonesisch meertalige gemeenschappen verbindt.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.fact": {
+      "source": "Many Indonesians switch languages depending on who they are speaking to.",
+      "text": "Veel Indonesiërs wisselen van taal afhankelijk van met wie ze praten.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.0": {
+      "source": "Bahasa Indonesia is the national and official language used in schools, government and much of the media. It enables communication between people who may have grown up speaking different languages.",
+      "text": "Bahasa Indonesia is de nationale en officiële taal en wordt gebruikt op school, bij de overheid en in een groot deel van de media. Mensen die met verschillende talen zijn opgegroeid, kunnen er onderling mee communiceren.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.1": {
+      "source": "Indonesian is not the only language spoken in Indonesia. Many families also use regional languages such as Javanese or Sundanese. A person may speak a regional language at home and Indonesian with classmates or colleagues.",
+      "text": "Het Indonesisch is een van de vele talen die in Indonesië worden gesproken. Veel gezinnen gebruiken ook regionale talen, zoals Javaans of Soendanees. Iemand kan thuis een regionale taal spreken en Indonesisch met klasgenoten of collega’s.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.2": {
+      "source": "As a learner, use the Indonesian you know and listen to how people respond. Ask what a local word means instead of assuming that every unfamiliar expression is standard Indonesian.",
+      "text": "Gebruik het Indonesisch dat je al kent en luister naar de reactie. Vraag wat een plaatselijk woord betekent voordat je aanneemt dat elke onbekende uitdrukking standaard-Indonesisch is.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.0": {
+      "source": "language",
+      "text": "taal",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.1": {
+      "source": "regional language",
+      "text": "regionale taal",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.2": {
+      "source": "to speak",
+      "text": "spreken",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.3": {
+      "source": "meaning",
+      "text": "betekenis",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.title": {
+      "source": "Money and everyday essentials",
+      "text": "Geld en alledaagse zaken",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.summary": {
+      "source": "Recognize prices and everyday signs.",
+      "text": "Leer prijzen en alledaagse borden herkennen.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.fact": {
+      "source": "Rp is the usual symbol for the Indonesian rupiah.",
+      "text": "Rp is het gebruikelijke symbool voor de Indonesische roepia.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.0": {
+      "source": "Prices in Indonesia use rupiah (Rp, or IDR internationally). A written price such as Rp10.000 uses a dot to separate thousands. It means ten thousand rupiah, not ten rupiah.",
+      "text": "In Indonesië worden prijzen weergegeven in roepia (Rp, of internationaal IDR). In een bedrag als Rp10.000 scheidt de punt de duizendtallen. Er staat tienduizend roepia, dus geen tien roepia.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.1": {
+      "source": "In everyday situations, notice signs such as masuk (entrance), keluar (exit), buka (open) and tutup (closed). They are useful outside a classroom.",
+      "text": "Let in alledaagse situaties op opschriften als masuk (ingang), keluar (uitgang), buka (open) en tutup (gesloten). Die komen ook buiten de les van pas.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.2": {
+      "source": "Payment methods vary by shop and location. Ask whether a seller accepts your preferred method. For actual exchange rates, check a current source; a printed language example is not a currency conversion.",
+      "text": "Betaalmethoden variëren per winkel en locatie. Vraag de verkoper of je op de gewenste manier kunt betalen. Raadpleeg voor de werkelijke wisselkoers een actuele bron. Een gedrukt taalvoorbeeld geeft geen valutaomrekening.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.0": {
+      "source": "price",
+      "text": "prijs",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.1": {
+      "source": "enter",
+      "text": "binnengaan",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.2": {
+      "source": "exit",
+      "text": "naar buiten gaan",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.3": {
+      "source": "open",
+      "text": "open",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "article.money-and-everyday-essentials.word.4": {
+      "source": "closed",
+      "text": "gesloten",
+      "action": "translate"
+    },
+    "article.islands-and-regions.title": {
+      "source": "An archipelago of regions",
+      "text": "Een eilandengroep vol verschillende regio’s",
+      "action": "translate"
+    },
+    "article.islands-and-regions.summary": {
+      "source": "Look beyond a single island.",
+      "text": "Kijk verder dan één eiland.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.fact": {
+      "source": "Kalimantan refers to the Indonesian part of the island of Borneo.",
+      "text": "Kalimantan verwijst naar het Indonesische deel van het eiland Borneo.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.0": {
+      "source": "Thousands of islands make up Indonesia. Sumatra lies to the west of Java, while Kalimantan is the Indonesian part of Borneo. Sulawesi has a distinctive shape with long peninsulas.",
+      "text": "Indonesië bestaat uit duizenden eilanden. Sumatra ligt ten westen van Java en Kalimantan is het Indonesische deel van Borneo. Sulawesi heeft een opvallende vorm met lange schiereilanden.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.1": {
+      "source": "Bali and the Nusa Tenggara islands lie east of Java. Farther east are the Maluku islands and the Indonesian provinces on and around western New Guinea. Each region contains varied landscapes, languages and communities.",
+      "text": "Bali en de Nusa Tenggara-eilanden liggen ten oosten van Java. Verder naar het oosten liggen de Molukken en de Indonesische provincies op en rond het westelijke deel van Nieuw-Guinea. Elke regio heeft uiteenlopende landschappen, talen en gemeenschappen.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.2": {
+      "source": "The sea connects as well as separates islands. In Indonesian, pulau is an island, laut is a sea and selat is a strait. These words are useful when reading maps or travel descriptions.",
+      "text": "De zee scheidt de eilanden en verbindt ze ook. In het Indonesisch betekent pulau ‘eiland’, laut ‘zee’ en selat ‘zeestraat’. Die woorden zijn handig bij het lezen van kaarten of reisbeschrijvingen.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.0": {
+      "source": "island",
+      "text": "eiland",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.1": {
+      "source": "sea",
+      "text": "zee",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.2": {
+      "source": "strait",
+      "text": "zeestraat",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.3": {
+      "source": "archipelago",
+      "text": "eilandengroep",
+      "action": "translate"
+    },
+    "article.three-time-zones.title": {
+      "source": "Three time zones",
+      "text": "Drie tijdzones",
+      "action": "translate"
+    },
+    "article.three-time-zones.summary": {
+      "source": "Understand WIB, WITA and WIT.",
+      "text": "Leer hoe WIB, WITA en WIT werken.",
+      "action": "translate"
+    },
+    "article.three-time-zones.fact": {
+      "source": "There is a two-hour difference between WIB and WIT.",
+      "text": "Het tijdsverschil tussen WIB en WIT is twee uur.",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.0": {
+      "source": "Indonesia is spread wide enough to use three time zones: Waktu Indonesia Barat (WIB, UTC+7), Waktu Indonesia Tengah (WITA, UTC+8) and Waktu Indonesia Timur (WIT, UTC+9).",
+      "text": "Indonesië strekt zich zo ver uit dat het drie tijdzones heeft: Waktu Indonesia Barat (WIB, UTC+7), Waktu Indonesia Tengah (WITA, UTC+8) en Waktu Indonesia Timur (WIT, UTC+9).",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.1": {
+      "source": "Jakarta and much of western Indonesia use WIB; Bali uses WITA; Papua uses WIT. When it is noon in Jakarta, it is 1 p.m. in Bali and 2 p.m. in Papua.",
+      "text": "Jakarta en een groot deel van West-Indonesië gebruiken WIB, Bali gebruikt WITA en Papua gebruikt WIT. Als het in Jakarta twaalf uur ’s middags is, is het op Bali één uur en in Papua twee uur ’s middags.",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.2": {
+      "source": "When arranging a call or a trip, confirm which local time is meant. The phrase jam berapa? asks what time it is or what time an event happens.",
+      "text": "Controleer bij het afspreken van een gesprek of het plannen van een reis welke plaatselijke tijd wordt bedoeld. Met jam berapa? vraag je hoe laat het is of hoe laat iets plaatsvindt.",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.0": {
+      "source": "time",
+      "text": "tijd",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.1": {
+      "source": "west",
+      "text": "westen",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.2": {
+      "source": "central",
+      "text": "centraal",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.3": {
+      "source": "east",
+      "text": "oosten",
+      "action": "translate"
+    },
+    "article.proclamation.title": {
+      "source": "The road to independence",
+      "text": "De weg naar onafhankelijkheid",
+      "action": "translate"
+    },
+    "article.proclamation.summary": {
+      "source": "Why 17 August matters.",
+      "text": "Waarom 17 augustus belangrijk is.",
+      "action": "translate"
+    },
+    "article.proclamation.fact": {
+      "source": "Indonesian Independence Day falls on 17 August.",
+      "text": "De Indonesische Onafhankelijkheidsdag valt op 17 augustus.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.0": {
+      "source": "The modern Indonesian republic emerged after a long period of colonial rule and a struggle for self-determination. During the Second World War, Japan occupied the Dutch East Indies.",
+      "text": "De moderne republiek Indonesië ontstond na een lange periode van koloniaal bestuur en een strijd om zelfbeschikking. Tijdens de Tweede Wereldoorlog bezette Japan Nederlands-Indië.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.1": {
+      "source": "On 17 August 1945, Sukarno and Mohammad Hatta proclaimed Indonesia independent. The declaration became a defining moment in the creation of the republic; the struggle for international recognition continued afterward.",
+      "text": "Op 17 augustus 1945 riepen Sukarno en Mohammad Hatta Indonesië uit tot een onafhankelijk land. De verklaring werd een bepalend moment in de vorming van de republiek. De strijd om internationale erkenning ging daarna verder.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.2": {
+      "source": "Today, the date is celebrated as Independence Day. Communities may hold flag ceremonies and neighborhood games. The word merdeka expresses freedom or independence.",
+      "text": "Tegenwoordig wordt op die datum Onafhankelijkheidsdag gevierd. Gemeenschappen organiseren bijvoorbeeld vlagceremonies en buurtspelletjes. Het woord merdeka drukt vrijheid of onafhankelijkheid uit.",
+      "action": "translate"
+    },
+    "article.proclamation.word.0": {
+      "source": "independent",
+      "text": "onafhankelijk",
+      "action": "translate"
+    },
+    "article.proclamation.word.1": {
+      "source": "independence",
+      "text": "onafhankelijkheid",
+      "action": "translate"
+    },
+    "article.proclamation.word.2": {
+      "source": "ceremony",
+      "text": "ceremonie",
+      "action": "translate"
+    },
+    "article.proclamation.word.3": {
+      "source": "history",
+      "text": "geschiedenis",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.title": {
+      "source": "Stories carved in stone",
+      "text": "Verhalen uitgehouwen in steen",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.summary": {
+      "source": "Two historic monuments on Java.",
+      "text": "Twee historische monumenten op Java.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.fact": {
+      "source": "Both Borobudur and Prambanan became UNESCO World Heritage properties in 1991.",
+      "text": "Borobudur en Prambanan werden in 1991 beide UNESCO-werelderfgoed.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.0": {
+      "source": "Borobudur and Prambanan are major monuments of Java’s historical religious and artistic life. Borobudur is a Buddhist monument whose construction dates to the eighth and ninth centuries.",
+      "text": "Borobudur en Prambanan zijn belangrijke monumenten uit de geschiedenis van religie en kunst op Java. Borobudur is een boeddhistisch monument dat in de achtste en negende eeuw werd gebouwd.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.1": {
+      "source": "Prambanan is a Hindu temple complex associated particularly with Shiva. Reliefs, towers and carefully arranged structures show the achievements of earlier societies in Java.",
+      "text": "Prambanan is een hindoeïstisch tempelcomplex dat vooral met Shiva wordt geassocieerd. Reliëfs, torens en zorgvuldig geplaatste bouwwerken tonen wat vroegere samenlevingen op Java tot stand brachten.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.2": {
+      "source": "These places help visitors see Indonesia as a country whose history reaches far beyond the modern republic. Both are internationally recognized heritage sites.",
+      "text": "Deze plaatsen laten bezoekers zien dat de geschiedenis van Indonesië veel verder teruggaat dan die van de moderne republiek. Beide locaties zijn internationaal erkend als erfgoed.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.0": {
+      "source": "temple monument",
+      "text": "tempelmonument",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.1": {
+      "source": "stone",
+      "text": "steen",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.2": {
+      "source": "history",
+      "text": "geschiedenis",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.3": {
+      "source": "heritage",
+      "text": "erfgoed",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.title": {
+      "source": "Living with diversity",
+      "text": "Samenleven met diversiteit",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.summary": {
+      "source": "A shared identity with many local practices.",
+      "text": "Een gedeelde identiteit met veel plaatselijke gebruiken.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.fact": {
+      "source": "Gotong royong describes cooperative community work.",
+      "text": "Gotong royong verwijst naar samenwerking binnen de gemeenschap.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.0": {
+      "source": "Indonesia’s motto, Bhinneka Tunggal Ika, emphasizes belonging across differences. Many communities have distinctive local languages, ceremonies, clothing and social practices.",
+      "text": "Het Indonesische motto Bhinneka Tunggal Ika benadrukt dat mensen ondanks hun verschillen bij elkaar horen. Veel gemeenschappen hebben hun eigen talen, ceremonies, kleding en sociale gebruiken.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.1": {
+      "source": "Gotong royong is a useful expression for working together to help a community. It can describe neighbors cleaning a shared space or people collaborating on a local event.",
+      "text": "Gotong royong is een uitdrukking voor samenwerken ten bate van de gemeenschap. Denk aan buren die samen een openbare plek schoonmaken of mensen die een plaatselijk evenement organiseren.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.2": {
+      "source": "Not everyone observes the same traditions. When you visit, ask about the particular setting and follow the guidance of the people who host you.",
+      "text": "Tradities verschillen van persoon tot persoon. Vraag bij een bezoek naar de gebruiken op die specifieke plek en volg de aanwijzingen van de mensen die je ontvangen.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.0": {
+      "source": "mutual help",
+      "text": "elkaar helpen",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.1": {
+      "source": "local custom",
+      "text": "plaatselijk gebruik",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.2": {
+      "source": "community",
+      "text": "gemeenschap",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.3": {
+      "source": "different",
+      "text": "verschillend",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.title": {
+      "source": "Nyepi and local celebrations",
+      "text": "Nyepi en plaatselijke vieringen",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.summary": {
+      "source": "Understand one of Bali’s important traditions.",
+      "text": "Maak kennis met een belangrijke Balinese traditie.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.fact": {
+      "source": "Balinese Hindu communities welcome their New Year with a period of quiet reflection.",
+      "text": "Balinese hindoes verwelkomen hun nieuwe jaar met een periode van stilte en bezinning.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.0": {
+      "source": "Nyepi is the Balinese Hindu New Year and is associated with silence and reflection. It is very different from a festive countdown with fireworks.",
+      "text": "Nyepi is het Balinese hindoeïstische nieuwjaar en wordt gekenmerkt door stilte en bezinning. Het verschilt sterk van feestelijk aftellen met vuurwerk.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.1": {
+      "source": "On Nyepi, people in Bali observe restrictions on normal public activity. If visiting the island around the holiday, consult local guidance and your accommodation about arrangements.",
+      "text": "Op Nyepi gelden op Bali beperkingen voor alledaagse activiteiten in de openbare ruimte. Ben je rond die feestdag op het eiland, raadpleeg dan de plaatselijke richtlijnen en vraag bij je accommodatie welke regelingen gelden.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.2": {
+      "source": "Religious and cultural holidays across Indonesia reflect local traditions and different faiths. Learn the meaning of an occasion before joining or taking photographs.",
+      "text": "Religieuze en culturele feestdagen in Indonesië weerspiegelen plaatselijke tradities en verschillende geloofsovertuigingen. Vraag naar de betekenis van de gelegenheid voordat je meedoet of foto's neemt.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.0": {
+      "source": "religious holiday",
+      "text": "religieuze feestdag",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.1": {
+      "source": "quiet",
+      "text": "stil",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.2": {
+      "source": "tradition",
+      "text": "traditie",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.3": {
+      "source": "to respect",
+      "text": "respecteren",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.title": {
+      "source": "Rendang and Minangkabau food",
+      "text": "Rendang en de Minangkabause keuken",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.summary": {
+      "source": "Discover the flavors of West Sumatra.",
+      "text": "Ontdek de smaken van West-Sumatra.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.fact": {
+      "source": "Rendang is closely associated with the Minangkabau culinary tradition.",
+      "text": "Rendang is nauw verbonden met de kooktraditie van de Minangkabau.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.0": {
+      "source": "Rendang is associated with Minangkabau cooking from West Sumatra. Meat is traditionally simmered with coconut milk and spices until it takes on the rich flavor of the seasoning.",
+      "text": "Rendang komt uit de kooktraditie van de Minangkabau in West-Sumatra. Traditioneel suddert vlees in kokosmelk en specerijen totdat het de rijke smaak daarvan heeft opgenomen.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.1": {
+      "source": "Minangkabau restaurants are familiar far beyond their home region. They offer a variety of dishes that can include vegetables, fish and different preparations of meat.",
+      "text": "Restaurants met gerechten uit de Minangkabause keuken zijn ook ver buiten de streek bekend. Ze bieden gevarieerde gerechten, bijvoorbeeld met groenten, vis of vlees dat op verschillende manieren is bereid.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.2": {
+      "source": "When ordering, ask about ingredients and the level of chili. The same dish may have different recipes, so do not infer ingredients from a dish name alone.",
+      "text": "Vraag bij het bestellen naar de ingrediënten en hoe pittig het gerecht is. Een gerecht kan op verschillende manieren worden bereid, dus de naam alleen zegt niet welke ingrediënten erin zitten.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.0": {
+      "source": "coconut milk",
+      "text": "kokosmelk",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.1": {
+      "source": "spice",
+      "text": "specerij",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.2": {
+      "source": "meat",
+      "text": "vlees",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.3": {
+      "source": "spicy",
+      "text": "pittig",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.title": {
+      "source": "Everyday meals and street food",
+      "text": "Alledaagse maaltijden en eten op straat",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.summary": {
+      "source": "Recognize common dish names.",
+      "text": "Herken de namen van veelvoorkomende gerechten.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.fact": {
+      "source": "Soto is not one fixed recipe: different regions have their own styles.",
+      "text": "Er is geen vast recept voor soto. Elke streek heeft haar eigen varianten.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.0": {
+      "source": "Nasi goreng is fried rice, usually seasoned and served with additions chosen by the cook. Sate refers to skewered food; sauces and ingredients vary from place to place.",
+      "text": "Nasi goreng is gebakken rijst, meestal op smaak gebracht en geserveerd met toevoegingen die de kok kiest. Sate is eten op een spies. Sauzen en ingrediënten variëren van plaats tot plaats.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.1": {
+      "source": "Gado-gado combines vegetables with a peanut-based dressing. Soto refers to a family of soups with distinctive regional styles.",
+      "text": "Gado-gado combineert groenten met een dressing op basis van pinda’s. Soto verwijst naar een groep soepen met kenmerkende streekvarianten.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.2": {
+      "source": "A warung is a small local shop or eatery. Try using the phrase Saya mau pesan… (I would like to order…). Ask about allergens or dietary requirements explicitly rather than relying on a general translation.",
+      "text": "Een warung is een kleine buurtwinkel of eetgelegenheid. Probeer de zin Saya mau pesan… (Ik wil graag bestellen…). Vraag uitdrukkelijk naar allergenen of dieetwensen, want een algemene vertaling geeft daarover te weinig zekerheid.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.0": {
+      "source": "cooked rice",
+      "text": "gekookte rijst",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.1": {
+      "source": "fried",
+      "text": "gebakken",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.2": {
+      "source": "small shop or eatery",
+      "text": "kleine winkel of eetgelegenheid",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.3": {
+      "source": "to order",
+      "text": "bestellen",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.title": {
+      "source": "Greetings and respectful address",
+      "text": "Groeten en respectvolle aanspreekvormen",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.summary": {
+      "source": "Choose words for the relationship.",
+      "text": "Kies woorden die passen bij je relatie tot de ander.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.fact": {
+      "source": "Pak and Bu are useful respectful forms of address, not only family words.",
+      "text": "Pak en Bu zijn respectvolle aanspreekvormen die je ook buiten de familie gebruikt.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.0": {
+      "source": "Selamat pagi is a morning greeting. Permisi is helpful when passing someone or getting their attention. Saying terima kasih makes a simple transaction feel more considerate.",
+      "text": "Selamat pagi is een ochtendgroet. Permisi komt van pas wanneer je langs iemand wilt of iemands aandacht vraagt. Met terima kasih maak je zelfs een korte uitwisseling vriendelijker.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.1": {
+      "source": "Pak (from Bapak) and Bu (from Ibu) are polite forms of address often used for adults. Kak can be used in some familiar service or social situations. Names and forms of address depend on the relationship.",
+      "text": "Pak (van Bapak) en Bu (van Ibu) zijn beleefde vormen waarmee je vaak volwassenen aanspreekt. Kak kun je in sommige informele sociale situaties of bij dienstverlening gebruiken. Welke namen en aanspreekvormen passen, hangt af van je relatie tot de ander.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.2": {
+      "source": "When uncertain, begin with a polite form and let the other person guide you. A friendly tone and respectful distance matter as much as the exact expression.",
+      "text": "Begin bij twijfel met een beleefde aanspreekvorm en laat je leiden door de ander. Een vriendelijke toon en respectvolle afstand zijn net zo belangrijk als de precieze woorden.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.0": {
+      "source": "excuse me",
+      "text": "pardon",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.1": {
+      "source": "thank you",
+      "text": "dank je wel",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.2": {
+      "source": "Mr / respectful address",
+      "text": "meneer / respectvolle aanspreekvorm",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.3": {
+      "source": "Ms / respectful address",
+      "text": "mevrouw / respectvolle aanspreekvorm",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.title": {
+      "source": "Being a considerate guest",
+      "text": "Rekening houden met je gastheer of gastvrouw",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.summary": {
+      "source": "Small habits for visiting homes and sacred places.",
+      "text": "Kleine gewoonten bij een bezoek aan iemands huis of aan een heilige plaats.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.fact": {
+      "source": "Boleh saya…? is an easy way to ask permission politely.",
+      "text": "Boleh saya…? is een eenvoudige manier om beleefd toestemming te vragen.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.0": {
+      "source": "Observe how your host handles shoes before entering their home, and ask if you are unsure. Customs differ between households and locations.",
+      "text": "Let voordat je bij iemand naar binnen gaat op wat je gastheer of gastvrouw met de schoenen doet. Vraag ernaar als je twijfelt. De gewoonten verschillen per huishouden en per plaats.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.1": {
+      "source": "At sacred sites, follow posted clothing, access and photography instructions. In many Balinese temples, modest clothing and attention to ceremonies are especially important.",
+      "text": "Volg op heilige plaatsen de aangegeven regels voor kleding, toegang en fotografie. In veel Balinese tempels is het extra belangrijk om je gepast te kleden en rekening te houden met ceremonies.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.2": {
+      "source": "A useful phrase is Boleh saya…? (May I…?). Use it to ask permission rather than treating a person or a ceremony as a tourist attraction.",
+      "text": "Een handige zin is Boleh saya…? (Mag ik…?). Vraag daarmee toestemming en behandel personen en ceremonies met respect.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.0": {
+      "source": "guest",
+      "text": "gast",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.1": {
+      "source": "shoes",
+      "text": "schoenen",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.2": {
+      "source": "may / allowed",
+      "text": "mogen / toegestaan",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.3": {
+      "source": "permission",
+      "text": "toestemming",
+      "action": "translate"
+    },
+    "article.central-java-heritage.title": {
+      "source": "Borobudur and Prambanan",
+      "text": "Borobudur en Prambanan",
+      "action": "translate"
+    },
+    "article.central-java-heritage.summary": {
+      "source": "Explore heritage with attention to its meaning.",
+      "text": "Verken erfgoed en verdiep je in de betekenis ervan.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.fact": {
+      "source": "Borobudur is Buddhist, while the central Prambanan complex is Hindu.",
+      "text": "Borobudur is boeddhistisch en het centrale complex van Prambanan is hindoeïstisch.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.0": {
+      "source": "Borobudur is a Buddhist monument in Central Java. Its terraces and stone reliefs form a carefully planned journey through Buddhist imagery.",
+      "text": "Borobudur is een boeddhistisch monument in Midden-Java. De terrassen en stenen reliëfs leiden je langs een zorgvuldig ontworpen route vol boeddhistische afbeeldingen.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.1": {
+      "source": "Prambanan is another important temple complex in Java, known for Hindu architecture. Visiting the two sites can help you recognize distinct historical traditions.",
+      "text": "Prambanan is een ander belangrijk tempelcomplex op Java, bekend om zijn hindoeïstische architectuur. Een bezoek aan beide locaties helpt je verschillende historische tradities te herkennen.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.2": {
+      "source": "Access rules, tickets and opening times can change. Check the site operator’s current information before travel, and observe directions intended to protect the monuments.",
+      "text": "Toegangsregels, kaartjes en openingstijden kunnen wijzigen. Raadpleeg voor vertrek de actuele informatie van de beheerder en volg de aanwijzingen die de monumenten beschermen.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.0": {
+      "source": "carved relief",
+      "text": "gebeeldhouwd reliëf",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.1": {
+      "source": "tourism",
+      "text": "toerisme",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.2": {
+      "source": "visitor",
+      "text": "bezoeker",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.3": {
+      "source": "guide",
+      "text": "gids",
+      "action": "translate"
+    },
+    "article.komodo-nature.title": {
+      "source": "Komodo and island nature",
+      "text": "Komodo en de natuur op de eilanden",
+      "action": "translate"
+    },
+    "article.komodo-nature.summary": {
+      "source": "Meet an exceptional island ecosystem.",
+      "text": "Maak kennis met een bijzonder ecosysteem op de eilanden.",
+      "action": "translate"
+    },
+    "article.komodo-nature.fact": {
+      "source": "Wild Komodo dragons live on several islands in eastern Indonesia.",
+      "text": "Op verschillende eilanden in Oost-Indonesië leven wilde komodovaranen.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.0": {
+      "source": "Komodo National Park lies between Sumbawa and Flores. Its islands include Komodo, Rinca and Padar, with dry landscapes as well as marine habitats.",
+      "text": "Nationaal Park Komodo ligt tussen Sumbawa en Flores. Onder meer Komodo, Rinca en Padar horen bij het park, dat zowel droge landschappen als leefgebieden in zee omvat.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.1": {
+      "source": "The park protects wild Komodo dragons and other wildlife. Reef ecosystems are an important part of the surrounding waters.",
+      "text": "Het park beschermt wilde komodovaranen en andere wilde dieren. De ecosystemen van de riffen vormen een belangrijk onderdeel van de omliggende wateren.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.2": {
+      "source": "Respect conservation restrictions and the instructions of local guides. Nature travel is an opportunity to learn about a place, not a reason to disturb its wildlife.",
+      "text": "Houd je aan de regels voor natuurbescherming en volg de aanwijzingen van plaatselijke gidsen. Gebruik je bezoek om de omgeving te leren kennen en laat de wilde dieren met rust.",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.0": {
+      "source": "national park",
+      "text": "nationaal park",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.1": {
+      "source": "wildlife",
+      "text": "wilde dieren",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.2": {
+      "source": "coral reef",
+      "text": "koraalrif",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.3": {
+      "source": "nature",
+      "text": "natuur",
+      "action": "translate"
+    },
+    "article.batik.title": {
+      "source": "Batik: stories in cloth",
+      "text": "Batik: verhalen in stof",
+      "action": "translate"
+    },
+    "article.batik.summary": {
+      "source": "Learn how a traditional textile is made.",
+      "text": "Leer hoe dit traditionele textiel wordt gemaakt.",
+      "action": "translate"
+    },
+    "article.batik.fact": {
+      "source": "Wax is used to resist dye when making traditional batik.",
+      "text": "Bij traditionele batik zorgt was ervoor dat de kleurstof op sommige plekken niet in de stof trekt.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.0": {
+      "source": "Batik artists control which areas of fabric receive color by applying wax before dyeing. Repeating this process can produce designs with several colors.",
+      "text": "Batikmakers bepalen met was welke delen van de stof kleur krijgen. De was wordt vóór het verven aangebracht. Door het proces te herhalen ontstaan patronen met meerdere kleuren.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.1": {
+      "source": "Different communities and workshops have developed their own pattern traditions. Some designs have ceremonial meanings; others are used in ordinary clothing.",
+      "text": "Verschillende gemeenschappen en ateliers hebben hun eigen patroontradities ontwikkeld. Sommige patronen hebben een ceremoniële betekenis, andere worden in alledaagse kleding gebruikt.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.2": {
+      "source": "UNESCO inscribed Indonesian Batik as intangible cultural heritage in 2009. That recognition concerns the knowledge, practice and meanings of the craft, not just the finished fabric.",
+      "text": "In 2009 plaatste UNESCO Indonesische batik op de lijst van immaterieel cultureel erfgoed. De erkenning draait om de kennis, de praktijk en de betekenissen van het ambacht en gaat daarmee verder dan de afgewerkte stof.",
+      "action": "translate"
+    },
+    "article.batik.word.0": {
+      "source": "cloth",
+      "text": "stof",
+      "action": "translate"
+    },
+    "article.batik.word.1": {
+      "source": "wax",
+      "text": "was",
+      "action": "translate"
+    },
+    "article.batik.word.2": {
+      "source": "color",
+      "text": "kleur",
+      "action": "translate"
+    },
+    "article.batik.word.3": {
+      "source": "pattern",
+      "text": "patroon",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.title": {
+      "source": "Making music together",
+      "text": "Samen muziek maken",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.summary": {
+      "source": "Two important Indonesian music traditions.",
+      "text": "Twee belangrijke Indonesische muziektradities.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.fact": {
+      "source": "Angklung ensembles depend on players coordinating individual musical parts.",
+      "text": "In een angklungensemble stemmen spelers hun afzonderlijke partijen op elkaar af.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.0": {
+      "source": "An angklung uses bamboo tubes that sound when the frame moves. In an ensemble, players coordinate the different pitches to make music together.",
+      "text": "Een angklung bestaat uit bamboebuizen die klinken wanneer het frame beweegt. In een ensemble combineren de spelers verschillende toonhoogten om samen muziek te maken.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.1": {
+      "source": "Gamelan is a musical ensemble with instruments including gongs and tuned percussion. Styles, instruments and occasions vary among communities.",
+      "text": "Een gamelan is een ensemble met instrumenten als gongs en gestemd slagwerk. Muziekstijlen, instrumenten en gelegenheden verschillen per gemeenschap.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.2": {
+      "source": "Both traditions involve knowledge handed from musicians to learners. Listen for the way individual parts fit together rather than focusing only on a single melody.",
+      "text": "Beide tradities worden van muzikant op leerling doorgegeven. Luister hoe de afzonderlijke partijen samenklinken en volg ook wat er naast de melodie gebeurt.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.0": {
+      "source": "bamboo",
+      "text": "bamboe",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.1": {
+      "source": "musical instrument",
+      "text": "muziekinstrument",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.2": {
+      "source": "pitch",
+      "text": "toonhoogte",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.3": {
+      "source": "together",
+      "text": "samen",
+      "action": "translate"
+    },
+    "article.wayang.title": {
+      "source": "Wayang and storytelling",
+      "text": "Wayang en vertelkunst",
+      "action": "translate"
+    },
+    "article.wayang.summary": {
+      "source": "More than a puppet show.",
+      "text": "Meer dan een poppenvoorstelling.",
+      "action": "translate"
+    },
+    "article.wayang.fact": {
+      "source": "Wayang kulit uses shadows created with flat leather puppets.",
+      "text": "Bij wayang kulit werpen platte leren poppen schaduwen.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.0": {
+      "source": "Wayang is a family of performance traditions involving puppets and storytelling. Wayang kulit uses flat leather puppets, while other styles use carved wooden figures.",
+      "text": "Wayang is een verzamelnaam voor speeltradities waarin poppen en verhalen samenkomen. Bij wayang kulit worden platte leren poppen gebruikt, terwijl andere vormen gebruikmaken van uitgesneden houten figuren.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.1": {
+      "source": "A dalang directs the performance and brings the characters to life. Music and local performance conventions contribute to the experience.",
+      "text": "Een dalang leidt de voorstelling en brengt de personages tot leven. Muziek en plaatselijke speeltradities dragen bij aan de beleving.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.2": {
+      "source": "Wayang can communicate humor, moral questions and social commentary. The tradition has developed different forms as it has spread across communities.",
+      "text": "In wayangvoorstellingen is ruimte voor humor, morele vragen en maatschappelijk commentaar. Naarmate de traditie zich naar andere gemeenschappen verspreidde, ontstonden verschillende vormen.",
+      "action": "translate"
+    },
+    "article.wayang.word.0": {
+      "source": "traditional puppet theatre",
+      "text": "traditioneel poppentheater",
+      "action": "translate"
+    },
+    "article.wayang.word.1": {
+      "source": "puppeteer",
+      "text": "poppenspeler",
+      "action": "translate"
+    },
+    "article.wayang.word.2": {
+      "source": "story",
+      "text": "verhaal",
+      "action": "translate"
+    },
+    "article.wayang.word.3": {
+      "source": "shadow",
+      "text": "schaduw",
+      "action": "translate"
+    },
+    "article.intangible-heritage.title": {
+      "source": "Heritage that people practice",
+      "text": "Erfgoed dat mensen levend houden",
+      "action": "translate"
+    },
+    "article.intangible-heritage.summary": {
+      "source": "Understand a different kind of heritage.",
+      "text": "Leer een andere vorm van erfgoed kennen.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.fact": {
+      "source": "World Heritage places and intangible heritage practices are distinct UNESCO recognition systems.",
+      "text": "UNESCO erkent werelderfgoedlocaties en vormen van immaterieel erfgoed via aparte systemen.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.0": {
+      "source": "Cultural heritage includes more than buildings and objects. It can also consist of skills, knowledge and practices carried on by communities.",
+      "text": "Cultureel erfgoed omvat meer dan gebouwen en voorwerpen. Het kan ook gaan om vaardigheden, kennis en gebruiken die gemeenschappen in stand houden.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.1": {
+      "source": "UNESCO’s intangible heritage listings for Indonesia include traditions such as batik, angklung and gamelan. Each represents practices whose continuity depends on people learning and sharing them.",
+      "text": "Op UNESCO’s lijst van immaterieel erfgoed voor Indonesië staan tradities zoals batik, angklung en gamelan. Deze gebruiken blijven bestaan doordat mensen ze leren en doorgeven.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.2": {
+      "source": "Compare this with a World Heritage property such as Borobudur. One emphasis is on living cultural practices; the other concerns an internationally significant place.",
+      "text": "Vergelijk dit met een werelderfgoedlocatie als Borobudur. Bij het ene ligt het accent op levende culturele gebruiken, bij het andere gaat het om een plek van internationaal belang.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.0": {
+      "source": "cultural heritage",
+      "text": "cultureel erfgoed",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.1": {
+      "source": "skill",
+      "text": "vaardigheid",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.2": {
+      "source": "knowledge",
+      "text": "kennis",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.3": {
+      "source": "to preserve",
+      "text": "behouden",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.title": {
+      "source": "Words you will encounter",
+      "text": "Woorden die je tegenkomt",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.summary": {
+      "source": "Recognize names and expressions connected with Indonesia.",
+      "text": "Herken namen en uitdrukkingen die met Indonesië verbonden zijn.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.fact": {
+      "source": "Merah Putih is a common name for Indonesia’s red-and-white flag.",
+      "text": "Merah Putih is een gangbare naam voor de rood-witte Indonesische vlag.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.0": {
+      "source": "Nusantara is a term often associated with the Indonesian archipelago. You may meet it in the names of books, food businesses and cultural programs.",
+      "text": "Nusantara is een term die vaak met de Indonesische archipel wordt geassocieerd. Je kunt hem tegenkomen in de namen van boeken, eetgelegenheden en culturele programma’s.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.1": {
+      "source": "Garuda Pancasila is the national emblem. Its ribbon bears the motto Bhinneka Tunggal Ika, and the flag is often called Merah Putih, literally red and white.",
+      "text": "Garuda Pancasila is het nationale wapen. Op het lint staat het motto Bhinneka Tunggal Ika. De vlag wordt vaak Merah Putih genoemd, letterlijk ‘rood en wit’.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.2": {
+      "source": "Try spotting these expressions when reading Indonesian signs or descriptions. Learning the cultural meaning behind a phrase helps you understand more than its literal translation.",
+      "text": "Probeer deze uitdrukkingen te herkennen in Indonesische opschriften of beschrijvingen. Als je de culturele achtergrond kent, begrijp je meer dan alleen de letterlijke vertaling.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.0": {
+      "source": "archipelago / cultural term",
+      "text": "eilandengroep / culturele term",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.1": {
+      "source": "red",
+      "text": "rood",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.2": {
+      "source": "white",
+      "text": "wit",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.3": {
+      "source": "motto",
+      "text": "motto",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "article.indonesian-at-unesco.title": {
+      "source": "Indonesian on the world stage",
+      "text": "Indonesisch op het wereldtoneel",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.summary": {
+      "source": "A milestone for Bahasa Indonesia in international diplomacy.",
+      "text": "Een mijlpaal voor Bahasa Indonesia in de internationale diplomatie.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.fact": {
+      "source": "Indonesian is an official language of the UNESCO General Conference.",
+      "text": "Het Indonesisch is een officiële taal van de Algemene Conferentie van UNESCO.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.0": {
+      "source": "In November 2023, UNESCO recognized Indonesian as an official language of its General Conference. The decision is a milestone for the language in international discussions about education, science and culture.",
+      "text": "In november 2023 erkende UNESCO het Indonesisch als officiële taal van haar Algemene Conferentie. Die beslissing is een mijlpaal voor de taal in internationale besprekingen over onderwijs, wetenschap en cultuur.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.1": {
+      "source": "This status applies to the General Conference, not to all United Nations bodies. For Indonesian learners, the recognition illustrates how a language used in daily life can also serve formal international communication.",
+      "text": "Deze status geldt specifiek voor de Algemene Conferentie van UNESCO. Als je Indonesisch leert, laat deze erkenning zien dat een taal uit het dagelijks leven ook geschikt is voor formele internationale communicatie.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.2": {
+      "source": "Indonesian has a long history as a language of connection. Learning both everyday expressions and formal registers opens doors to conversations with speakers across the country and abroad.",
+      "text": "Het Indonesisch heeft een lange geschiedenis als verbindingstaal. Als je alledaagse uitdrukkingen én formeel taalgebruik leert, kun je met sprekers in het hele land en daarbuiten in gesprek.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.0": {
+      "source": "official language",
+      "text": "officiële taal",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.1": {
+      "source": "conference session",
+      "text": "conferentiezitting",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.2": {
+      "source": "education",
+      "text": "onderwijs",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.3": {
+      "source": "world",
+      "text": "wereld",
+      "action": "translate"
+    },
+    "article.regional-languages.title": {
+      "source": "Many languages, one Indonesia",
+      "text": "Veel talen, één Indonesië",
+      "action": "translate"
+    },
+    "article.regional-languages.summary": {
+      "source": "Explore Javanese, Sundanese and other living languages.",
+      "text": "Maak kennis met het Javaans, Soendanees en andere levende talen.",
+      "action": "translate"
+    },
+    "article.regional-languages.fact": {
+      "source": "A 2026 government report identified hundreds of regional languages in Indonesia.",
+      "text": "Een overheidsrapport uit 2026 vermeldde honderden regionale talen in Indonesië.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.0": {
+      "source": "Indonesia is home to hundreds of regional languages. A February 2026 report from Badan Bahasa referred to 718 regional languages and described revitalization work involving local governments, young people and teachers.",
+      "text": "In Indonesië worden honderden regionale talen gesproken. In een rapport van februari 2026 noemde Badan Bahasa 718 regionale talen en beschreef het hoe lokale overheden, jongeren en leraren werken om die talen nieuw leven in te blazen.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.1": {
+      "source": "Javanese and Sundanese are widely spoken in parts of Java; Balinese is used in Bali, and Minangkabau in West Sumatra. The Batak and Papuan language communities also contain many distinct languages, not just dialects of Indonesian.",
+      "text": "Javaans en Soendanees worden in delen van Java veel gesproken. Op Bali spreekt men Balinees en in West-Sumatra Minangkabaus. Ook de Batak- en Papoea-taalgemeenschappen omvatten veel zelfstandige talen. Het gaat om meer dan dialecten van het Indonesisch.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.2": {
+      "source": "Many people use different languages for family, school, work or traditional ceremonies. Respect local choices and remember that language preservation depends on communities continuing to learn and use their own languages.",
+      "text": "Veel mensen gebruiken verschillende talen bij hun familie, op school, op het werk of tijdens traditionele ceremonies. Respecteer plaatselijke keuzes en bedenk dat een taal behouden blijft als de gemeenschap haar blijft leren en gebruiken.",
+      "action": "translate"
+    },
+    "article.regional-languages.word.0": {
+      "source": "regional language",
+      "text": "regionale taal",
+      "action": "translate"
+    },
+    "article.regional-languages.word.1": {
+      "source": "speaker",
+      "text": "spreker",
+      "action": "translate"
+    },
+    "article.regional-languages.word.2": {
+      "source": "writing system",
+      "text": "schriftsysteem",
+      "action": "translate"
+    },
+    "article.regional-languages.word.3": {
+      "source": "to preserve",
+      "text": "behouden",
+      "action": "translate"
+    },
+    "article.pantun.title": {
+      "source": "Pantun: poetry in conversation",
+      "text": "Pantun: poëzie in het gesprek",
+      "action": "translate"
+    },
+    "article.pantun.summary": {
+      "source": "A shared Malay poetic tradition that connects people.",
+      "text": "Een gedeelde Maleise dichttraditie die mensen verbindt.",
+      "action": "translate"
+    },
+    "article.pantun.fact": {
+      "source": "Pantun recognition by UNESCO was extended to Brunei Darussalam in 2025.",
+      "text": "In 2025 werd de UNESCO-erkenning van pantun uitgebreid tot Brunei Darussalam.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.0": {
+      "source": "Pantun is a Malay verse tradition practiced across communities in Southeast Asia. A common form has four lines, with an ABAB rhyme pattern. The opening pair often sets a scene, while the final pair expresses the intended message.",
+      "text": "Pantun is een Maleise dichttraditie die in verschillende gemeenschappen in Zuidoost-Azië wordt beoefend. Een veelgebruikte vorm telt vier regels, met als rijmschema ABAB. De eerste twee regels schetsen vaak een tafereel, waarna de laatste twee de eigenlijke boodschap overbrengen.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.1": {
+      "source": "Pantun may appear at ceremonies, social gatherings or friendly exchanges. It allows people to convey advice, affection or humor gracefully through rhythm, imagery and wordplay.",
+      "text": "Pantun kan voorkomen bij ceremonies, bijeenkomsten of gesprekken onder vrienden. Met ritme, beeldspraak en woordspel kunnen mensen op een sierlijke manier advies, genegenheid of humor uitdrukken.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.2": {
+      "source": "Indonesia and Malaysia received UNESCO intangible heritage recognition for pantun in 2020. The inscription was extended to include Brunei Darussalam in 2025, highlighting a tradition that crosses national borders.",
+      "text": "In 2020 erkende UNESCO pantun in Indonesië en Maleisië als immaterieel erfgoed. In 2025 werd de inschrijving uitgebreid tot Brunei Darussalam, wat laat zien dat de traditie over landsgrenzen heen gaat.",
+      "action": "translate"
+    },
+    "article.pantun.word.0": {
+      "source": "traditional verse",
+      "text": "traditioneel vers",
+      "action": "translate"
+    },
+    "article.pantun.word.1": {
+      "source": "rhyme",
+      "text": "rijm",
+      "action": "translate"
+    },
+    "article.pantun.word.2": {
+      "source": "line",
+      "text": "versregel",
+      "action": "translate"
+    },
+    "article.pantun.word.3": {
+      "source": "message",
+      "text": "boodschap",
+      "action": "translate"
+    },
+    "article.tempe.title": {
+      "source": "Tempe: a living Indonesian food tradition",
+      "text": "Tempe: een levende Indonesische eettraditie",
+      "action": "translate"
+    },
+    "article.tempe.summary": {
+      "source": "Fermented soybeans, shared skills and a UNESCO milestone.",
+      "text": "Gefermenteerde sojabonen, samen koken en een UNESCO-mijlpaal.",
+      "action": "translate"
+    },
+    "article.tempe.fact": {
+      "source": "UNESCO recognized the culture of tempe in December 2026.",
+      "text": "UNESCO erkende de cultuur rond tempe in december 2026.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.0": {
+      "source": "Tempe is a fermented food commonly made from soybeans. A culture of beneficial molds binds the beans into a firm cake that can be sliced, fried, simmered or seasoned in many different ways.",
+      "text": "Tempe is een gefermenteerd voedingsmiddel dat meestal van sojabonen wordt gemaakt. Een cultuur van nuttige schimmels bindt de bonen tot een stevig blok. Je kunt het snijden, bakken, laten sudderen of op allerlei manieren kruiden.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.1": {
+      "source": "On 2 December 2026, UNESCO recognized the culture of tempe on its intangible cultural heritage list. The recognition concerns the knowledge and practices around tempe, rather than a commercial brand or a single recipe.",
+      "text": "Op 2 december 2026 nam UNESCO de cultuur rond tempe op in de lijst van immaterieel cultureel erfgoed. Het gaat om de kennis en gebruiken rond tempe, los van commerciële merken of een specifiek recept.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.2": {
+      "source": "Tempe can be found in markets, home kitchens and restaurants across Indonesia. To practice your Indonesian, try identifying how different dishes are prepared and ask a cook about their preferred seasoning.",
+      "text": "Je komt tempe in heel Indonesië tegen op markten, thuis in de keuken en in restaurants. Oefen je Indonesisch door te achterhalen hoe verschillende gerechten worden bereid en aan een kok te vragen welke kruiden die het liefst gebruikt.",
+      "action": "translate"
+    },
+    "article.tempe.word.0": {
+      "source": "fermented soybean cake",
+      "text": "blok gefermenteerde sojabonen",
+      "action": "translate"
+    },
+    "article.tempe.word.1": {
+      "source": "soybean",
+      "text": "sojaboon",
+      "action": "translate"
+    },
+    "article.tempe.word.2": {
+      "source": "starter culture",
+      "text": "startcultuur",
+      "action": "translate"
+    },
+    "article.tempe.word.3": {
+      "source": "seasoning",
+      "text": "kruiding",
+      "action": "translate"
+    },
+    "article.kebaya.title": {
+      "source": "Kebaya: clothing, craft and identity",
+      "text": "Kebaya: kleding, ambacht en identiteit",
+      "action": "translate"
+    },
+    "article.kebaya.summary": {
+      "source": "The heritage of a garment shared across Southeast Asia.",
+      "text": "Het erfgoed van een kledingstuk dat in heel Zuidoost-Azië gedragen wordt.",
+      "action": "translate"
+    },
+    "article.kebaya.fact": {
+      "source": "Five Southeast Asian countries jointly share UNESCO recognition for kebaya traditions.",
+      "text": "Vijf Zuidoost-Aziatische landen delen de UNESCO-erkenning voor hun kebayatradities.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.0": {
+      "source": "Kebaya is a traditional garment with many regional forms. It is often worn with a sarong or other traditional cloth at celebrations and ceremonies, although designs and occasions differ among communities.",
+      "text": "De kebaya is een traditioneel kledingstuk met veel regionale varianten. Bij feesten en ceremonies wordt het vaak gedragen met een sarong of ander traditioneel textiel, al verschillen de ontwerpen en gelegenheden per gemeenschap.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.1": {
+      "source": "In 2024, UNESCO inscribed the knowledge, skills, traditions and practices associated with kebaya through a joint submission from Brunei Darussalam, Indonesia, Malaysia, Singapore and Thailand.",
+      "text": "In 2024 erkende UNESCO de kennis, vaardigheden, tradities en gebruiken rond de kebaya na een gezamenlijke voordracht van Brunei Darussalam, Indonesië, Maleisië, Singapore en Thailand.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.2": {
+      "source": "The heritage includes techniques of designing, making and wearing the garment, as well as the social connections surrounding it. A kebaya can express personal style and local identity without representing every Indonesian tradition.",
+      "text": "Het erfgoed omvat technieken voor het ontwerpen, maken en dragen van dit kledingstuk, evenals de sociale banden eromheen. Met een kebaya kun je je persoonlijke stijl en plaatselijke identiteit uitdrukken, binnen een land met veel verschillende tradities.",
+      "action": "translate"
+    },
+    "article.kebaya.word.0": {
+      "source": "traditional blouse",
+      "text": "traditionele blouse",
+      "action": "translate"
+    },
+    "article.kebaya.word.1": {
+      "source": "cloth",
+      "text": "stof",
+      "action": "translate"
+    },
+    "article.kebaya.word.2": {
+      "source": "to sew",
+      "text": "naaien",
+      "action": "translate"
+    },
+    "article.kebaya.word.3": {
+      "source": "clothing",
+      "text": "kleding",
+      "action": "translate"
+    },
+    "cultureQuiz.0.question": {
+      "source": "What colors are on the Indonesian flag?",
+      "text": "Welke kleuren heeft de Indonesische vlag?",
+      "action": "translate"
+    },
+    "cultureQuiz.0.explanation": {
+      "source": "Red is the upper band and white is the lower band.",
+      "text": "De bovenste baan is rood en de onderste is wit.",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.0": {
+      "source": "Blue and white",
+      "text": "Blauw en wit",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.1": {
+      "source": "Red and white",
+      "text": "Rood en wit",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.2": {
+      "source": "Green and red",
+      "text": "Groen en rood",
+      "action": "translate"
+    },
+    "cultureQuiz.1.question": {
+      "source": "What is the national language?",
+      "text": "Wat is de nationale taal van Indonesië?",
+      "action": "translate"
+    },
+    "cultureQuiz.1.explanation": {
+      "source": "Indonesian connects people across language communities.",
+      "text": "Het Indonesisch verbindt mensen uit verschillende taalgemeenschappen.",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.0": {
+      "source": "Javanese",
+      "text": "Javaans",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.1": {
+      "source": "Sundanese",
+      "text": "Soendanees",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.2": {
+      "source": "Indonesian",
+      "text": "Indonesisch",
+      "action": "translate"
+    },
+    "cultureQuiz.2.question": {
+      "source": "What does Rp stand for?",
+      "text": "Waar staat Rp voor?",
+      "action": "translate"
+    },
+    "cultureQuiz.2.explanation": {
+      "source": "Rupiah is the currency of Indonesia.",
+      "text": "De roepia is de munteenheid van Indonesië.",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.0": {
+      "source": "Rupiah",
+      "text": "Roepia",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.1": {
+      "source": "Regional passport",
+      "text": "Regionaal paspoort",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.2": {
+      "source": "Rice portion",
+      "text": "Portie rijst",
+      "action": "translate"
+    },
+    "cultureQuiz.3.question": {
+      "source": "Kalimantan is the Indonesian part of which island?",
+      "text": "Van welk eiland is Kalimantan het Indonesische deel?",
+      "action": "translate"
+    },
+    "cultureQuiz.3.explanation": {
+      "source": "Kalimantan is the Indonesian part of Borneo.",
+      "text": "Kalimantan is het Indonesische deel van Borneo.",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.0": {
+      "source": "Java",
+      "text": "Java",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.3.option.1": {
+      "source": "Borneo",
+      "text": "Borneo",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.3.option.2": {
+      "source": "Bali",
+      "text": "Bali",
+      "action": "unchanged",
+      "reason": "The proper name, established term, or publisher label has identical spelling in this locale."
+    },
+    "cultureQuiz.4.question": {
+      "source": "When it is noon in Jakarta, what time is it in Bali?",
+      "text": "Hoe laat is het op Bali als het in Jakarta twaalf uur ’s middags is?",
+      "action": "translate"
+    },
+    "cultureQuiz.4.explanation": {
+      "source": "Bali uses WITA, one hour ahead of WIB.",
+      "text": "Bali gebruikt WITA, dat één uur voorloopt op WIB.",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.0": {
+      "source": "11 a.m.",
+      "text": "11.00 uur",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.1": {
+      "source": "Noon",
+      "text": "12.00 uur",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.2": {
+      "source": "1 p.m.",
+      "text": "13.00 uur",
+      "action": "translate"
+    },
+    "cultureQuiz.5.question": {
+      "source": "When is Indonesian Independence Day?",
+      "text": "Wanneer is de Indonesische Onafhankelijkheidsdag?",
+      "action": "translate"
+    },
+    "cultureQuiz.5.explanation": {
+      "source": "Indonesia proclaimed independence on 17 August 1945.",
+      "text": "Indonesië riep op 17 augustus 1945 de onafhankelijkheid uit.",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.0": {
+      "source": "17 August",
+      "text": "17 augustus",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.1": {
+      "source": "1 January",
+      "text": "1 januari",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.2": {
+      "source": "10 November",
+      "text": "10 november",
+      "action": "translate"
     }
   }
 }

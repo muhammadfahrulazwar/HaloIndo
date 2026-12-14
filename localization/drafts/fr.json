@@ -35690,6 +35690,3223 @@
       "source": "Draft a 160-word methods note with a reproducible exclusion rule, count, rationale and sensitivity comparison. Disclose any rule set after seeing the first result.",
       "text": "Rédigez une note méthodologique de 160 mots comportant une règle d'exclusion reproductible, son effectif, sa justification et une comparaison de sensibilité. Signalez toute règle établie après observation du premier résultat.",
       "action": "translate"
+    },
+    "lesson.c1-05-01.title": {
+      "source": "The work a label does",
+      "text": "Le rôle d’une appellation",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.subtitle": {
+      "source": "Identify how competing labels foreground different interests in the same policy.",
+      "text": "Repérez les intérêts que mettent en avant différentes appellations d’une même mesure.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.dialogue.0": {
+      "source": "The promotional document calls it site reorganisation. The affected group calls it forced relocation because there is no option to remain.",
+      "text": "Le document promotionnel parle de réorganisation du site. Le groupe concerné parle de déplacement forcé, car il est impossible de rester sur place.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.dialogue.1": {
+      "source": "The first label foregrounds spatial organisation, while the second foregrounds coercion and who bears the consequences.",
+      "text": "La première appellation met l’accent sur l’organisation de l’espace, la seconde sur la contrainte et sur les personnes qui en subissent les conséquences.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.dialogue.2": {
+      "source": "To summarise fairly, I will attribute both labels and state the concrete actions that can be checked.",
+      "text": "Pour faire un résumé équitable, j’attribuerai chaque appellation à ses auteurs et j’indiquerai les mesures concrètes que l’on peut vérifier.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.dialogue.3": {
+      "source": "Exactly. Explain whether residents can refuse and what happens after the deadline, because those details let readers evaluate both frames.",
+      "text": "Exactement. Précisez si les habitants peuvent refuser et ce qui se passe après la date limite. Ces détails leur permettront d’évaluer les deux cadrages.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.notes.0.title": {
+      "source": "Framing",
+      "text": "Cadrage",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.notes.0.body": {
+      "source": "Menonjolkan identifies what a label foregrounds. Mengatribusikan names who chose it.",
+      "text": "Menonjolkan indique ce qu’une appellation met en avant. Mengatribusikan permet de préciser qui l’a choisie.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.notes.1.title": {
+      "source": "Operational detail",
+      "text": "Détail opérationnel",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.notes.1.body": {
+      "source": "Dapat menolak and setelah batas waktu describe observable choices and effects beyond a label.",
+      "text": "Dapat menolak et setelah batas waktu décrivent des choix et des effets observables au-delà de l’appellation.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.words.0": {
+      "source": "Site reorganisation",
+      "text": "Réorganisation du site",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.words.1": {
+      "source": "Forced relocation",
+      "text": "Déplacement forcé",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.words.2": {
+      "source": "Element of coercion",
+      "text": "Élément de contrainte",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.words.3": {
+      "source": "To foreground",
+      "text": "Mettre en avant",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.words.4": {
+      "source": "Framing",
+      "text": "Cadrage",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.0.question": {
+      "source": "What is foregrounded by pemindahan paksa?",
+      "text": "Qu’est-ce que pemindahan paksa met en avant ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.0.option.0": {
+      "source": "Lack of choice and who bears the effect.",
+      "text": "L’absence de choix et les personnes qui en subissent les conséquences.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.0.option.1": {
+      "source": "The aesthetic arrangement of space.",
+      "text": "L’agencement esthétique de l’espace.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.0.option.2": {
+      "source": "Whether a brochure has photos.",
+      "text": "La présence ou l’absence de photos dans une brochure.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.1.question": {
+      "source": "What should a fair summary do?",
+      "text": "Que doit faire un résumé équitable ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.1.option.0": {
+      "source": "Use only the promotional phrase as fact.",
+      "text": "Présenter uniquement la formule promotionnelle comme un fait.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.1.option.1": {
+      "source": "Attribute both labels and report verifiable actions.",
+      "text": "Attribuer les deux appellations à leurs auteurs et rapporter les mesures vérifiables.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.1.option.2": {
+      "source": "Treat the labels as necessarily identical.",
+      "text": "Considérer que les appellations sont forcément équivalentes.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.2.question": {
+      "source": "What concrete fact helps evaluate the labels?",
+      "text": "Quel fait concret aide à évaluer les appellations ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.2.option.0": {
+      "source": "The length of the pamphlet.",
+      "text": "La longueur de la brochure.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.2.option.1": {
+      "source": "The popularity of each word.",
+      "text": "La popularité de chaque mot.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.2.option.2": {
+      "source": "Whether residents can refuse.",
+      "text": "Le fait que les habitants puissent ou non refuser.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.3.question": {
+      "source": "What does menonjolkan mean here?",
+      "text": "Que signifie menonjolkan ici ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.3.option.0": {
+      "source": "To foreground a feature.",
+      "text": "Mettre en avant une caractéristique.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.3.option.1": {
+      "source": "To remove a deadline.",
+      "text": "Supprimer une échéance.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.quiz.3.option.2": {
+      "source": "To verify a causal effect.",
+      "text": "Vérifier un effet causal.",
+      "action": "translate"
+    },
+    "lesson.c1-05-01.task": {
+      "source": "Compare two labels for a fictional policy. Name the actor who uses each, what their wording foregrounds, and two factual details that allow readers to assess both.",
+      "text": "Comparez deux appellations d’une mesure fictive. Précisez qui emploie chacune, ce que chaque formulation met en avant et deux faits permettant d’évaluer les deux cadrages.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.title": {
+      "source": "Hearing restrained criticism",
+      "text": "Percevoir une critique mesurée",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.subtitle": {
+      "source": "Infer criticism from a qualified compliment and respond to it directly.",
+      "text": "Déduisez la critique d’un compliment nuancé et répondez-y directement.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.dialogue.0": {
+      "source": "The reviewer says the report is fairly well organised, although readers may still have to guess how the data support the recommendation.",
+      "text": "La personne qui a relu le rapport le trouve assez bien structuré, mais estime que le lectorat devra peut-être deviner comment les données étayent la recommandation.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.dialogue.1": {
+      "source": "The opening sounds positive. Is the request just about formatting?",
+      "text": "Le début paraît positif. Est-ce une simple question de mise en forme ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.dialogue.2": {
+      "source": "No. The criticism is softened through “may,” but its main target is the connection between evidence and the decision. We need to spell out the reasoning.",
+      "text": "Non. Le « peut-être » atténue la critique, mais celle-ci vise surtout le lien entre les éléments de preuve et la décision. Il faut expliciter le raisonnement.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.dialogue.3": {
+      "source": "In the reply, I will acknowledge the weakness and point to the revised passage explaining why each piece of evidence matters.",
+      "text": "Dans ma réponse, je reconnaîtrai ce point faible et signalerai le passage remanié qui explique l’intérêt de chaque élément de preuve.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.notes.0.title": {
+      "source": "Pragmatic emphasis",
+      "text": "Accent pragmatique",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.notes.0.body": {
+      "source": "Meski introduces a concern after qualified praise. Mungkin reduces directness without making the criticism immaterial.",
+      "text": "Meski introduit une réserve après un éloge nuancé. Mungkin atténue la formulation sans ôter sa portée à la critique.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.notes.1.title": {
+      "source": "Reply to the substance",
+      "text": "Répondre sur le fond",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.notes.1.body": {
+      "source": "Langkah penalaran refers to the link from data to recommendation. A useful reply shows what was revised.",
+      "text": "Langkah penalaran renvoie au lien entre les données et la recommandation. Une réponse utile précise ce qui a été modifié.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.words.0": {
+      "source": "Reviewer",
+      "text": "Personne chargée de la relecture",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.words.1": {
+      "source": "To guess",
+      "text": "Deviner",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.words.2": {
+      "source": "Restrained",
+      "text": "Mesuré",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.words.3": {
+      "source": "Target",
+      "text": "Cible",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.words.4": {
+      "source": "Reasoning step",
+      "text": "Étape du raisonnement",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.0.question": {
+      "source": "What is the central criticism?",
+      "text": "Quelle est la critique principale ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.0.option.0": {
+      "source": "The headings are in the wrong font.",
+      "text": "La police des titres est mal choisie.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.0.option.1": {
+      "source": "The link between evidence and recommendation is implicit.",
+      "text": "Le lien entre les éléments de preuve et la recommandation reste implicite.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.0.option.2": {
+      "source": "The report has no structure at all.",
+      "text": "Le rapport est totalement dépourvu de structure.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.1.question": {
+      "source": "How is it softened?",
+      "text": "Comment la critique est-elle atténuée ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.1.option.0": {
+      "source": "By removing the concern entirely.",
+      "text": "En supprimant toute réserve.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.1.option.1": {
+      "source": "Through an accusation that omits evidence.",
+      "text": "Par une accusation dépourvue de preuves.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.1.option.2": {
+      "source": "With qualified praise and mungkin.",
+      "text": "Par un éloge nuancé et l’emploi de mungkin.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.2.question": {
+      "source": "What revision answers it?",
+      "text": "Quelle modification répond à la critique ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.2.option.0": {
+      "source": "Explain the reasoning from data to recommendation.",
+      "text": "Expliciter le raisonnement qui mène des données à la recommandation.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.2.option.1": {
+      "source": "Choose a brighter title colour.",
+      "text": "Choisir une couleur plus vive pour le titre.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.2.option.2": {
+      "source": "Delete all caveats.",
+      "text": "Supprimer toutes les réserves.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.3.question": {
+      "source": "What makes a good response?",
+      "text": "Qu’est-ce qui caractérise une bonne réponse ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.3.option.0": {
+      "source": "Mention the first compliment only.",
+      "text": "Mentionner uniquement le premier compliment.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.3.option.1": {
+      "source": "Identify the issue and point to the corrected passage.",
+      "text": "Nommer le problème et indiquer le passage corrigé.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.quiz.3.option.2": {
+      "source": "Claim the reviewer was positive throughout.",
+      "text": "Affirmer que l’avis était entièrement positif.",
+      "action": "translate"
+    },
+    "lesson.c1-05-02.task": {
+      "source": "Annotate two sentences of understated feedback. Paraphrase the criticism directly, identify its mitigation and draft a respectful reply referring to a concrete revision.",
+      "text": "Annotez deux phrases d’un retour formulé avec retenue. Reformulez la critique de façon directe, repérez le procédé d’atténuation et rédigez une réponse respectueuse qui mentionne une modification concrète.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.title": {
+      "source": "Recognising a rhetorical question",
+      "text": "Reconnaître une question rhétorique",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.subtitle": {
+      "source": "Infer an implied claim and rewrite it as a proposition that can be contested.",
+      "text": "Déduisez l’affirmation implicite et reformulez-la sous la forme d’une proposition contestable.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.dialogue.0": {
+      "source": "In the speech, the speaker asks, “What use is an online service if residents still have to bring the same documents in person?”",
+      "text": "Dans son discours, l’orateur demande : « À quoi sert un service en ligne si les habitants doivent quand même apporter les mêmes documents en personne ? »",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.dialogue.1": {
+      "source": "Is that genuinely a request for a list of benefits of online services?",
+      "text": "Demande-t-il vraiment une liste des avantages des services en ligne ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.dialogue.2": {
+      "source": "Here the question implies that digitalisation has not reduced the burden on residents when the offline process is still required.",
+      "text": "La question laisse entendre ici que la numérisation n’a pas allégé les démarches des habitants tant que la procédure en personne reste obligatoire.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.dialogue.3": {
+      "source": "To test it, I will separate the burden claim from the impression that the online service has no value at all.",
+      "text": "Pour le vérifier, je distinguerai l’affirmation sur le poids des démarches de l’impression que le service en ligne n’a aucune valeur.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.notes.0.title": {
+      "source": "Implied assertion",
+      "text": "Affirmation implicite",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.notes.0.body": {
+      "source": "Apa gunanya X kalau Y? can challenge whether X achieves its stated purpose. Context tells us whether an answer is expected.",
+      "text": "Apa gunanya X kalau Y? peut servir à contester que X atteigne son objectif déclaré. Le contexte permet de savoir si une réponse est attendue.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.notes.1.title": {
+      "source": "Extract a narrower claim",
+      "text": "Isoler une affirmation plus précise",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.notes.1.body": {
+      "source": "Belum mengurangi beban dalam kondisi tertentu is more testable than sama sekali tidak berguna.",
+      "text": "Belum mengurangi beban dalam kondisi tertentu se vérifie plus facilement que sama sekali tidak berguna.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.words.0": {
+      "source": "To imply",
+      "text": "Laisser entendre",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.words.1": {
+      "source": "Digitalisation",
+      "text": "Numérisation",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.words.2": {
+      "source": "Offline / in person",
+      "text": "Hors ligne / en personne",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.words.3": {
+      "source": "Burden on residents",
+      "text": "Poids des démarches pour les habitants",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.words.4": {
+      "source": "Made compulsory",
+      "text": "Rendu obligatoire",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.0.question": {
+      "source": "What is the implied criticism?",
+      "text": "Quelle est la critique implicite ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.0.option.0": {
+      "source": "All documents should be discarded.",
+      "text": "Il faudrait jeter tous les documents.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.0.option.1": {
+      "source": "The speaker wants website advertising.",
+      "text": "L’orateur veut faire de la publicité pour le site.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.0.option.2": {
+      "source": "Required in-person steps may preserve residents’ burden.",
+      "text": "Les étapes obligatoires en personne peuvent continuer de peser sur les habitants.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.1.question": {
+      "source": "Which proposition is easiest to test?",
+      "text": "Quelle proposition est la plus facile à vérifier ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.1.option.0": {
+      "source": "People still make the same trip with identical documents.",
+      "text": "Les gens effectuent encore le même trajet avec les mêmes documents.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.1.option.1": {
+      "source": "The service can never help anyone.",
+      "text": "Le service ne pourra jamais aider qui que ce soit.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.1.option.2": {
+      "source": "Modern services should always be disapproved of.",
+      "text": "Il faudrait toujours désapprouver les services modernes.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.2.question": {
+      "source": "Why identify the context?",
+      "text": "Pourquoi cerner le contexte ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.2.option.0": {
+      "source": "It makes the implied claim indisputable.",
+      "text": "Il rend l’affirmation implicite incontestable.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.2.option.1": {
+      "source": "It distinguishes a rhetorical challenge from an information request.",
+      "text": "Il permet de distinguer une contestation rhétorique d’une demande d’information.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.2.option.2": {
+      "source": "It eliminates the original speaker’s stance.",
+      "text": "Il efface le point de vue de l’orateur.",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.3.question": {
+      "source": "Which word signals implication?",
+      "text": "Quel mot indique que quelque chose est sous-entendu ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-03.quiz.3.option.0": {
+      "source": "Membatalkan.",
+      "text": "Membatalkan.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-05-03.quiz.3.option.1": {
+      "source": "Mengizinkan.",
+      "text": "Mengizinkan.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-05-03.quiz.3.option.2": {
+      "source": "Menyiratkan.",
+      "text": "Menyiratkan.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-05-03.task": {
+      "source": "Take two rhetorical questions from a fictional speech. Convert each into a bounded claim, name one alternative reading and state evidence that could test your reading.",
+      "text": "Relevez deux questions rhétoriques dans un discours fictif. Pour chacune, formulez une affirmation délimitée, indiquez une autre interprétation possible et précisez sur quelles preuves vous pourriez vérifier votre lecture.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.title": {
+      "source": "Repairing ambiguity without losing diplomacy",
+      "text": "Lever l’ambiguïté sans perdre en diplomatie",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.subtitle": {
+      "source": "Rewrite a tactful sentence to clarify responsibility, action and timing.",
+      "text": "Reformulez une phrase pleine de tact pour indiquer l’action, son responsable et le délai.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.dialogue.0": {
+      "source": "The letter says the issue will be followed up after further discussion. The recipient cannot tell who is responsible or when to expect a reply.",
+      "text": "La lettre indique que la question fera l’objet d’un suivi après de nouvelles discussions. Le destinataire ignore qui en est chargé et quand attendre une réponse.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.dialogue.1": {
+      "source": "The passive wording keeps a neutral tone, but here it obscures important operational information.",
+      "text": "Le passif préserve la neutralité du ton, mais masque ici des renseignements pratiques importants.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.dialogue.2": {
+      "source": "We can say the service team will review the report on Monday and send an initial update no later than Wednesday.",
+      "text": "Nous pouvons dire que l’équipe du service examinera le signalement lundi et fera un premier point mercredi au plus tard.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.dialogue.3": {
+      "source": "Say initial update, rather than a final resolution. That increases clarity without promising a result we cannot yet guarantee.",
+      "text": "Parlez d’un premier point et non d’une résolution définitive. La formulation gagne en clarté sans promettre un résultat encore incertain.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.notes.0.title": {
+      "source": "Agency",
+      "text": "Identification de l’acteur",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.notes.0.body": {
+      "source": "Tim layanan akan … restores the actor missing from akan ditindaklanjuti.",
+      "text": "Tim layanan akan … rétablit l’acteur absent de akan ditindaklanjuti.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.notes.1.title": {
+      "source": "Calibrated promise",
+      "text": "Promesse mesurée",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.notes.1.body": {
+      "source": "Paling lambat sets a deadline. Pembaruan awal marks what the recipient can expect by then.",
+      "text": "Paling lambat fixe une échéance. Pembaruan awal indique ce que le destinataire peut attendre d’ici là.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.words.0": {
+      "source": "Followed up",
+      "text": "Ayant fait l’objet d’un suivi",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.words.1": {
+      "source": "Recipient",
+      "text": "Destinataire",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.words.2": {
+      "source": "Neutral tone",
+      "text": "Ton neutre",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.words.3": {
+      "source": "No later than",
+      "text": "Au plus tard",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.words.4": {
+      "source": "Initial update",
+      "text": "Premier point de situation",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.0.question": {
+      "source": "Which facts were missing?",
+      "text": "Quels renseignements manquaient ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.0.option.0": {
+      "source": "The responsible actor and time.",
+      "text": "Le responsable de l’action et le délai.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.0.option.1": {
+      "source": "The sender’s home address.",
+      "text": "L’adresse personnelle de l’expéditeur.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.0.option.2": {
+      "source": "The whole reason a letter was sent.",
+      "text": "La raison même de l’envoi de la lettre.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.1.question": {
+      "source": "What is promised by Wednesday?",
+      "text": "Qu’est-ce qui est promis pour mercredi ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.1.option.0": {
+      "source": "A guaranteed final decision.",
+      "text": "Une décision définitive garantie.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.1.option.1": {
+      "source": "An initial update.",
+      "text": "Un premier point de situation.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.1.option.2": {
+      "source": "A completed budget audit.",
+      "text": "Un audit budgétaire terminé.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.2.question": {
+      "source": "Why retain a distinction between update and resolution?",
+      "text": "Pourquoi distinguer le point de situation de la résolution ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.2.option.0": {
+      "source": "Polite phrasing prohibits giving any deadline.",
+      "text": "La politesse interdit de fixer une échéance.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.2.option.1": {
+      "source": "Both words always mean the same thing.",
+      "text": "Les deux termes ont toujours le même sens.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.2.option.2": {
+      "source": "The team controls the update but may not control final timing.",
+      "text": "L’équipe maîtrise le calendrier du point de situation, mais pas forcément celui de la résolution.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.3.question": {
+      "source": "What linguistic change restores responsibility?",
+      "text": "Quel changement de formulation rétablit la responsabilité ?",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.3.option.0": {
+      "source": "Naming the service team as subject.",
+      "text": "Faire de l’équipe du service le sujet de la phrase.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.3.option.1": {
+      "source": "Adding another passive without an agent.",
+      "text": "Ajouter un autre passif sans complément d’agent.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.quiz.3.option.2": {
+      "source": "Replacing the deadline with nanti.",
+      "text": "Remplacer l’échéance par nanti.",
+      "action": "translate"
+    },
+    "lesson.c1-05-04.task": {
+      "source": "Rewrite three vague assurances for a professional audience. Retain courtesy, specify an actor and time, and avoid promising an outcome that the actor cannot guarantee.",
+      "text": "Reformulez trois assurances vagues pour un public professionnel. Restez courtois, précisez qui agit et quand, et évitez de promettre un résultat que cette personne ne peut garantir.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.title": {
+      "source": "Accepting a partnership conditionally",
+      "text": "Accepter un partenariat sous condition",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.subtitle": {
+      "source": "Distinguish agreement in principle from the start of obligations.",
+      "text": "Distinguez un accord de principe de l’entrée en vigueur des engagements.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.dialogue.0": {
+      "source": "We welcome the collaboration and can accept the proposed scope in principle. The collaboration begins once the division of responsibilities is approved.",
+      "text": "Nous accueillons favorablement cette collaboration et pouvons accepter en principe le périmètre proposé. La collaboration commencera dès que la répartition des responsabilités sera approuvée.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.dialogue.1": {
+      "source": "Is the phrase “in principle” enough to hold off implementation before the final document is signed?",
+      "text": "La formule « en principe » suffit-elle à différer la mise en œuvre avant la signature du document définitif ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.dialogue.2": {
+      "source": "It is better to state the consequence. Both teams may prepare a draft, while spending and public announcements await written approval.",
+      "text": "Mieux vaut préciser ce que cela implique. Les deux équipes peuvent préparer un projet, tandis que les dépenses et les annonces publiques restent suspendues à une approbation écrite.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.dialogue.3": {
+      "source": "I will identify who approves it and ask the partner for a proposed approval date.",
+      "text": "Je préciserai qui donne son approbation et demanderai au partenaire de proposer une date.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.notes.0.title": {
+      "source": "Provisional assent",
+      "text": "Accord provisoire",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.notes.0.body": {
+      "source": "Pada prinsipnya signals agreement at a general level. Mulai berlaku setelah sets the effective condition.",
+      "text": "Pada prinsipnya signale un accord sur le principe. Mulai berlaku setelah fixe la condition d’entrée en vigueur.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.notes.1.title": {
+      "source": "Permitted preparation",
+      "text": "Préparation autorisée",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.notes.1.body": {
+      "source": "Dapat menyiapkan and menunggu persetujuan distinguish preparation from external commitments.",
+      "text": "Dapat menyiapkan et menunggu persetujuan distinguent les préparatifs des engagements pris envers l’extérieur.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.words.0": {
+      "source": "In principle",
+      "text": "En principe",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.words.1": {
+      "source": "Scope",
+      "text": "Périmètre",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.words.2": {
+      "source": "Formally approved",
+      "text": "Approuvé formellement",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.words.3": {
+      "source": "To take effect",
+      "text": "Entrer en vigueur",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.words.4": {
+      "source": "Written approval",
+      "text": "Approbation écrite",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.0.question": {
+      "source": "What has been accepted so far?",
+      "text": "Qu’est-ce qui a été accepté jusqu’à présent ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.0.option.0": {
+      "source": "All spending immediately.",
+      "text": "L’engagement immédiat de toutes les dépenses.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.0.option.1": {
+      "source": "The proposed scope in principle.",
+      "text": "Le périmètre proposé, sur le principe.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.0.option.2": {
+      "source": "A final signed agreement.",
+      "text": "Un accord définitif signé.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.1.question": {
+      "source": "What may proceed now?",
+      "text": "Que peut-on faire dès maintenant ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.1.option.0": {
+      "source": "A public launch announcement.",
+      "text": "Annoncer publiquement le lancement.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.1.option.1": {
+      "source": "Payment of all costs.",
+      "text": "Régler la totalité des frais.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.1.option.2": {
+      "source": "Preparation of a draft.",
+      "text": "Préparer un projet.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.2.question": {
+      "source": "What should the letter name?",
+      "text": "Que doit préciser la lettre ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.2.option.0": {
+      "source": "The responsible approver and proposed approval date.",
+      "text": "Qui donne son approbation et à quelle date il est proposé de l’obtenir.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.2.option.1": {
+      "source": "An unconditional launch date.",
+      "text": "Une date de lancement inconditionnelle.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.2.option.2": {
+      "source": "Only the title of the proposal.",
+      "text": "Uniquement le titre de la proposition.",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.3.question": {
+      "source": "Which phrase sets the effective date condition?",
+      "text": "Quelle formule fixe la condition d’entrée en vigueur ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-01.quiz.3.option.0": {
+      "source": "Kami menyambut baik …",
+      "text": "Kami menyambut baik …",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-06-01.quiz.3.option.1": {
+      "source": "Mulai berlaku setelah …",
+      "text": "Mulai berlaku setelah …",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-06-01.quiz.3.option.2": {
+      "source": "Mudah-mudahan lancar.",
+      "text": "Mudah-mudahan lancar.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-06-01.task": {
+      "source": "Write a qualified acceptance letter. Separate agreement in principle, allowed preparation, the condition that activates commitments and the proposed approval owner and date.",
+      "text": "Rédigez une lettre d’acceptation sous réserve. Distinguez l’accord de principe, les préparatifs autorisés, la condition d’entrée en vigueur des engagements, la personne chargée d’approuver et la date proposée.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.title": {
+      "source": "Clarifying precedence between documents",
+      "text": "Clarifier la priorité entre deux documents",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.subtitle": {
+      "source": "Ask which instruction governs where two official communications conflict.",
+      "text": "Demandez quelle instruction s’applique lorsque deux communications officielles se contredisent.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.dialogue.0": {
+      "source": "The guideline specifies the twentieth, whereas the recent circular says files must be delivered three days earlier.",
+      "text": "Les directives indiquent le vingt, alors que la circulaire récente exige la remise des dossiers trois jours plus tôt.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.dialogue.1": {
+      "source": "The circular is newer, but the stated scope is first-stage submissions. It is unclear whether it applies to our stage.",
+      "text": "La circulaire est plus récente, mais elle vise explicitement les dossiers de première phase. On ignore si elle s’applique à notre phase.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.dialogue.2": {
+      "source": "I will identify both documents with their dates and request written clarification of the deadline that applies to second-stage submissions.",
+      "text": "Je citerai les deux documents avec leurs dates et demanderai une confirmation écrite de l’échéance applicable aux dossiers de la deuxième phase.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.dialogue.3": {
+      "source": "Good. Avoid declaring either instruction inapplicable before a reply. In the meantime the team can prepare files without waiting for certainty.",
+      "text": "Très bien. Évitez de déclarer qu’une instruction est inapplicable avant d’avoir reçu une réponse. Entre-temps, l’équipe peut préparer les dossiers sans attendre d’en avoir la certitude.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.notes.0.title": {
+      "source": "Scope and chronology",
+      "text": "Champ d’application et chronologie",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.notes.0.body": {
+      "source": "Terbaru identifies recency. Ruang lingkup determines whether that later document covers the relevant case.",
+      "text": "Terbaru indique quel document est le plus récent. Ruang lingkup détermine si ce document couvre le cas en question.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.notes.1.title": {
+      "source": "Neutral clarification",
+      "text": "Demande de clarification neutre",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.notes.1.body": {
+      "source": "Mohon penegasan mengenai … asks for authoritative interpretation without claiming one instruction is wrong.",
+      "text": "Mohon penegasan mengenai … demande une interprétation faisant autorité sans prétendre qu’une instruction est erronée.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.words.0": {
+      "source": "Circular",
+      "text": "Circulaire",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.words.1": {
+      "source": "Guideline",
+      "text": "Directive",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.words.2": {
+      "source": "Clarification / confirmation",
+      "text": "Clarification / confirmation",
+      "action": "unchanged",
+      "reason": "Le terme a la même orthographe et le même sens en français."
+    },
+    "lesson.c1-06-02.words.3": {
+      "source": "Second stage",
+      "text": "Deuxième phase",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.words.4": {
+      "source": "Final deadline",
+      "text": "Date limite",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.0.question": {
+      "source": "What makes the newer circular possibly inapplicable?",
+      "text": "Pourquoi la circulaire plus récente pourrait-elle ne pas s’appliquer ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.0.option.0": {
+      "source": "It has an earlier date than the guideline.",
+      "text": "Elle est datée d’avant la directive.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.0.option.1": {
+      "source": "It does not mention any submission.",
+      "text": "Elle ne mentionne aucun dépôt de dossier.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.0.option.2": {
+      "source": "It explicitly mentions only the first stage.",
+      "text": "Elle ne mentionne explicitement que la première phase.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.1.question": {
+      "source": "What clarification is sought?",
+      "text": "Quelle précision demande-t-on ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.1.option.0": {
+      "source": "The applicable second-stage deadline.",
+      "text": "L’échéance applicable à la deuxième phase.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.1.option.1": {
+      "source": "Permission to disregard both documents.",
+      "text": "L’autorisation d’ignorer les deux documents.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.1.option.2": {
+      "source": "Whether the recipient read the letter aloud.",
+      "text": "Si le destinataire a lu la lettre à voix haute.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.2.question": {
+      "source": "What can proceed meanwhile?",
+      "text": "Que peut-on faire entre-temps ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.2.option.0": {
+      "source": "Publishing a definitive interpretation.",
+      "text": "Publier une interprétation définitive.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.2.option.1": {
+      "source": "Preparing the files.",
+      "text": "Préparer les dossiers.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.2.option.2": {
+      "source": "Declaring the guideline void.",
+      "text": "Déclarer la directive nulle.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.3.question": {
+      "source": "What should be included for traceability?",
+      "text": "Que faut-il consigner pour assurer la traçabilité ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.3.option.0": {
+      "source": "Only the earliest deadline with no source.",
+      "text": "Uniquement la date limite la plus proche, sans source.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.3.option.1": {
+      "source": "The author’s preferred interpretation as a fact.",
+      "text": "L’interprétation préférée de l’auteur, présentée comme un fait.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.quiz.3.option.2": {
+      "source": "Both documents and their dates.",
+      "text": "Les deux documents et leurs dates.",
+      "action": "translate"
+    },
+    "lesson.c1-06-02.task": {
+      "source": "Draft a formal clarification request citing two fictional documents. Identify the apparent conflict, the scope issue, a temporary action and the precise written answer needed.",
+      "text": "Rédigez une demande formelle d’éclaircissement en citant deux documents fictifs. Précisez le conflit apparent, la question du champ d’application, la mesure provisoire et la réponse écrite précise attendue.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.title": {
+      "source": "Escalating a disagreement on the record",
+      "text": "Soumettre un désaccord à l’arbitrage par écrit",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.subtitle": {
+      "source": "Escalate an unresolved issue with an accurate timeline and a defined decision request.",
+      "text": "Soumettez un différend non résolu en indiquant la chronologie exacte et la décision attendue.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.dialogue.0": {
+      "source": "Across three meetings the teams have not agreed who bears the extra cost. The draft letter should record that the objection is still open.",
+      "text": "Après trois réunions, les équipes ne se sont pas accordées sur la prise en charge du surcoût. Le projet de lettre doit consigner que l’objection reste en suspens.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.dialogue.1": {
+      "source": "Should we say the other side is obstructing the work?",
+      "text": "Devons-nous dire que l’autre partie fait obstacle au travail ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.dialogue.2": {
+      "source": "It is more accurate to state the three discussion dates, the two proposals and the decision still lacking. The impact is that procurement cannot start.",
+      "text": "Il est plus exact de donner les dates des trois réunions, les deux propositions et la décision qui reste à prendre. En conséquence, les achats ne peuvent pas commencer.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.dialogue.3": {
+      "source": "I will request a named decision-maker and deadline without drawing conclusions about either party’s motives.",
+      "text": "Je demanderai de désigner une personne habilitée à trancher et de fixer une échéance sans tirer de conclusions sur les motivations des parties.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.notes.0.title": {
+      "source": "Fact-led escalation",
+      "text": "Arbitrage fondé sur les faits",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.notes.0.body": {
+      "source": "Belum mencapai kata sepakat reports a disagreement. Menghambat may imply responsibility or intent that the timeline alone does not prove.",
+      "text": "Belum mencapai kata sepakat signale un désaccord. Menghambat peut suggérer une responsabilité ou une intention que la chronologie à elle seule ne prouve pas.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.notes.1.title": {
+      "source": "Decision request",
+      "text": "Demande de décision",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.notes.1.body": {
+      "source": "Penunjukan pengambil keputusan addresses ownership. A deadline makes the request actionable.",
+      "text": "Penunjukan pengambil keputusan précise qui doit trancher. Une échéance permet de donner suite à la demande.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.words.0": {
+      "source": "Agreement",
+      "text": "Accord",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.words.1": {
+      "source": "Pending objection",
+      "text": "Objection en suspens",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.words.2": {
+      "source": "Procurement",
+      "text": "Achats",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.words.3": {
+      "source": "Decision-maker",
+      "text": "Personne habilitée à trancher",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.words.4": {
+      "source": "To bear",
+      "text": "Prendre en charge",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.0.question": {
+      "source": "What is unresolved?",
+      "text": "Quelle question reste ouverte ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.0.option.0": {
+      "source": "Ownership of additional costs.",
+      "text": "La prise en charge des coûts supplémentaires.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.0.option.1": {
+      "source": "Whether three discussions occurred.",
+      "text": "La tenue ou non de trois réunions.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.0.option.2": {
+      "source": "Whether procurement already finished.",
+      "text": "L’achèvement ou non des achats.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.1.question": {
+      "source": "What is the stated operational effect?",
+      "text": "Quelle conséquence pratique est indiquée ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.1.option.0": {
+      "source": "All previous spending was fraudulent.",
+      "text": "Toutes les dépenses antérieures étaient frauduleuses.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.1.option.1": {
+      "source": "Procurement cannot yet start.",
+      "text": "Les achats ne peuvent pas encore commencer.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.1.option.2": {
+      "source": "One party is known to be acting in bad faith.",
+      "text": "Il est établi qu’une partie agit de mauvaise foi.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.2.question": {
+      "source": "What is requested?",
+      "text": "Que demande-t-on ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.2.option.0": {
+      "source": "A public judgement about motives.",
+      "text": "Un jugement public sur les motivations.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.2.option.1": {
+      "source": "Automatic acceptance of both options.",
+      "text": "L’acceptation automatique des deux options.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.2.option.2": {
+      "source": "A decision-maker and deadline.",
+      "text": "La désignation d’une personne habilitée à trancher et une échéance.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.3.question": {
+      "source": "Why keep the dates and proposals?",
+      "text": "Pourquoi consigner les dates et les propositions ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.3.option.0": {
+      "source": "They document the issue and its history.",
+      "text": "Elles documentent le problème et son historique.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.3.option.1": {
+      "source": "They establish intent beyond doubt.",
+      "text": "Elles établissent l’intention avec certitude.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.quiz.3.option.2": {
+      "source": "They replace an actionable request.",
+      "text": "Elles tiennent lieu de demande concrète.",
+      "action": "translate"
+    },
+    "lesson.c1-06-03.task": {
+      "source": "Write a 180-word escalation record with a dated timeline, two fairly represented options, an observed effect, an owner request and a decision deadline.",
+      "text": "Rédigez une note d’arbitrage de 180 mots avec une chronologie datée, deux options présentées équitablement, un effet observé, une demande de désignation du responsable et une échéance de décision.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.title": {
+      "source": "Mediating two versions of a revision",
+      "text": "Concilier deux comptes rendus d’une révision",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.subtitle": {
+      "source": "Summarise one point of convergence and disclose what remains disputed.",
+      "text": "Résumez un point de convergence et indiquez ce qui reste contesté.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.dialogue.0": {
+      "source": "Technical staff say checks are complete. Programme staff say they cannot accept the report because two appendices are pending.",
+      "text": "L’équipe technique affirme que les vérifications sont terminées. L’équipe du programme dit ne pas pouvoir accepter le rapport parce que deux annexes manquent.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.dialogue.1": {
+      "source": "Both may be true if the first refers to data checks and the second to document completeness.",
+      "text": "Les deux affirmations peuvent être vraies si la première porte sur la vérification des données et la seconde sur l’exhaustivité du dossier.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.dialogue.2": {
+      "source": "In the joint letter, I will state that data have been checked and formal submission awaits the two appendices. I need to check both teams accept that wording.",
+      "text": "Dans la lettre commune, je préciserai que les données ont été vérifiées et que la remise officielle attend les deux annexes. Je dois m’assurer que les deux équipes acceptent cette formulation.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.dialogue.3": {
+      "source": "Ask them to confirm what “complete” means and name an owner for each appendix. If any other objections remain, leave room to record them separately.",
+      "text": "Demandez-leur de préciser ce qu’elles entendent par « terminé » et de désigner un responsable pour chaque annexe. S’il reste d’autres objections, prévoyez de les consigner à part.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.notes.0.title": {
+      "source": "Reconciling scopes",
+      "text": "Concilier les champs d’application",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.notes.0.body": {
+      "source": "Merujuk pada identifies which part of the process a term covers. Two completion claims may concern different stages.",
+      "text": "Merujuk pada indique la partie du processus à laquelle un terme s’applique. Deux affirmations d’achèvement peuvent viser des étapes différentes.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.notes.1.title": {
+      "source": "Provisional joint wording",
+      "text": "Formulation commune provisoire",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.notes.1.body": {
+      "source": "Perlu memastikan whether both accept the wording leaves their assent open.",
+      "text": "Perlu memastikan qu’elles acceptent toutes les deux la formulation laisse leur accord en suspens.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.words.0": {
+      "source": "Completeness",
+      "text": "Exhaustivité",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.words.1": {
+      "source": "Formal submission",
+      "text": "Remise officielle",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.words.2": {
+      "source": "Wording / formulation",
+      "text": "Formulation",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.words.3": {
+      "source": "Pending",
+      "text": "En suspens",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.words.4": {
+      "source": "Data check",
+      "text": "Vérification des données",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.0.question": {
+      "source": "How can both accounts be correct?",
+      "text": "Comment les deux comptes rendus peuvent-ils être exacts ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.0.option.0": {
+      "source": "Every appendix is already present.",
+      "text": "Toutes les annexes sont déjà présentes.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.0.option.1": {
+      "source": "They refer to distinct completion criteria.",
+      "text": "Ils renvoient à des critères d’achèvement différents.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.0.option.2": {
+      "source": "The technical staff withdrew the first account.",
+      "text": "L’équipe technique a retiré son premier compte rendu.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.1.question": {
+      "source": "What can the draft safely keep separate?",
+      "text": "Quels éléments le projet peut-il distinguer sans risque ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.1.option.0": {
+      "source": "Only an accusation about one team.",
+      "text": "Uniquement une accusation contre l’une des équipes.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.1.option.1": {
+      "source": "An unconditional final acceptance.",
+      "text": "Une acceptation définitive et inconditionnelle.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.1.option.2": {
+      "source": "Completed data review and pending formal submission.",
+      "text": "La vérification des données terminée et la remise officielle encore en attente.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.2.question": {
+      "source": "What is not yet assumed?",
+      "text": "Quel point n’est pas encore acquis ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.2.option.0": {
+      "source": "Both teams endorse the wording.",
+      "text": "Les deux équipes approuvent la formulation.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.2.option.1": {
+      "source": "There are two outstanding appendices.",
+      "text": "Deux annexes sont en attente.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.2.option.2": {
+      "source": "A joint letter is being prepared.",
+      "text": "Une lettre commune est en préparation.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.3.question": {
+      "source": "What should each appendix get?",
+      "text": "Que faut-il prévoir pour chaque annexe ?",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.3.option.0": {
+      "source": "A different definition of approval.",
+      "text": "Une définition différente de l’approbation.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.3.option.1": {
+      "source": "A named owner.",
+      "text": "Un responsable désigné.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.quiz.3.option.2": {
+      "source": "A hidden completion date.",
+      "text": "Une date d’achèvement tenue secrète.",
+      "action": "translate"
+    },
+    "lesson.c1-06-04.task": {
+      "source": "Write a joint follow-up that attributes both readings, states a provisional common formulation, identifies pending tasks and invites both teams to confirm or correct it.",
+      "text": "Rédigez un suivi commun qui attribue les deux lectures, propose une formulation commune provisoire, indique les tâches en attente et invite les deux équipes à la confirmer ou à la corriger.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.title": {
+      "source": "An unreliable account of a farewell",
+      "text": "Un récit d’adieu peu fiable",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.subtitle": {
+      "source": "Use textual inconsistencies to evaluate a narrator without settling a single motive.",
+      "text": "Appuyez-vous sur les incohérences du texte pour évaluer la fiabilité d’un narrateur sans trancher quant à ses motivations.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.dialogue.0": {
+      "source": "The narrator says he left the station without looking back. Two paragraphs later he describes the last light behind him going out.",
+      "text": "Le narrateur dit avoir quitté la gare sans se retourner. Deux paragraphes plus loin, il décrit la dernière lumière derrière lui qui s’éteint.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.dialogue.1": {
+      "source": "Does that inconsistency prove he lied? The detail about the light could result from confused memories.",
+      "text": "Cette incohérence prouve-t-elle qu’il a menti ? Le détail de la lumière peut venir de souvenirs confus.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.dialogue.2": {
+      "source": "Right. We can point to the gap between his statement and the details he provides. Defensiveness is one interpretation, but not automatically certain.",
+      "text": "Exact. On peut relever l’écart entre ce qu’il affirme et les détails qu’il fournit. Une attitude défensive est une interprétation possible, sans être certaine.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.dialogue.3": {
+      "source": "In the essay, connect these two short quotations and explain how their arrangement makes the reader question the certainty of the story.",
+      "text": "Dans votre essai, rapprochez ces deux courtes citations et expliquez comment leur agencement amène à mettre en doute la certitude du récit.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.notes.0.title": {
+      "source": "Narration and inference",
+      "text": "Narration et inférence",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.notes.0.body": {
+      "source": "Pengakuan is what the narrator asserts. Jarak antara … dan … identifies inconsistency without diagnosing motive.",
+      "text": "Pengakuan correspond à ce que le narrateur affirme. Jarak antara … dan … désigne l’incohérence sans attribuer de motif.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.notes.1.title": {
+      "source": "Close reading",
+      "text": "Lecture attentive",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.notes.1.body": {
+      "source": "Bagaimana susunannya asks about ordering and effect on the reader.",
+      "text": "Bagaimana susunannya interroge l’ordre des éléments et son effet sur le lectorat.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.words.0": {
+      "source": "Narrator",
+      "text": "Narrateur",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.words.1": {
+      "source": "To turn to look",
+      "text": "Se retourner pour regarder",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.words.2": {
+      "source": "Statement / admission",
+      "text": "Déclaration / aveu",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.words.3": {
+      "source": "Defensive stance",
+      "text": "Attitude défensive",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.words.4": {
+      "source": "Reading / interpretation",
+      "text": "Lecture / interprétation",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.0.question": {
+      "source": "What is the inconsistency?",
+      "text": "Où se trouve l’incohérence ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.0.option.0": {
+      "source": "The station has no lights in either passage.",
+      "text": "Dans les deux passages, la gare n’est pas éclairée.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.0.option.1": {
+      "source": "Another narrator explicitly corrects his timetable.",
+      "text": "Un autre narrateur corrige explicitement l’horaire.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.0.option.2": {
+      "source": "He denies looking back but details a light behind him going out.",
+      "text": "Il nie s’être retourné et décrit pourtant une lumière qui s’éteint derrière lui.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.1.question": {
+      "source": "What does it support directly?",
+      "text": "Qu’est-ce que cet écart permet d’affirmer directement ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.1.option.0": {
+      "source": "Doubt about the certainty of his account.",
+      "text": "Il est permis de douter de la certitude de son récit.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.1.option.1": {
+      "source": "Proof of a deliberate lie.",
+      "text": "Il a délibérément menti.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.1.option.2": {
+      "source": "Proof that the station was imaginary.",
+      "text": "La gare est imaginaire.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.2.question": {
+      "source": "Why consider mixed memories?",
+      "text": "Pourquoi envisager des souvenirs confus ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.2.option.0": {
+      "source": "They eliminate every other reading.",
+      "text": "Ils éliminent toute autre lecture.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.2.option.1": {
+      "source": "They offer another explanation for the inconsistency.",
+      "text": "Ils offrent une autre explication de l’incohérence.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.2.option.2": {
+      "source": "They confirm the farewell happened at noon.",
+      "text": "Ils confirment que l’adieu a eu lieu à midi.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.3.question": {
+      "source": "What should the essay analyse?",
+      "text": "Sur quoi doit porter l’analyse ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.3.option.0": {
+      "source": "An unrelated biography of the author.",
+      "text": "Une biographie de l’auteur sans lien avec le passage.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.3.option.1": {
+      "source": "Only the narrator’s final sentence.",
+      "text": "Uniquement la dernière phrase du narrateur.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.quiz.3.option.2": {
+      "source": "The arrangement of the statements and its effect on readers.",
+      "text": "L’agencement des affirmations et son effet sur le lectorat.",
+      "action": "translate"
+    },
+    "lesson.c1-07-01.task": {
+      "source": "Write a 180-word close reading. Cite both details, distinguish textual evidence from inferred motive and assess one alternative explanation.",
+      "text": "Rédigez une lecture attentive de 180 mots. Citez les deux détails, distinguez les indices textuels des motivations supposées et examinez une autre explication possible.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.title": {
+      "source": "A sound that changes across scenes",
+      "text": "Un son dont le rôle change d’une scène à l’autre",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.subtitle": {
+      "source": "Connect a recurring sound to structure and changing narrative tension.",
+      "text": "Reliez un son récurrent à la structure et à l’évolution de la tension narrative.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.dialogue.0": {
+      "source": "In the opening, the clock tolls as the inhabitants await news. In the final chapter, the same clock tolls after they have stopped waiting.",
+      "text": "Au début, l’horloge sonne alors que les habitants attendent des nouvelles. Dans le dernier chapitre, la même horloge sonne alors qu’ils ont cessé d’attendre.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.dialogue.1": {
+      "source": "If the sound is the same in both scenes, is its function unchanged?",
+      "text": "Si le son est le même dans les deux scènes, sa fonction est-elle inchangée ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.dialogue.2": {
+      "source": "Its changed placement is precisely the point. The first toll measures time toward an answer, whereas the final toll highlights time continuing without an answer.",
+      "text": "Tout tient justement au changement de contexte. La première sonnerie marque le temps qui s’écoule en attendant une réponse, tandis que la dernière souligne que le temps continue de passer sans réponse.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.dialogue.3": {
+      "source": "I will compare the sentences preceding the sound in both scenes so my reading rests on the text’s structure.",
+      "text": "Je comparerai les phrases qui précèdent la sonnerie dans les deux scènes afin d’appuyer ma lecture sur la structure du texte.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.notes.0.title": {
+      "source": "Motif and function",
+      "text": "Motif et fonction",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.notes.0.body": {
+      "source": "Jam yang sama marks recurrence. Sementara contrasts two different effects of that recurrence.",
+      "text": "Jam yang sama marque la récurrence. Sementara oppose deux effets différents de cette récurrence.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.notes.1.title": {
+      "source": "Textual grounding",
+      "text": "Appui sur le texte",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.notes.1.body": {
+      "source": "Bertumpu pada … identifies what bears the weight of a reading.",
+      "text": "Bertumpu pada … indique ce qui fonde une lecture.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.words.0": {
+      "source": "Toll / chime",
+      "text": "Coup / sonnerie d’horloge",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.words.1": {
+      "source": "Resident",
+      "text": "Habitant",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.words.2": {
+      "source": "To highlight",
+      "text": "Mettre en évidence",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.words.3": {
+      "source": "Scene",
+      "text": "Scène",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.words.4": {
+      "source": "To rest on",
+      "text": "S’appuyer sur",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.0.question": {
+      "source": "What stays constant?",
+      "text": "Qu’est-ce qui reste constant ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.0.option.0": {
+      "source": "The clock sound.",
+      "text": "Le son de l’horloge.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.0.option.1": {
+      "source": "The characters’ attitude toward waiting.",
+      "text": "L’attitude des personnages face à l’attente.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.0.option.2": {
+      "source": "The function of the sound.",
+      "text": "La fonction du son.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.1.question": {
+      "source": "What distinguishes the last toll?",
+      "text": "Qu’est-ce qui distingue la dernière sonnerie ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.1.option.0": {
+      "source": "It guarantees the reply has arrived.",
+      "text": "Elle garantit que la réponse est arrivée.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.1.option.1": {
+      "source": "Time moves on even without an answer.",
+      "text": "Le temps avance même en l’absence de réponse.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.1.option.2": {
+      "source": "It introduces a different clock.",
+      "text": "Elle introduit une autre horloge.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.2.question": {
+      "source": "What does justru emphasise?",
+      "text": "Qu’est-ce que justru souligne ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.2.option.0": {
+      "source": "Proof the sound has disappeared.",
+      "text": "La preuve que le son a disparu.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.2.option.1": {
+      "source": "An unrelated change of narrator.",
+      "text": "Un changement de narrateur sans rapport avec le sujet.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.2.option.2": {
+      "source": "The changed placement rather than the identical sound.",
+      "text": "Le changement de place dans le récit, plutôt que l’identité du son.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.3.question": {
+      "source": "What evidence should be compared?",
+      "text": "Quels indices convient-il de comparer ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.3.option.0": {
+      "source": "The words and situation preceding each recurrence.",
+      "text": "Les mots et la situation qui précèdent chaque occurrence.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.3.option.1": {
+      "source": "Only the number of pages.",
+      "text": "Uniquement le nombre de pages.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.quiz.3.option.2": {
+      "source": "The clock model sold by a shop.",
+      "text": "Le modèle d’horloge proposé par un magasin.",
+      "action": "translate"
+    },
+    "lesson.c1-07-02.task": {
+      "source": "Compare a repeated image or sound in two imagined passages. Explain how its placement alters its function and cite evidence from each scene.",
+      "text": "Comparez une image ou un son qui revient dans deux passages imaginaires. Expliquez comment sa place modifie son rôle et citez des indices tirés de chaque scène.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.title": {
+      "source": "Whose words, whose attitude?",
+      "text": "À qui appartiennent les mots et le jugement ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.subtitle": {
+      "source": "Detect a character’s evaluative voice inside third-person narration.",
+      "text": "Repérez la voix évaluative d’un personnage dans un récit à la troisième personne.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.dialogue.0": {
+      "source": "The passage is in the third person, but “of course they were late again” sounds like the judgment of the waiting character.",
+      "text": "Le passage est à la troisième personne, mais « bien sûr, ils étaient encore en retard » ressemble au jugement du personnage qui attend.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.dialogue.1": {
+      "source": "There are no quotation marks or “she thought.” What suggests the tone belongs near the character rather than to a neutral narrator?",
+      "text": "Il n’y a ni guillemets ni « pensa-t-elle ». Qu’est-ce qui suggère que le ton relève du personnage plutôt que d’un narrateur neutre ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.dialogue.2": {
+      "source": "“Of course” and “again” carry irritation. Both appear after the narration follows the character’s gaze to the empty doorway.",
+      "text": "« Bien sûr » et « encore » traduisent de l’agacement. Ces expressions apparaissent après que le récit a suivi le regard du personnage vers l’entrée vide.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.dialogue.3": {
+      "source": "I will call it a shift in whose voice the narration approaches, then check whether similar evaluative markers appear when the viewpoint changes.",
+      "text": "Je dirai que le récit se rapproche de la voix d’un autre point de vue, puis je vérifierai si des marques évaluatives semblables apparaissent lorsque ce point de vue change.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.notes.0.title": {
+      "source": "Focalisation",
+      "text": "Focalisation",
+      "action": "unchanged",
+      "reason": "Terme identique en français ou exemple en indonésien conservé."
+    },
+    "lesson.c1-07-03.notes.0.body": {
+      "source": "Orang ketiga identifies grammatical person, while sudut pandang identifies whose perceptions shape the description.",
+      "text": "Orang ketiga désigne la personne grammaticale, tandis que sudut pandang précise de qui viennent les perceptions qui orientent la description.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.notes.1.title": {
+      "source": "Evaluative markers",
+      "text": "Marques évaluatives",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.notes.1.body": {
+      "source": "Tentu saja suggests a taken-for-granted judgment. Lagi can express irritation when read in context.",
+      "text": "Tentu saja suggère un jugement tenu pour évident. Lagi peut exprimer de l’agacement selon le contexte.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.words.0": {
+      "source": "Third person",
+      "text": "Troisième personne",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.words.1": {
+      "source": "Irritation",
+      "text": "Agacement",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.words.2": {
+      "source": "Viewpoint",
+      "text": "Point de vue",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.words.3": {
+      "source": "Evaluative marker",
+      "text": "Marque évaluative",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.words.4": {
+      "source": "Shift",
+      "text": "Changement",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.0.question": {
+      "source": "What suggests a character’s evaluation?",
+      "text": "Qu’est-ce qui suggère le jugement d’un personnage ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.0.option.0": {
+      "source": "Quotation marks naming a different speaker.",
+      "text": "Des guillemets qui désignent une autre personne comme locutrice.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.0.option.1": {
+      "source": "Tentu saja and lagi within narration close to their gaze.",
+      "text": "Tentu saja et lagi dans un récit qui suit le regard du personnage.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.0.option.2": {
+      "source": "A change into first person everywhere.",
+      "text": "Le passage systématique à la première personne.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.1.question": {
+      "source": "Which boundary matters?",
+      "text": "Quelle distinction importe ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.1.option.0": {
+      "source": "Third-person narration never reflects character attitudes.",
+      "text": "Un récit à la troisième personne ne reflète jamais l’attitude des personnages.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.1.option.1": {
+      "source": "Narration must use direct quotes to contain evaluation.",
+      "text": "Le récit ne peut exprimer un jugement que par des paroles rapportées directement.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.1.option.2": {
+      "source": "Grammatical person and viewpoint are distinct.",
+      "text": "La personne grammaticale et le point de vue sont distincts.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.2.question": {
+      "source": "What check could support the reading?",
+      "text": "Quelle vérification pourrait étayer cette lecture ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.2.option.0": {
+      "source": "Compare evaluative words when viewpoint shifts.",
+      "text": "Comparer les mots évaluatifs lorsque le point de vue change.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.2.option.1": {
+      "source": "Count every punctuation mark.",
+      "text": "Compter tous les signes de ponctuation.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.2.option.2": {
+      "source": "Assume all evaluations come from one voice.",
+      "text": "Supposer que tous les jugements viennent d’une seule voix.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.3.question": {
+      "source": "What is a cautious description?",
+      "text": "Quelle formulation est prudente ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.3.option.0": {
+      "source": "The author formally endorses the character’s judgment.",
+      "text": "L’auteur approuve formellement le jugement du personnage.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.3.option.1": {
+      "source": "The narration approaches the character’s evaluative voice.",
+      "text": "Le récit se rapproche de la voix évaluative du personnage.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.quiz.3.option.2": {
+      "source": "The narrator has stopped speaking altogether.",
+      "text": "Le narrateur a totalement cessé de parler.",
+      "action": "translate"
+    },
+    "lesson.c1-07-03.task": {
+      "source": "Analyse a third-person passage of your own invention. Identify two shifts in viewpoint or evaluation and explain what remains ambiguous about ownership of the voice.",
+      "text": "Analysez un passage à la troisième personne que vous aurez inventé. Repérez deux changements de point de vue ou de jugement et expliquez pourquoi l’attribution de la voix reste ambiguë.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.title": {
+      "source": "Testing competing readings of an ending",
+      "text": "Éprouver plusieurs lectures d’un dénouement",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.subtitle": {
+      "source": "Compare readings of an ambiguous ending against the same textual evidence.",
+      "text": "Comparez différentes lectures d’une fin ambiguë en vous appuyant sur les mêmes indices textuels.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.dialogue.0": {
+      "source": "The door left open in the final scene could read as an invitation or as a sign the character no longer wishes to return and shut anything.",
+      "text": "La porte laissée ouverte dans la dernière scène peut se lire comme une invitation ou comme un signe que le personnage ne souhaite plus revenir fermer quoi que ce soit.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.dialogue.1": {
+      "source": "The prepared chair supports the first reading. The key deliberately left on the table lends weight to the second.",
+      "text": "La chaise disposée à cet effet appuie la première lecture. La clé laissée délibérément sur la table donne du poids à la seconde.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.dialogue.2": {
+      "source": "Interestingly, the chair faces outward. The same detail can reinforce either hope for a meeting or a wish to leave home.",
+      "text": "Fait intéressant, la chaise est tournée vers l’extérieur. Le même détail peut renforcer l’espoir d’une rencontre ou l’envie de quitter le foyer.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.dialogue.3": {
+      "source": "I will choose the reading I find stronger while still explaining evidence that it struggles to accommodate.",
+      "text": "Je retiendrai la lecture que je trouve la plus convaincante tout en expliquant quels indices elle peine à intégrer.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.notes.0.title": {
+      "source": "Competing readings",
+      "text": "Lectures concurrentes",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.notes.0.body": {
+      "source": "Didukung oleh and mendapat bobot dari link interpretation to evidence. Either can signal support without proof.",
+      "text": "Didukung oleh et mendapat bobot dari relient une interprétation à ses indices. Les deux expressions peuvent suggérer un appui sans constituer une preuve.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.notes.1.title": {
+      "source": "Resistant evidence",
+      "text": "Indices difficiles à concilier",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.notes.1.body": {
+      "source": "Tidak mudah ditampung refers to a detail that complicates a preferred reading.",
+      "text": "Tidak mudah ditampung désigne un détail qui complique la lecture que l’on privilégie.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.words.0": {
+      "source": "Left / allowed to remain",
+      "text": "Laissé / maintenu en place",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.words.1": {
+      "source": "Interpretation",
+      "text": "Interprétation",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.words.2": {
+      "source": "To reinforce",
+      "text": "Renforcer",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.words.3": {
+      "source": "Accommodated",
+      "text": "Pris en compte",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.words.4": {
+      "source": "Weight",
+      "text": "Poids",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.0.question": {
+      "source": "What supports an invitation reading?",
+      "text": "Qu’est-ce qui étaye la lecture de l’invitation ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.0.option.0": {
+      "source": "The key was destroyed.",
+      "text": "La clé a été détruite.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.0.option.1": {
+      "source": "The house is described as demolished.",
+      "text": "La maison est présentée comme démolie.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.0.option.2": {
+      "source": "The chair has been prepared.",
+      "text": "La chaise a été préparée.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.1.question": {
+      "source": "What supports the departure reading?",
+      "text": "Qu’est-ce qui étaye la lecture du départ ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.1.option.0": {
+      "source": "The key was left on the table.",
+      "text": "La clé a été laissée sur la table.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.1.option.1": {
+      "source": "Someone locked the door from outside.",
+      "text": "Quelqu’un a fermé la porte à clé depuis l’extérieur.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.1.option.2": {
+      "source": "The chair faces away from every exit.",
+      "text": "La chaise tourne le dos à toutes les sorties.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.2.question": {
+      "source": "Why discuss the outward-facing chair?",
+      "text": "Pourquoi examiner l’orientation de la chaise vers l’extérieur ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.2.option.0": {
+      "source": "It settles the ending with certainty.",
+      "text": "Elle permet de trancher avec certitude le sens de la fin.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.2.option.1": {
+      "source": "One detail can function differently in the two readings.",
+      "text": "Un détail peut jouer un rôle différent dans les deux lectures.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.2.option.2": {
+      "source": "It invalidates any use of other evidence.",
+      "text": "Elle rend tout autre indice inutilisable.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.3.question": {
+      "source": "What makes the preferred reading persuasive?",
+      "text": "Qu’est-ce qui rend la lecture privilégiée convaincante ?",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.3.option.0": {
+      "source": "It ignores all details favouring the other view.",
+      "text": "Elle néglige tous les détails qui favorisent l’autre lecture.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.3.option.1": {
+      "source": "It asserts that ambiguity is always a mistake.",
+      "text": "Elle affirme que l’ambiguïté est toujours une erreur.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.quiz.3.option.2": {
+      "source": "It accounts for support and difficult evidence.",
+      "text": "Elle tient compte des indices favorables et de ceux qui résistent à l’interprétation.",
+      "action": "translate"
+    },
+    "lesson.c1-07-04.task": {
+      "source": "Write a comparative close reading of two interpretations. Use one shared detail for both, defend a preference and name the strongest evidence against it.",
+      "text": "Rédigez une lecture attentive comparant deux interprétations. Appuyez les deux sur un détail commun, défendez votre préférence et indiquez l’indice le plus solide qui la contredit.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.title": {
+      "source": "Consultation is evidence, not a mandate",
+      "text": "La consultation éclaire la décision sans donner mandat",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.subtitle": {
+      "source": "Interpret consultation outcomes within participation and decision rules.",
+      "text": "Interprétez les résultats d’une consultation à la lumière de ses règles de participation et de décision.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.dialogue.0": {
+      "source": "The press release says the consultation gave a mandate to redesign stops. The appendix shows it only collected feedback on two designs.",
+      "text": "Le communiqué présente la consultation comme un mandat de réaménagement des arrêts. L’annexe montre qu’elle a seulement recueilli des avis sur deux propositions.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.dialogue.1": {
+      "source": "Residents’ feedback matters, but that procedure did not ask whether the redesign itself should go ahead.",
+      "text": "L’avis des habitants compte, mais la procédure ne leur demandait pas si le réaménagement devait avoir lieu.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.dialogue.2": {
+      "source": "A more accurate summary names the design participants preferred and preserves the difference between design preference and approval of the project.",
+      "text": "Un résumé plus exact indique quel aménagement les participants ont préféré et distingue cette préférence de l’approbation du projet.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.dialogue.3": {
+      "source": "We should also report how participants were recruited. Support among invitees does not necessarily represent all stop users.",
+      "text": "Il convient aussi d’expliquer comment les participants ont été recrutés. L’appui des personnes invitées ne représente pas forcément l’ensemble des usagers des arrêts.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.notes.0.title": {
+      "source": "Procedural scope",
+      "text": "Portée de la procédure",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.notes.0.body": {
+      "source": "Memberi mandat implies authorisation. Mengumpulkan masukan describes input, whose decision scope must be identified.",
+      "text": "Memberi mandat suppose une autorisation. Mengumpulkan masukan décrit une collecte d’avis dont il faut préciser la portée dans la décision.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.notes.1.title": {
+      "source": "Population",
+      "text": "Population concernée",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.notes.1.body": {
+      "source": "Peserta undangan limits whose preferences were recorded. Tidak selalu marks a representation limit.",
+      "text": "Peserta undangan limite le groupe dont les préférences ont été recueillies. Tidak selalu signale une limite de représentativité.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.words.0": {
+      "source": "Mandate",
+      "text": "Mandate",
+      "action": "unchanged",
+      "reason": "Terme identique en français ou exemple en indonésien conservé."
+    },
+    "lesson.c1-08-01.words.1": {
+      "source": "Press release",
+      "text": "Communiqué de presse",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.words.2": {
+      "source": "Recruited",
+      "text": "Recruté",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.words.3": {
+      "source": "Approval",
+      "text": "Approbation",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.words.4": {
+      "source": "Design",
+      "text": "Aménagement",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.0.question": {
+      "source": "What question did the consultation address?",
+      "text": "Sur quelle question portait la consultation ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.0.option.0": {
+      "source": "Preference between two designs.",
+      "text": "La préférence entre deux aménagements.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.0.option.1": {
+      "source": "Whether all users authorised the entire project.",
+      "text": "L’autorisation du projet dans son ensemble par tous les usagers.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.0.option.2": {
+      "source": "Whether participants supported every future redesign.",
+      "text": "Le soutien des participants à tout réaménagement futur.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.1.question": {
+      "source": "What is overstated by mandat?",
+      "text": "Qu’est-ce que mandat exagère ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.1.option.0": {
+      "source": "The existence of two proposed designs.",
+      "text": "L’existence de deux projets d’aménagement.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.1.option.1": {
+      "source": "The procedure’s authority to approve the whole project.",
+      "text": "Le pouvoir de la procédure d’approuver le projet entier.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.1.option.2": {
+      "source": "The fact that public feedback was collected.",
+      "text": "Le fait que le public a été consulté.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.2.question": {
+      "source": "Why examine recruitment?",
+      "text": "Pourquoi examiner le recrutement ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.2.option.0": {
+      "source": "It proves the minority chose the other design.",
+      "text": "Cela prouve que la minorité a choisi l’autre aménagement.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.2.option.1": {
+      "source": "It removes the need to report preferences.",
+      "text": "Cela dispense d’indiquer les préférences.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.2.option.2": {
+      "source": "It affects whose views the results describe.",
+      "text": "Cela détermine quelles opinions sont représentées dans les résultats.",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.3.question": {
+      "source": "Which wording fits the evidence?",
+      "text": "Quelle formulation correspond aux éléments recueillis ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-01.quiz.3.option.0": {
+      "source": "Peserta lebih menyukai rancangan pertama.",
+      "text": "Peserta lebih menyukai rancangan pertama.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-01.quiz.3.option.1": {
+      "source": "Semua pengguna mengesahkan proyek ini.",
+      "text": "Semua pengguna mengesahkan proyek ini.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-01.quiz.3.option.2": {
+      "source": "Pemerintah telah mendapat mandat pasti dari setiap warga.",
+      "text": "Pemerintah telah mendapat mandat pasti dari setiap warga.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-01.task": {
+      "source": "Write a public fact-check explaining what was asked, who took part, and what decisions the responses can reasonably support.",
+      "text": "Rédigez une vérification publique des faits qui explique quelle question a été posée, qui a participé et quelles décisions les réponses peuvent raisonnablement éclairer.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.title": {
+      "source": "Making a euphemism accountable",
+      "text": "Expliciter ce qu’un euphémisme dissimule",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.subtitle": {
+      "source": "Explain which consequences an institutional euphemism leaves unstated.",
+      "text": "Expliquez quelles conséquences un euphémisme institutionnel laisse dans le flou.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.dialogue.0": {
+      "source": "The notice says service schedules will undergo adjustments. In practice three afternoon counters will close for a month.",
+      "text": "L’avis indique que les horaires du service seront ajustés. Dans les faits, trois guichets ouverts l’après-midi fermeront pendant un mois.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.dialogue.1": {
+      "source": "“Adjustment” suggests a neutral change. Readers do not yet know their visiting options actually shrink.",
+      "text": "« Ajustement » suggère un changement neutre. Le public ignore encore que les possibilités de visite seront en réalité réduites.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.dialogue.2": {
+      "source": "We can keep the formal tone while stating which counters close, for how long, what remains available and the verified reason.",
+      "text": "On peut conserver le ton officiel tout en précisant quels guichets fermeront, pour combien de temps, quelles options resteront disponibles et quel motif a été vérifié.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.dialogue.3": {
+      "source": "Also mention who is most affected, such as visitors who can only come after working hours.",
+      "text": "Indiquez aussi qui sera le plus touché, par exemple les personnes qui ne peuvent venir qu’après le travail.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.notes.0.title": {
+      "source": "Euphemism",
+      "text": "Euphémisme",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.notes.0.body": {
+      "source": "Penyesuaian leaves the direction of change open. Tutup and berkurang give concrete, consequential detail.",
+      "text": "Penyesuaian ne précise pas le sens du changement. Tutup et berkurang en indiquent des conséquences concrètes.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.notes.1.title": {
+      "source": "Answerability",
+      "text": "Responsabilité de l’institution",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.notes.1.body": {
+      "source": "Alasan yang telah dikonfirmasi keeps explanation tied to what the institution can substantiate.",
+      "text": "Alasan yang telah dikonfirmasi limite l’explication à ce que l’institution peut justifier.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.words.0": {
+      "source": "Adjustment",
+      "text": "Ajustement",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.words.1": {
+      "source": "Duration",
+      "text": "Durée",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.words.2": {
+      "source": "To decrease",
+      "text": "Diminuer",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.words.3": {
+      "source": "Confirmed reason",
+      "text": "Motif confirmé",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.words.4": {
+      "source": "Affected",
+      "text": "Touché",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.0.question": {
+      "source": "What concrete change is obscured?",
+      "text": "Quel changement concret est masqué ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.0.option.0": {
+      "source": "Every morning counter opens longer.",
+      "text": "Tous les guichets du matin ouvrent plus longtemps.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.0.option.1": {
+      "source": "Three afternoon counters close for a month.",
+      "text": "Trois guichets de l’après-midi ferment pendant un mois.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.0.option.2": {
+      "source": "The service moves overseas.",
+      "text": "Le service est transféré à l’étranger.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.1.question": {
+      "source": "What does penyesuaian leave unspecified?",
+      "text": "Que laisse penyesuaian dans le flou ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.1.option.0": {
+      "source": "The language of the notice.",
+      "text": "La langue de l’avis.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.1.option.1": {
+      "source": "The number of authors.",
+      "text": "Le nombre de personnes qui l’ont rédigé.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.1.option.2": {
+      "source": "The direction and practical effect of the schedule change.",
+      "text": "Le sens et les conséquences pratiques du changement d’horaires.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.2.question": {
+      "source": "Who is particularly affected?",
+      "text": "Qui est particulièrement touché ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.2.option.0": {
+      "source": "Visitors available only after work.",
+      "text": "Les personnes disponibles uniquement après le travail.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.2.option.1": {
+      "source": "People who never use the counters.",
+      "text": "Les personnes qui ne se rendent jamais aux guichets.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.2.option.2": {
+      "source": "All morning-only visitors in the same way.",
+      "text": "Toutes les personnes qui viennent uniquement le matin, de la même façon.",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.3.question": {
+      "source": "Which rewrite is clearer?",
+      "text": "Quelle reformulation est plus claire ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-02.quiz.3.option.0": {
+      "source": "Akan ada penyesuaian tertentu.",
+      "text": "Akan ada penyesuaian tertentu.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-02.quiz.3.option.1": {
+      "source": "Tiga loket sore tutup selama sebulan.",
+      "text": "Tiga loket sore tutup selama sebulan.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-02.quiz.3.option.2": {
+      "source": "Sejumlah aspek mengalami optimalisasi.",
+      "text": "Sejumlah aspek mengalami optimalisasi.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c1-08-02.task": {
+      "source": "Rewrite a euphemistic public notice in plain, formal language. Explain the real effect, affected group, duration and remaining options without inventing a cause.",
+      "text": "Reformulez un avis public euphémistique dans un style clair et officiel. Indiquez l’effet réel, les personnes concernées, la durée et les options restantes sans inventer de cause.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.title": {
+      "source": "Synthesis of conflicting public testimony",
+      "text": "Synthétiser des témoignages publics divergents",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.subtitle": {
+      "source": "Combine testimony fairly by separating viewpoint, experience and evidentiary scope.",
+      "text": "Rapprochez des témoignages en distinguant le point de vue, l’expérience vécue et la portée des éléments recueillis.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.dialogue.0": {
+      "source": "Residents on the main street report lower noise after the route changed. On a side street, residents report more traffic.",
+      "text": "Les habitants de la rue principale signalent une baisse du bruit après le changement d’itinéraire. Dans une rue adjacente, ils signalent une hausse du trafic.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.dialogue.1": {
+      "source": "Both experiences could occur together because diversion can shift impacts. But residents’ complaints do not establish the scale of change across the area.",
+      "text": "Ces deux expériences peuvent coexister, car une déviation peut déplacer les effets. Mais les plaintes des habitants ne suffisent pas à mesurer l’ampleur du changement dans l’ensemble du secteur.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.dialogue.2": {
+      "source": "I will separate testimony by location and will not count posts quoting the same complaint as new incidents.",
+      "text": "Je distinguerai les témoignages selon le lieu et ne compterai pas les publications qui citent la même plainte comme de nouveaux incidents.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.dialogue.3": {
+      "source": "Then propose monitoring both streets at the same times. The results could clarify the distribution of impact.",
+      "text": "Proposez ensuite de surveiller les deux rues aux mêmes heures. Les résultats pourraient préciser comment les effets se répartissent.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.notes.0.title": {
+      "source": "Geographic attribution",
+      "text": "Attribution géographique",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.notes.0.body": {
+      "source": "Menurut lokasi preserves who experienced what. Secara keseluruhan requires area-wide evidence.",
+      "text": "Menurut lokasi permet de préciser qui vit quelle situation. Secara keseluruhan exige des éléments couvrant tout le secteur.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.notes.1.title": {
+      "source": "Deduplication",
+      "text": "Élimination des doublons",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.notes.1.body": {
+      "source": "Quoting an original complaint does not create a second observation. Compare measures across locations.",
+      "text": "Citer une plainte existante ne crée pas une deuxième observation. Comparez les mesures entre les lieux concernés.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.words.0": {
+      "source": "Testimony",
+      "text": "Témoignage",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.words.1": {
+      "source": "Diversion",
+      "text": "Déviation",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.words.2": {
+      "source": "To displace an impact",
+      "text": "Déplacer un effet",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.words.3": {
+      "source": "Monitoring",
+      "text": "Suivi",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.words.4": {
+      "source": "Area",
+      "text": "Secteur",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.0.question": {
+      "source": "How might both reports hold?",
+      "text": "Comment les deux témoignages pourraient-ils être exacts ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.0.option.0": {
+      "source": "Noise and traffic are always identical.",
+      "text": "Le bruit et le trafic sont toujours identiques.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.0.option.1": {
+      "source": "Only one street exists.",
+      "text": "Il n’existe qu’une rue.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.0.option.2": {
+      "source": "A route change can shift effects across streets.",
+      "text": "Un changement d’itinéraire peut déplacer les effets d’une rue à l’autre.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.1.question": {
+      "source": "What does testimony not establish here?",
+      "text": "Qu’est-ce que les témoignages ne permettent pas d’établir ici ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.1.option.0": {
+      "source": "The total area-wide size of the change.",
+      "text": "L’ampleur totale du changement dans l’ensemble du secteur.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.1.option.1": {
+      "source": "That some residents made reports.",
+      "text": "Le fait que certains habitants ont fait des signalements.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.1.option.2": {
+      "source": "The locations named by residents.",
+      "text": "Les lieux nommés par les habitants.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.2.question": {
+      "source": "How should repeated posts be treated?",
+      "text": "Comment traiter les publications qui se répètent ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.2.option.0": {
+      "source": "Count each repost as a distinct incident.",
+      "text": "Compter chaque republication comme un incident distinct.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.2.option.1": {
+      "source": "Identify their shared underlying complaint.",
+      "text": "Repérer la plainte initiale qu’elles ont en commun.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.2.option.2": {
+      "source": "Ignore the original account.",
+      "text": "Ignorer le témoignage d’origine.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.3.question": {
+      "source": "What further evidence would help?",
+      "text": "Quels éléments supplémentaires seraient utiles ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.3.option.0": {
+      "source": "Only counts from the main street.",
+      "text": "Uniquement des comptages dans la rue principale.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.3.option.1": {
+      "source": "A vote on which street is more attractive.",
+      "text": "Un vote pour choisir la rue la plus agréable.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.quiz.3.option.2": {
+      "source": "Matched observations on both streets.",
+      "text": "Des observations menées dans des conditions comparables dans les deux rues.",
+      "action": "translate"
+    },
+    "lesson.c1-08-03.task": {
+      "source": "Mediate two conflicting testimonies in 170 words. Preserve each location’s experience, distinguish shared-source repeats, and propose a matched measurement.",
+      "text": "Rapprochez deux témoignages divergents en 170 mots. Respectez l’expérience propre à chaque lieu, distinguez les répétitions issues d’une même source et proposez un protocole de mesure comparable.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.title": {
+      "source": "Correcting a claim without amplifying it",
+      "text": "Rectifier une affirmation sans en accroître la diffusion",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.subtitle": {
+      "source": "Write a public correction with a verified alternative and a clear update record.",
+      "text": "Rédigez un rectificatif public avec les faits vérifiés et une trace claire de la mise à jour.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.dialogue.0": {
+      "source": "A circulating message claims the entire park is closed. The official notice closes only the playground during repairs, with pedestrian routes still open.",
+      "text": "Un message qui circule affirme que le parc entier est fermé. L’avis officiel ne ferme que l’aire de jeux pendant les travaux, les voies piétonnes restant ouvertes.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.dialogue.1": {
+      "source": "Should the correction repeat the original claim in the headline so readers recognise it immediately?",
+      "text": "Faut-il reprendre l’affirmation d’origine dans le titre du rectificatif pour que le public la reconnaisse immédiatement ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.dialogue.2": {
+      "source": "Lead with accurate information. Mention the error as needed, explain the closure boundaries and link the official notice with its update date.",
+      "text": "Commencez par l’information exacte. Rappelez l’erreur selon les besoins, délimitez la fermeture et insérez un lien vers l’avis officiel avec sa date de mise à jour.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.dialogue.3": {
+      "source": "I will use the same channels as the previous message so affected readers are more likely to encounter the correction.",
+      "text": "J’utiliserai les mêmes canaux que le message précédent afin que les personnes concernées aient plus de chances de voir le rectificatif.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.notes.0.title": {
+      "source": "Correction order",
+      "text": "Ordre du rectificatif",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.notes.0.body": {
+      "source": "Mulai dari informasi yang benar foregrounds the fact rather than the false claim. Seperlunya limits repetition.",
+      "text": "Mulai dari informasi yang benar met le fait au premier plan plutôt que l’affirmation erronée. Seperlunya limite les répétitions.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.notes.1.title": {
+      "source": "Traceability",
+      "text": "Traçabilité",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.notes.1.body": {
+      "source": "Tautkan … dengan tanggal pembaruannya lets readers identify an authoritative current version.",
+      "text": "Tautkan … dengan tanggal pembaruannya permet au public de retrouver la version officielle à jour.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.words.0": {
+      "source": "Circulating",
+      "text": "Qui circule",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.words.1": {
+      "source": "Only as needed",
+      "text": "Dans la mesure du nécessaire",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.words.2": {
+      "source": "Closure boundary",
+      "text": "Périmètre de fermeture",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.words.3": {
+      "source": "Link to",
+      "text": "Ajouter un lien vers",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.words.4": {
+      "source": "Update",
+      "text": "Mise à jour",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.0.question": {
+      "source": "What is actually closed?",
+      "text": "Qu’est-ce qui est réellement fermé ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.0.option.0": {
+      "source": "The playground.",
+      "text": "L’aire de jeux.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.0.option.1": {
+      "source": "The entire park.",
+      "text": "Le parc entier.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.0.option.2": {
+      "source": "Every footpath.",
+      "text": "Tous les sentiers piétons.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.1.question": {
+      "source": "What should lead the correction?",
+      "text": "Par quoi faut-il commencer le rectificatif ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.1.option.0": {
+      "source": "The false claim without context.",
+      "text": "L’affirmation erronée donnée sans contexte.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.1.option.1": {
+      "source": "The verified facts.",
+      "text": "Les faits vérifiés.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.1.option.2": {
+      "source": "An accusation about all readers.",
+      "text": "Une accusation visant tout le lectorat.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.2.question": {
+      "source": "Why use the same channel?",
+      "text": "Pourquoi utiliser le même canal ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.2.option.0": {
+      "source": "To keep the official notice confidential.",
+      "text": "Pour que l’avis officiel reste confidentiel.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.2.option.1": {
+      "source": "To avoid showing an update date.",
+      "text": "Pour éviter d’afficher une date de mise à jour.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.2.option.2": {
+      "source": "To reach likely readers of the earlier message.",
+      "text": "Pour atteindre les personnes susceptibles d’avoir lu le message précédent.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.3.question": {
+      "source": "What lets readers check the claim?",
+      "text": "Qu’est-ce qui permet de vérifier l’information ?",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.3.option.0": {
+      "source": "A dated link to the official notice.",
+      "text": "Un lien daté vers l’avis officiel.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.3.option.1": {
+      "source": "An unattributed screenshot.",
+      "text": "Une capture d’écran sans attribution.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.quiz.3.option.2": {
+      "source": "A broader claim about every park.",
+      "text": "Une affirmation plus générale sur tous les parcs.",
+      "action": "translate"
+    },
+    "lesson.c1-08-04.task": {
+      "source": "Draft a public correction with precise scope, a dated verified source and an update strategy that reaches readers without foregrounding the incorrect claim.",
+      "text": "Rédigez un rectificatif public en précisant la portée exacte des faits, la source datée et vérifiée ainsi que la stratégie pour transmettre la mise à jour au lectorat sans mettre en avant l’affirmation erronée.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.title": {
+      "source": "Retaining voice while mediating accessible wording",
+      "text": "Préserver la voix du locuteur en rendant ses mots accessibles",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.subtitle": {
+      "source": "Keep a regional phrase when its social or rhetorical effect matters and explain it without prejudice.",
+      "text": "Conservez une expression régionale quand son effet social ou rhétorique importe, puis expliquez-la sans préjugé.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.0": {
+      "source": "The interviewee uses a regional expression conveying both respectful reluctance and appreciation. The standard equivalent I found captures only one nuance.",
+      "text": "La personne interrogée emploie une expression régionale qui marque à la fois une réticence respectueuse et de la reconnaissance. L’équivalent standard que j’ai trouvé ne restitue qu’une nuance.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.1": {
+      "source": "If we replace the expression outright, readers may lose how the speaker positions themselves in relation to their interlocutor.",
+      "text": "En remplaçant purement et simplement l’expression, on risque de perdre la manière dont la personne se positionne par rapport à son interlocuteur.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.2": {
+      "source": "I can retain the original phrase, add a concise paraphrase, and describe its context without claiming every speaker from that region always uses it.",
+      "text": "Je peux conserver l’expression originale, ajouter une paraphrase concise et décrire le contexte sans généraliser cet usage à l’ensemble des locuteurs de la région.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.dialogue.3": {
+      "source": "Good. For general readers, keep the explanation near the expression rather than burying it in an endnote.",
+      "text": "Très bien. Pour le grand public, placez l’explication près de l’expression plutôt que de la reléguer dans une note en fin de texte.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.0.title": {
+      "source": "Identity and context",
+      "text": "Identité et contexte",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.0.body": {
+      "source": "Sungkan can carry deference, reluctance or social consideration. Attribute the interpretation to this interaction.",
+      "text": "Sungkan peut marquer la déférence, la réticence ou les égards. Rapportez l’interprétation à cette interaction précise.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.1.title": {
+      "source": "Mediation choice",
+      "text": "Choix de médiation",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.notes.1.body": {
+      "source": "Mempertahankan … dan memberikan parafrasa preserves voice while helping a wider audience.",
+      "text": "Mempertahankan … dan memberikan parafrasa préserve la voix de la personne tout en aidant un public plus large.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.0": {
+      "source": "Respectful reluctance",
+      "text": "Réticence respectueuse",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.1": {
+      "source": "Nuance",
+      "text": "Nuance",
+      "action": "unchanged",
+      "reason": "Terme identique en français ou exemple en indonésien conservé."
+    },
+    "lesson.c1-09-01.words.2": {
+      "source": "Standard equivalent",
+      "text": "Équivalent standard",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.3": {
+      "source": "Interlocutor",
+      "text": "Interlocuteur",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.words.4": {
+      "source": "Endnote",
+      "text": "Note en fin de texte",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.question": {
+      "source": "What might a plain replacement lose?",
+      "text": "Que pourrait faire perdre un simple remplacement ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.0": {
+      "source": "The fact the interview was recorded.",
+      "text": "Le fait que l’entretien a été enregistré.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.1": {
+      "source": "The relationship conveyed by the speaker’s wording.",
+      "text": "La relation que traduit la formulation de la personne.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.0.option.2": {
+      "source": "Every piece of factual content in the interview.",
+      "text": "L’intégralité du contenu factuel de l’entretien.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.question": {
+      "source": "How can both accessibility and voice be kept?",
+      "text": "Comment préserver l’accessibilité et la voix de la personne ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.0": {
+      "source": "Replace it with a stereotype.",
+      "text": "Remplacer l’expression par un stéréotype.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.1": {
+      "source": "Leave it unexplained in a general publication.",
+      "text": "La laisser sans explication dans une publication grand public.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.1.option.2": {
+      "source": "Retain the expression and explain it near the text.",
+      "text": "Conserver l’expression et l’expliquer à proximité.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.question": {
+      "source": "Which generalisation should be avoided?",
+      "text": "Quelle généralisation faut-il éviter ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.0": {
+      "source": "Every regional speaker uses this wording in the same way.",
+      "text": "Tous les locuteurs de la région emploient cette formule de la même manière.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.1": {
+      "source": "The expression carries nuance here.",
+      "text": "L’expression apporte ici une nuance.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.2.option.2": {
+      "source": "Some readers may need a paraphrase.",
+      "text": "Certains lecteurs peuvent avoir besoin d’une paraphrase.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.question": {
+      "source": "Why explain where it appears?",
+      "text": "Pourquoi expliquer l’expression là où elle apparaît ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.0": {
+      "source": "The single phrase proves the speaker’s entire identity.",
+      "text": "Cette expression à elle seule établit toute l’identité de la personne.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.1": {
+      "source": "Context helps readers recover its interactional meaning.",
+      "text": "Le contexte permet au lectorat de saisir ce que l’expression communique dans l’échange.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.quiz.3.option.2": {
+      "source": "A dictionary gloss removes all ambiguity.",
+      "text": "Une définition de dictionnaire dissipe toute ambiguïté.",
+      "action": "translate"
+    },
+    "lesson.c1-09-01.task": {
+      "source": "Prepare an annotated quotation with a regional phrase. Preserve the wording, explain both nuances and distinguish your contextual interpretation from a claim about a whole community.",
+      "text": "Préparez une citation annotée qui contient une expression régionale. Gardez les mots d’origine, expliquez les deux nuances et distinguez votre interprétation contextuelle d’une affirmation sur toute une communauté.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.title": {
+      "source": "Negotiating an address term across settings",
+      "text": "Choisir ensemble une formule d’adresse selon le contexte",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.subtitle": {
+      "source": "Evaluate a form of address using relationship and setting rather than a universal rule.",
+      "text": "Évaluez une formule d’adresse selon la relation et la situation plutôt qu’en suivant une règle universelle.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.0": {
+      "source": "At a customary forum, the host used a form of address marking the guest’s standing. In an informal workshop, the same guest asked to be called by their first name.",
+      "text": "Lors d’un forum coutumier, l’hôte a utilisé une formule d’adresse marquant le statut de la personne invitée. Dans un atelier informel, cette même personne a demandé qu’on l’appelle par son prénom.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.1": {
+      "source": "For newcomers this difference may be confusing. Does the first form become inappropriate after the guest states a preference?",
+      "text": "L’écart peut surprendre les nouveaux venus. La première formule devient-elle déplacée une fois que la personne a exprimé sa préférence ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.2": {
+      "source": "Not necessarily. In the first forum, the form serves a ceremonial function. In the workshop, personal preference can reduce social distance.",
+      "text": "Pas forcément. Au premier forum, la formule remplit un rôle cérémoniel. Dans l’atelier, le choix personnel peut réduire la distance sociale.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.dialogue.3": {
+      "source": "If the setting changes again, ask the preference and explain any conventions participants need to know.",
+      "text": "Si le cadre change encore, demandez ce que la personne préfère et expliquez les usages que les participants doivent connaître.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.0.title": {
+      "source": "Contextual value",
+      "text": "Valeur contextuelle",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.0.body": {
+      "source": "Menjalankan fungsi seremonial explains a role within a particular setting. It does not impose it in another.",
+      "text": "Menjalankan fungsi seremonial explique le rôle d’une formule dans un cadre précis. Cette formule ne s’impose pas ailleurs.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.1.title": {
+      "source": "Respect personal preference",
+      "text": "Respecter les préférences personnelles",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.notes.1.body": {
+      "source": "Jarak sosial can be increased or reduced by language depending on the interaction.",
+      "text": "Jarak sosial peut être accentuée ou réduite par la façon de parler selon l’interaction.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.0": {
+      "source": "Standing / status",
+      "text": "Rang / statut",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.1": {
+      "source": "Ceremonial",
+      "text": "Cérémoniel",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.2": {
+      "source": "Social distance",
+      "text": "Distance sociale",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.3": {
+      "source": "Convention / procedure",
+      "text": "Usage / procédure",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.words.4": {
+      "source": "Form of address",
+      "text": "Formule d’adresse",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.question": {
+      "source": "What differs across settings?",
+      "text": "Qu’est-ce qui change selon le cadre ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.0": {
+      "source": "The person’s identity.",
+      "text": "L’identité de la personne.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.1": {
+      "source": "Whether the person is a guest in either setting.",
+      "text": "Le fait qu’elle soit ou non invitée dans chacun des cadres.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.0.option.2": {
+      "source": "The purpose of the address term.",
+      "text": "La fonction de la formule d’adresse.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.question": {
+      "source": "What may the ceremonial form show?",
+      "text": "Qu’est-ce que la formule cérémonielle peut indiquer ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.0": {
+      "source": "Standing in that specific forum.",
+      "text": "Le statut de la personne dans ce forum précis.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.1": {
+      "source": "A requirement to use it everywhere.",
+      "text": "L’obligation de l’utiliser partout.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.1.option.2": {
+      "source": "An objection to being treated respectfully.",
+      "text": "Une objection à être traité avec respect.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.question": {
+      "source": "What may the first name achieve?",
+      "text": "Quel effet l’emploi du prénom peut-il avoir ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.0": {
+      "source": "Erase the earlier ceremonial setting.",
+      "text": "Effacer le contexte cérémoniel antérieur.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.1": {
+      "source": "Reduce social distance in the workshop.",
+      "text": "Réduire la distance sociale dans l’atelier.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.2.option.2": {
+      "source": "Make other preferences irrelevant.",
+      "text": "Rendre les autres préférences sans importance.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.question": {
+      "source": "What should happen when context changes?",
+      "text": "Comment procéder lorsque le contexte change ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.0": {
+      "source": "Always impose the first form.",
+      "text": "Imposer toujours la première formule.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.1": {
+      "source": "Prohibit discussion of address terms.",
+      "text": "Interdire toute discussion des formules d’adresse.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.quiz.3.option.2": {
+      "source": "Ask the preference and clarify relevant conventions.",
+      "text": "Demander la préférence de la personne et préciser les usages pertinents.",
+      "action": "translate"
+    },
+    "lesson.c1-09-02.task": {
+      "source": "Analyse two forms of address for the same person. Explain each setting and role, propose a respectful clarification, and avoid treating either form as universally preferred.",
+      "text": "Analysez deux façons de s’adresser à la même personne. Expliquez le cadre et la fonction de chacune, proposez une façon respectueuse de demander une précision et évitez de présenter l’une ou l’autre comme une préférence universelle.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.title": {
+      "source": "Plain language with technical precision",
+      "text": "Un langage simple et techniquement précis",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.subtitle": {
+      "source": "Adapt expert language for a public reader while preserving a term required for action.",
+      "text": "Rendez le discours spécialisé accessible au public tout en conservant un terme nécessaire pour agir.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.0": {
+      "source": "The guide says applicants can submit an administrative objection within the period stated in the letter. A general reader may not know what action that means.",
+      "text": "Le guide indique que les demandeurs peuvent déposer un recours administratif dans le délai mentionné dans la lettre. Le grand public ne comprend pas forcément quelle démarche entreprendre.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.1": {
+      "source": "Removing the official term entirely could make it hard to find the form that uses it.",
+      "text": "Supprimer complètement le terme officiel pourrait compliquer la recherche du formulaire qui l’emploie.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.2": {
+      "source": "We can keep “administrative objection” and immediately explain it as a request to review a decision. Then put the first action in a short sentence.",
+      "text": "On peut conserver « recours administratif » et expliquer aussitôt qu’il s’agit d’une demande de réexamen d’une décision. Puis on indique la première étape en une phrase courte.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.dialogue.3": {
+      "source": "Make sure the paraphrase does not add rights or deadlines that are not stated. Direct readers back to their letter for applicable details.",
+      "text": "Assurez-vous que la paraphrase n’ajoute aucun droit ni délai qui ne figure dans le texte. Invitez le public à consulter sa lettre pour connaître les détails applicables.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.0.title": {
+      "source": "Bridge a specialist term",
+      "text": "Rendre un terme spécialisé accessible",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.0.body": {
+      "source": "Istilah resmi plus a nearby explanation makes it recognisable on forms and understandable in prose.",
+      "text": "Istilah resmi, accompagné d’une explication, permet de reconnaître le terme sur les formulaires et de le comprendre dans le corps du texte.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.1.title": {
+      "source": "Keep operational limits",
+      "text": "Respecter les limites de la procédure",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.notes.1.body": {
+      "source": "Yang tercantum constrains the paraphrase to the source. Rincian yang berlaku may be case-specific.",
+      "text": "Yang tercantum limite la paraphrase à ce que dit la source. Rincian yang berlaku peut varier selon le cas.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.0": {
+      "source": "Applicant",
+      "text": "Demandeur",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.1": {
+      "source": "Administrative objection",
+      "text": "Recours administratif",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.2": {
+      "source": "Review",
+      "text": "Réexamen",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.3": {
+      "source": "Deadline",
+      "text": "Échéance",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.words.4": {
+      "source": "Stated / listed",
+      "text": "Indiqué / mentionné",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.question": {
+      "source": "Why retain the official term?",
+      "text": "Pourquoi garder le terme officiel ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.0": {
+      "source": "It helps readers identify the matching form.",
+      "text": "Il aide le public à repérer le formulaire correspondant.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.1": {
+      "source": "The term is already familiar to all readers.",
+      "text": "Tout le monde connaît déjà ce terme.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.0.option.2": {
+      "source": "Every alternative expression has a different deadline.",
+      "text": "Chaque autre expression correspond à une échéance différente.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.question": {
+      "source": "What does the explanation add?",
+      "text": "Qu’apporte l’explication ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.0": {
+      "source": "A new right to unlimited review.",
+      "text": "Un nouveau droit à un réexamen illimité.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.1": {
+      "source": "The practical meaning of the request.",
+      "text": "Le sens pratique de la demande.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.1.option.2": {
+      "source": "A single deadline for every letter.",
+      "text": "Une échéance unique pour toutes les lettres.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.question": {
+      "source": "What should come after the explanation?",
+      "text": "Qu’est-ce qui doit suivre l’explication ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.0": {
+      "source": "Several unfamiliar synonyms.",
+      "text": "Plusieurs synonymes peu connus.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.1": {
+      "source": "The entire legal background in one sentence.",
+      "text": "Tout le contexte juridique en une seule phrase.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.2.option.2": {
+      "source": "A clear first action.",
+      "text": "Une première démarche clairement indiquée.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.question": {
+      "source": "Where should readers check applicable details?",
+      "text": "Où vérifier les détails applicables ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.0": {
+      "source": "Their own decision letter.",
+      "text": "Dans sa propre lettre de notification de la décision.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.1": {
+      "source": "An inferred generic deadline.",
+      "text": "Dans une échéance générale déduite du texte.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.quiz.3.option.2": {
+      "source": "A comment by an unidentified reader.",
+      "text": "Dans un commentaire non signé.",
+      "action": "translate"
+    },
+    "lesson.c1-09-03.task": {
+      "source": "Produce expert and plain-language versions of a fictional instruction. Keep one official term searchable, preserve the source conditions, and test whether an inexperienced reader can identify the first action.",
+      "text": "Rédigez deux versions d’une consigne fictive, l’une spécialisée, l’autre en langage clair. Gardez un terme officiel facile à retrouver et les conditions de la source, puis vérifiez si une personne débutante peut repérer la première démarche.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.title": {
+      "source": "Describing variation without stigma",
+      "text": "Décrire la variation linguistique sans stigmatiser",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.subtitle": {
+      "source": "Compare styles of Indonesian without treating one community’s usage as a measure of intelligence.",
+      "text": "Comparez des registres de l’indonésien sans prendre l’usage d’une communauté comme mesure de l’intelligence.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.0": {
+      "source": "The report describes students’ conversational variety as lower quality because it differs from the language of school assignments.",
+      "text": "Le rapport juge le parler spontané des élèves de moindre qualité parce qu’il diffère de la langue des travaux scolaires.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.1": {
+      "source": "The difference may instead reflect the ability to adapt style to an interlocutor. What can be examined is how appropriate each variety is for a given purpose.",
+      "text": "Cet écart peut au contraire témoigner d’une capacité à adapter son style à l’interlocuteur. On peut examiner dans quelle mesure chaque variété convient à un objectif donné.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.2": {
+      "source": "So we explain that academic writing requires certain conventions, while recognising that familiar speech has a different social function.",
+      "text": "Nous expliquerons donc que les écrits scolaires obéissent à certaines conventions, tout en reconnaissant une autre fonction sociale au parler familier.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.dialogue.3": {
+      "source": "Yes. Use examples from explicit contexts and avoid treating variation as evidence about a person’s reasoning ability.",
+      "text": "Oui. Appuyez-vous sur des exemples mis en contexte et évitez de tirer de ces variations des conclusions sur les capacités de raisonnement de la personne.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.0.title": {
+      "source": "Appropriateness",
+      "text": "Adéquation",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.0.body": {
+      "source": "Sesuai untuk tujuan tertentu compares fit to a context rather than ranking communities.",
+      "text": "Sesuai untuk tujuan tertentu évalue l’adéquation au contexte sans hiérarchiser les communautés.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.1.title": {
+      "source": "From observation to judgment",
+      "text": "De l’observation au jugement",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.notes.1.body": {
+      "source": "Berbeda is descriptive. Kurang bermutu is evaluative and requires an explicit criterion.",
+      "text": "Berbeda décrit un écart. Kurang bermutu émet un jugement et exige un critère explicite.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.0": {
+      "source": "Familiar register",
+      "text": "Registre familier",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.1": {
+      "source": "Lower quality",
+      "text": "De moindre qualité",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.2": {
+      "source": "To adapt style",
+      "text": "Adapter son style",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.words.3": {
+      "source": "Convention",
+      "text": "Convention",
+      "action": "unchanged",
+      "reason": "Terme identique en français ou exemple en indonésien conservé."
+    },
+    "lesson.c1-09-04.words.4": {
+      "source": "Social function",
+      "text": "Fonction sociale",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.question": {
+      "source": "What is wrong with the report’s inference?",
+      "text": "Quel est le problème du raisonnement du rapport ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.0": {
+      "source": "It acknowledges more than one variety.",
+      "text": "Il reconnaît l’existence de plusieurs variétés.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.1": {
+      "source": "It treats difference as evidence of inferior quality.",
+      "text": "Il prend la différence pour une preuve de moindre qualité.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.0.option.2": {
+      "source": "It cites examples from school.",
+      "text": "Il cite des exemples tirés de l’école.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.question": {
+      "source": "What alternative is proposed?",
+      "text": "Quelle autre approche est proposée ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.0": {
+      "source": "Ban conversational styles everywhere.",
+      "text": "Interdire le parler spontané partout.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.1": {
+      "source": "Make academic writing unstructured.",
+      "text": "Rendre les écrits scolaires dépourvus de structure.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.1.option.2": {
+      "source": "Assess appropriateness for particular communicative purposes.",
+      "text": "Évaluer l’adéquation à des objectifs de communication précis.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.question": {
+      "source": "What can shifts in style demonstrate?",
+      "text": "De quoi les changements de style peuvent-ils témoigner ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.0": {
+      "source": "Adaptation to interlocutors and contexts.",
+      "text": "D’une adaptation aux interlocuteurs et aux contextes.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.1": {
+      "source": "A proven loss of reasoning ability.",
+      "text": "D’une perte avérée des capacités de raisonnement.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.2.option.2": {
+      "source": "A fixed hierarchy of communities.",
+      "text": "D’une hiérarchie fixe entre les communautés.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.question": {
+      "source": "What should a fair analysis include?",
+      "text": "Que doit inclure une analyse équitable ?",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.0": {
+      "source": "Only judgments about speakers’ intelligence.",
+      "text": "Uniquement des jugements sur l’intelligence des locuteurs.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.1": {
+      "source": "Contexts, criteria and examples of functions.",
+      "text": "Les contextes, les critères et des exemples de fonctions.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.quiz.3.option.2": {
+      "source": "One unchanging standard for all interactions.",
+      "text": "Une norme invariable pour toutes les interactions.",
+      "action": "translate"
+    },
+    "lesson.c1-09-04.task": {
+      "source": "Write a balanced analysis of two varieties used by the same speaker. Compare their functions, state criteria for appropriateness and revise one stigmatising generalisation.",
+      "text": "Analysez avec équilibre deux variétés employées par la même personne. Comparez leurs fonctions, explicitez les critères d’adéquation et corrigez une généralisation stigmatisante.",
+      "action": "translate"
     }
   }
 }
