@@ -21363,6 +21363,4507 @@
       "source": "Write a one-hundred-word decision note for a community event. Give a reason, acknowledge an objection, state a conditional compromise and name the person responsible for communicating the final plan.",
       "text": "공동체 행사를 위한 100단어 분량의 결정 기록을 작성하세요. 이유를 제시하고 반대 의견을 인정하며 조건부 타협안과 최종 계획을 전달할 담당자를 명시하세요.",
       "action": "translate"
+    },
+    "lesson.b2-01-01.title": {
+      "source": "Escalating an uncertain delay",
+      "text": "원인이 불확실한 지연을 상급자에게 보고하기",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.subtitle": {
+      "source": "Distinguish an observed delay from a possible cause and ask for a decision.",
+      "text": "관찰된 지연과 가능한 원인을 구분하고 결정을 요청합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.dialogue.0": {
+      "source": "Two shipments from the eastern warehouse have missed their scheduled arrival. According to tracking records, both stopped at the same location.",
+      "text": "동부 창고에서 출발한 화물 두 건이 도착 예정 시간을 넘겼습니다. 추적 기록에 따르면 두 건 모두 같은 장소에 멈춰 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.dialogue.1": {
+      "source": "Does that mean there is a warehouse disruption, or might the tracking data simply be out of date?",
+      "text": "그렇다면 창고에 문제가 생긴 건가요, 아니면 단순히 추적 데이터가 갱신되지 않은 걸까요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.dialogue.2": {
+      "source": "The cause is unconfirmed. What is clear is that the installation team cannot start work this morning.",
+      "text": "원인은 아직 확인되지 않았습니다. 확실한 것은 설치팀이 오늘 오전에 작업을 시작할 수 없다는 점입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.dialogue.3": {
+      "source": "Give the coordinator the cutoff time. If there is still no confirmation by eleven, ask for a decision on rescheduling.",
+      "text": "담당 조정자에게 마감 시간을 전달하세요. 열한 시까지도 확인되지 않으면 일정 변경에 대한 결정을 요청하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.notes.0.title": {
+      "source": "Evidence and inference",
+      "text": "증거와 추론",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.notes.0.body": {
+      "source": "Berdasarkan introduces supporting evidence. Belum terkonfirmasi marks the cause as open. Dampak yang sudah jelas shifts attention to the effect that can be established.",
+      "text": "Berdasarkan은 뒷받침하는 증거를 제시합니다. Belum terkonfirmasi는 원인이 아직 확정되지 않았음을 나타냅니다. Dampak yang sudah jelas는 확인할 수 있는 영향으로 초점을 옮깁니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.notes.1.title": {
+      "source": "Escalating a decision",
+      "text": "상급자에게 결정 요청하기",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.notes.1.body": {
+      "source": "Jika … hingga … specifies the threshold for action. A professional update can distinguish the observer, the decision-maker, and the deadline.",
+      "text": "Jika … hingga …는 조치를 취할 기준을 명시합니다. 업무 보고에서는 관찰자, 의사 결정자, 마감 시간을 구분할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.words.0": {
+      "source": "Tracking",
+      "text": "추적",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.words.1": {
+      "source": "Confirmed",
+      "text": "확인된",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.words.2": {
+      "source": "Impact",
+      "text": "영향",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.words.3": {
+      "source": "Cutoff / deadline",
+      "text": "기한 / 마감",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.words.4": {
+      "source": "Rescheduling",
+      "text": "일정 변경",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.0.question": {
+      "source": "What is established?",
+      "text": "확인된 사실은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.0.option.0": {
+      "source": "The warehouse has a confirmed fault.",
+      "text": "창고에 문제가 있음이 확인되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.0.option.1": {
+      "source": "The tracking system is definitely broken.",
+      "text": "추적 시스템이 확실히 고장 났다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.0.option.2": {
+      "source": "The installation team cannot start that morning.",
+      "text": "설치팀은 그날 오전에 작업을 시작할 수 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.1.question": {
+      "source": "Which phrase qualifies the claim about the cause?",
+      "text": "어떤 표현이 원인에 대한 주장을 제한하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.1.option.0": {
+      "source": "Penyebabnya belum terkonfirmasi.",
+      "text": "Penyebabnya belum terkonfirmasi.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-01-01.quiz.1.option.1": {
+      "source": "Dampak yang sudah jelas.",
+      "text": "Dampak yang sudah jelas.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-01-01.quiz.1.option.2": {
+      "source": "Sampaikan batas waktunya.",
+      "text": "Sampaikan batas waktunya.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-01-01.quiz.2.question": {
+      "source": "Why do the tracking records matter?",
+      "text": "추적 기록이 중요한 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.2.option.0": {
+      "source": "They establish who is responsible.",
+      "text": "책임자를 확정하기 때문이다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.2.option.1": {
+      "source": "The shared location offers a lead without proving the cause.",
+      "text": "두 화물이 같은 장소에 있다는 사실은 원인을 증명하지는 않지만 단서를 제공한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.2.option.2": {
+      "source": "They show the shipments have arrived.",
+      "text": "화물이 도착했음을 보여 주기 때문이다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.3.question": {
+      "source": "What changes at eleven if there is still no confirmation?",
+      "text": "열한 시까지 확인되지 않으면 무엇이 달라지나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.3.option.0": {
+      "source": "The team confirms the cause itself.",
+      "text": "팀이 직접 원인을 확정한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.3.option.1": {
+      "source": "The shipments are automatically cancelled.",
+      "text": "화물이 자동으로 취소된다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.quiz.3.option.2": {
+      "source": "The coordinator should be asked to decide about rescheduling.",
+      "text": "조정자에게 일정 변경에 대한 결정을 요청해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-01.task": {
+      "source": "Record a ninety-second escalation. Include two observations, one unconfirmed explanation, the practical impact and a decision deadline. Check that your listener can separate the evidence from the inference.",
+      "text": "90초 분량의 보고를 녹음하세요. 관찰한 사실 두 가지, 아직 확인되지 않은 설명 한 가지, 실제 영향, 결정 기한을 포함하세요. 듣는 사람이 증거와 추론을 구분할 수 있는지 확인하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.title": {
+      "source": "A deadline with trade-offs",
+      "text": "절충이 필요한 마감 기한",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.subtitle": {
+      "source": "Challenge an unsafe commitment and negotiate a phased delivery.",
+      "text": "위험한 약속에 이의를 제기하고 단계적 납품을 협의합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.dialogue.0": {
+      "source": "The client wants the complete result by Friday, but the data checks are unfinished. Keeping the original scope would carry a substantial risk of error.",
+      "text": "고객은 금요일까지 완성된 결과를 원하지만 데이터 검증이 끝나지 않았습니다. 기존 범위를 유지하면 오류 위험이 상당합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.dialogue.1": {
+      "source": "Which part can be delivered without sacrificing accuracy?",
+      "text": "정확성을 희생하지 않고 어느 부분을 전달할 수 있을까요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.dialogue.2": {
+      "source": "The trend summary has been reviewed. The branch-level detail still requires cross-checking, so I suggest phased delivery.",
+      "text": "추세 요약은 검토를 마쳤습니다. 지점별 세부 사항은 아직 교차 검증이 필요하므로 단계적 납품을 제안합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.dialogue.3": {
+      "source": "Agree on the revised schedule with the client. Make clear that Friday’s summary is provisional and the details will follow after verification.",
+      "text": "변경된 일정에 대해 고객의 동의를 받으세요. 금요일에 제공할 요약은 잠정적이며 세부 사항은 검증 후 전달된다는 점을 명확히 하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.notes.0.title": {
+      "source": "Trade-offs",
+      "text": "절충점",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.notes.0.body": {
+      "source": "Tanpa mengorbankan frames a standard that should be maintained. Jika cakupan dipertahankan, … links a possible choice to its consequences.",
+      "text": "Tanpa mengorbankan은 지켜야 할 기준을 나타냅니다. Jika cakupan dipertahankan, …은 가능한 선택을 그 결과와 연결합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.notes.1.title": {
+      "source": "Promise only the verified scope",
+      "text": "검증된 범위만 약속하기",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.notes.1.body": {
+      "source": "Bertahap means in stages. Tegaskan bahwa is suitable when a qualification must be stated explicitly in professional communication.",
+      "text": "Bertahap은 단계적으로라는 의미입니다. Tegaskan bahwa는 업무 소통에서 제한 조건을 명시해야 할 때 적절합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.words.0": {
+      "source": "Scope",
+      "text": "범위",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.words.1": {
+      "source": "Accuracy / care",
+      "text": "정확성 / 세심함",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.words.2": {
+      "source": "Cross-check",
+      "text": "교차 검증",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.words.3": {
+      "source": "In stages",
+      "text": "단계적으로",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.words.4": {
+      "source": "To follow later",
+      "text": "추후 전달되다",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.0.question": {
+      "source": "What has already been reviewed?",
+      "text": "이미 검토를 마친 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.0.option.0": {
+      "source": "The trend summary.",
+      "text": "추세 요약.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.0.option.1": {
+      "source": "All figures by branch.",
+      "text": "모든 지점별 수치.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.0.option.2": {
+      "source": "The revised schedule with the client.",
+      "text": "고객과 변경한 일정.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.1.question": {
+      "source": "What permits a Friday delivery?",
+      "text": "어떻게 하면 금요일에 납품할 수 있나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.1.option.0": {
+      "source": "Remove the data check for every branch.",
+      "text": "모든 지점의 데이터 검증을 생략한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.1.option.1": {
+      "source": "Limit Friday to the verified summary.",
+      "text": "금요일 납품은 검증된 요약으로 제한한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.1.option.2": {
+      "source": "Rename the unfinished figures as final.",
+      "text": "미완성 수치를 최종 수치라고 이름을 바꾼다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.2.question": {
+      "source": "What does tanpa mengorbankan mean here?",
+      "text": "여기서 tanpa mengorbankan은 무슨 뜻인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.2.option.0": {
+      "source": "Only by delaying.",
+      "text": "지연해야만.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.2.option.1": {
+      "source": "Regardless of quality.",
+      "text": "품질과 관계없이.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.2.option.2": {
+      "source": "Without sacrificing.",
+      "text": "희생하지 않고.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.3.question": {
+      "source": "What should the client be told?",
+      "text": "고객에게 무엇을 알려야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.3.option.0": {
+      "source": "Friday’s summary is provisional and details follow verification.",
+      "text": "금요일 요약은 잠정적이며 세부 사항은 검증 후 전달된다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.3.option.1": {
+      "source": "Friday’s summary replaces all future details.",
+      "text": "금요일 요약이 이후 모든 세부 사항을 대체한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.quiz.3.option.2": {
+      "source": "Every branch has already completed verification.",
+      "text": "모든 지점의 검증이 이미 완료되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-02.task": {
+      "source": "Write a client update of 100–130 words. State the original deadline, propose two stages, justify the scope of each and request explicit agreement to the revised delivery.",
+      "text": "100–130단어로 고객에게 진행 상황을 알리는 글을 쓰세요. 기존 마감 기한을 밝히고 두 단계를 제안하여 각 단계의 범위를 정당화한 뒤 변경된 납품 일정에 대한 명시적 동의를 요청하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.title": {
+      "source": "Feedback grounded in examples",
+      "text": "구체적인 사례에 근거한 피드백",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.subtitle": {
+      "source": "Describe observable behaviour, explain its effect and agree on a concrete improvement.",
+      "text": "관찰 가능한 행동을 설명하고 그 영향을 밝히며 구체적인 개선책에 합의합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.dialogue.0": {
+      "source": "In the last two meetings, the headline figures came after a long explanation. Several participants then asked for the explanation again.",
+      "text": "지난 두 번의 회의에서 핵심 수치가 긴 설명 뒤에 나왔습니다. 그러자 몇몇 참석자가 설명을 다시 요청했습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.dialogue.1": {
+      "source": "So the issue is the order of delivery rather than the calculations?",
+      "text": "그렇다면 문제는 계산 자체보다 발표 순서에 있는 건가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.dialogue.2": {
+      "source": "That is my working hypothesis. Try opening with one main finding, then show the supporting data. We can see whether repeated questions decrease.",
+      "text": "현재로서는 그렇게 추정합니다. 주요 결과 하나로 시작하고 뒷받침하는 데이터를 보여 주세요. 반복 질문이 줄어드는지 확인할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.dialogue.3": {
+      "source": "All right. I will revise the opening for the next meeting, then we can compare participants’ responses.",
+      "text": "알겠습니다. 다음 회의에서는 시작 부분을 수정한 뒤 참석자의 반응을 비교해 봅시다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.notes.0.title": {
+      "source": "Observation versus judgment",
+      "text": "관찰과 판단의 구분",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.notes.0.body": {
+      "source": "Dalam dua rapat terakhir anchors feedback in observable events. Itu dugaan saya leaves room for a different explanation.",
+      "text": "Dalam dua rapat terakhir는 피드백의 근거를 관찰 가능한 일에 둡니다. Itu dugaan saya는 다른 설명의 가능성을 열어 둡니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.notes.1.title": {
+      "source": "A testable revision",
+      "text": "검증 가능한 수정",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.notes.1.body": {
+      "source": "Coba + verb proposes an experiment without attributing a personal failing. Apakah … berkurang names a practical indicator.",
+      "text": "Coba + 동사는 개인의 결함으로 돌리지 않고 실험을 제안합니다. Apakah … berkurang은 실제적인 평가 지표를 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.words.0": {
+      "source": "Explanation / exposition",
+      "text": "설명 / 해설",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.words.1": {
+      "source": "Delivery / presentation",
+      "text": "전달 / 발표",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.words.2": {
+      "source": "Hypothesis / supposition",
+      "text": "가설 / 추정",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.words.3": {
+      "source": "Main finding",
+      "text": "주요 결과",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.words.4": {
+      "source": "Response",
+      "text": "반응",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.0.question": {
+      "source": "Which observation supports the feedback?",
+      "text": "어떤 관찰이 피드백을 뒷받침하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.0.option.0": {
+      "source": "The calculations were formally rejected.",
+      "text": "계산이 공식적으로 기각되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.0.option.1": {
+      "source": "Several participants asked for clarification after the long lead-in.",
+      "text": "긴 도입 설명 후 몇몇 참석자가 설명을 다시 요청했다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.0.option.2": {
+      "source": "The presenter skipped both meetings.",
+      "text": "발표자가 두 회의에 모두 불참했다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.1.question": {
+      "source": "How certain is the proposed explanation?",
+      "text": "제안된 설명은 얼마나 확실한가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.1.option.0": {
+      "source": "It has been proved independently.",
+      "text": "독립적으로 입증되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.1.option.1": {
+      "source": "It is attributed to every participant.",
+      "text": "모든 참석자의 의견이라고 설명되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.1.option.2": {
+      "source": "It is explicitly presented as a working hypothesis.",
+      "text": "명시적으로 잠정 가설로 제시되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.2.question": {
+      "source": "What is the proposed change?",
+      "text": "어떤 변화가 제안되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.2.option.0": {
+      "source": "Lead with the main finding, then show the evidence.",
+      "text": "주요 결과를 먼저 제시한 뒤 증거를 보여 준다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.2.option.1": {
+      "source": "Remove all figures from the meeting.",
+      "text": "회의에서 모든 수치를 제거한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.2.option.2": {
+      "source": "Ask fewer people to attend.",
+      "text": "참석자를 줄여 달라고 요청한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.3.question": {
+      "source": "What evidence would help evaluate the change?",
+      "text": "변화의 효과를 평가하는 데 어떤 증거가 도움이 될까요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.3.option.0": {
+      "source": "Whether the slides have more colours.",
+      "text": "슬라이드의 색상 수가 늘어났는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.3.option.1": {
+      "source": "Whether repeated clarification requests decrease.",
+      "text": "반복되는 설명 요청이 감소하는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.quiz.3.option.2": {
+      "source": "Whether the speaker becomes more senior.",
+      "text": "발표자의 직급이 높아졌는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-01-03.task": {
+      "source": "Role-play a feedback conversation. Name two observable examples, qualify your interpretation, propose one change and agree how you will assess its effect.",
+      "text": "피드백 대화를 역할극으로 연습하세요. 관찰 가능한 사례 두 가지를 제시하고, 자신의 해석에 제한을 두며, 변화 한 가지를 제안한 뒤 효과를 평가할 방법에 합의하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.title": {
+      "source": "Recording a conditional decision",
+      "text": "조건부 결정 기록하기",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.subtitle": {
+      "source": "Write a decision record with its condition, owner and unresolved issue.",
+      "text": "조건, 담당자, 미해결 사항을 포함하여 결정 사항을 기록합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.dialogue.0": {
+      "source": "We agreed to use the main hall provided the facilities team confirms wheelchair access. The room decision is not effective until that confirmation comes in.",
+      "text": "시설팀이 휠체어 접근 가능 여부를 확인한다는 조건으로 대강당을 사용하기로 합의했습니다. 확인을 받을 때까지 장소에 대한 결정은 발효되지 않습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.dialogue.1": {
+      "source": "Who follows up, and when do we switch to the backup?",
+      "text": "누가 후속 확인을 하고 언제 대안을 사용하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.dialogue.2": {
+      "source": "I will contact facilities. If there is no answer by Wednesday noon, the secretariat will secure the smaller hall whose access is already verified.",
+      "text": "제가 시설팀에 연락하겠습니다. 수요일 정오까지 답이 없으면 사무국에서 접근 가능 여부가 이미 확인된 소강당을 확보할 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.dialogue.3": {
+      "source": "Also record that the smaller hall has less capacity. The invitation count can only be decided once the venue is confirmed.",
+      "text": "소강당은 수용 인원이 더 적다는 사실도 기록하세요. 초대 인원은 장소가 확정되어야 결정할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.notes.0.title": {
+      "source": "Conditions with consequences",
+      "text": "결과를 수반하는 조건",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.notes.0.body": {
+      "source": "Sepanjang introduces the condition on approval. Belum berlaku sebelum … prevents a provisional decision from being read as final.",
+      "text": "Sepanjang은 승인 조건을 제시합니다. Belum berlaku sebelum …은 잠정 결정이 최종 결정으로 해석되지 않도록 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.notes.1.title": {
+      "source": "Written accountability",
+      "text": "서면으로 책임 명확히 하기",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.notes.1.body": {
+      "source": "Saya yang … identifies the owner. A decision record can list a fallback, a trigger and the remaining decision separately.",
+      "text": "Saya yang …은 담당자를 명시합니다. 결정 기록에는 대안, 대안 발동 조건, 남은 결정을 구분해 기재할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.words.0": {
+      "source": "To take effect",
+      "text": "효력이 발생하다",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.words.1": {
+      "source": "To follow up",
+      "text": "후속 조치를 취하다",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.words.2": {
+      "source": "Fallback option",
+      "text": "대안",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.words.3": {
+      "source": "Capacity",
+      "text": "수용 인원",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.words.4": {
+      "source": "Set / determined",
+      "text": "정해진 / 결정된",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.0.question": {
+      "source": "What condition governs use of the main hall?",
+      "text": "대강당 사용에는 어떤 조건이 적용되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.0.option.0": {
+      "source": "The secretariat must reduce all invitations immediately.",
+      "text": "사무국이 즉시 모든 초대 인원을 줄여야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.0.option.1": {
+      "source": "The smaller hall must be cancelled first.",
+      "text": "소강당을 먼저 취소해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.0.option.2": {
+      "source": "Facilities must confirm wheelchair access.",
+      "text": "시설팀에서 휠체어 접근 가능 여부를 확인해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.1.question": {
+      "source": "Who follows up with facilities?",
+      "text": "누가 시설팀에 후속 확인을 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.1.option.0": {
+      "source": "The speaker who says Saya yang menghubungi fasilitas.",
+      "text": "Saya yang menghubungi fasilitas라고 말하는 화자.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.1.option.1": {
+      "source": "The entire audience.",
+      "text": "전체 청중.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.1.option.2": {
+      "source": "The owner of the smaller hall.",
+      "text": "소강당 소유자.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.2.question": {
+      "source": "When does the fallback take effect?",
+      "text": "대안은 언제 발동되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.2.option.0": {
+      "source": "As soon as the main hall is mentioned.",
+      "text": "대강당을 언급하는 즉시.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.2.option.1": {
+      "source": "If no answer arrives by Wednesday noon.",
+      "text": "수요일 정오까지 답이 오지 않을 때.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.2.option.2": {
+      "source": "After all invitations have been sent.",
+      "text": "초대장을 모두 발송한 후.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.3.question": {
+      "source": "What remains open?",
+      "text": "아직 결정되지 않은 사항은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.3.option.0": {
+      "source": "Who contacts facilities.",
+      "text": "시설팀에 연락할 사람.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.3.option.1": {
+      "source": "Whether the smaller hall has verified access.",
+      "text": "소강당의 접근 가능 여부가 확인되었는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.quiz.3.option.2": {
+      "source": "The number of invitations.",
+      "text": "초대 인원.",
+      "action": "translate"
+    },
+    "lesson.b2-01-04.task": {
+      "source": "Write minutes for a conditional venue decision. Include the agreed option, source of confirmation, named owner, deadline, fallback and one decision that depends on the result.",
+      "text": "조건부 장소 결정에 관한 회의록을 쓰세요. 합의된 선택지, 확인을 제공할 주체, 담당자, 기한, 대안 및 결과에 따라 달라지는 결정 한 가지를 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.title": {
+      "source": "Choosing a learning pathway",
+      "text": "학습 경로 선택하기",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.subtitle": {
+      "source": "Compare training routes against criteria and justify the weight you give each.",
+      "text": "평가 기준에 따라 교육 과정을 비교하고 각 기준에 부여한 중요도를 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.dialogue.0": {
+      "source": "The short course is easier to fit around work hours, whereas the internship offers hands-on experience and mentoring.",
+      "text": "단기 과정은 근무 시간에 맞추기 쉽지만 인턴십은 실무 경험과 멘토링을 제공합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.dialogue.1": {
+      "source": "If the aim is to switch fields, isn’t hands-on experience more decisive than schedule flexibility?",
+      "text": "목표가 분야를 바꾸는 것이라면 일정의 유연성보다 실무 경험이 더 결정적이지 않을까요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.dialogue.2": {
+      "source": "Both matter to me. However, an internship with no confirmed hours could be hard to manage, even if it offers greater long-term benefit.",
+      "text": "저에게는 둘 다 중요합니다. 하지만 장기적으로 더 큰 이점이 있더라도 시간이 확정되지 않은 인턴십은 감당하기 어려울 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.dialogue.3": {
+      "source": "Then ask for the hours and duties before comparing costs and opportunities to build a portfolio.",
+      "text": "그렇다면 비용과 포트폴리오를 만들 기회를 비교하기 전에 근무 시간과 업무에 대해 물어보세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.notes.0.title": {
+      "source": "Compare by criterion",
+      "text": "기준에 따라 비교하기",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.notes.0.body": {
+      "source": "Sedangkan contrasts parallel criteria. Lebih menentukan daripada signals the relative weight of a factor.",
+      "text": "Sedangkan은 대등한 기준을 대조합니다. Lebih menentukan daripada는 어떤 요인의 상대적 중요도를 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.notes.1.title": {
+      "source": "Concede a benefit",
+      "text": "이점 인정하기",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.notes.1.body": {
+      "source": "Meskipun X, Y acknowledges a genuine strength while explaining why it may not settle your decision.",
+      "text": "Meskipun X, Y는 실제 장점을 인정하면서도 그것이 결정을 좌우하지 않을 수 있는 이유를 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.words.0": {
+      "source": "Mentoring / guidance",
+      "text": "멘토링 / 지도",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.words.1": {
+      "source": "To switch fields",
+      "text": "분야를 바꾸다",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.words.2": {
+      "source": "To be decisive",
+      "text": "결정적이다",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.words.3": {
+      "source": "Flexibility",
+      "text": "유연성",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.words.4": {
+      "source": "Long term",
+      "text": "장기",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.0.question": {
+      "source": "What advantage belongs to the short course?",
+      "text": "단기 과정의 장점은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.0.option.0": {
+      "source": "It fits around work hours more easily.",
+      "text": "근무 시간에 맞추기 쉽다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.0.option.1": {
+      "source": "It guarantees a portfolio placement.",
+      "text": "포트폴리오 제작 기회를 보장한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.0.option.2": {
+      "source": "It offers more direct workplace mentoring.",
+      "text": "직접적인 직장 멘토링을 더 많이 제공한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.1.question": {
+      "source": "What could make the internship impractical?",
+      "text": "무엇이 인턴십을 현실적으로 어렵게 만들 수 있나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.1.option.0": {
+      "source": "Its shorter course materials.",
+      "text": "더 짧은 교재.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.1.option.1": {
+      "source": "Its unconfirmed hours.",
+      "text": "확정되지 않은 근무 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.1.option.2": {
+      "source": "Its lack of any hands-on work.",
+      "text": "실무가 전혀 없다는 점.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.2.question": {
+      "source": "What is conceded with meskipun?",
+      "text": "Meskipun을 사용해 어떤 장점을 인정하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.2.option.0": {
+      "source": "The two routes have identical costs.",
+      "text": "두 경로의 비용이 동일하다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.2.option.1": {
+      "source": "The short course has no merit.",
+      "text": "단기 과정에는 장점이 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.2.option.2": {
+      "source": "The internship may offer more long-term benefit.",
+      "text": "인턴십이 장기적으로 더 큰 이점을 줄 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.3.question": {
+      "source": "What further information should be obtained?",
+      "text": "추가로 어떤 정보를 알아야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.3.option.0": {
+      "source": "The internship hours and duties.",
+      "text": "인턴십의 근무 시간과 업무.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.3.option.1": {
+      "source": "A guarantee that the applicant changes career.",
+      "text": "지원자가 직업을 바꾼다는 보장.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.quiz.3.option.2": {
+      "source": "A list of all former participants.",
+      "text": "이전 참가자 전체 명단.",
+      "action": "translate"
+    },
+    "lesson.b2-02-01.task": {
+      "source": "Compare two training routes in 120–150 words. Rank three criteria, acknowledge an advantage of the less suitable route and identify the one detail that could change your recommendation.",
+      "text": "120–150단어로 두 교육 경로를 비교하세요. 세 가지 기준의 중요도 순위를 매기고, 덜 적합한 경로의 장점을 인정하며, 추천을 바꿀 수 있는 정보 한 가지를 제시하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.title": {
+      "source": "Turning experience into evidence",
+      "text": "경험을 증거로 바꾸기",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.subtitle": {
+      "source": "Describe transferable experience by linking an action to a measured result.",
+      "text": "행동과 측정 가능한 결과를 연결해 다른 분야에도 활용할 수 있는 경험을 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.dialogue.0": {
+      "source": "During my volunteer work, the inventory differed between the intake records and the distribution records.",
+      "text": "봉사 활동 중 입고 기록과 배포 기록의 재고가 달랐습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.dialogue.1": {
+      "source": "What did you personally contribute once the discrepancy was found?",
+      "text": "불일치가 발견된 뒤 본인은 어떤 기여를 했나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.dialogue.2": {
+      "source": "I designed a shared record sheet and set a checking time. Within two weeks, the number of unexplained discrepancies fell from eight to two.",
+      "text": "공동 기록 양식을 만들고 확인 시간을 정했습니다. 2주 만에 원인이 설명되지 않는 불일치 건수가 8건에서 2건으로 줄었습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.dialogue.3": {
+      "source": "Also explain the scope of your role. The reduction was a team result, while the recording system design was your contribution.",
+      "text": "자신의 역할 범위도 설명하세요. 감소는 팀 전체의 성과이고, 기록 시스템 설계는 본인의 기여였습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.notes.0.title": {
+      "source": "Specific contributions",
+      "text": "구체적인 기여",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.notes.0.body": {
+      "source": "Saya menyusun names an action taken by the applicant. Sementara distinguishes an individual contribution from a shared outcome.",
+      "text": "Saya menyusun은 지원자가 한 행동을 명시합니다. Sementara는 개인의 기여와 공동 성과를 구분합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.notes.1.title": {
+      "source": "Measurable changes",
+      "text": "측정 가능한 변화",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.notes.1.body": {
+      "source": "Turun dari … menjadi … names both endpoints. Dalam dua pekan identifies the observation period.",
+      "text": "Turun dari … menjadi …는 두 시점의 수치를 명시합니다. Dalam dua pekan은 관찰 기간을 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.words.0": {
+      "source": "Distribution",
+      "text": "배포",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.words.1": {
+      "source": "Discrepancy / difference",
+      "text": "불일치 / 차이",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.words.2": {
+      "source": "Contribution",
+      "text": "기여",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.words.3": {
+      "source": "Record sheet",
+      "text": "기록 양식",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.words.4": {
+      "source": "Measurable",
+      "text": "측정 가능한",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.0.question": {
+      "source": "What did the applicant personally design?",
+      "text": "지원자가 직접 설계한 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.0.option.0": {
+      "source": "A new warehouse.",
+      "text": "새 창고.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.0.option.1": {
+      "source": "A shared record sheet.",
+      "text": "공동 기록 양식.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.0.option.2": {
+      "source": "The entire distribution programme.",
+      "text": "전체 배포 프로그램.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.1.question": {
+      "source": "What changed within two weeks?",
+      "text": "2주 동안 무엇이 달라졌나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.1.option.0": {
+      "source": "The volunteer team shrank from eight to two.",
+      "text": "봉사팀 인원이 8명에서 2명으로 줄었다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.1.option.1": {
+      "source": "Eight more discrepancies remained open.",
+      "text": "미해결 불일치가 8건 더 늘었다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.1.option.2": {
+      "source": "Unexplained discrepancies fell from eight to two.",
+      "text": "원인이 설명되지 않는 불일치가 8건에서 2건으로 줄었다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.2.question": {
+      "source": "Why is sementara useful at the end?",
+      "text": "마지막에 sementara가 유용한 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.2.option.0": {
+      "source": "It separates the team outcome from the individual contribution.",
+      "text": "팀의 성과와 개인의 기여를 구분한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.2.option.1": {
+      "source": "It establishes the result as temporary.",
+      "text": "결과가 일시적임을 확정한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.2.option.2": {
+      "source": "It gives a deadline for hiring.",
+      "text": "채용 기한을 제시한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.3.question": {
+      "source": "Which answer would overstate the evidence?",
+      "text": "어떤 답변이 증거를 과장하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.3.option.0": {
+      "source": "I designed a shared record sheet.",
+      "text": "저는 공동 기록 양식을 설계했습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.3.option.1": {
+      "source": "I single-handedly eliminated all discrepancies.",
+      "text": "저 혼자 모든 불일치를 없앴습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.quiz.3.option.2": {
+      "source": "The team recorded fewer unexplained discrepancies.",
+      "text": "팀의 원인 불명 불일치 기록이 줄었습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-02.task": {
+      "source": "Give a ninety-second interview response with context, a personal action, an observed result and one boundary on what you can take credit for.",
+      "text": "90초 분량의 면접 답변을 하세요. 배경, 본인의 행동, 관찰된 결과, 자신의 공로로 인정할 수 있는 범위의 한계를 한 가지 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.title": {
+      "source": "What a student survey can show",
+      "text": "학생 설문조사가 보여 주는 것",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.subtitle": {
+      "source": "Report a study finding without generalising beyond its respondents.",
+      "text": "응답자 범위를 넘어 일반화하지 않고 조사 결과를 보고합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.dialogue.0": {
+      "source": "Our survey shows that most respondents chose blended classes. Can we write that students prefer that model?",
+      "text": "설문조사에서 응답자 대부분이 혼합형 수업을 선택했습니다. 학생들이 이 방식을 선호한다고 써도 될까요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.dialogue.1": {
+      "source": "Be careful. The link was shared mainly with evening classes, so the sample does not yet represent all students.",
+      "text": "주의하세요. 링크가 주로 야간 수업에 공유되었으므로 표본이 아직 모든 학생을 대표하지는 못합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.dialogue.2": {
+      "source": "Then I will write that the preference was observed among respondents, with limited representation from morning classes.",
+      "text": "그렇다면 오전 수업의 대표성이 제한된 상황에서 응답자들 사이에 이러한 선호가 관찰되었다고 쓰겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.dialogue.3": {
+      "source": "Exactly. To draw a wider conclusion, we first need to reach the underrepresented groups.",
+      "text": "맞습니다. 더 폭넓은 결론을 내리려면 먼저 충분히 대표되지 않은 집단에 접근해야 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.notes.0.title": {
+      "source": "Limit the population",
+      "text": "모집단 범위 제한하기",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.notes.0.body": {
+      "source": "Di antara responden keeps the claim within the survey group. Mayoritas mahasiswa would require stronger support for the wider population.",
+      "text": "Di antara responden은 주장을 설문 참여자 범위로 제한합니다. Mayoritas mahasiswa는 더 넓은 모집단에 대한 근거가 필요합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.notes.1.title": {
+      "source": "Representativeness",
+      "text": "대표성",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.notes.1.body": {
+      "source": "Mewakili means to represent. Terwakili describes a group’s presence in the sample. Utamanya and terutama indicate an uneven distribution.",
+      "text": "Mewakili는 대표하다라는 뜻입니다. Terwakili는 집단이 표본에 포함되어 대표되는 상태를 뜻합니다. Utamanya와 terutama는 불균등한 분포를 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.words.0": {
+      "source": "Respondent",
+      "text": "응답자",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.words.1": {
+      "source": "Sample",
+      "text": "표본",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.words.2": {
+      "source": "Representation",
+      "text": "대표성",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.words.3": {
+      "source": "To reach",
+      "text": "접근하다",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.words.4": {
+      "source": "Represented",
+      "text": "대표되는",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.0.question": {
+      "source": "What does the survey directly support?",
+      "text": "설문조사가 직접 뒷받침하는 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.0.option.0": {
+      "source": "Most students in every programme prefer blended classes.",
+      "text": "모든 과정의 학생 대부분이 혼합형 수업을 선호한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.0.option.1": {
+      "source": "The morning and evening samples were equal.",
+      "text": "오전과 야간 표본이 동일했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.0.option.2": {
+      "source": "Most surveyed respondents chose blended classes.",
+      "text": "설문 응답자 대부분이 혼합형 수업을 선택했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.1.question": {
+      "source": "Why is the sample limited?",
+      "text": "표본이 제한적인 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.1.option.0": {
+      "source": "The link was distributed mainly to evening classes.",
+      "text": "링크가 주로 야간 수업에 배포되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.1.option.1": {
+      "source": "Every student declined to participate.",
+      "text": "모든 학생이 참여를 거부했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.1.option.2": {
+      "source": "No class preference was recorded.",
+      "text": "수업 선호가 기록되지 않았다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.2.question": {
+      "source": "Which expression restricts a claim to the evidence?",
+      "text": "어떤 표현이 주장을 증거 범위로 제한하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.2.option.0": {
+      "source": "Seluruh mahasiswa tanpa kecuali.",
+      "text": "Seluruh mahasiswa tanpa kecuali.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-02-03.quiz.2.option.1": {
+      "source": "Di antara responden survei.",
+      "text": "Di antara responden survei.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-02-03.quiz.2.option.2": {
+      "source": "Pasti berlaku di semua kampus.",
+      "text": "Pasti berlaku di semua kampus.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-02-03.quiz.3.question": {
+      "source": "What would strengthen a wider conclusion?",
+      "text": "더 넓은 결론을 뒷받침하려면 어떻게 해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.3.option.0": {
+      "source": "Remove the sample description.",
+      "text": "표본에 대한 설명을 삭제한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.3.option.1": {
+      "source": "Use a stronger adjective for the same results.",
+      "text": "같은 결과에 더 강한 형용사를 사용한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.quiz.3.option.2": {
+      "source": "Reach the underrepresented groups first.",
+      "text": "충분히 대표되지 않은 집단에 먼저 접근한다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-03.task": {
+      "source": "Write a survey summary with one measured result, one limitation and a follow-up sampling plan. Use an explicit phrase that limits the claim to the group observed.",
+      "text": "측정 결과 한 가지, 한계 한 가지, 후속 표본 추출 계획을 포함한 설문 요약문을 쓰세요. 주장을 관찰한 집단의 범위로 명확히 제한하는 표현을 사용하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.title": {
+      "source": "Requesting useful feedback",
+      "text": "유용한 피드백 요청하기",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.subtitle": {
+      "source": "Request targeted feedback in formal writing and explain how it will inform a revision.",
+      "text": "격식 있는 글에서 구체적인 피드백을 요청하고 이를 수정에 어떻게 반영할지 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.dialogue.0": {
+      "source": "I would like feedback on this portfolio draft, especially the connection between the project objective and the evidence I display.",
+      "text": "이 포트폴리오 초안에 대해, 특히 프로젝트 목표와 제가 제시한 증거 사이의 연관성에 대해 피드백을 받고 싶습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.dialogue.1": {
+      "source": "Which parts have you assessed yourself, and where are you still unsure?",
+      "text": "어떤 부분을 스스로 평가했고 어디에 아직 확신이 없나요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.dialogue.2": {
+      "source": "I have streamlined the structure. I am still unsure whether the two examples demonstrate progress, so I have attached the before-and-after versions.",
+      "text": "구조는 간소화했습니다. 두 사례가 발전을 보여 주는지는 아직 확신이 없어 수정 전후 자료를 첨부했습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.dialogue.3": {
+      "source": "Send one specific question and tell me the revision deadline. That way I can respond to the part most useful to you.",
+      "text": "구체적인 질문 한 가지와 수정 기한을 알려 주세요. 그래야 가장 도움이 되는 부분에 답변할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.notes.0.title": {
+      "source": "Target a request",
+      "text": "요청의 초점 좁히기",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.notes.0.body": {
+      "source": "Mengenai names the broad subject. Terutama narrows it to the part for review. Saya masih ragu apakah … identifies an uncertainty politely.",
+      "text": "Mengenai는 넓은 주제를 명시합니다. Terutama는 검토할 부분으로 범위를 좁힙니다. Saya masih ragu apakah …는 불확실한 점을 정중히 밝힙니다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.notes.1.title": {
+      "source": "Written register",
+      "text": "문어체",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.notes.1.body": {
+      "source": "Lampirkan and menanggapi work in professional email. State how the response will be used and give the reviewer a realistic window.",
+      "text": "Lampirkan과 menanggapi는 업무 이메일에 적합합니다. 답변을 어떻게 활용할지 밝히고 검토자에게 현실적인 시간 여유를 주세요.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.words.0": {
+      "source": "Feedback / input",
+      "text": "피드백 / 의견",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.words.1": {
+      "source": "Draft / design",
+      "text": "초안 / 설계",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.words.2": {
+      "source": "Doubtful",
+      "text": "확신이 없는",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.words.3": {
+      "source": "Attach",
+      "text": "첨부하다",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.words.4": {
+      "source": "To respond to",
+      "text": "답변하다",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.0.question": {
+      "source": "What feedback is sought most directly?",
+      "text": "가장 직접적으로 요청하는 피드백은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.0.option.0": {
+      "source": "Whether objectives and selected evidence connect convincingly.",
+      "text": "목표와 선택한 증거가 설득력 있게 연결되는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.0.option.1": {
+      "source": "Whether the portfolio has a fashionable cover.",
+      "text": "포트폴리오 표지가 유행에 맞는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.0.option.2": {
+      "source": "Whether a new reviewer is needed.",
+      "text": "새로운 검토자가 필요한지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.1.question": {
+      "source": "What has the learner already done?",
+      "text": "학습자가 이미 한 일은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.1.option.0": {
+      "source": "Removed both examples.",
+      "text": "두 사례를 모두 삭제했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.1.option.1": {
+      "source": "Simplified the structure.",
+      "text": "구조를 간소화했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.1.option.2": {
+      "source": "Submitted the final portfolio.",
+      "text": "최종 포트폴리오를 제출했다.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.2.question": {
+      "source": "Why attach before-and-after versions?",
+      "text": "수정 전후 자료를 첨부하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.2.option.0": {
+      "source": "So the reviewer can choose a new project topic.",
+      "text": "검토자가 새로운 프로젝트 주제를 선택하게 하기 위해서.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.2.option.1": {
+      "source": "So the revision deadline can be removed.",
+      "text": "수정 기한을 없애기 위해서.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.2.option.2": {
+      "source": "So the reviewer can judge whether progress is evident.",
+      "text": "검토자가 발전이 드러나는지 판단할 수 있도록 하기 위해서.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.3.question": {
+      "source": "What information makes the follow-up useful?",
+      "text": "후속 답변에 도움이 되는 정보는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.3.option.0": {
+      "source": "One specific question and a revision deadline.",
+      "text": "구체적인 질문 한 가지와 수정 기한.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.3.option.1": {
+      "source": "A broad request with no context.",
+      "text": "맥락 없는 포괄적인 요청.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.quiz.3.option.2": {
+      "source": "A list of all possible reviewers.",
+      "text": "가능한 검토자 전체 명단.",
+      "action": "translate"
+    },
+    "lesson.b2-02-04.task": {
+      "source": "Draft a formal feedback email. State the audience and purpose, mention your self-review, ask one focused question, and give a deadline and the materials needed to answer.",
+      "text": "격식 있는 피드백 요청 이메일의 초안을 작성하세요. 대상과 목적을 명시하고, 자체 검토 내용을 언급하며, 초점이 분명한 질문 한 가지와 답변에 필요한 기한 및 자료를 제공하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.title": {
+      "source": "Which service channel fits?",
+      "text": "어떤 서비스 경로가 적합할까요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.subtitle": {
+      "source": "Compare two access routes and explain a fallback for a person with different needs.",
+      "text": "두 가지 이용 경로를 비교하고 다른 요구가 있는 사람에게 대안을 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.dialogue.0": {
+      "source": "Online submissions save time for residents who already have digital documents. At the counter, staff can help check paperwork before submission.",
+      "text": "온라인 제출은 이미 전자 문서를 가지고 있는 주민들의 시간을 절약해 줍니다. 창구에서는 직원이 제출 전에 서류를 확인하도록 도울 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.dialogue.1": {
+      "source": "If someone cannot scan their documents, is attending in person the only option?",
+      "text": "문서를 스캔할 수 없는 사람이라면 직접 방문하는 것만이 유일한 방법인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.dialogue.2": {
+      "source": "They can also use scanning facilities in the service area. However, availability needs confirmation because not every branch provides them.",
+      "text": "서비스 구역의 스캔 시설도 사용할 수 있습니다. 그러나 모든 지점에서 제공하는 것은 아니므로 이용 가능 여부를 확인해야 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.dialogue.3": {
+      "source": "In the guide, separate mandatory requirements from support options. Say how to check the facilities so residents do not make a wasted trip.",
+      "text": "안내문에서 필수 요건과 지원 선택지를 구분하세요. 주민들이 헛걸음하지 않도록 시설을 확인하는 방법을 안내하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.notes.0.title": {
+      "source": "Qualify availability",
+      "text": "이용 가능성에 제한 두기",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.notes.0.body": {
+      "source": "Tidak semua cabang means some branches may lack the service. Ketersediaannya perlu dikonfirmasi advises checking the specific location.",
+      "text": "Tidak semua cabang은 일부 지점에 서비스가 없을 수 있음을 뜻합니다. Ketersediaannya perlu dikonfirmasi는 해당 지점의 이용 가능 여부를 확인하라고 권합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.notes.1.title": {
+      "source": "Requirements vs assistance",
+      "text": "요건과 지원의 구분",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.notes.1.body": {
+      "source": "Syarat wajib describes conditions that must be met. Pilihan bantuan provides ways of meeting them or simplifying access.",
+      "text": "Syarat wajib는 반드시 충족해야 하는 조건을 나타냅니다. Pilihan bantuan는 요건을 충족하거나 이용을 쉽게 하는 방법을 제공합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.words.0": {
+      "source": "Online application",
+      "text": "온라인 신청",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.words.1": {
+      "source": "Submission",
+      "text": "제출",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.words.2": {
+      "source": "Scanning",
+      "text": "스캔",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.words.3": {
+      "source": "Availability",
+      "text": "이용 가능성",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.words.4": {
+      "source": "Mandatory requirement",
+      "text": "필수 요건",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.0.question": {
+      "source": "Who benefits most from online submission here?",
+      "text": "여기서 온라인 제출의 가장 큰 혜택을 받는 사람은 누구인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.0.option.0": {
+      "source": "Residents whose documents must be replaced.",
+      "text": "문서를 교체해야 하는 주민.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.0.option.1": {
+      "source": "Residents who already have digital documents.",
+      "text": "이미 전자 문서를 가지고 있는 주민.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.0.option.2": {
+      "source": "Only residents who have visited a counter first.",
+      "text": "반드시 먼저 창구를 방문한 주민만.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.1.question": {
+      "source": "Why should scanning be checked ahead?",
+      "text": "스캔 가능 여부를 미리 확인해야 하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.1.option.0": {
+      "source": "Scanning is compulsory at every branch.",
+      "text": "모든 지점에서 스캔이 의무적이다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.1.option.1": {
+      "source": "Documents can never be scanned in service areas.",
+      "text": "서비스 구역에서 문서를 스캔할 수 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.1.option.2": {
+      "source": "It is not available at every branch.",
+      "text": "모든 지점에서 제공되는 것은 아니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.2.question": {
+      "source": "What should the guide separate?",
+      "text": "안내문에서는 무엇을 구분해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.2.option.0": {
+      "source": "Mandatory requirements and optional support.",
+      "text": "필수 요건과 선택 가능한 지원.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.2.option.1": {
+      "source": "Online residents and counter employees.",
+      "text": "온라인으로 이용하는 주민과 창구 직원.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.2.option.2": {
+      "source": "Branches with identical opening hours.",
+      "text": "운영 시간이 같은 지점.",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.3.question": {
+      "source": "Which wording avoids an unsupported promise?",
+      "text": "어떤 표현이 근거 없는 약속을 피하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-01.quiz.3.option.0": {
+      "source": "Pemindaian pasti tersedia di semua cabang.",
+      "text": "Pemindaian pasti tersedia di semua cabang.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-01.quiz.3.option.1": {
+      "source": "Hubungi cabang untuk memastikan layanan pemindaian.",
+      "text": "Hubungi cabang untuk memastikan layanan pemindaian.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-01.quiz.3.option.2": {
+      "source": "Anda tidak perlu mengecek fasilitas.",
+      "text": "Anda tidak perlu mengecek fasilitas.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-01.task": {
+      "source": "Write brief instructions for two fictional users with different document access. Compare their routes, distinguish requirements from options and include the step for confirming assistance.",
+      "text": "서류 접근 조건이 다른 가상의 사용자 두 명을 위한 짧은 안내문을 쓰세요. 이용 경로를 비교하고 필수 요건과 선택지를 구분하며 지원 가능 여부를 확인하는 단계를 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.title": {
+      "source": "Following up a mismatch",
+      "text": "기록 불일치에 대한 후속 조치",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.subtitle": {
+      "source": "Document contradictory service records and request a specific remedy.",
+      "text": "상충하는 서비스 기록을 문서화하고 구체적인 해결책을 요청합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.dialogue.0": {
+      "source": "The receipt lists Monday as the submission date, whereas the status page shows Wednesday. This changes my expected completion date.",
+      "text": "영수증에는 제출일이 월요일로 기재되어 있지만 상태 페이지에는 수요일로 표시됩니다. 이로 인해 제 예상 처리 완료일이 달라집니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.dialogue.1": {
+      "source": "Do both records refer to the same application number?",
+      "text": "두 기록이 같은 신청 번호를 가리키나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.dialogue.2": {
+      "source": "Yes. I have included a copy of each. Please verify which date applies and update the status if an error is found.",
+      "text": "네. 두 기록의 사본을 포함했습니다. 어느 날짜가 적용되는지 확인하고 오류가 발견되면 상태를 갱신해 주세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.dialogue.3": {
+      "source": "We will trace the submission history. In the meantime, keep the receipt as evidence of when you submitted it.",
+      "text": "제출 이력을 추적하겠습니다. 그동안 제출 시점을 증명할 수 있도록 영수증을 보관하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.notes.0.title": {
+      "source": "A neutral discrepancy",
+      "text": "중립적으로 불일치 설명하기",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.notes.0.body": {
+      "source": "Sedangkan contrasts two records directly. Kekeliruan can mark a possible error without assigning blame.",
+      "text": "Sedangkan은 두 기록을 직접 대조합니다. Kekeliruan은 책임을 돌리지 않고 가능한 오류를 나타낼 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.notes.1.title": {
+      "source": "A conditional remedy",
+      "text": "조건부 해결책",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.notes.1.body": {
+      "source": "Mohon verifikasi … dan pembaruan … apabila … specifies the response and keeps correction conditional on the finding.",
+      "text": "Mohon verifikasi … dan pembaruan … apabila …는 필요한 대응을 구체화하고 확인 결과에 따라 수정하도록 조건을 둡니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.words.0": {
+      "source": "Receipt",
+      "text": "영수증",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.words.1": {
+      "source": "To list / state",
+      "text": "기재하다 / 명시하다",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.words.2": {
+      "source": "Error",
+      "text": "오류",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.words.3": {
+      "source": "To trace",
+      "text": "추적하다",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.words.4": {
+      "source": "Handing in / submission",
+      "text": "제출",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.0.question": {
+      "source": "Which two records disagree?",
+      "text": "어떤 두 기록이 불일치하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.0.option.0": {
+      "source": "Two copies of the receipt.",
+      "text": "영수증 사본 두 장.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.0.option.1": {
+      "source": "The receipt and a branch’s opening hours.",
+      "text": "영수증과 지점 운영 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.0.option.2": {
+      "source": "The receipt and the status page.",
+      "text": "영수증과 상태 페이지.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.1.question": {
+      "source": "Why is the application number important?",
+      "text": "신청 번호가 중요한 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.1.option.0": {
+      "source": "It shows the records refer to the same case.",
+      "text": "기록이 동일한 건에 관한 것임을 보여 준다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.1.option.1": {
+      "source": "It proves which date is correct.",
+      "text": "어느 날짜가 정확한지 증명한다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.1.option.2": {
+      "source": "It removes the need to provide evidence.",
+      "text": "증거를 제출할 필요가 없게 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.2.question": {
+      "source": "What remedy is requested?",
+      "text": "어떤 해결책을 요청하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.2.option.0": {
+      "source": "Close the application immediately.",
+      "text": "신청 건을 즉시 종결한다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.2.option.1": {
+      "source": "Verify the applicable date and update the status if there is an error.",
+      "text": "적용되는 날짜를 확인하고 오류가 있으면 상태를 갱신한다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.2.option.2": {
+      "source": "Issue a new number before reviewing the evidence.",
+      "text": "증거를 검토하기 전에 새 번호를 발급한다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.3.question": {
+      "source": "What should the applicant retain?",
+      "text": "신청자가 무엇을 보관해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.3.option.0": {
+      "source": "Only the message asking for help.",
+      "text": "도움을 요청한 메시지만.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.3.option.1": {
+      "source": "A photocopy of the general instructions.",
+      "text": "일반 안내문의 복사본.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.quiz.3.option.2": {
+      "source": "The receipt showing the time of submission.",
+      "text": "제출 시점을 보여 주는 영수증.",
+      "action": "translate"
+    },
+    "lesson.b2-03-02.task": {
+      "source": "Draft a concise factual complaint. Give the identifier, date discrepancy, practical effect, attached evidence and the correction you want if the discrepancy is confirmed.",
+      "text": "간결하고 사실에 근거한 민원 초안을 작성하세요. 식별 번호, 날짜 불일치, 실제 영향, 첨부 증거와 불일치가 확인되면 원하는 수정 사항을 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.title": {
+      "source": "Clarifying an eligibility rule",
+      "text": "자격 요건 명확히 하기",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.subtitle": {
+      "source": "Ask a service office to clarify whether an exception applies to your case.",
+      "text": "서비스 담당 부서에 본인의 사례에 예외가 적용되는지 확인합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.dialogue.0": {
+      "source": "The guide mentions proof of residence from the last six months. Does that condition also apply to someone who moved two months ago?",
+      "text": "안내문에는 최근 6개월 이내의 거주 증명서가 언급되어 있습니다. 두 달 전에 이사한 사람에게도 그 조건이 적용되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.dialogue.1": {
+      "source": "The condition refers to the age of the document, not the length of residence. Evidence issued after your move can be considered.",
+      "text": "그 조건은 문서가 얼마나 오래되었는지에 관한 것이지 거주 기간에 관한 것이 아닙니다. 이사한 뒤 발급된 증빙도 검토할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.dialogue.2": {
+      "source": "So I need to make sure the type of evidence is accepted even though I have not lived there for six months?",
+      "text": "그러면 6개월 동안 거주하지 않았더라도 그 증빙의 종류가 인정되는지 확인해야 한다는 뜻인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.dialogue.3": {
+      "source": "Correct. For a written answer, state the issue date and the type of evidence you plan to submit.",
+      "text": "그렇습니다. 서면 답변을 받으려면 제출 예정인 증빙의 발급일과 종류를 알려 주세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.notes.0.title": {
+      "source": "Identify the referent",
+      "text": "가리키는 대상 파악하기",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.notes.0.body": {
+      "source": "Merujuk pada asks what a rule actually describes. Usia dokumen and lamanya tinggal are distinct interpretations in this scenario.",
+      "text": "Merujuk pada는 규정이 실제로 무엇을 가리키는지 묻습니다. Usia dokumen과 lamanya tinggal은 이 상황에서 서로 다른 해석입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.notes.1.title": {
+      "source": "Do not turn discretion into certainty",
+      "text": "재량을 확실성으로 바꾸지 않기",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.notes.1.body": {
+      "source": "Bisa dipertimbangkan allows consideration. It does not guarantee acceptance. A written reply can settle a specific case.",
+      "text": "Bisa dipertimbangkan은 검토할 수 있다는 뜻입니다. 인정된다는 보장은 아닙니다. 서면 답변으로 특정 사례를 확정할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.words.0": {
+      "source": "Place of residence",
+      "text": "거주지",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.words.1": {
+      "source": "Provision / rule",
+      "text": "조항 / 규정",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.words.2": {
+      "source": "To refer to",
+      "text": "가리키다",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.words.3": {
+      "source": "Issued / published",
+      "text": "발급된 / 공표된",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.words.4": {
+      "source": "Considered",
+      "text": "검토된",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.0.question": {
+      "source": "What does the six-month condition refer to?",
+      "text": "6개월 조건은 무엇을 가리키나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.0.option.0": {
+      "source": "The age of the document.",
+      "text": "문서의 경과 기간.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.0.option.1": {
+      "source": "How long the applicant has lived there.",
+      "text": "신청자의 거주 기간.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.0.option.2": {
+      "source": "How long the office has been open.",
+      "text": "사무소가 운영된 기간.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.1.question": {
+      "source": "What still requires confirmation?",
+      "text": "아직 무엇을 확인해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.1.option.0": {
+      "source": "Whether the move happened at all.",
+      "text": "실제로 이사했는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.1.option.1": {
+      "source": "Whether the type of evidence is accepted.",
+      "text": "증빙의 종류가 인정되는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.1.option.2": {
+      "source": "Whether the text ever mentions a date.",
+      "text": "문서에 날짜가 언급되는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.2.question": {
+      "source": "What does bisa dipertimbangkan communicate?",
+      "text": "Bisa dipertimbangkan은 무엇을 전달하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.2.option.0": {
+      "source": "The document is automatically approved.",
+      "text": "문서가 자동 승인된다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.2.option.1": {
+      "source": "The document is always rejected.",
+      "text": "문서는 항상 거부된다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.2.option.2": {
+      "source": "The document may be considered.",
+      "text": "문서를 검토할 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.3.question": {
+      "source": "What details support a written reply?",
+      "text": "어떤 정보가 서면 답변에 도움이 되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.3.option.0": {
+      "source": "The issue date and type of evidence.",
+      "text": "증빙의 발급일과 종류.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.3.option.1": {
+      "source": "The applicant’s preferred office furniture.",
+      "text": "신청자가 선호하는 사무용 가구.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.quiz.3.option.2": {
+      "source": "Only the month they first read the guide.",
+      "text": "신청자가 안내문을 처음 읽은 달만.",
+      "action": "translate"
+    },
+    "lesson.b2-03-03.task": {
+      "source": "Role-play a clarification call about a fictional requirement. Paraphrase two possible readings, ask which one applies and repeat the specific details needed for written confirmation.",
+      "text": "가상의 요건에 관해 문의하는 전화 역할극을 연습하세요. 가능한 두 해석을 바꾸어 말하고 어느 해석이 적용되는지 물은 뒤 서면 확인에 필요한 구체적인 정보를 반복하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.title": {
+      "source": "Making a notice understandable",
+      "text": "알기 쉬운 안내문 만들기",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.subtitle": {
+      "source": "Rewrite a formal service notice for residents while keeping exceptions and dates intact.",
+      "text": "예외 사항과 날짜를 유지하면서 주민을 위해 공식 서비스 안내문을 다시 씁니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.dialogue.0": {
+      "source": "The notice says in-person services are suspended until Thursday, except scheduled document collection.",
+      "text": "안내문에 따르면 예약된 문서 수령을 제외하고 목요일까지 대면 서비스가 중단됩니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.dialogue.1": {
+      "source": "If it is shared in the residents’ group, the first sentence should say who can still attend and when.",
+      "text": "주민 모임에 공유한다면 첫 문장에서 누가 언제 방문할 수 있는지 밝히는 게 좋겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.dialogue.2": {
+      "source": "I will turn it into two points. Residents with scheduled collections can still attend. New applications will be handled online during the closure.",
+      "text": "두 항목으로 정리하겠습니다. 문서 수령이 예약된 주민은 계속 방문할 수 있습니다. 중단 기간에 신규 신청은 온라인으로 처리됩니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.dialogue.3": {
+      "source": "Add the source and effective dates. If the schedule changes, readers will know where to get the official update.",
+      "text": "출처와 적용 날짜도 추가하세요. 일정이 바뀌면 독자들이 공식 업데이트를 어디서 확인할지 알 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.notes.0.title": {
+      "source": "Preserve an exception",
+      "text": "예외 사항 보존하기",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.notes.0.body": {
+      "source": "Kecuali introduces the excluded group. In a plain-language rewrite, state who is affected and who can still use the service.",
+      "text": "Kecuali는 제외되는 집단을 제시합니다. 쉬운 말로 다시 쓰는 경우 누가 영향을 받고 누가 서비스를 계속 이용할 수 있는지 명시하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.notes.1.title": {
+      "source": "Change the register",
+      "text": "말투와 문체 바꾸기",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.notes.1.body": {
+      "source": "Ditiadakan is a formal passive. In a short notice, tutup sementara can be clearer when its precise scope is preserved.",
+      "text": "Ditiadakan은 격식 있는 수동형입니다. 짧은 안내문에서는 정확한 적용 범위를 유지할 수 있다면 tutup sementara가 더 명료할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.words.0": {
+      "source": "In person",
+      "text": "대면으로",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.words.1": {
+      "source": "Suspended / discontinued",
+      "text": "중단된 / 폐지된",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.words.2": {
+      "source": "Except",
+      "text": "제외하고",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.words.3": {
+      "source": "Document collection",
+      "text": "문서 수령",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.words.4": {
+      "source": "Official update",
+      "text": "공식 업데이트",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.0.question": {
+      "source": "What still takes place in person?",
+      "text": "무엇이 계속 대면으로 진행되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.0.option.0": {
+      "source": "All new applications.",
+      "text": "모든 신규 신청.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.0.option.1": {
+      "source": "Previously scheduled document collection.",
+      "text": "이전에 예약된 문서 수령.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.0.option.2": {
+      "source": "Every appointment without restriction.",
+      "text": "제한 없는 모든 예약.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.1.question": {
+      "source": "Where do new applications go during closure?",
+      "text": "중단 기간에 신규 신청은 어디에서 처리되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.1.option.0": {
+      "source": "To an unlisted office.",
+      "text": "목록에 없는 사무소.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.1.option.1": {
+      "source": "To the document collection line.",
+      "text": "문서 수령 대기 줄.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.1.option.2": {
+      "source": "Online.",
+      "text": "온라인.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.2.question": {
+      "source": "Why include a source?",
+      "text": "출처를 포함하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.2.option.0": {
+      "source": "Readers can check for official updates.",
+      "text": "독자가 공식 업데이트를 확인할 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.2.option.1": {
+      "source": "It lets the editor omit the exception.",
+      "text": "편집자가 예외를 생략할 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.2.option.2": {
+      "source": "It removes all uncertainty about future changes.",
+      "text": "향후 변화에 대한 모든 불확실성이 사라진다.",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.3.question": {
+      "source": "Which wording preserves the rule?",
+      "text": "어떤 표현이 규정을 유지하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-03-04.quiz.3.option.0": {
+      "source": "Semua layanan tatap muka berjalan biasa.",
+      "text": "Semua layanan tatap muka berjalan biasa.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-04.quiz.3.option.1": {
+      "source": "Pengambilan yang sudah dijadwalkan tetap dilayani.",
+      "text": "Pengambilan yang sudah dijadwalkan tetap dilayani.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-04.quiz.3.option.2": {
+      "source": "Tidak seorang pun boleh mengambil dokumen.",
+      "text": "Tidak seorang pun boleh mengambil dokumen.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-03-04.task": {
+      "source": "Rewrite a formal closure notice in under 100 words. Include the main change, affected group, exception, dates and the official update channel.",
+      "text": "공식 서비스 중단 안내문을 100단어 미만으로 다시 쓰세요. 주요 변경 사항, 영향을 받는 집단, 예외, 날짜 및 공식 업데이트 채널을 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.title": {
+      "source": "A headline that overstates the finding",
+      "text": "조사 결과를 과장하는 제목",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.subtitle": {
+      "source": "Evaluate whether a headline states a stronger claim than the evidence supports.",
+      "text": "제목의 주장이 증거가 뒷받침하는 범위를 넘어서는지 평가합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.dialogue.0": {
+      "source": "The headline says the new park reduced congestion. But the report only compares traffic on two different days.",
+      "text": "제목은 새 공원이 교통 정체를 줄였다고 합니다. 하지만 보고서는 서로 다른 이틀의 교통 상황만 비교했습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.dialogue.1": {
+      "source": "Does the report account for the effect of weather or changes in public transport schedules?",
+      "text": "보고서는 날씨나 대중교통 운행 일정 변경의 영향을 고려했나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.dialogue.2": {
+      "source": "No. The figures show a difference that coincided with the park opening, but they do not establish a causal link.",
+      "text": "아니요. 수치는 공원 개장과 동시에 발생한 차이를 보여 주지만 인과 관계를 확립하지는 못합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.dialogue.3": {
+      "source": "If we rewrite it, state the observation period and use wording such as “was recorded” instead of directly linking the change to the park.",
+      "text": "다시 쓴다면 관찰 기간을 명시하고, 변화가 공원 때문이라고 직접 연결하는 대신 ‘기록되었다’ 같은 표현을 사용하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.notes.0.title": {
+      "source": "Causation and timing",
+      "text": "인과 관계와 시점",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.notes.0.body": {
+      "source": "Menurunkan attributes a change to an actor or cause. Bersamaan dengan marks coincidence in time and keeps the causal question open.",
+      "text": "Menurunkan은 변화의 원인을 특정 행위자나 원인에 돌립니다. Bersamaan dengan은 시점이 일치함을 나타내고 인과 관계에 대한 판단은 유보합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.notes.1.title": {
+      "source": "Evidence-limited headlines",
+      "text": "증거 범위로 제한한 제목",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.notes.1.body": {
+      "source": "Tercatat foregrounds what was recorded. Alih-alih introduces a deliberate replacement for an overstrong expression.",
+      "text": "Tercatat는 기록된 사실을 부각합니다. Alih-alih는 과도한 표현을 의도적으로 다른 표현으로 대체할 때 사용합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.words.0": {
+      "source": "Congestion",
+      "text": "교통 정체",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.words.1": {
+      "source": "Coinciding with",
+      "text": "동시에 발생하는",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.words.2": {
+      "source": "Cause and effect",
+      "text": "원인과 결과",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.words.3": {
+      "source": "Recorded",
+      "text": "기록된",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.words.4": {
+      "source": "Instead of",
+      "text": "~대신에",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.0.question": {
+      "source": "What did the report actually compare?",
+      "text": "보고서에서 실제로 무엇을 비교했나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.0.option.0": {
+      "source": "Traffic in two years of matched conditions.",
+      "text": "조건이 같은 두 해의 교통 상황.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.0.option.1": {
+      "source": "Park attendance at all city parks.",
+      "text": "도시의 모든 공원 방문객 수.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.0.option.2": {
+      "source": "Traffic on two different days.",
+      "text": "서로 다른 이틀의 교통 상황.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.1.question": {
+      "source": "What does the headline imply without sufficient evidence?",
+      "text": "제목은 충분한 증거 없이 무엇을 암시하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.1.option.0": {
+      "source": "That the park caused a fall in congestion.",
+      "text": "공원이 교통 정체 감소를 일으켰다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.1.option.1": {
+      "source": "That the park opened recently.",
+      "text": "공원이 최근에 개장했다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.1.option.2": {
+      "source": "That traffic was recorded on both days.",
+      "text": "이틀 모두 교통 상황이 기록되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.2.question": {
+      "source": "Which wording limits the claim to the observation?",
+      "text": "어떤 표현이 주장을 관찰 범위로 제한하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.2.option.0": {
+      "source": "Taman terbukti mengatasi kemacetan.",
+      "text": "Taman terbukti mengatasi kemacetan.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-01.quiz.2.option.1": {
+      "source": "Lalu lintas lebih lengang pada hari kedua pengamatan.",
+      "text": "Lalu lintas lebih lengang pada hari kedua pengamatan.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-01.quiz.2.option.2": {
+      "source": "Pembukaan taman pasti menurunkan jumlah kendaraan.",
+      "text": "Pembukaan taman pasti menurunkan jumlah kendaraan.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-01.quiz.3.question": {
+      "source": "Which missing factor could affect the interpretation?",
+      "text": "어떤 누락된 요소가 해석에 영향을 줄 수 있나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.3.option.0": {
+      "source": "The headline’s font size.",
+      "text": "제목의 글자 크기.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.3.option.1": {
+      "source": "The reporter’s preferred park bench.",
+      "text": "기자가 선호하는 공원 벤치.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.quiz.3.option.2": {
+      "source": "A change in public transport schedules.",
+      "text": "대중교통 운행 일정의 변경.",
+      "action": "translate"
+    },
+    "lesson.b2-04-01.task": {
+      "source": "Rewrite an overstrong headline and add a three-sentence editor’s note. Separate the observation, the causal inference and one plausible alternative explanation.",
+      "text": "지나치게 단정적인 제목을 다시 쓰고 편집자의 설명 세 문장을 추가하세요. 관찰, 인과적 추론, 가능한 다른 설명 한 가지를 구분하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.title": {
+      "source": "Restoring a quotation’s context",
+      "text": "인용문의 맥락 복원하기",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.subtitle": {
+      "source": "Compare a quotation with its source and explain what the omitted condition changes.",
+      "text": "인용문과 원문을 비교하고 누락된 조건이 의미를 어떻게 바꾸는지 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.dialogue.0": {
+      "source": "The interview clip says opening hours will be extended. The full version says that would only be considered if additional staff are available.",
+      "text": "인터뷰 영상에는 운영 시간을 연장한다는 말이 나옵니다. 전체 영상에는 직원 추가 확보가 가능한 경우에만 이를 검토한다는 말이 나옵니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.dialogue.1": {
+      "source": "So it uses original words but omits the condition that changes their meaning?",
+      "text": "그러니까 원래 표현을 사용했지만 의미를 바꾸는 조건을 생략했다는 건가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.dialogue.2": {
+      "source": "Correct. To refer to it accurately, we need to include the condition and say that the decision is still under discussion.",
+      "text": "맞습니다. 정확히 언급하려면 조건을 포함하고 아직 결정이 논의 중이라는 점을 밝혀야 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.dialogue.3": {
+      "source": "I will link to the full interview, summarise the speaker’s position and keep it separate from the editorial comment.",
+      "text": "전체 인터뷰에 대한 링크를 달고 발언자의 입장을 요약하여 편집자의 의견과 구분하겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.notes.0.title": {
+      "source": "Report a conditional claim",
+      "text": "조건부 주장 전달하기",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.notes.0.body": {
+      "source": "Hanya akan dipertimbangkan jika … expresses a necessary condition for considering a proposal, not a guarantee of approval.",
+      "text": "Hanya akan dipertimbangkan jika …는 제안을 검토하기 위한 필수 조건을 나타내며 승인 보장을 의미하지 않습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.notes.1.title": {
+      "source": "Attribute quoted and editorial material",
+      "text": "인용 내용과 편집 의견의 출처 표시",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.notes.1.body": {
+      "source": "Menurut narasumber labels the speaker’s view. Komentar redaksi identifies your own organisation’s interpretation.",
+      "text": "Menurut narasumber는 발언자의 견해를 명시합니다. Komentar redaksi는 자신의 언론사나 조직의 해석을 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.words.0": {
+      "source": "Interview excerpt",
+      "text": "인터뷰 발췌",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.words.1": {
+      "source": "To omit",
+      "text": "생략하다",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.words.2": {
+      "source": "Under discussion",
+      "text": "논의 중인",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.words.3": {
+      "source": "To link",
+      "text": "링크를 달다",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.words.4": {
+      "source": "Source / interviewee",
+      "text": "정보 제공자 / 인터뷰 대상자",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.0.question": {
+      "source": "What was omitted?",
+      "text": "무엇이 생략되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.0.option.0": {
+      "source": "The requirement for additional staff.",
+      "text": "추가 직원이 필요하다는 조건.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.0.option.1": {
+      "source": "The name of the building.",
+      "text": "건물의 이름.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.0.option.2": {
+      "source": "The published opening time.",
+      "text": "공개된 개장 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.1.question": {
+      "source": "What is the actual status of the proposal?",
+      "text": "제안의 실제 상태는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.1.option.0": {
+      "source": "It is an unconditional final decision.",
+      "text": "조건 없는 최종 결정이다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.1.option.1": {
+      "source": "It is still under discussion and conditional.",
+      "text": "아직 논의 중이며 조건부이다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.1.option.2": {
+      "source": "It has been permanently rejected.",
+      "text": "영구적으로 거부되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.2.question": {
+      "source": "Which paraphrase preserves the context?",
+      "text": "어떤 바꾸어 쓰기가 맥락을 보존하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.2.option.0": {
+      "source": "Jam tambahan pasti dimulai besok.",
+      "text": "Jam tambahan pasti dimulai besok.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-02.quiz.2.option.1": {
+      "source": "Petugas sudah ditambah dan jamnya tetap.",
+      "text": "Petugas sudah ditambah dan jamnya tetap.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-02.quiz.2.option.2": {
+      "source": "Jam tambahan akan dipertimbangkan jika petugas bertambah.",
+      "text": "Jam tambahan akan dipertimbangkan jika petugas bertambah.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-04-02.quiz.3.question": {
+      "source": "Why separate editorial comments?",
+      "text": "편집자의 의견을 구분하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.3.option.0": {
+      "source": "Readers can distinguish source views from the publication’s interpretation.",
+      "text": "독자는 출처의 견해와 매체의 해석을 구별할 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.3.option.1": {
+      "source": "Readers will not need the source interview.",
+      "text": "독자는 원본 인터뷰를 볼 필요가 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.quiz.3.option.2": {
+      "source": "It makes the shortened quotation automatically complete.",
+      "text": "짧아진 인용문이 자동으로 완전해진다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-02.task": {
+      "source": "Compare two versions of a fictional interview excerpt. Identify the omitted phrase, paraphrase the claim accurately and label one separate editorial observation.",
+      "text": "가상의 인터뷰 발췌문 두 가지 버전을 비교하세요. 생략된 표현을 확인하고 주장을 정확히 바꾸어 쓴 뒤 별도의 편집자 관찰 내용을 표시하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.title": {
+      "source": "Reading a denominator",
+      "text": "분모 읽기",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.subtitle": {
+      "source": "Interpret percentages from groups of different sizes and communicate what cannot be compared directly.",
+      "text": "크기가 다른 집단의 백분율을 해석하고 직접 비교할 수 없는 것을 전달합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.dialogue.0": {
+      "source": "The graph shows satisfaction rising from sixty to seventy percent. However, survey participation fell from one hundred to forty people.",
+      "text": "그래프에서 만족도가 60퍼센트에서 70퍼센트로 올랐습니다. 하지만 설문 참가자는 100명에서 40명으로 줄었습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.dialogue.1": {
+      "source": "So the percentage rose, but the number selecting satisfied fell from sixty to twenty-eight?",
+      "text": "그렇다면 비율은 높아졌지만 만족한다고 선택한 사람은 60명에서 28명으로 줄었다는 거죠?",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.dialogue.2": {
+      "source": "Correct. We can report the change in proportion, but we do not know whether the two groups of respondents had comparable composition.",
+      "text": "맞습니다. 비율 변화를 보고할 수는 있지만 응답자 두 집단의 구성이 비교 가능한지는 알 수 없습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.dialogue.3": {
+      "source": "I will mention the number of respondents in each period and avoid claiming that more people overall were satisfied.",
+      "text": "각 기간의 응답자 수를 언급하고 전체적으로 더 많은 사람이 만족했다는 주장은 피하겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.notes.0.title": {
+      "source": "Percentage points versus counts",
+      "text": "퍼센트포인트와 인원수",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.notes.0.body": {
+      "source": "Dari enam puluh menjadi tujuh puluh persen is a rise of sepuluh poin persentase. Jumlah and proporsi answer different questions.",
+      "text": "Dari enam puluh menjadi tujuh puluh persen은 sepuluh poin persentase, 즉 10퍼센트포인트 상승입니다. Jumlah와 proporsi는 서로 다른 질문에 답합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.notes.1.title": {
+      "source": "Comparability",
+      "text": "비교 가능성",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.notes.1.body": {
+      "source": "Sebanding indicates whether two groups can be treated as comparable. Belum tahu apakah … expresses a specific uncertainty rather than dismissing the data.",
+      "text": "Sebanding은 두 집단을 비교할 수 있는지를 나타냅니다. Belum tahu apakah …는 데이터를 무시하는 대신 구체적인 불확실성을 표현합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.words.0": {
+      "source": "Proportion",
+      "text": "비율",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.words.1": {
+      "source": "Percentage point",
+      "text": "퍼센트포인트",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.words.2": {
+      "source": "Composition",
+      "text": "구성",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.words.3": {
+      "source": "Comparable",
+      "text": "비교 가능한",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.words.4": {
+      "source": "Overall",
+      "text": "전체적으로",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.0.question": {
+      "source": "How many later respondents selected satisfied?",
+      "text": "나중에 만족한다고 선택한 응답자는 몇 명인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.0.option.0": {
+      "source": "Seventy.",
+      "text": "70명.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.0.option.1": {
+      "source": "Twenty-eight.",
+      "text": "28명.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.0.option.2": {
+      "source": "Forty.",
+      "text": "40명.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.1.question": {
+      "source": "What rose directly in the chart?",
+      "text": "그래프에서 직접적으로 증가한 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.1.option.0": {
+      "source": "The count of all satisfied people.",
+      "text": "만족한 모든 사람의 수.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.1.option.1": {
+      "source": "The number of survey participants.",
+      "text": "설문 참가자 수.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.1.option.2": {
+      "source": "The share of survey respondents who selected satisfied.",
+      "text": "만족을 선택한 설문 응답자의 비율.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.2.question": {
+      "source": "Why show the number surveyed?",
+      "text": "응답자 수를 보여 주는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.2.option.0": {
+      "source": "The later percentage has a smaller denominator.",
+      "text": "나중 백분율의 분모가 더 작다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.2.option.1": {
+      "source": "The earlier survey had no choices.",
+      "text": "이전 설문에는 선택지가 없었다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.2.option.2": {
+      "source": "It proves both samples had identical composition.",
+      "text": "두 표본의 구성이 동일함을 입증한다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.3.question": {
+      "source": "How should the change be expressed?",
+      "text": "변화를 어떻게 표현해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.3.option.0": {
+      "source": "Ten more satisfied respondents.",
+      "text": "만족한 응답자 10명 증가.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.3.option.1": {
+      "source": "Ten percentage points.",
+      "text": "10퍼센트포인트.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.quiz.3.option.2": {
+      "source": "Seventy percentage points.",
+      "text": "70퍼센트포인트.",
+      "action": "translate"
+    },
+    "lesson.b2-04-03.task": {
+      "source": "Explain a chart aloud in about one minute. State both denominators, convert percentages into counts and give one conclusion the chart alone cannot support.",
+      "text": "약 1분 동안 그래프를 말로 설명하세요. 두 분모를 밝히고 백분율을 인원수로 환산하며 그래프만으로 뒷받침할 수 없는 결론 한 가지를 제시하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.title": {
+      "source": "A correction that reaches the reader",
+      "text": "독자에게 전달되는 정정",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.subtitle": {
+      "source": "Write a visible correction that explains what changed and what remains reliable.",
+      "text": "무엇이 바뀌었고 무엇을 여전히 신뢰할 수 있는지 설명하는 눈에 띄는 정정문을 작성합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.dialogue.0": {
+      "source": "In yesterday’s edition, we wrote that registration closed on Tuesday. The official letter says Thursday, and our team misread the original schedule.",
+      "text": "어제 발행본에서 등록 마감일이 화요일이라고 썼습니다. 공식 서한에는 목요일이라고 되어 있는데 저희 팀이 원래 일정을 잘못 읽었습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.dialogue.1": {
+      "source": "Did other information such as the registration location and document requirements change too?",
+      "text": "등록 장소나 필요 서류 같은 다른 정보도 변경되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.dialogue.2": {
+      "source": "After rechecking, those parts are still accurate. The correction will appear at the start of the article and be shared through the same channel.",
+      "text": "재확인 결과 그 부분은 여전히 정확합니다. 정정문은 기사 첫머리에 게시하고 같은 채널을 통해 공유할 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.dialogue.3": {
+      "source": "Good. Include the date of the correction so readers who saved an earlier version can recognise the update.",
+      "text": "좋습니다. 이전 버전을 저장한 독자도 변경 사항을 알아볼 수 있도록 정정 날짜를 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.notes.0.title": {
+      "source": "Own the error",
+      "text": "오류에 대한 책임 인정하기",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.notes.0.body": {
+      "source": "Kami keliru membaca specifies the editorial error. Setelah diperiksa ulang describes the basis for saying other information remains reliable.",
+      "text": "Kami keliru membaca는 편집상의 오류를 구체화합니다. Setelah diperiksa ulang은 다른 정보가 여전히 정확하다고 말할 수 있는 근거를 밝힙니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.notes.1.title": {
+      "source": "Make the correction traceable",
+      "text": "추적 가능한 정정",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.notes.1.body": {
+      "source": "A useful correction names the previous claim, the corrected claim, its source, and when and where readers can see it.",
+      "text": "유용한 정정문에는 이전 주장, 정정된 내용, 출처 및 독자가 확인할 수 있는 날짜와 장소가 명시됩니다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.words.0": {
+      "source": "Edition",
+      "text": "발행본",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.words.1": {
+      "source": "Mistaken",
+      "text": "잘못된",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.words.2": {
+      "source": "Rechecked",
+      "text": "재확인된",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.words.3": {
+      "source": "Correction",
+      "text": "정정",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.words.4": {
+      "source": "Update",
+      "text": "업데이트",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.0.question": {
+      "source": "What was wrong?",
+      "text": "무엇이 잘못되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.0.option.0": {
+      "source": "The address and every document requirement.",
+      "text": "주소와 모든 서류 요건.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.0.option.1": {
+      "source": "The identity of the official source.",
+      "text": "공식 출처의 정체.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.0.option.2": {
+      "source": "The reported registration deadline.",
+      "text": "보도한 등록 마감일.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.1.question": {
+      "source": "What is the corrected day?",
+      "text": "정정된 요일은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.1.option.0": {
+      "source": "Thursday.",
+      "text": "목요일.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.1.option.1": {
+      "source": "Tuesday.",
+      "text": "화요일.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.1.option.2": {
+      "source": "Wednesday.",
+      "text": "수요일.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.2.question": {
+      "source": "Where should the correction appear?",
+      "text": "정정문은 어디에 게시해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.2.option.0": {
+      "source": "Only in internal notes.",
+      "text": "내부 기록에만.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.2.option.1": {
+      "source": "At the start of the article and on the original channel.",
+      "text": "기사 첫머리와 기존 채널.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.2.option.2": {
+      "source": "Only in a different channel with no link.",
+      "text": "링크 없이 다른 채널에만.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.3.question": {
+      "source": "Why include the correction date?",
+      "text": "정정 날짜를 포함하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.3.option.0": {
+      "source": "It replaces the need to state the correct deadline.",
+      "text": "정확한 마감일을 명시할 필요가 없어진다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.3.option.1": {
+      "source": "It makes both deadlines valid.",
+      "text": "두 마감일 모두 유효해진다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.quiz.3.option.2": {
+      "source": "It identifies the update for readers with an older version.",
+      "text": "이전 버전이 있는 독자가 변경 사항을 확인할 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-04-04.task": {
+      "source": "Write a public correction under 90 words. State the incorrect and corrected details, identify the official source, give a correction date and clarify what readers can still rely on.",
+      "text": "90단어 미만의 공개 정정문을 쓰세요. 잘못된 내용과 정정된 세부 정보를 밝히고 공식 출처, 정정 날짜 및 독자가 여전히 신뢰할 수 있는 것을 명확히 하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.title": {
+      "source": "Whose voices were heard?",
+      "text": "누구의 목소리가 반영되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.subtitle": {
+      "source": "Summarise consultation findings while identifying participation gaps.",
+      "text": "의견 수렴 결과를 요약하며 참여의 공백을 확인합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.dialogue.0": {
+      "source": "In the consultation about the play area, a fence received the most support from the residents who attended.",
+      "text": "놀이터에 대한 의견 수렴에서 울타리 설치가 참석한 주민들로부터 가장 많은 지지를 얻었습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.dialogue.1": {
+      "source": "Is that enough to say that most residents support a fence?",
+      "text": "그것으로 주민 대부분이 울타리를 지지한다고 할 수 있을까요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.dialogue.2": {
+      "source": "Not necessarily. The meeting took place while some caregivers were working. Also, wheelchair users’ views are absent from the minutes.",
+      "text": "꼭 그렇지는 않습니다. 일부 돌봄 제공자가 일하는 시간에 회의가 열렸습니다. 또한 회의록에 휠체어 사용자의 의견이 없습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.dialogue.3": {
+      "source": "Let’s report attendees’ support as a provisional finding and invite written feedback before the design is decided.",
+      "text": "참석자의 지지를 잠정적인 결과로 보고하고 설계를 결정하기 전에 서면 의견을 받읍시다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.notes.0.title": {
+      "source": "Represent attendance accurately",
+      "text": "참석 범위를 정확히 나타내기",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.notes.0.body": {
+      "source": "Warga yang hadir restricts the group. Paling banyak shows relative support among proposals and does not necessarily mean an absolute majority.",
+      "text": "Warga yang hadir는 해당 집단을 제한합니다. Paling banyak는 제안들 사이의 상대적 지지를 나타내며 반드시 절대다수를 뜻하지는 않습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.notes.1.title": {
+      "source": "Invite missing perspectives",
+      "text": "누락된 관점 수렴하기",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.notes.1.body": {
+      "source": "Belum terdengar signals a gap in the record. Buka kesempatan gives a practical means of hearing additional views.",
+      "text": "Belum terdengar는 기록에 공백이 있다는 신호입니다. Buka kesempatan는 추가 의견을 들을 실질적인 방법을 제공합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.words.0": {
+      "source": "Consultation / deliberation",
+      "text": "의견 수렴 / 협의",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.words.1": {
+      "source": "Caregiver",
+      "text": "돌봄 제공자",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.words.2": {
+      "source": "Meeting minutes",
+      "text": "회의록",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.words.3": {
+      "source": "Support",
+      "text": "지지",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.words.4": {
+      "source": "Provisional finding",
+      "text": "잠정적 결과",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.0.question": {
+      "source": "What finding is justified?",
+      "text": "어떤 결과가 정당화되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.0.option.0": {
+      "source": "The fence received the most support among attendees.",
+      "text": "참석자 가운데 울타리가 가장 많은 지지를 얻었다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.0.option.1": {
+      "source": "A majority of all residents supported the fence.",
+      "text": "전체 주민의 과반수가 울타리를 지지했다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.0.option.2": {
+      "source": "Every group was represented in the minutes.",
+      "text": "모든 집단이 회의록에 반영되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.1.question": {
+      "source": "What participation gap is identified?",
+      "text": "어떤 참여 공백이 확인되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.1.option.0": {
+      "source": "The meeting was held outdoors.",
+      "text": "회의가 야외에서 진행되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.1.option.1": {
+      "source": "Wheelchair users’ views were absent from the minutes.",
+      "text": "회의록에 휠체어 이용자의 의견이 없었다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.1.option.2": {
+      "source": "The minutes contained too much detail.",
+      "text": "회의록에 내용이 지나치게 많았다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.2.question": {
+      "source": "What is suggested before deciding?",
+      "text": "결정 전에 무엇을 하자고 제안하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.2.option.0": {
+      "source": "Announce that feedback will not affect the plan.",
+      "text": "의견이 계획에 영향을 주지 않을 것이라고 발표한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.2.option.1": {
+      "source": "Cancel all consultation immediately.",
+      "text": "모든 의견 수렴을 즉시 취소한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.2.option.2": {
+      "source": "Allow written feedback.",
+      "text": "서면 의견을 제출할 수 있게 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.3.question": {
+      "source": "Why is warga yang hadir important?",
+      "text": "Warga yang hadir가 중요한 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.3.option.0": {
+      "source": "It limits whose views the finding describes.",
+      "text": "결과가 누구의 의견을 설명하는지 범위를 제한한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.3.option.1": {
+      "source": "It proves the sample is random.",
+      "text": "표본이 무작위임을 입증한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.quiz.3.option.2": {
+      "source": "It establishes who paid for the design.",
+      "text": "설계 비용을 누가 부담했는지 확정한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-01.task": {
+      "source": "Summarise a consultation in 100–120 words. Report what attendees preferred, identify two limits of participation and propose a feasible way to hear from a missing group.",
+      "text": "100–120단어로 의견 수렴 결과를 요약하세요. 참석자들이 무엇을 선호했는지 보고하고 참여의 한계 두 가지를 확인한 뒤 누락된 집단의 의견을 들을 수 있는 실현 가능한 방법을 제안하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.title": {
+      "source": "Balancing uses of a public square",
+      "text": "공공 광장의 이용 균형 맞추기",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.subtitle": {
+      "source": "Acknowledge conflicting interests and propose a reversible compromise.",
+      "text": "상충하는 이해관계를 인정하고 되돌릴 수 있는 절충안을 제안합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.dialogue.0": {
+      "source": "Vendors need a busy location, but nearby residents also complain about loading noise at night.",
+      "text": "노점상에게는 유동 인구가 많은 장소가 필요하지만 가까이 사는 주민들도 밤에 물건을 싣고 내리는 소음에 불만이 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.dialogue.1": {
+      "source": "Closing stalls earlier may reduce noise, although vendors’ income could also fall.",
+      "text": "노점을 더 일찍 닫으면 소음이 줄어들 수 있지만 노점상의 수입도 감소할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.dialogue.2": {
+      "source": "What if trading hours stay the same and loading moves to the side farther from homes? We could test noise and traffic flow for two weeks.",
+      "text": "영업시간을 그대로 유지하고 하역 장소를 주택에서 더 먼 쪽으로 옮기면 어떨까요? 2주 동안 소음과 교통 흐름을 시험해 볼 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.dialogue.3": {
+      "source": "I can support that trial provided the pedestrian route stays open and both groups discuss the findings.",
+      "text": "보행자 통로를 계속 개방하고 양쪽 집단이 결과를 논의한다면 그 시범 운영을 지지할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.notes.0.title": {
+      "source": "Concession and different interests",
+      "text": "양보와 다양한 이해관계",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.notes.0.body": {
+      "source": "Meskipun concedes a downside while retaining the primary claim. Mempertahankan one part and memindah another allows a more precise compromise.",
+      "text": "Meskipun은 주요 주장을 유지하면서 불리한 점을 인정합니다. 한 부분을 mempertahankan하고 다른 부분을 memindah하면 더 정교한 절충이 가능합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.notes.1.title": {
+      "source": "Conditional consent",
+      "text": "조건부 동의",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.notes.1.body": {
+      "source": "Asalkan sets a condition on support. Evaluation should cover both the intended effect and any displaced burden.",
+      "text": "Asalkan은 지지에 조건을 둡니다. 평가에는 의도한 효과와 다른 곳으로 옮겨진 부담도 포함되어야 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.words.0": {
+      "source": "Loading and unloading",
+      "text": "상하차",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.words.1": {
+      "source": "Noise",
+      "text": "소음",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.words.2": {
+      "source": "Income",
+      "text": "수입",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.words.3": {
+      "source": "Traffic flow",
+      "text": "교통 흐름",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.words.4": {
+      "source": "Trial",
+      "text": "시범 운영",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.0.question": {
+      "source": "What is the residents’ primary complaint?",
+      "text": "주민의 주요 불만은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.0.option.0": {
+      "source": "That vendors sell food in the morning.",
+      "text": "노점상이 아침에 음식을 판매한다는 점.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.0.option.1": {
+      "source": "Late-night loading noise.",
+      "text": "늦은 밤의 하역 소음.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.0.option.2": {
+      "source": "That shops move too many pedestrians.",
+      "text": "가게가 너무 많은 보행자를 이동시킨다는 점.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.1.question": {
+      "source": "What does the compromise preserve?",
+      "text": "절충안은 무엇을 유지하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.1.option.0": {
+      "source": "The existing loading location.",
+      "text": "기존 하역 장소.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.1.option.1": {
+      "source": "Unrestricted use of the pedestrian route.",
+      "text": "보행자 통로의 제한 없는 이용.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.1.option.2": {
+      "source": "Trading hours.",
+      "text": "영업시간.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.2.question": {
+      "source": "What condition is put on support?",
+      "text": "어떤 조건으로 지지하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.2.option.0": {
+      "source": "Keep the pedestrian route open and review results together.",
+      "text": "보행자 통로를 열어 두고 결과를 함께 검토한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.2.option.1": {
+      "source": "Close the square to all vendors.",
+      "text": "모든 노점상에게 광장을 폐쇄한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.2.option.2": {
+      "source": "Ignore traffic during the trial.",
+      "text": "시범 운영 중 교통 상황을 무시한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.3.question": {
+      "source": "Why measure both noise and traffic?",
+      "text": "소음과 교통을 모두 측정하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.3.option.0": {
+      "source": "The two indicators are identical.",
+      "text": "두 지표가 동일하기 때문이다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.3.option.1": {
+      "source": "A change could reduce noise while shifting another burden.",
+      "text": "변화가 소음은 줄이면서 다른 부담을 옮길 수 있기 때문이다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.quiz.3.option.2": {
+      "source": "Neither outcome can change during a trial.",
+      "text": "시범 운영 중에는 두 결과가 달라질 수 없기 때문이다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-02.task": {
+      "source": "Present a reversible public-space trial. Describe both groups’ interests fairly, explain the compromise, and set two measures and a shared review date.",
+      "text": "되돌릴 수 있는 공공 공간 시범 운영을 발표하세요. 두 집단의 이해관계를 공정하게 설명하고 절충안을 제시하며 측정 기준 두 가지와 공동 검토 날짜를 정하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.title": {
+      "source": "Replacing a sweeping claim",
+      "text": "지나친 일반화 바꾸기",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.subtitle": {
+      "source": "Reframe a generalisation as a verifiable observation and offer alternative explanations.",
+      "text": "일반화를 검증 가능한 관찰로 바꾸고 대안적 설명을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.dialogue.0": {
+      "source": "The draft says young people do not care about neighbourhood activities because they seldom attend meetings.",
+      "text": "초안에는 청년들이 회의에 거의 참석하지 않으므로 지역 활동에 관심이 없다고 쓰여 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.dialogue.1": {
+      "source": "Attendance was low at the last three meetings. But we have not asked their reasons or recorded participation outside meetings.",
+      "text": "지난 세 번의 회의에서 참석률이 낮았습니다. 하지만 불참 이유를 묻거나 회의 밖의 참여를 기록하지 않았습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.dialogue.2": {
+      "source": "Then it is more accurate to write that attendance was low at those three meetings. We can investigate timing, how invitations are sent, and activity options.",
+      "text": "그러면 세 번의 회의에서 참석률이 낮았다고 쓰는 것이 더 정확합니다. 시간대, 초대 방식, 활동 선택지를 조사할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.dialogue.3": {
+      "source": "Agreed. We should also state the age range recorded so readers know who the category includes.",
+      "text": "동의합니다. 독자들이 해당 범주에 어떤 사람이 포함되는지 알 수 있도록 기록된 나이 범위도 밝혀야 합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.notes.0.title": {
+      "source": "Separate behaviour from motive",
+      "text": "행동과 동기 구분하기",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.notes.0.body": {
+      "source": "Jarang hadir describes behaviour. Tidak peduli assigns a motive and needs independent support. Lebih tepat introduces a more defensible statement.",
+      "text": "Jarang hadir는 행동을 설명합니다. Tidak peduli는 동기를 부여하므로 별도의 근거가 필요합니다. Lebih tepat은 더 타당한 진술을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.notes.1.title": {
+      "source": "Define the population",
+      "text": "모집단 정의하기",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.notes.1.body": {
+      "source": "Rentang usia and periode pengamatan give background needed to interpret a group claim. Bisa kita selidiki keeps explanations open.",
+      "text": "Rentang usia와 periode pengamatan은 집단에 관한 주장을 해석하는 데 필요한 배경을 제공합니다. Bisa kita selidiki는 설명의 가능성을 열어 둡니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.words.0": {
+      "source": "Draft",
+      "text": "초안",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.words.1": {
+      "source": "Attendance",
+      "text": "참석",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.words.2": {
+      "source": "Participation / engagement",
+      "text": "참여 / 관여",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.words.3": {
+      "source": "Age range",
+      "text": "연령 범위",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.words.4": {
+      "source": "Category",
+      "text": "범주",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.0.question": {
+      "source": "Which statement is directly supported?",
+      "text": "어떤 진술이 직접적으로 뒷받침되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.0.option.0": {
+      "source": "Young residents do not care about neighbourhood affairs.",
+      "text": "청년 주민은 지역 일에 관심이 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.0.option.1": {
+      "source": "Invitations were proven ineffective.",
+      "text": "초대 방식의 효과가 없다고 입증되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.0.option.2": {
+      "source": "Attendance was low at the last three meetings.",
+      "text": "지난 세 번의 회의에서 참석률이 낮았다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.1.question": {
+      "source": "What information is missing?",
+      "text": "어떤 정보가 빠졌나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.1.option.0": {
+      "source": "Reasons for absence and activity outside meetings.",
+      "text": "불참 이유와 회의 외 활동.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.1.option.1": {
+      "source": "Whether the meetings had chairs.",
+      "text": "회의에 의자가 있었는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.1.option.2": {
+      "source": "The spelling of the neighbourhood’s name.",
+      "text": "동네 이름의 철자.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.2.question": {
+      "source": "Which revision narrows the scope correctly?",
+      "text": "어떤 수정문이 범위를 올바르게 좁히나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.2.option.0": {
+      "source": "Semua anak muda menolak ikut kegiatan warga.",
+      "text": "Semua anak muda menolak ikut kegiatan warga.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-05-03.quiz.2.option.1": {
+      "source": "Kehadiran kelompok usia tersebut rendah dalam tiga rapat terakhir.",
+      "text": "Kehadiran kelompok usia tersebut rendah dalam tiga rapat terakhir.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-05-03.quiz.2.option.2": {
+      "source": "Jadwal pasti menjadi penyebab utama.",
+      "text": "Jadwal pasti menjadi penyebab utama.",
+      "action": "keep",
+      "reason": "Retain Indonesian tested option, proper noun or numeric value."
+    },
+    "lesson.b2-05-03.quiz.3.question": {
+      "source": "Why define the age range?",
+      "text": "연령 범위를 정의하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.3.option.0": {
+      "source": "So age can replace every other explanation.",
+      "text": "연령이 다른 모든 설명을 대신할 수 있도록.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.3.option.1": {
+      "source": "So no additional evidence will be needed.",
+      "text": "추가 증거가 필요 없도록.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.quiz.3.option.2": {
+      "source": "So readers know which group the observation covers.",
+      "text": "독자가 관찰 대상 집단을 알 수 있도록.",
+      "action": "translate"
+    },
+    "lesson.b2-05-03.task": {
+      "source": "Rewrite two generalisations as defensible observations. For each, specify a time period or group, name an untested explanation and propose a way to gather evidence.",
+      "text": "두 가지 일반화를 근거 있는 관찰로 다시 쓰세요. 각각에 기간이나 집단을 명시하고 아직 검증되지 않은 설명을 하나씩 제시한 뒤 증거를 수집할 방법을 제안하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.title": {
+      "source": "Setting safeguards for a pilot",
+      "text": "시범 사업의 안전장치 마련하기",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.subtitle": {
+      "source": "Propose a social programme with a measurable aim, guardrails and a review trigger.",
+      "text": "측정 가능한 목표, 안전장치, 검토 발동 기준을 갖춘 사회 프로그램을 제안합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.dialogue.0": {
+      "source": "We propose a free study corner each afternoon. The initial goal is to increase access hours for learners who lack a quiet space.",
+      "text": "매일 오후 무료 학습 공간을 마련할 것을 제안합니다. 초기 목표는 조용한 공간이 없는 학습자의 이용 가능 시간을 늘리는 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.dialogue.1": {
+      "source": "How will we prevent queues from leaving people who travel far without access?",
+      "text": "대기 줄 때문에 먼 곳에서 온 사람들이 이용하지 못하는 상황을 어떻게 막을까요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.dialogue.2": {
+      "source": "Some places will be reservable and the rest available to walk-in visitors. If queues exceed thirty minutes for three days, we will review the allocation.",
+      "text": "일부 자리는 예약할 수 있도록 하고 나머지는 예약 없이 방문한 사람에게 제공합니다. 3일 동안 대기 시간이 30분을 넘으면 자리 배분을 재검토하겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.dialogue.3": {
+      "source": "Along with visits, record waiting times and why people leave without getting in. That helps us assess whether the access goal is being met.",
+      "text": "방문 건수와 함께 대기 시간 및 입장하지 못하고 떠나는 이유도 기록하세요. 그것이 이용 목표 달성 여부를 평가하는 데 도움이 됩니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.notes.0.title": {
+      "source": "Measures and guardrails",
+      "text": "측정 기준과 안전장치",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.notes.0.body": {
+      "source": "Target awal states the desired outcome. Jika … selama … gives a review threshold grounded in a duration.",
+      "text": "Target awal은 원하는 결과를 명시합니다. Jika … selama …는 기간에 근거한 검토 기준을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.notes.1.title": {
+      "source": "Count excluded users too",
+      "text": "배제된 이용자도 집계하기",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.notes.1.body": {
+      "source": "Selain introduces an additional measure. A visit count cannot by itself explain who could not get in or why.",
+      "text": "Selain은 추가 측정 기준을 제시합니다. 방문 건수만으로는 누가 입장하지 못했는지 또는 그 이유를 설명할 수 없습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.words.0": {
+      "source": "Queue",
+      "text": "대기 줄",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.words.1": {
+      "source": "Reservation",
+      "text": "예약",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.words.2": {
+      "source": "Walk-in visit",
+      "text": "예약 없는 방문",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.words.3": {
+      "source": "Allocation of places",
+      "text": "자리 배정",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.words.4": {
+      "source": "Waiting time",
+      "text": "대기 시간",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.0.question": {
+      "source": "What is the stated aim?",
+      "text": "명시된 목표는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.0.option.0": {
+      "source": "More access hours for learners without a quiet space.",
+      "text": "조용한 공간이 없는 학습자에게 더 많은 이용 시간 제공.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.0.option.1": {
+      "source": "A higher fee for reserved places.",
+      "text": "예약석 요금 인상.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.0.option.2": {
+      "source": "Fewer visits overall.",
+      "text": "전체 방문 수 감소.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.1.question": {
+      "source": "What triggers a review?",
+      "text": "무엇이 재검토를 유발하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.1.option.0": {
+      "source": "Any visitor who makes a reservation.",
+      "text": "방문자가 예약하는 것.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.1.option.1": {
+      "source": "Queues exceeding thirty minutes for three days.",
+      "text": "3일간 대기 시간이 30분을 넘는 것.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.1.option.2": {
+      "source": "The first day with no queue at all.",
+      "text": "첫 번째로 대기 줄이 전혀 없는 날.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.2.question": {
+      "source": "Why record why people leave?",
+      "text": "사람들이 떠나는 이유를 기록하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.2.option.0": {
+      "source": "It shows reservations are always unfair.",
+      "text": "예약이 항상 불공정하다는 점을 보여 준다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.2.option.1": {
+      "source": "It replaces the need to record waiting time.",
+      "text": "대기 시간을 기록할 필요가 없게 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.2.option.2": {
+      "source": "Visits alone miss those unable to enter.",
+      "text": "방문 건수만으로는 입장하지 못한 사람을 파악하지 못한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.3.question": {
+      "source": "Which design accommodates two types of visitor?",
+      "text": "어떤 설계가 두 유형의 방문자를 수용하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.3.option.0": {
+      "source": "Keep both reservations and walk-in places.",
+      "text": "예약석과 현장 방문석을 모두 유지한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.3.option.1": {
+      "source": "Use reservations for every place.",
+      "text": "모든 자리를 예약제로 운영한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.quiz.3.option.2": {
+      "source": "Allow walks-ins only when no data are collected.",
+      "text": "데이터를 수집하지 않을 때만 현장 방문을 허용한다.",
+      "action": "translate"
+    },
+    "lesson.b2-05-04.task": {
+      "source": "Write a 140-word proposal for a small community pilot. Include an access goal, a foreseeable exclusion risk, a threshold for review and two measurements.",
+      "text": "소규모 지역 사회 시범 사업에 대한 140단어 분량의 제안서를 작성하세요. 이용 목표, 예상 가능한 배제 위험, 재검토 기준과 측정 항목 두 가지를 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.title": {
+      "source": "Comparing purchases over their lifetime",
+      "text": "제품의 사용 수명 전체를 비교하기",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.subtitle": {
+      "source": "Compare options using lifecycle costs and state the assumptions driving the result.",
+      "text": "수명 주기 비용으로 선택지를 비교하고 결과를 좌우하는 가정을 명시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.dialogue.0": {
+      "source": "Reusable containers cost more up front but can save money if returned and used often enough.",
+      "text": "재사용 용기는 초기 비용이 더 높지만 충분히 자주 반환되고 사용된다면 비용을 절약할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.dialogue.1": {
+      "source": "Does this comparison account for washing labour and lost containers?",
+      "text": "이 비교에는 세척에 필요한 노동과 분실 용기도 고려되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.dialogue.2": {
+      "source": "Not entirely. The preliminary estimate assumes each container is used twenty times. If the return rate is low, its advantage may disappear.",
+      "text": "완전히 고려되지는 않았습니다. 예비 추산은 각 용기를 20번 사용한다고 가정합니다. 반환율이 낮으면 장점이 사라질 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.dialogue.3": {
+      "source": "Show two scenarios and compare the cost per use. Separate purchase costs from costs arising during use.",
+      "text": "두 가지 시나리오를 보여 주고 1회 사용당 비용을 비교하세요. 구매 비용과 사용 중 발생하는 비용을 구분하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.notes.0.title": {
+      "source": "Lifecycle assumptions",
+      "text": "수명 주기 가정",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.notes.0.body": {
+      "source": "Mengasumsikan identifies a modelling choice. Jika … bisa … contrasts the base scenario with a different outcome.",
+      "text": "Mengasumsikan은 모형의 가정을 명시합니다. Jika … bisa …는 기본 시나리오와 다른 결과를 대조합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.notes.1.title": {
+      "source": "Compare matching units",
+      "text": "같은 단위로 비교하기",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.notes.1.body": {
+      "source": "Biaya per pemakaian standardises the comparison. Biaya awal is different from biaya selama penggunaan.",
+      "text": "Biaya per pemakaian은 비교 단위를 통일합니다. Biaya awal은 biaya selama penggunaan과 다릅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.words.0": {
+      "source": "Reusable",
+      "text": "재사용 가능한",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.words.1": {
+      "source": "To account for",
+      "text": "고려하다",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.words.2": {
+      "source": "Labour / effort",
+      "text": "노동 / 노력",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.words.3": {
+      "source": "Return rate",
+      "text": "반환율",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.words.4": {
+      "source": "Cost per use",
+      "text": "1회 사용당 비용",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.0.question": {
+      "source": "What makes the reusable option potentially economical?",
+      "text": "재사용 선택지가 경제적일 수 있는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.0.option.0": {
+      "source": "A lower purchase price in every case.",
+      "text": "모든 경우 구매 가격이 낮다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.0.option.1": {
+      "source": "Sufficient returns and repeated use.",
+      "text": "충분한 반환과 반복 사용.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.0.option.2": {
+      "source": "An assumption that washing takes no effort.",
+      "text": "세척에 노력이 필요 없다는 가정.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.1.question": {
+      "source": "What does the initial scenario assume?",
+      "text": "초기 시나리오에서는 무엇을 가정하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.1.option.0": {
+      "source": "Twenty containers lost each day.",
+      "text": "매일 용기 20개 분실.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.1.option.1": {
+      "source": "Every user purchases a replacement.",
+      "text": "모든 사용자가 대체품을 구매함.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.1.option.2": {
+      "source": "Twenty uses per container.",
+      "text": "용기 하나당 20회 사용.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.2.question": {
+      "source": "What comparable unit is recommended?",
+      "text": "어떤 비교 단위를 권장하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.2.option.0": {
+      "source": "Cost per use.",
+      "text": "1회 사용당 비용.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.2.option.1": {
+      "source": "Number of colours per container.",
+      "text": "용기 하나당 색상 수.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.2.option.2": {
+      "source": "Total purchase price alone.",
+      "text": "총 구매 가격만.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.3.question": {
+      "source": "Which conclusion reflects uncertainty?",
+      "text": "어떤 결론이 불확실성을 반영하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.3.option.0": {
+      "source": "The reusable option definitely wins in every scenario.",
+      "text": "재사용 선택지가 모든 시나리오에서 확실히 우세하다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.3.option.1": {
+      "source": "The advantage may disappear if returns are low.",
+      "text": "반환율이 낮으면 이점이 사라질 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.quiz.3.option.2": {
+      "source": "The return rate never affects the calculation.",
+      "text": "반환율은 계산에 전혀 영향을 미치지 않는다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-01.task": {
+      "source": "Write a short options memo. Compare two products using one shared unit, show two assumptions and explain how a change in one assumption affects the recommendation.",
+      "text": "선택지를 비교하는 짧은 메모를 쓰세요. 공통 단위 하나로 두 제품을 비교하고 가정 두 가지를 보여 준 뒤, 한 가정의 변화가 추천에 미치는 영향을 설명하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.title": {
+      "source": "A snapshot or a trend?",
+      "text": "일시적인 관찰인가, 추세인가?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.subtitle": {
+      "source": "Separate one observation from a trend and propose a fair measurement method.",
+      "text": "한 차례의 관찰과 추세를 구분하고 공정한 측정 방법을 제안합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.dialogue.0": {
+      "source": "Monday’s observation found more litter beside the river than the previous week. Can we already call it an upward trend?",
+      "text": "월요일 관찰에서는 전주보다 강가에 쓰레기가 더 많았습니다. 벌써 증가 추세라고 해도 될까요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.dialogue.1": {
+      "source": "Two observations are insufficient. Rain before the measurement could move litter and change the amount visible in that section.",
+      "text": "두 차례의 관찰로는 부족합니다. 측정 전 내린 비가 쓰레기를 이동시켜 해당 구간에서 보이는 양을 바꿀 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.dialogue.2": {
+      "source": "We will observe the same stretch at the same time for six weeks, recording weather and clean-up activities.",
+      "text": "6주 동안 동일한 구간을 같은 시간에 관찰하면서 날씨와 청소 활동을 기록하겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.dialogue.3": {
+      "source": "Describe Monday as an increase in one observation. Reserve the term trend for when the data are more consistent.",
+      "text": "월요일은 한 번의 관찰에서 증가했다고 설명하세요. 데이터가 더 일관적일 때 추세라는 말을 사용하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.notes.0.title": {
+      "source": "Time-series claims",
+      "text": "시계열에 대한 주장",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.notes.0.body": {
+      "source": "Temuan pada satu pengamatan is more limited than tren kenaikan. Daripada pekan sebelumnya names the direct comparator.",
+      "text": "Temuan pada satu pengamatan은 tren kenaikan보다 범위가 제한됩니다. Daripada pekan sebelumnya는 직접 비교 대상을 명시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.notes.1.title": {
+      "source": "Hold comparable conditions",
+      "text": "비교 가능한 조건 유지하기",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.notes.1.body": {
+      "source": "Sambil mencatat introduces conditions that might explain variation. Consistent routes and times improve comparability.",
+      "text": "Sambil mencatat는 변동을 설명할 수 있는 조건을 제시합니다. 경로와 시간을 일관되게 유지하면 비교 가능성이 높아집니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.words.0": {
+      "source": "Observation",
+      "text": "관찰",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.words.1": {
+      "source": "Riverbank",
+      "text": "강둑",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.words.2": {
+      "source": "Measurement",
+      "text": "측정",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.words.3": {
+      "source": "Fixed route",
+      "text": "고정 경로",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.words.4": {
+      "source": "Consistent",
+      "text": "일관된",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.0.question": {
+      "source": "What does the evidence directly show?",
+      "text": "증거가 직접 보여 주는 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.0.option.0": {
+      "source": "A proven long-term upward trend.",
+      "text": "입증된 장기 증가 추세.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.0.option.1": {
+      "source": "An increase caused by rainfall.",
+      "text": "강우로 인한 증가.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.0.option.2": {
+      "source": "More visible litter on Monday than in the earlier observation.",
+      "text": "이전 관찰보다 월요일에 눈에 띄는 쓰레기가 더 많았다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.1.question": {
+      "source": "Why record the weather?",
+      "text": "날씨를 기록하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.1.option.0": {
+      "source": "Rain may move litter and affect what is visible.",
+      "text": "비가 쓰레기를 이동시켜 보이는 양에 영향을 줄 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.1.option.1": {
+      "source": "Weather cancels all need for repeat measurements.",
+      "text": "날씨 때문에 반복 측정이 전혀 필요하지 않다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.1.option.2": {
+      "source": "Rain identifies the person who dropped the litter.",
+      "text": "비가 쓰레기를 버린 사람을 알려 준다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.2.question": {
+      "source": "What should be kept consistent?",
+      "text": "무엇을 일관되게 유지해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.2.option.0": {
+      "source": "The exact weather at every visit.",
+      "text": "방문할 때마다 정확히 동일한 날씨.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.2.option.1": {
+      "source": "The observation stretch and time.",
+      "text": "관찰 구간과 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.2.option.2": {
+      "source": "The conclusion in every report.",
+      "text": "모든 보고서의 결론.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.3.question": {
+      "source": "How long is the proposed observation period?",
+      "text": "제안된 관찰 기간은 얼마인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.3.option.0": {
+      "source": "Two days.",
+      "text": "이틀.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.3.option.1": {
+      "source": "One year.",
+      "text": "1년.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.quiz.3.option.2": {
+      "source": "Six weeks.",
+      "text": "6주.",
+      "action": "translate"
+    },
+    "lesson.b2-06-02.task": {
+      "source": "Prepare an observation note with measured change, one possible confounder, a repeat-measurement plan and a rule for when you would describe a trend.",
+      "text": "관찰 기록을 준비하세요. 측정된 변화, 영향을 줄 수 있는 교란 요인 한 가지, 반복 측정 계획, 추세라고 표현하기 위한 기준을 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.title": {
+      "source": "A shaded route with competing costs",
+      "text": "서로 다른 비용이 드는 그늘진 길",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.subtitle": {
+      "source": "Weigh environmental and access trade-offs using the same criteria for both options.",
+      "text": "두 선택지에 동일한 기준을 적용하여 환경과 접근성의 절충점을 고려합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.dialogue.0": {
+      "source": "A tree-lined route gives better shade, while a roofed route is easier to install where space in the ground is limited.",
+      "text": "나무가 늘어선 길은 그늘을 더 잘 제공하지만 지반 공간이 부족한 곳에는 지붕이 있는 길을 설치하기가 더 쉽습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.dialogue.1": {
+      "source": "Trees need time to grow and their roots must be considered. A roof is usable sooner, but its frame also needs a maintenance budget.",
+      "text": "나무는 자라려면 시간이 필요하고 뿌리도 고려해야 합니다. 지붕은 더 빨리 사용할 수 있지만 골조 유지 보수 예산도 필요합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.dialogue.2": {
+      "source": "For the hottest and narrowest stretch, a roof could be the interim option. In wider sections, we could prioritise planting trees.",
+      "text": "가장 덥고 좁은 구간에는 지붕을 임시 방안으로 쓸 수 있습니다. 더 넓은 구간은 나무 심기를 우선할 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.dialogue.3": {
+      "source": "Before choosing, let’s compare upkeep costs, time until usable, and pedestrian access for both options.",
+      "text": "선택하기 전에 두 방안의 유지 비용, 사용 가능해질 때까지 걸리는 시간, 보행자 접근성을 비교합시다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.notes.0.title": {
+      "source": "Criteria rather than labels",
+      "text": "단순한 명칭보다 평가 기준",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.notes.0.body": {
+      "source": "Dianggarkan means included in a budget. Bandingkan … pada kedua opsi signals that the same criteria apply to both.",
+      "text": "Dianggarkan은 예산에 포함되었다는 뜻입니다. Bandingkan … pada kedua opsi는 동일한 기준을 두 방안에 적용한다는 의미입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.notes.1.title": {
+      "source": "Propose a mixed solution",
+      "text": "혼합 방안 제시하기",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.notes.1.body": {
+      "source": "Untuk ruas … names where an option applies. Sementara distinguishes an immediate measure from a long-term choice in this context.",
+      "text": "Untuk ruas …는 방안이 적용되는 장소를 명시합니다. 이 맥락에서 Sementara는 즉각적인 대책과 장기 선택을 구분합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.words.0": {
+      "source": "Shade / shelter",
+      "text": "그늘 / 쉼터",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.words.1": {
+      "source": "Section of a route",
+      "text": "경로의 한 구간",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.words.2": {
+      "source": "Frame / framework",
+      "text": "골조 / 구조",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.words.3": {
+      "source": "Budgeted for",
+      "text": "예산에 포함된",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.words.4": {
+      "source": "Spacious",
+      "text": "넓은",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.0.question": {
+      "source": "What advantage belongs to the roof?",
+      "text": "지붕의 장점은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.0.option.0": {
+      "source": "It can be used sooner and fits constrained sections.",
+      "text": "더 빨리 사용할 수 있고 공간이 제한된 구간에 적합하다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.0.option.1": {
+      "source": "It has no maintenance costs.",
+      "text": "유지 보수 비용이 없다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.0.option.2": {
+      "source": "It automatically improves every section more than trees.",
+      "text": "자동으로 모든 구간을 나무보다 더 개선한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.1.question": {
+      "source": "Where are trees preferred in the provisional proposal?",
+      "text": "잠정 제안에서 어느 곳에 나무가 선호되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.1.option.0": {
+      "source": "Only where there is no soil.",
+      "text": "흙이 없는 장소에만.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.1.option.1": {
+      "source": "In wider sections.",
+      "text": "더 넓은 구간.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.1.option.2": {
+      "source": "On the narrowest stretch.",
+      "text": "가장 좁은 구간.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.2.question": {
+      "source": "Which metric is applied to both options?",
+      "text": "두 방안에 모두 적용하는 지표는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.2.option.0": {
+      "source": "The type of tree roots only.",
+      "text": "나무뿌리의 종류만.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.2.option.1": {
+      "source": "The colour of one roof only.",
+      "text": "지붕 하나의 색상만.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.2.option.2": {
+      "source": "Time until usable.",
+      "text": "사용 가능해질 때까지 걸리는 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.3.question": {
+      "source": "Why use a mixed proposal?",
+      "text": "혼합 방안을 사용하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.3.option.0": {
+      "source": "Different stretches have different constraints.",
+      "text": "구간마다 제약이 다르다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.3.option.1": {
+      "source": "The cost comparison is already final.",
+      "text": "비용 비교가 이미 최종 확정되었다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.quiz.3.option.2": {
+      "source": "One option should be avoided everywhere.",
+      "text": "한 가지 방안은 모든 곳에서 피해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-03.task": {
+      "source": "Give a 120-word recommendation for a public route. Compare two options on three shared criteria, recommend a mixed approach and identify one unresolved cost.",
+      "text": "공공 통행로에 대한 120단어 분량의 추천을 제시하세요. 공통 기준 세 가지로 두 방안을 비교하고 혼합 접근법을 추천하며 미확정 비용 한 가지를 확인하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.title": {
+      "source": "Define success before testing",
+      "text": "시험 전 성공 기준 정하기",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.subtitle": {
+      "source": "Specify success and harm indicators before evaluating an environmental trial.",
+      "text": "환경 시범 운영을 평가하기 전에 성공과 피해 지표를 명시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.dialogue.0": {
+      "source": "We will test waste sorting in two rooms for a month. Before starting, how do we decide whether it has worked?",
+      "text": "한 달 동안 두 방에서 쓰레기 분리배출을 시험하겠습니다. 시작하기 전에 효과 여부를 어떻게 판단할까요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.dialogue.1": {
+      "source": "Measure the percentage of items in the wrong bins each week. Compare it with the baseline and measure the extra time staff need.",
+      "text": "매주 잘못된 통에 버린 물품의 비율을 측정하세요. 기준선과 비교하고 직원에게 필요한 추가 시간도 측정하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.dialogue.2": {
+      "source": "If errors decrease but staff time jumps, we cannot immediately extend the programme. Bin placement may need changing.",
+      "text": "오류가 줄어들더라도 직원 소요 시간이 급증한다면 프로그램을 즉시 확대할 수는 없습니다. 쓰레기통의 배치를 바꿔야 할 수도 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.dialogue.3": {
+      "source": "Good. Let us agree now on the improvement threshold and the extra-time limit so the final decision is not based on impressions alone.",
+      "text": "좋습니다. 최종 결정을 단순한 인상에 의존하지 않도록 지금 개선 기준과 추가 시간 한도에 합의합시다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.notes.0.title": {
+      "source": "Two dimensions of success",
+      "text": "성공의 두 가지 측면",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.notes.0.body": {
+      "source": "Kondisi awal is the baseline. Ambang perbaikan identifies how much change counts, while a batas sets an acceptable burden.",
+      "text": "Kondisi awal은 기준선입니다. Ambang perbaikan은 인정할 개선 폭을 명시하고 batas는 허용 가능한 부담의 한도를 정합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.notes.1.title": {
+      "source": "Qualify decisions",
+      "text": "결정에 조건 두기",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.notes.1.body": {
+      "source": "Belum bisa langsung memperluas makes expansion conditional. Mungkin perlu describes a possible adjustment without treating it as settled.",
+      "text": "Belum bisa langsung memperluas는 확대에 조건을 둡니다. Mungkin perlu는 아직 확정하지 않은 조정 가능성을 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.words.0": {
+      "source": "Sorting / separation",
+      "text": "분류 / 분리",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.words.1": {
+      "source": "Baseline",
+      "text": "기준선",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.words.2": {
+      "source": "To jump / rise sharply",
+      "text": "급증하다",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.words.3": {
+      "source": "Threshold",
+      "text": "기준치",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.words.4": {
+      "source": "To expand",
+      "text": "확대하다",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.0.question": {
+      "source": "What improvement is measured?",
+      "text": "어떤 개선을 측정하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.0.option.0": {
+      "source": "How colourful the bins are.",
+      "text": "쓰레기통이 얼마나 화려한지.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.0.option.1": {
+      "source": "The share of items placed in the wrong bins.",
+      "text": "잘못된 통에 버린 물품의 비율.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.0.option.2": {
+      "source": "The energy use of each room.",
+      "text": "각 방의 에너지 소비량.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.1.question": {
+      "source": "What downside is also measured?",
+      "text": "어떤 불리한 점도 측정하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.1.option.0": {
+      "source": "The name of the cleaning team.",
+      "text": "청소팀의 이름.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.1.option.1": {
+      "source": "The number of signs printed.",
+      "text": "인쇄된 안내문의 수.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.1.option.2": {
+      "source": "Extra staff time.",
+      "text": "직원의 추가 소요 시간.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.2.question": {
+      "source": "What if errors fall but staff time rises sharply?",
+      "text": "오류가 감소하지만 직원 소요 시간이 급증한다면 어떻게 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.2.option.0": {
+      "source": "Consider adjustments before widening the trial.",
+      "text": "시범 운영을 확대하기 전에 조정을 고려한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.2.option.1": {
+      "source": "Expand immediately because one indicator improved.",
+      "text": "한 지표가 개선되었으므로 즉시 확대한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.2.option.2": {
+      "source": "Hide one measure from the results.",
+      "text": "결과에서 지표 하나를 숨긴다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.3.question": {
+      "source": "Why agree on thresholds now?",
+      "text": "지금 기준치에 합의하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.3.option.0": {
+      "source": "They guarantee improvements in both outcomes.",
+      "text": "두 결과가 모두 개선될 것을 보장한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.3.option.1": {
+      "source": "They anchor the final decision in criteria rather than impressions.",
+      "text": "최종 결정을 인상이 아니라 기준에 근거하도록 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.quiz.3.option.2": {
+      "source": "They ensure no data have to be collected.",
+      "text": "데이터를 수집할 필요가 없게 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-06-04.task": {
+      "source": "Draft a trial protocol with a baseline, sample period, one success indicator, one burden limit, and separate choices for expand, adjust or stop.",
+      "text": "기준선, 표본 기간, 성공 지표 한 가지, 부담 한도 한 가지, 확대·조정·중단이라는 별도의 선택지를 포함한 시험 계획서를 작성하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.title": {
+      "source": "Clarifying a brief before quoting",
+      "text": "견적 전에 작업 요청서의 내용 명확히 하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.subtitle": {
+      "source": "Translate a vague brief into deliverables, acceptance criteria and open questions.",
+      "text": "모호한 요청을 결과물, 수락 기준, 미해결 질문으로 구체화합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.dialogue.0": {
+      "source": "The brief says the catalogue should be easy to use. Do we measure that by time spent finding a product or the number of ordering steps?",
+      "text": "요청서에는 카탈로그가 사용하기 쉬워야 한다고 되어 있습니다. 상품을 찾는 데 걸리는 시간으로 측정할까요, 주문 단계 수로 측정할까요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.dialogue.1": {
+      "source": "The most important thing is that customers can find prices and product variations without contacting staff.",
+      "text": "가장 중요한 것은 고객이 직원에게 연락하지 않고도 가격과 상품 옵션을 찾을 수 있는 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.dialogue.2": {
+      "source": "In that case I suggest two test tasks. A user finds the price of one product and the available sizes on a phone.",
+      "text": "그렇다면 두 가지 시험 과제를 제안합니다. 사용자가 휴대전화에서 상품 하나의 가격과 구매 가능한 크기를 찾는 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.dialogue.3": {
+      "source": "Exactly. First confirm who provides the pricing data, because the quote is only meaningful once the responsibility is clear.",
+      "text": "맞습니다. 가격 데이터를 누가 제공하는지 먼저 확인하세요. 책임 소재가 분명해져야 견적에 의미가 있기 때문입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.notes.0.title": {
+      "source": "Turn qualities into criteria",
+      "text": "특성을 평가 기준으로 바꾸기",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.notes.0.body": {
+      "source": "Apakah ukurannya …? asks how a general quality will be measured. Dapat menemukan X tanpa Y gives an observable criterion.",
+      "text": "Apakah ukurannya …?는 일반적인 특성을 어떻게 측정할지 묻습니다. Dapat menemukan X tanpa Y는 관찰 가능한 기준을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.notes.1.title": {
+      "source": "Establish dependencies",
+      "text": "선행 조건 확립하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.notes.1.body": {
+      "source": "Baru … setelah … marks the prerequisite for a quotation. Menyediakan assigns responsibility for the input.",
+      "text": "Baru … setelah …는 견적에 필요한 선행 조건을 나타냅니다. Menyediakan는 입력 자료에 대한 책임을 부여합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.words.0": {
+      "source": "Benchmark / criterion",
+      "text": "기준 / 평가 기준",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.words.1": {
+      "source": "Product variation",
+      "text": "상품 옵션",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.words.2": {
+      "source": "Test task",
+      "text": "시험 과제",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.words.3": {
+      "source": "Cost quotation",
+      "text": "비용 견적",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.words.4": {
+      "source": "Responsibility",
+      "text": "책임",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.0.question": {
+      "source": "What does usability mean in this brief?",
+      "text": "이 요청서에서 사용 편의성은 무엇을 뜻하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.0.option.0": {
+      "source": "The catalogue must have a particular background colour.",
+      "text": "카탈로그에 특정 배경색을 사용해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.0.option.1": {
+      "source": "The catalogue must list every competing product.",
+      "text": "카탈로그에 모든 경쟁 제품을 나열해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.0.option.2": {
+      "source": "Customers can find prices and variants without contacting staff.",
+      "text": "고객이 직원에게 연락하지 않고 가격과 상품 옵션을 찾을 수 있다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.1.question": {
+      "source": "Which proposed check tests the requirement?",
+      "text": "어떤 제안된 시험이 요건을 확인하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.1.option.0": {
+      "source": "Finding the available sizes on a phone.",
+      "text": "휴대전화에서 구매 가능한 크기 찾기.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.1.option.1": {
+      "source": "Counting the photos in the office.",
+      "text": "사무실의 사진 수 세기.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.1.option.2": {
+      "source": "Comparing staff response times after a call.",
+      "text": "통화 뒤 직원의 응답 시간 비교하기.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.2.question": {
+      "source": "What is unresolved before quoting?",
+      "text": "견적 전에 아직 해결되지 않은 사항은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.2.option.0": {
+      "source": "Whether customers use phones at all.",
+      "text": "고객이 휴대전화를 사용하는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.2.option.1": {
+      "source": "Who supplies the pricing data.",
+      "text": "가격 데이터를 누가 제공하는지.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.2.option.2": {
+      "source": "Whether the brief has been read.",
+      "text": "요청서를 읽었는지 여부.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.3.question": {
+      "source": "What does baru … setelah signal?",
+      "text": "Baru … setelah는 무엇을 나타내나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.3.option.0": {
+      "source": "A guaranteed delivery date.",
+      "text": "보장된 납품일.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.3.option.1": {
+      "source": "An action that happened long ago.",
+      "text": "오래전에 일어난 행동.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.quiz.3.option.2": {
+      "source": "A prerequisite for the later action.",
+      "text": "이후 행동을 위한 선행 조건.",
+      "action": "translate"
+    },
+    "lesson.b2-07-01.task": {
+      "source": "Write a restated brief with two measurable criteria, the intended audience, one dependency and a specific clarification question before giving a quote.",
+      "text": "요청서를 다시 정리하세요. 측정 가능한 기준 두 가지, 대상 사용자, 선행 조건 한 가지, 견적을 제공하기 전 확인할 구체적인 질문을 포함하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.title": {
+      "source": "Recording a scope change",
+      "text": "범위 변경 기록하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.subtitle": {
+      "source": "Explain what a requested change affects and offer alternatives before accepting it.",
+      "text": "변경 요청이 무엇에 영향을 주는지 설명하고 수락하기 전에 대안을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.dialogue.0": {
+      "source": "The client is asking for a print version alongside the online catalogue. The request arrived after approval of the initial design.",
+      "text": "고객이 온라인 카탈로그와 함께 인쇄 버전도 요청하고 있습니다. 초기 디자인을 승인한 뒤에 들어온 요청입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.dialogue.1": {
+      "source": "Can we add a print version without changing the schedule or cost?",
+      "text": "일정이나 비용을 바꾸지 않고 인쇄 버전을 추가할 수 있을까요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.dialogue.2": {
+      "source": "Print requires new layout work and colour checking. We can preserve the schedule by postponing print, or allow more time to finish both together.",
+      "text": "인쇄에는 새로운 편집 작업과 색상 확인이 필요합니다. 인쇄를 미루어 일정을 유지하거나 두 버전을 함께 완료하도록 시간을 늘릴 수 있습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.dialogue.3": {
+      "source": "Write down the impact of each option and request written approval. Until there is a choice, the team will continue with the original scope.",
+      "text": "각 선택지의 영향을 기록하고 서면 승인을 요청하세요. 선택이 내려질 때까지 팀은 기존 범위의 작업을 계속할 것입니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.notes.0.title": {
+      "source": "Show the impact",
+      "text": "영향 보여 주기",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.notes.0.body": {
+      "source": "Selain adds a deliverable. Perlu penataan ulang explains why it affects the estimate instead of presenting a bare refusal.",
+      "text": "Selain은 결과물을 추가합니다. Perlu penataan ulang은 단순히 거절하는 대신 견적에 영향을 미치는 이유를 설명합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.notes.1.title": {
+      "source": "Keep approvals clear",
+      "text": "승인 범위 명확히 하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.notes.1.body": {
+      "source": "Sampai ada pilihan marks the period while the decision is pending. Lingkup semula identifies the work already approved.",
+      "text": "Sampai ada pilihan은 결정을 기다리는 동안의 기간을 나타냅니다. Lingkup semula는 이미 승인된 작업을 뜻합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.words.0": {
+      "source": "Print version",
+      "text": "인쇄 버전",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.words.1": {
+      "source": "Approved",
+      "text": "승인된",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.words.2": {
+      "source": "Relayout",
+      "text": "레이아웃 재편집",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.words.3": {
+      "source": "Original scope",
+      "text": "기존 범위",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.words.4": {
+      "source": "Written approval",
+      "text": "서면 승인",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.0.question": {
+      "source": "What arrived after approval?",
+      "text": "승인 후에 무엇이 요청되었나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.0.option.0": {
+      "source": "A request for a print version.",
+      "text": "인쇄 버전 요청.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.0.option.1": {
+      "source": "The original online catalogue brief.",
+      "text": "기존 온라인 카탈로그 요청서.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.0.option.2": {
+      "source": "An approval to remove all printed work.",
+      "text": "모든 인쇄 작업을 제거하라는 승인.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.1.question": {
+      "source": "Why is the new request extra work?",
+      "text": "새로운 요청이 추가 작업인 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.1.option.0": {
+      "source": "The client requested fewer outputs.",
+      "text": "고객이 더 적은 결과물을 요청했다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.1.option.1": {
+      "source": "It needs new layout work and colour checking.",
+      "text": "새로운 편집 작업과 색상 확인이 필요하다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.1.option.2": {
+      "source": "It was already included in the original plan.",
+      "text": "이미 기존 계획에 포함되어 있었다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.2.question": {
+      "source": "What happens while the client decides?",
+      "text": "고객이 결정하는 동안 무슨 일이 일어나나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.2.option.0": {
+      "source": "Both deliverables are immediately paused indefinitely.",
+      "text": "두 결과물의 작업을 즉시 무기한 중단한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.2.option.1": {
+      "source": "The print version is automatically treated as approved.",
+      "text": "인쇄 버전이 자동 승인된 것으로 처리한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.2.option.2": {
+      "source": "The team continues with the original scope.",
+      "text": "팀은 기존 범위의 작업을 계속한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.3.question": {
+      "source": "Which alternative preserves the original date?",
+      "text": "어떤 대안이 기존 날짜를 유지하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.3.option.0": {
+      "source": "Defer the print version.",
+      "text": "인쇄 버전을 연기한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.3.option.1": {
+      "source": "Add time for both versions.",
+      "text": "두 버전을 위해 시간을 추가한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.quiz.3.option.2": {
+      "source": "Promise print immediately without review.",
+      "text": "검토 없이 즉시 인쇄를 약속한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-02.task": {
+      "source": "Write a client change note. Describe the approved scope, the new request, the effect on time or cost, two choices, and what the team will do until written approval arrives.",
+      "text": "고객에게 변경 안내문을 작성하세요. 승인 범위, 새 요청, 시간이나 비용에 미치는 영향, 두 가지 선택지, 서면 승인이 도착하기 전까지 팀이 할 일을 설명하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.title": {
+      "source": "Looking beyond the unit price",
+      "text": "단가 그 이상 살펴보기",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.subtitle": {
+      "source": "Compare suppliers using full cost, reliability and one unverified assumption.",
+      "text": "총비용, 신뢰성, 아직 검증되지 않은 가정 한 가지를 사용하여 공급업체를 비교합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.dialogue.0": {
+      "source": "Supplier A has a lower unit price, but its minimum order is twice as large. Supplier B offers a quantity closer to what we need.",
+      "text": "공급업체 A는 단가가 더 낮지만 최소 주문 수량이 두 배입니다. 공급업체 B는 필요한 수량에 더 가까운 주문을 제공합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.dialogue.1": {
+      "source": "How would the result change after including storage cost and the risk of unsold stock?",
+      "text": "보관 비용과 미판매 재고 위험까지 포함하면 결과가 어떻게 달라질까요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.dialogue.2": {
+      "source": "With sales at their current level, B is cheaper overall. A only pulls ahead if the extra stock sells within a month.",
+      "text": "현재 판매 수준에서는 B가 전체적으로 더 저렴합니다. A는 추가 재고가 한 달 이내에 팔리는 경우에만 더 유리합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.dialogue.3": {
+      "source": "I am inclined to pick B for the initial trial. Before ordering, verify the delivery and return terms in writing.",
+      "text": "초기 시험에는 B를 선택하는 쪽으로 마음이 기웁니다. 주문하기 전에 배송과 반품 조건을 서면으로 확인하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.notes.0.title": {
+      "source": "Unit price and full cost",
+      "text": "단가와 총비용",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.notes.0.body": {
+      "source": "Harga satuan is cost per item. Secara keseluruhan includes costs or risks introduced by quantities and conditions.",
+      "text": "Harga satuan은 품목 하나당 비용입니다. Secara keseluruhan은 수량이나 조건 때문에 발생하는 비용이나 위험을 포함합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.notes.1.title": {
+      "source": "State when a recommendation flips",
+      "text": "추천이 바뀌는 조건 설명하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.notes.1.body": {
+      "source": "Baru unggul jika … gives the assumption under which the alternative becomes preferable. Cenderung signals a provisional choice.",
+      "text": "Baru unggul jika …는 대안이 더 나아지는 가정을 제시합니다. Cenderung은 잠정적인 선택을 나타냅니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.words.0": {
+      "source": "Unit price",
+      "text": "단가",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.words.1": {
+      "source": "Minimum order",
+      "text": "최소 주문",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.words.2": {
+      "source": "Storage",
+      "text": "보관",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.words.3": {
+      "source": "Leftover stock",
+      "text": "남은 재고",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.words.4": {
+      "source": "Return of goods",
+      "text": "상품 반품",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.0.question": {
+      "source": "Why can the lower unit price cost more overall?",
+      "text": "단가가 더 낮은 상품이 전체적으로 더 비쌀 수 있는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.0.option.0": {
+      "source": "It guarantees that all stock sells immediately.",
+      "text": "모든 재고가 즉시 팔릴 것을 보장한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.0.option.1": {
+      "source": "It requires buying and storing more stock.",
+      "text": "더 많은 재고를 구매하고 보관해야 한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.0.option.2": {
+      "source": "It already includes a higher sale price.",
+      "text": "이미 더 높은 판매 가격을 포함한다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.1.question": {
+      "source": "When could A become preferable?",
+      "text": "언제 A가 더 유리해질 수 있나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.1.option.0": {
+      "source": "If all current sales stop.",
+      "text": "현재 판매가 모두 중단될 때.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.1.option.1": {
+      "source": "If B lowers its minimum quantity further.",
+      "text": "B가 최소 수량을 더 낮출 때.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.1.option.2": {
+      "source": "If the extra stock sells within a month.",
+      "text": "추가 재고가 한 달 안에 팔릴 때.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.2.question": {
+      "source": "Why is B the provisional choice?",
+      "text": "B가 잠정적인 선택인 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.2.option.0": {
+      "source": "It fits present demand and costs less overall under current assumptions.",
+      "text": "현재 수요에 맞고 지금의 가정에서는 총비용이 더 낮다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.2.option.1": {
+      "source": "It is guaranteed to be cheaper forever.",
+      "text": "영원히 더 저렴할 것이 보장된다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.2.option.2": {
+      "source": "It has the higher minimum order.",
+      "text": "최소 주문량이 더 많다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.3.question": {
+      "source": "What should be confirmed first?",
+      "text": "무엇을 먼저 확인해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.3.option.0": {
+      "source": "A promise of unlimited sales.",
+      "text": "무한한 판매에 대한 약속.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.3.option.1": {
+      "source": "Written delivery and return terms.",
+      "text": "서면 배송 및 반품 조건.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.quiz.3.option.2": {
+      "source": "A new name for the supplier.",
+      "text": "공급업체의 새로운 이름.",
+      "action": "translate"
+    },
+    "lesson.b2-07-03.task": {
+      "source": "Write a supplier recommendation comparing unit price, order volume and two operating risks. Identify the assumption that could reverse your choice and one condition to verify.",
+      "text": "단가, 주문량, 운영 위험 두 가지를 비교하는 공급업체 추천문을 쓰세요. 선택을 뒤집을 수 있는 가정과 확인해야 할 조건 한 가지를 제시하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.title": {
+      "source": "Reporting a delivery variance",
+      "text": "납품 차이 보고하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.subtitle": {
+      "source": "Explain a delivery shortfall without speculation and propose a measurable recovery plan.",
+      "text": "추측하지 않고 납품 부족을 설명하며 측정 가능한 복구 계획을 제시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.dialogue.0": {
+      "source": "Of the one hundred scheduled components, eighty have arrived and passed inspection. The other twenty have not arrived.",
+      "text": "예정된 부품 100개 중 80개가 도착해 검사를 통과했습니다. 나머지 20개는 도착하지 않았습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.dialogue.1": {
+      "source": "Are the remaining components held up in shipping or still unproduced?",
+      "text": "나머지 부품은 배송 중에 지연된 건가요, 아직 생산되지 않은 건가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.dialogue.2": {
+      "source": "We have not had confirmation of the cause. Meanwhile, we will separate orders that depend on those components so other work can continue.",
+      "text": "원인을 확인받지 못했습니다. 그동안 다른 작업이 계속될 수 있도록 해당 부품에 의존하는 주문을 분리하겠습니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.dialogue.3": {
+      "source": "Send the client the actual figures and recovery plan. If the remaining schedule is still uncertain tomorrow afternoon, offer a partial delivery or a revised date.",
+      "text": "고객에게 실제 수치와 복구 계획을 보내세요. 내일 오후까지 남은 일정이 불확실하다면 부분 납품이나 변경된 날짜를 제안하세요.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.notes.0.title": {
+      "source": "Quantify the variance",
+      "text": "차이를 수치화하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.notes.0.body": {
+      "source": "Dari X, Y sudah … gives the planned and actual figures in one sentence. Sisanya refers to the remainder.",
+      "text": "Dari X, Y sudah …는 계획 수치와 실제 수치를 한 문장에 제공합니다. Sisanya는 나머지를 가리킵니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.notes.1.title": {
+      "source": "Contain a delay",
+      "text": "지연의 영향 억제하기",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.notes.1.body": {
+      "source": "Agar … tetap berjalan explains why work is separated. Jika … belum pasti … gives the trigger for offering a fallback.",
+      "text": "Agar … tetap berjalan은 작업을 분리하는 이유를 설명합니다. Jika … belum pasti …는 대안을 제시할 조건을 명시합니다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.words.0": {
+      "source": "Component",
+      "text": "부품",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.words.1": {
+      "source": "Passed inspection",
+      "text": "검사 통과",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.words.2": {
+      "source": "Held up",
+      "text": "지연된",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.words.3": {
+      "source": "Recovery",
+      "text": "복구",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.words.4": {
+      "source": "Partial delivery",
+      "text": "부분 납품",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.0.question": {
+      "source": "What is known about the twenty remaining components?",
+      "text": "남은 부품 20개에 대해 알려진 것은 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.0.option.0": {
+      "source": "They have all passed inspection.",
+      "text": "모두 검사를 통과했다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.0.option.1": {
+      "source": "They were definitively never produced.",
+      "text": "확실히 생산되지 않았다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.0.option.2": {
+      "source": "They have not arrived and the cause is unconfirmed.",
+      "text": "도착하지 않았으며 원인은 확인되지 않았다.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.1.question": {
+      "source": "Why separate dependent orders?",
+      "text": "의존하는 주문을 분리하는 이유는 무엇인가요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.1.option.0": {
+      "source": "So unrelated work can keep moving.",
+      "text": "관련 없는 작업은 계속할 수 있도록.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.1.option.1": {
+      "source": "So all orders can be marked complete.",
+      "text": "모든 주문을 완료 처리할 수 있도록.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.1.option.2": {
+      "source": "So the actual quantities can be omitted.",
+      "text": "실제 수량을 생략할 수 있도록.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.2.question": {
+      "source": "What should the client first receive?",
+      "text": "고객에게 먼저 무엇을 제공해야 하나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.2.option.0": {
+      "source": "Only speculation about the cause.",
+      "text": "원인에 대한 추측만.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.2.option.1": {
+      "source": "Actual figures and the recovery plan.",
+      "text": "실제 수치와 복구 계획.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.2.option.2": {
+      "source": "An unquestioned guarantee of tomorrow delivery.",
+      "text": "내일 납품을 무조건 보장하는 약속.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.3.question": {
+      "source": "What triggers the fallback options?",
+      "text": "무엇이 대안 제시의 조건이 되나요?",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.3.option.0": {
+      "source": "Completion of every order immediately.",
+      "text": "모든 주문의 즉시 완료.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.3.option.1": {
+      "source": "The eightieth component passing inspection.",
+      "text": "80번째 부품의 검사 통과.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.quiz.3.option.2": {
+      "source": "No confirmed remaining schedule by tomorrow afternoon.",
+      "text": "내일 오후까지 남은 일정이 확정되지 않음.",
+      "action": "translate"
+    },
+    "lesson.b2-07-04.task": {
+      "source": "Draft a short client variance update with planned and actual quantities, verified status, immediate mitigation, a follow-up deadline and two realistic recovery options.",
+      "text": "고객에게 납품 차이를 알리는 짧은 글을 작성하세요. 계획 및 실제 수량, 확인된 상태, 즉각적인 완화 조치, 후속 기한, 현실적인 복구 방안 두 가지를 포함하세요.",
+      "action": "translate"
     }
   }
 }

@@ -29,17 +29,17 @@ The source catalog covers 64 units, 256 course lessons (A1–C2), six level exam
 
 | Locale | A1 | A2 | B1 | B2 | C1 | C2 | Valid entries | Missing | Errors |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| ja | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 16/40 | 7507 | 1994 | 0 |
-| ko | 40/40 | 40/40 | 48/48 | 0/48 | 0/40 | 0/40 | 4179 | 5322 | 0 |
-| zh-Hans | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 8275 | 1226 | 0 |
-| de | 40/40 | 40/40 | 48/48 | 48/48 | 32/40 | 0/40 | 6739 | 2762 | 0 |
-| fr | 40/40 | 40/40 | 48/48 | 8/48 | 0/40 | 0/40 | 4435 | 5066 | 0 |
-| es | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 32/40 | 8019 | 1482 | 0 |
-| nl | 40/40 | 40/40 | 48/48 | 48/48 | 32/40 | 0/40 | 6739 | 2762 | 0 |
-| ar | 40/40 | 40/40 | 48/48 | 32/48 | 0/40 | 0/40 | 5203 | 4298 | 0 |
-| ru | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 8662 | 839 | 0 |
+| ja | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 9332 | 169 | 0 |
+| ko | 40/40 | 40/40 | 48/48 | 28/48 | 0/40 | 0/40 | 5075 | 4426 | 0 |
+| zh-Hans | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 9501 | 0 | 0 |
+| de | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 8662 | 839 | 0 |
+| fr | 40/40 | 40/40 | 48/48 | 48/48 | 16/40 | 0/40 | 7001 | 2500 | 0 |
+| es | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 9501 | 0 | 0 |
+| nl | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 9049 | 452 | 0 |
+| ar | 40/40 | 40/40 | 48/48 | 48/48 | 32/40 | 0/40 | 6739 | 2762 | 0 |
+| ru | 40/40 | 40/40 | 48/48 | 48/48 | 40/40 | 40/40 | 9501 | 0 | 0 |
 
-**Total: 59,758 / 85,509 entries (69.89% structural coverage), 25,751 missing, 0 audit errors.** Coverage is not a linguistic quality score. Only English remains selectable. No automatic English copies are counted as translations. The nine drafts are not bundled with the production app.
+**Total: 74,361 / 85,509 entries (86.96% structural coverage), 11,148 missing, 0 audit errors.** Coverage is not a linguistic quality score. Only English remains selectable. No automatic English copies are counted as translations. The nine drafts are not bundled with the production app.
 
 ## Continue authoring
 

@@ -43916,6 +43916,4263 @@
       "text": "akibat",
       "action": "keep",
       "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.writing": {
+      "source": "Write 160–220 words comparing two approaches to a public service. State criteria, evidence, limitations and a recommendation.",
+      "text": "Напишите 160–220 слов, сравнивая два подхода к общественным услугам. Укажите критерии, доказательства, ограничения и рекомендацию.",
+      "action": "translate"
+    },
+    "exam.B2.speaking": {
+      "source": "Present a 2–3 minute argument for one option, acknowledge a counterargument, then explain what evidence would change your mind.",
+      "text": "Представьте аргументацию в пользу одного варианта за 2–3 минуты, признайте контраргумент и поясните, какие доказательства могли бы изменить ваше мнение.",
+      "action": "translate"
+    },
+    "exam.B2.sample": {
+      "source": "Use sedangkan, jika, berdasarkan and belum terkonfirmasi; separate observation from conclusion and qualify assumptions.",
+      "text": "Используйте sedangkan, jika, berdasarkan и belum terkonfirmasi; разграничивайте наблюдение и вывод, формулируйте допущения с оговорками.",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.question": {
+      "source": "What finding is established?",
+      "text": "Какой результат установлен?",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.explanation": {
+      "source": "Only the queue reduction is established.",
+      "text": "Установлено лишь сокращение очереди.",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.0": {
+      "source": "All applicants succeeded",
+      "text": "Все заявители успешно завершили процедуру",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.1": {
+      "source": "Digital exclusion disappeared",
+      "text": "Цифровое исключение исчезло",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.2": {
+      "source": "Counter queues declined",
+      "text": "Очереди у окон обслуживания сократились",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.question": {
+      "source": "What remains unknown?",
+      "text": "Что остаётся неизвестным?",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.explanation": {
+      "source": "The text explicitly marks this gap.",
+      "text": "Текст явно указывает на этот пробел.",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.0": {
+      "source": "Whether the service exists",
+      "text": "Существует ли услуга",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.1": {
+      "source": "Whether there was a queue",
+      "text": "Была ли очередь",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.2": {
+      "source": "Whether internet-limited applicants succeeded",
+      "text": "Удалось ли завершить процедуру заявителям с ограниченным доступом к интернету",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.question": {
+      "source": "Which measure is recommended?",
+      "text": "Какой показатель рекомендован?",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.explanation": {
+      "source": "Completion better measures the intended outcome.",
+      "text": "Завершение процедуры лучше измеряет желаемый результат.",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.0": {
+      "source": "Application completion rate",
+      "text": "Доля завершённых заявлений",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.1": {
+      "source": "Number of office visits alone",
+      "text": "Только число визитов в учреждение",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.2": {
+      "source": "Number of advertisements",
+      "text": "Число рекламных объявлений",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.question": {
+      "source": "Under what condition does the model predict savings?",
+      "text": "При каком условии модель прогнозирует экономию?",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.explanation": {
+      "source": "Jika restricts the prediction.",
+      "text": "Jika ограничивает прогноз условием.",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.0": {
+      "source": "Customers never return containers",
+      "text": "Клиенты никогда не возвращают контейнеры",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.1": {
+      "source": "Containers are returned often",
+      "text": "Контейнеры часто возвращают",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.2": {
+      "source": "All packaging is free",
+      "text": "Вся упаковка бесплатна",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.question": {
+      "source": "What is missing from the model?",
+      "text": "Чего не хватает в модели?",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.explanation": {
+      "source": "The text identifies omitted collection costs.",
+      "text": "В тексте указаны неучтённые затраты на сбор контейнеров.",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.0": {
+      "source": "The initial price",
+      "text": "Начальной цены",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.1": {
+      "source": "The number of containers",
+      "text": "Числа контейнеров",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.2": {
+      "source": "Remote-area collection costs",
+      "text": "Затрат на сбор в отдалённых районах",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.question": {
+      "source": "Why test separately?",
+      "text": "Зачем проводить испытания отдельно?",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.explanation": {
+      "source": "Separate testing addresses uncertainty.",
+      "text": "Отдельные испытания помогают учесть неопределённость.",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.0": {
+      "source": "To remove customer choice",
+      "text": "Чтобы лишить клиентов выбора",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.1": {
+      "source": "To validate assumptions in different conditions",
+      "text": "Чтобы проверить допущения в различных условиях",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.2": {
+      "source": "To guarantee the result in advance",
+      "text": "Чтобы заранее гарантировать результат",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.question": {
+      "source": "What does the tracking evidence establish?",
+      "text": "Что устанавливают данные отслеживания?",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.explanation": {
+      "source": "It reports tracking observations, not cause.",
+      "text": "Они сообщают наблюдения по отслеживанию, а не причину.",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.0": {
+      "source": "The goods are damaged",
+      "text": "Товары повреждены",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.1": {
+      "source": "Both delayed shipments stopped at the same location",
+      "text": "Обе задержанные партии остановились в одном месте",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.2": {
+      "source": "The exact cause of the delay is proven",
+      "text": "Точная причина задержки доказана",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.audio.translation": {
+      "source": "Two shipments from the eastern warehouse have missed their scheduled arrival. According to tracking records, both stopped at the same location.",
+      "text": "Две партии из восточного склада не прибыли в назначенное время. По данным отслеживания обе остановились в одном месте.",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.question": {
+      "source": "Which advantage is attributed to the internship?",
+      "text": "Какое преимущество приписывают стажировке?",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.explanation": {
+      "source": "Program magang offers experience and mentoring.",
+      "text": "Program magang предоставляет практический опыт и наставничество.",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.0": {
+      "source": "Hands-on experience and mentoring",
+      "text": "Практический опыт и наставничество",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.1": {
+      "source": "Lower tuition is guaranteed",
+      "text": "Гарантирована более низкая плата за обучение",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.2": {
+      "source": "Flexible working hours only",
+      "text": "Только гибкий график работы",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.audio.translation": {
+      "source": "The short course is easier to fit around work hours, whereas the internship offers hands-on experience and mentoring.",
+      "text": "Краткий курс легче совместить с рабочим графиком, тогда как стажировка даёт практический опыт и наставничество.",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.question": {
+      "source": "What is the advantage of the counter service?",
+      "text": "В чём преимущество обслуживания у окна?",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.explanation": {
+      "source": "The speaker distinguishes assistance from speed.",
+      "text": "Говорящий отличает помощь от скорости.",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.0": {
+      "source": "It automatically approves every form",
+      "text": "Автоматическое одобрение любой формы",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.1": {
+      "source": "It is always faster than online service",
+      "text": "Оно всегда быстрее онлайн-сервиса",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.2": {
+      "source": "Staff can check paperwork before submission",
+      "text": "Сотрудники могут проверить документы перед подачей",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.audio.translation": {
+      "source": "Online submissions save time for residents who already have digital documents. At the counter, staff can help check paperwork before submission.",
+      "text": "Онлайн-подача экономит время жителей, у которых уже есть цифровые документы. У окна обслуживания сотрудники могут помочь проверить документы перед подачей.",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.question": {
+      "source": "What is the flaw in the headline?",
+      "text": "В чём недостаток заголовка?",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.explanation": {
+      "source": "The report only compares two days.",
+      "text": "Отчёт сравнивает только два дня.",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.0": {
+      "source": "It presents a causal conclusion from a two-day comparison",
+      "text": "Причинный вывод представлен на основании сравнения двух дней",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.1": {
+      "source": "It gives no headline at all",
+      "text": "Заголовок отсутствует",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.2": {
+      "source": "It proves the park made traffic worse",
+      "text": "Доказано, что парк ухудшил дорожное движение",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.audio.translation": {
+      "source": "The headline says the new park reduced congestion. But the report only compares traffic on two different days.",
+      "text": "Заголовок гласит, что новый парк снизил загруженность дорог. Но отчёт сравнивает движение только в два разных дня.",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.question": {
+      "source": "When might reusable containers be cheaper?",
+      "text": "Когда многоразовые контейнеры могут быть дешевле?",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.explanation": {
+      "source": "The statement is conditional.",
+      "text": "Утверждение условное.",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.0": {
+      "source": "If returned and reused often enough",
+      "text": "Если их достаточно часто возвращают и используют повторно",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.1": {
+      "source": "Immediately in every case",
+      "text": "Сразу во всех случаях",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.2": {
+      "source": "Only if never returned",
+      "text": "Только если их никогда не возвращают",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.audio.translation": {
+      "source": "Reusable containers cost more up front but can save money if returned and used often enough.",
+      "text": "Многоразовые контейнеры требуют больших начальных затрат, но позволяют экономить, если их достаточно часто возвращают и используют.",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.question": {
+      "source": "Why was simpler guidance requested?",
+      "text": "Почему попросили более простое руководство?",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.explanation": {
+      "source": "The barrier is finding the first step.",
+      "text": "Препятствием был поиск первого шага.",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.0": {
+      "source": "Technical terms obscured the first step",
+      "text": "Технические термины затрудняли поиск первого шага",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.1": {
+      "source": "Users wanted more specialist vocabulary",
+      "text": "Пользователи хотели больше специальных терминов",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.2": {
+      "source": "Nobody needed the guidance",
+      "text": "Руководство никому не требовалось",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.audio.translation": {
+      "source": "Several participants requested a simpler guide because technical terms made the first step hard to find.",
+      "text": "Несколько участников попросили более простое руководство, потому что технические термины затрудняли поиск первого шага.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.question": {
+      "source": "Pelacakan refers to…",
+      "text": "Pelacakan относится к…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.explanation": {
+      "source": "Pelacakan concerns following a location or status.",
+      "text": "Pelacakan означает отслеживание местоположения или статуса.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.0": {
+      "source": "Negotiation",
+      "text": "Переговорам",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.1": {
+      "source": "Tracking",
+      "text": "Отслеживанию",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.2": {
+      "source": "Approval",
+      "text": "Утверждению",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.question": {
+      "source": "Pendampingan means…",
+      "text": "Pendampingan означает…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.explanation": {
+      "source": "Pendampingan supports someone through a process.",
+      "text": "Pendampingan — сопровождение человека в ходе процесса.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.0": {
+      "source": "Guidance or mentoring",
+      "text": "Сопровождение или наставничество",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.1": {
+      "source": "Cancellation",
+      "text": "Отмена",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.2": {
+      "source": "An expense",
+      "text": "Расход",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.question": {
+      "source": "Permohonan means…",
+      "text": "Permohonan означает…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.explanation": {
+      "source": "Permohonan is a formal request.",
+      "text": "Permohonan — официальный запрос.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.0": {
+      "source": "Announcement",
+      "text": "Объявление",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.1": {
+      "source": "Rejection",
+      "text": "Отказ",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.2": {
+      "source": "Application or request",
+      "text": "Заявление или просьба",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.question": {
+      "source": "Kemacetan refers to…",
+      "text": "Kemacetan относится к…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.explanation": {
+      "source": "Kemacetan often describes traffic congestion.",
+      "text": "Kemacetan часто описывает пробки на дорогах.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.0": {
+      "source": "Reliability",
+      "text": "Надёжности",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.1": {
+      "source": "Congestion",
+      "text": "Затору",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.2": {
+      "source": "Availability",
+      "text": "Доступности",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.question": {
+      "source": "Ketersediaan means…",
+      "text": "Ketersediaan означает…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.explanation": {
+      "source": "Ketersediaan is whether something is available.",
+      "text": "Ketersediaan указывает, имеется ли что-либо в наличии.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.0": {
+      "source": "Obligation",
+      "text": "Обязательство",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.1": {
+      "source": "Availability",
+      "text": "Доступность / наличие",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.2": {
+      "source": "Difficulty",
+      "text": "Трудность",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.question": {
+      "source": "“Asumsi” is…",
+      "text": "«Asumsi» — это…",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.explanation": {
+      "source": "An assumption is a premise used in reasoning.",
+      "text": "Допущение — предпосылка, используемая в рассуждении.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.0": {
+      "source": "A confirmed outcome",
+      "text": "Подтверждённый результат",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.1": {
+      "source": "An apology",
+      "text": "Извинение",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.2": {
+      "source": "An assumption",
+      "text": "Допущение",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.question": {
+      "source": "Choose the cautious conclusion from two observations.",
+      "text": "Выберите осторожный вывод на основе двух наблюдений.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.explanation": {
+      "source": "Mengindikasikan and belum membuktikan distinguish evidence from proof.",
+      "text": "Mengindikasikan и belum membuktikan отличают доказательства от окончательного подтверждения.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.option.0": {
+      "source": "Data mengindikasikan perubahan, tetapi belum membuktikan sebabnya.",
+      "text": "Data mengindikasikan perubahan, tetapi belum membuktikan sebabnya.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-19.option.1": {
+      "source": "Data pasti membuktikan semua sebab.",
+      "text": "Data pasti membuktikan semua sebab.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-19.option.2": {
+      "source": "Data tidak pernah menunjukkan perubahan.",
+      "text": "Data tidak pernah menunjukkan perubahan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-20.question": {
+      "source": "Complete: Penghematan mungkin tercapai ___ wadah dikembalikan.",
+      "text": "Дополните: Penghematan mungkin tercapai ___ wadah dikembalikan.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-20.explanation": {
+      "source": "Jika sets a condition.",
+      "text": "Jika задаёт условие.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-20.option.0": {
+      "source": "meskipun tidak",
+      "text": "meskipun tidak",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-20.option.1": {
+      "source": "jika",
+      "text": "jika",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-20.option.2": {
+      "source": "padahal",
+      "text": "padahal",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-21.question": {
+      "source": "Choose the balanced comparison.",
+      "text": "Выберите сбалансированное сравнение.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-21.explanation": {
+      "source": "Sedangkan contrasts two criteria.",
+      "text": "Sedangkan противопоставляет два критерия.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-21.option.0": {
+      "source": "Layanan daring cepat agar loket cepat.",
+      "text": "Layanan daring cepat agar loket cepat.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-21.option.1": {
+      "source": "Layanan daring cepat sejak bantuan.",
+      "text": "Layanan daring cepat sejak bantuan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-21.option.2": {
+      "source": "Layanan daring cepat, sedangkan loket menawarkan bantuan.",
+      "text": "Layanan daring cepat, sedangkan loket menawarkan bantuan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-22.question": {
+      "source": "Complete: ___ semua cabang menyediakan layanan tersebut.",
+      "text": "Дополните: ___ semua cabang menyediakan layanan tersebut.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-22.explanation": {
+      "source": "Tidak semua restricts availability without saying none.",
+      "text": "Tidak semua ограничивает доступность, не утверждая её полного отсутствия.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-22.option.0": {
+      "source": "Semua tidak semua",
+      "text": "Semua tidak semua",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-22.option.1": {
+      "source": "Tidak",
+      "text": "Tidak",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-22.option.2": {
+      "source": "Belum tentu semua selalu",
+      "text": "Belum tentu semua selalu",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-23.question": {
+      "source": "Choose the phrase that marks an inference.",
+      "text": "Выберите фразу, обозначающую вывод на основе данных.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-23.explanation": {
+      "source": "Berdasarkan and tampaknya mark a qualified inference.",
+      "text": "Berdasarkan и tampaknya обозначают вывод с оговоркой.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-23.option.0": {
+      "source": "Sudah pasti tanpa data…",
+      "text": "Sudah pasti tanpa data…",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-23.option.1": {
+      "source": "Tidak ada alasan untuk memeriksa…",
+      "text": "Tidak ada alasan untuk memeriksa…",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-23.option.2": {
+      "source": "Berdasarkan data sementara, tampaknya…",
+      "text": "Berdasarkan data sementara, tampaknya…",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-24.question": {
+      "source": "Complete: Biaya perlu ditinjau ulang, ___ keputusan belum final.",
+      "text": "Дополните: Biaya perlu ditinjau ulang, ___ keputusan belum final.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-24.explanation": {
+      "source": "Oleh karena itu signals a consequence.",
+      "text": "Oleh karena itu обозначает следствие.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-24.option.0": {
+      "source": "semenjak",
+      "text": "semenjak",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-24.option.1": {
+      "source": "oleh karena itu",
+      "text": "oleh karena itu",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.B2.grammar-24.option.2": {
+      "source": "daripada",
+      "text": "daripada",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.writing": {
+      "source": "Write 220–300 words evaluating a policy report. Distinguish the thesis, evidence, selection effects and a defensible alternative.",
+      "text": "Напишите 220–300 слов с оценкой отчёта о политике. Разграничьте тезис, доказательства, эффекты отбора и обоснованную альтернативу.",
+      "action": "translate"
+    },
+    "exam.C1.speaking": {
+      "source": "Give a three-minute analytical briefing. Steelman the strongest objection and state what your conclusion does not establish.",
+      "text": "Представьте трёхминутную аналитическую справку. Сформулируйте самое сильное возражение в его наиболее обоснованной форме и укажите, чего ваш вывод не устанавливает.",
+      "action": "translate"
+    },
+    "exam.C1.sample": {
+      "source": "Use concessions and careful qualifiers; distinguish an indicator from an outcome and provisional acceptance from a final commitment.",
+      "text": "Используйте уступки и осторожные оговорки; отличайте показатель от результата и предварительное согласие от окончательного обязательства.",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.question": {
+      "source": "What is the central critique?",
+      "text": "В чём основная критика?",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.explanation": {
+      "source": "The concession accepts speed but questions the outcome.",
+      "text": "Уступка признаёт скорость, но ставит под сомнение результат.",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.0": {
+      "source": "All administrative data are worthless",
+      "text": "Все административные данные бесполезны",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.1": {
+      "source": "Complaints were never closed",
+      "text": "Жалобы никогда не закрывались",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.2": {
+      "source": "The reported proxy may not measure resolution quality",
+      "text": "Указанный косвенный показатель может не отражать качество решения проблем",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.question": {
+      "source": "What does the repeat-complaint increase suggest?",
+      "text": "На что указывает рост повторных жалоб?",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.explanation": {
+      "source": "The text treats it as a signal, not conclusive proof.",
+      "text": "Текст рассматривает его как сигнал, а не окончательное доказательство.",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.0": {
+      "source": "Proof of fraud",
+      "text": "Доказательство мошенничества",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.1": {
+      "source": "Proof of better service",
+      "text": "Доказательство улучшения обслуживания",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.2": {
+      "source": "A reason to investigate unresolved problems",
+      "text": "Повод исследовать нерешённые проблемы",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.question": {
+      "source": "Which evaluation approach follows?",
+      "text": "Какой подход к оценке из этого следует?",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.explanation": {
+      "source": "The final sentence recommends linking measures.",
+      "text": "Последнее предложение рекомендует связать показатели.",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.0": {
+      "source": "Connect operational measures with user experience",
+      "text": "Связывать операционные показатели с опытом пользователей",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.1": {
+      "source": "Stop collecting data",
+      "text": "Прекратить сбор данных",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.2": {
+      "source": "Use closure speed exclusively",
+      "text": "Использовать только скорость закрытия",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.question": {
+      "source": "What exactly was accepted?",
+      "text": "Что именно было принято?",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.explanation": {
+      "source": "Pada prinsipnya and dengan syarat limit assent.",
+      "text": "Pada prinsipnya и dengan syarat ограничивают согласие.",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.0": {
+      "source": "The principle, conditional on written responsibilities",
+      "text": "Принцип при условии письменного распределения обязанностей",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.1": {
+      "source": "An unconditional final contract",
+      "text": "Безусловный окончательный договор",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.2": {
+      "source": "Every future proposal",
+      "text": "Каждое будущее предложение",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.question": {
+      "source": "What is not implied by the agreement?",
+      "text": "Чего не подразумевает соглашение?",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.explanation": {
+      "source": "Tidak serta-merta explicitly denies immediate effect.",
+      "text": "Tidak serta-merta явно отрицает немедленное действие.",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.0": {
+      "source": "An immediately effective contract",
+      "text": "Договор, немедленно вступающий в силу",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.1": {
+      "source": "Willingness to discuss",
+      "text": "Готовность к обсуждению",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.2": {
+      "source": "A condition for responsibilities",
+      "text": "Условие распределения обязанностей",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.question": {
+      "source": "What is the function of the last sentence?",
+      "text": "Какова функция последнего предложения?",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.explanation": {
+      "source": "The clause distinguishes scope from intention.",
+      "text": "Оборот отличает объём соглашения от намерения.",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.0": {
+      "source": "Require immediate cancellation",
+      "text": "Потребовать немедленной отмены",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.1": {
+      "source": "Preserve room for renegotiation without rejecting goodwill",
+      "text": "Оставить возможность пересмотра условий, не отвергая доброй воли",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.2": {
+      "source": "Deny any past agreement",
+      "text": "Отрицать любое прежнее соглашение",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.question": {
+      "source": "What is the argument beneath the concession?",
+      "text": "Какой аргумент скрывается за уступкой?",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.explanation": {
+      "source": "Kendati demikian pivots to representativeness.",
+      "text": "Kendati demikian переводит внимание на репрезентативность.",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.0": {
+      "source": "Search results may not represent the full archive",
+      "text": "Результаты поиска могут не отражать весь архив",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.1": {
+      "source": "Digital catalogues are inherently harmful",
+      "text": "Цифровые каталоги по своей природе вредны",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.2": {
+      "source": "The archive should stop digitizing",
+      "text": "Архив должен прекратить оцифровку",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.audio.translation": {
+      "source": "The article acknowledges that a digital catalogue broadens access to archives. Even so, the author asks whether search results reflect the entire collection.",
+      "text": "В статье признаётся, что цифровой каталог расширяет доступ к архивам. Тем не менее автор задаётся вопросом, отражают ли результаты поиска всю коллекцию.",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.question": {
+      "source": "What makes the objection substantive?",
+      "text": "Что делает возражение существенным?",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.explanation": {
+      "source": "The speaker rejects a reductive account.",
+      "text": "Говорящий отвергает упрощённое описание.",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.0": {
+      "source": "The measure is certain to succeed",
+      "text": "Мера наверняка будет успешной",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.1": {
+      "source": "Small traders may lose supplier access",
+      "text": "Мелкие торговцы могут потерять доступ к поставщикам",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.2": {
+      "source": "The traders dislike all change",
+      "text": "Торговцам не нравятся любые изменения",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.audio.translation": {
+      "source": "The objection to vehicle restrictions is more than resistance to change. Small traders worry suppliers will lose access when loading times move.",
+      "text": "Возражение против ограничений движения транспорта — не просто сопротивление изменениям. Мелкие торговцы опасаются, что поставщики потеряют доступ при переносе времени погрузки и разгрузки.",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.question": {
+      "source": "What tension is highlighted?",
+      "text": "Какое противоречие подчёркивается?",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.explanation": {
+      "source": "Justru contrasts the two indicators.",
+      "text": "Justru противопоставляет два показателя.",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.0": {
+      "source": "Faster closure alongside more repeat complaints",
+      "text": "Более быстрое закрытие наряду с ростом повторных жалоб",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.1": {
+      "source": "Fewer complaints alongside no change",
+      "text": "Меньше жалоб при отсутствии изменений",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.2": {
+      "source": "A complete lack of measurement",
+      "text": "Полное отсутствие измерений",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.audio.translation": {
+      "source": "The dashboard shows complaints closing faster. However, the proportion of users contacting us again for similar issues has actually risen.",
+      "text": "На панели мониторинга жалобы закрываются быстрее. Однако доля пользователей, повторно обращающихся по похожим вопросам, на самом деле выросла.",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.question": {
+      "source": "Which sampling limitation is described?",
+      "text": "Какое ограничение выборки описано?",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.explanation": {
+      "source": "The selection mechanism weakens representativeness.",
+      "text": "Механизм отбора ослабляет репрезентативность.",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.0": {
+      "source": "All users responded equally",
+      "text": "Все пользователи отвечали в равной степени",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.1": {
+      "source": "The survey was randomly allocated",
+      "text": "Участников опроса выбирали случайно",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.2": {
+      "source": "Unsubscribed users were scarcely reached",
+      "text": "Отписавшихся пользователей почти не охватили",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.audio.translation": {
+      "source": "The satisfaction survey was open to anyone with the link. Readers of the newsletter responded frequently, but unsubscribed users were scarcely reached.",
+      "text": "Опрос удовлетворённости был открыт для всех, у кого была ссылка. Читатели рассылки часто отвечали, но до пользователей, отписавшихся от неё, ссылка почти не дошла.",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.question": {
+      "source": "When would cooperation become effective?",
+      "text": "Когда сотрудничество вступит в силу?",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.explanation": {
+      "source": "Mulai berlaku setelah sets the condition.",
+      "text": "Mulai berlaku setelah устанавливает условие.",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.0": {
+      "source": "Only after completion of every task",
+      "text": "Только после завершения каждого задания",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.1": {
+      "source": "After the responsibility division is approved",
+      "text": "После утверждения распределения обязанностей",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.2": {
+      "source": "As soon as the proposal is mentioned",
+      "text": "Как только предложение упомянут",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.audio.translation": {
+      "source": "We welcome the collaboration and can accept the proposed scope in principle. The collaboration begins once the division of responsibilities is approved.",
+      "text": "Мы приветствуем сотрудничество и в принципе готовы принять предложенный объём работ. Сотрудничество начинается после утверждения распределения обязанностей.",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.question": {
+      "source": "What judgment does the report claim about student speech?",
+      "text": "Какое суждение о речи учащихся высказывает отчёт?",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.explanation": {
+      "source": "The reported judgment equates difference with lower quality.",
+      "text": "Изложенное суждение приравнивает различие к более низкому качеству.",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.0": {
+      "source": "Students cannot use multiple registers",
+      "text": "Учащиеся не могут пользоваться разными регистрами",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.1": {
+      "source": "Conversational forms are lower quality because they differ from school writing",
+      "text": "Разговорные формы менее качественны, поскольку отличаются от школьной письменной речи",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.2": {
+      "source": "Conversational forms are always formal",
+      "text": "Разговорные формы всегда официальны",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.audio.translation": {
+      "source": "The report describes students’ conversational variety as lower quality because it differs from the language of school assignments.",
+      "text": "В отчёте разговорную разновидность речи учащихся называют менее качественной, поскольку она отличается от языка школьных работ.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.question": {
+      "source": "Kendati demikian means…",
+      "text": "Kendati demikian означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.explanation": {
+      "source": "It signals a concession and pivot.",
+      "text": "Выражение обозначает уступку и переход к другой мысли.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.0": {
+      "source": "Even so",
+      "text": "Тем не менее",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.1": {
+      "source": "Consequently",
+      "text": "Следовательно",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.2": {
+      "source": "For instance",
+      "text": "Например",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.question": {
+      "source": "Keberatan means…",
+      "text": "Keberatan означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.explanation": {
+      "source": "Keberatan expresses a concern or objection.",
+      "text": "Keberatan выражает обеспокоенность или возражение.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.0": {
+      "source": "Objection",
+      "text": "Возражение",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.1": {
+      "source": "Agreement",
+      "text": "Согласие",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.2": {
+      "source": "Exemption",
+      "text": "Освобождение от требования",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.question": {
+      "source": "Pengaduan ulang means…",
+      "text": "Pengaduan ulang означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.explanation": {
+      "source": "Ulang marks repetition.",
+      "text": "Ulang обозначает повторение.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.0": {
+      "source": "Repeat complaint",
+      "text": "Повторная жалоба",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.1": {
+      "source": "New policy",
+      "text": "Новая политика",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.2": {
+      "source": "First observation",
+      "text": "Первое наблюдение",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.question": {
+      "source": "Tingkat respons means…",
+      "text": "Tingkat respons означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.explanation": {
+      "source": "Tingkat indicates a rate or level.",
+      "text": "Tingkat указывает на показатель или уровень.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.0": {
+      "source": "Response quality guarantee",
+      "text": "Гарантия качества ответа",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.1": {
+      "source": "Response rate",
+      "text": "Доля ответивших",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.2": {
+      "source": "Response length",
+      "text": "Длина ответа",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.question": {
+      "source": "Pada prinsipnya means…",
+      "text": "Pada prinsipnya означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.explanation": {
+      "source": "The phrase qualifies assent.",
+      "text": "Фраза ограничивает согласие.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.0": {
+      "source": "In principle",
+      "text": "В принципе",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.1": {
+      "source": "Without conditions",
+      "text": "Без условий",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.2": {
+      "source": "Retrospectively",
+      "text": "Ретроспективно",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.question": {
+      "source": "“Serta-merta” means…",
+      "text": "«Serta-merta» означает…",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.explanation": {
+      "source": "Tidak serta-merta denies an automatic result.",
+      "text": "Tidak serta-merta отрицает автоматический результат.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.0": {
+      "source": "Immediately or automatically",
+      "text": "Немедленно или автоматически",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.1": {
+      "source": "Exceptionally",
+      "text": "В исключительном порядке",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.2": {
+      "source": "Gradually",
+      "text": "Постепенно",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.question": {
+      "source": "Which construction acknowledges one claim while pivoting to a critique?",
+      "text": "Какая конструкция признаёт одно утверждение, переходя к критике?",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.explanation": {
+      "source": "Kendati demikian marks concession.",
+      "text": "Kendati demikian обозначает уступку.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.option.0": {
+      "source": "Kendati demikian, indikator tersebut belum memadai.",
+      "text": "Kendati demikian, indikator tersebut belum memadai.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-19.option.1": {
+      "source": "Oleh karena itu, semua indikator pasti tepat.",
+      "text": "Oleh karena itu, semua indikator pasti tepat.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-19.option.2": {
+      "source": "Misalnya, tidak ada masalah.",
+      "text": "Misalnya, tidak ada masalah.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-20.question": {
+      "source": "Choose the limitation on an assertion.",
+      "text": "Выберите ограничение утверждения.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-20.explanation": {
+      "source": "Belum tentu restricts generalization.",
+      "text": "Belum tentu ограничивает обобщение.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-20.option.0": {
+      "source": "Temuan itu pasti berlaku di mana pun.",
+      "text": "Temuan itu pasti berlaku di mana pun.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-20.option.1": {
+      "source": "Temuan itu tidak mungkin dievaluasi.",
+      "text": "Temuan itu tidak mungkin dievaluasi.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-20.option.2": {
+      "source": "Temuan itu belum tentu berlaku di semua wilayah.",
+      "text": "Temuan itu belum tentu berlaku di semua wilayah.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-21.question": {
+      "source": "Complete: Persetujuan berlaku ___ syarat tertulis dipenuhi.",
+      "text": "Дополните: Persetujuan berlaku ___ syarat tertulis dipenuhi.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-21.explanation": {
+      "source": "Setelah specifies the effective condition.",
+      "text": "Setelah уточняет условие вступления в силу.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-21.option.0": {
+      "source": "alih-alih",
+      "text": "alih-alih",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-21.option.1": {
+      "source": "setelah",
+      "text": "setelah",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-21.option.2": {
+      "source": "sebaliknya",
+      "text": "sebaliknya",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-22.question": {
+      "source": "Choose an expression of indirect evidence.",
+      "text": "Выберите выражение косвенных доказательств.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-22.explanation": {
+      "source": "Bukan kepastian distinguishes an indicator from proof.",
+      "text": "Bukan kepastian отличает показатель от окончательного доказательства.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-22.option.0": {
+      "source": "Indikator ini membuktikan segala sesuatu.",
+      "text": "Indikator ini membuktikan segala sesuatu.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-22.option.1": {
+      "source": "Indikator ini tanpa makna apa pun.",
+      "text": "Indikator ini tanpa makna apa pun.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-22.option.2": {
+      "source": "Indikator ini memberi petunjuk, bukan kepastian.",
+      "text": "Indikator ini memberi petunjuk, bukan kepastian.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-23.question": {
+      "source": "Complete: Bukan sekadar biaya, ___ juga akses dipertimbangkan.",
+      "text": "Дополните: Bukan sekadar biaya, ___ juga akses dipertimbangkan.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-23.explanation": {
+      "source": "Melainkan redirects or expands the contrast.",
+      "text": "Melainkan перенаправляет или расширяет противопоставление.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-23.option.0": {
+      "source": "sehingga",
+      "text": "sehingga",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-23.option.1": {
+      "source": "melainkan",
+      "text": "melainkan",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-23.option.2": {
+      "source": "sejak",
+      "text": "sejak",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-24.question": {
+      "source": "Choose a formal alternative to a sweeping claim.",
+      "text": "Выберите официальный вариант вместо чрезмерно широкого утверждения.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-24.explanation": {
+      "source": "The first option qualifies scope and context.",
+      "text": "Первый вариант уточняет охват и контекст.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-24.option.0": {
+      "source": "Sebagian temuan perlu dibaca dalam konteks sampelnya.",
+      "text": "Sebagian temuan perlu dibaca dalam konteks sampelnya.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-24.option.1": {
+      "source": "Semua temuan benar tanpa syarat.",
+      "text": "Semua temuan benar tanpa syarat.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C1.grammar-24.option.2": {
+      "source": "Temuan itu pasti menyesatkan.",
+      "text": "Temuan itu pasti menyesatkan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.writing": {
+      "source": "Write 300–400 words analyzing two plausible interpretations of a text or policy. Preserve exceptions and qualifications, then argue for the stronger reading.",
+      "text": "Напишите 300–400 слов, анализируя два правдоподобных прочтения текста или политики. Сохраните исключения и оговорки, затем обоснуйте наиболее убедительное прочтение.",
+      "action": "translate"
+    },
+    "exam.C2.speaking": {
+      "source": "Give a four-minute nuanced analysis of a dispute. Identify implicit premises, explain two readings and propose a principled compromise without erasing disagreement.",
+      "text": "Представьте четырёхминутный нюансированный анализ спора. Выявите неявные предпосылки, объясните два прочтения и предложите принципиальный компромисс, не стирая разногласия.",
+      "action": "translate"
+    },
+    "exam.C2.sample": {
+      "source": "Preserve scope, modality and implicit premises; use evidence to justify interpretation, distinguish literal and pragmatic meaning, and acknowledge limitations.",
+      "text": "Сохраняйте границы охвата, модальность и неявные предпосылки; обосновывайте интерпретацию доказательствами, разделяйте буквальный смысл и прагматический подтекст и признавайте ограничения.",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.question": {
+      "source": "What does the window frame represent?",
+      "text": "Что символизирует оконная рама?",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.explanation": {
+      "source": "The frame symbolizes selection and limits.",
+      "text": "Рама символизирует отбор и ограничения.",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.0": {
+      "source": "Proof that no archive can be useful",
+      "text": "Доказательство того, что ни один архив не может быть полезен",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.1": {
+      "source": "Boundaries shaping what becomes visible",
+      "text": "Границы, формирующие то, что становится видимым",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.2": {
+      "source": "The literal archive building",
+      "text": "Буквальное здание архива",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.question": {
+      "source": "Which interpretation is most defensible?",
+      "text": "Какая интерпретация наиболее обоснована?",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.explanation": {
+      "source": "The metaphor preserves benefit while narrowing the critique.",
+      "text": "Метафора сохраняет преимущество, сужая критику.",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.0": {
+      "source": "Access can improve while representational limits remain",
+      "text": "Доступ может улучшаться, а ограничения репрезентативности сохраняться",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.1": {
+      "source": "Transparency has no benefit",
+      "text": "Прозрачность не приносит пользы",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.2": {
+      "source": "All missing records were deliberately hidden",
+      "text": "Все отсутствующие материалы намеренно скрыты",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.question": {
+      "source": "What relationship is rejected?",
+      "text": "Какая взаимосвязь отвергается?",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.explanation": {
+      "source": "Tidak identik rejects equivalence, not all connection.",
+      "text": "Tidak identik отрицает тождество, а не всякую связь.",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.0": {
+      "source": "Equivalence between technical transparency and representativeness",
+      "text": "Тождество технической прозрачности и репрезентативности",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.1": {
+      "source": "Any relationship between access and archives",
+      "text": "Любая связь между доступом и архивами",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.2": {
+      "source": "The value of metaphor in essays",
+      "text": "Ценность метафоры в эссе",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.question": {
+      "source": "What is the ordinary condition for sharing with researchers?",
+      "text": "Каково обычное условие передачи материалов исследователям?",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.explanation": {
+      "source": "Apabila introduces the standard condition.",
+      "text": "Apabila вводит стандартное условие.",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.0": {
+      "source": "Personal identities must be anonymized",
+      "text": "Личные данные необходимо обезличить",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.1": {
+      "source": "Anyone may receive the files",
+      "text": "Файлы может получить любой",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.2": {
+      "source": "Anonymization is always optional",
+      "text": "Обезличивание всегда необязательно",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.question": {
+      "source": "How narrowly is the exception defined?",
+      "text": "Насколько узко определено исключение?",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.explanation": {
+      "source": "Semata-mata restricts the purpose.",
+      "text": "Semata-mata ограничивает цель.",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.0": {
+      "source": "All later research",
+      "text": "Все последующие исследования",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.1": {
+      "source": "Any convenient administrative purpose",
+      "text": "Любая удобная административная цель",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.2": {
+      "source": "Only internal system recovery",
+      "text": "Только внутреннее восстановление системы",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.question": {
+      "source": "What is the risk of imprecise paraphrase?",
+      "text": "В чём риск неточного перефразирования?",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.explanation": {
+      "source": "The text warns of changing the scope of permission.",
+      "text": "Текст предупреждает об изменении области разрешения.",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.0": {
+      "source": "Expanding a limited exception into broader authority",
+      "text": "Расширение ограниченного исключения до более широких полномочий",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.1": {
+      "source": "Making the text shorter",
+      "text": "Сокращение текста",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.2": {
+      "source": "Replacing Indonesian with English",
+      "text": "Замена индонезийского языка английским",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.question": {
+      "source": "What is the force of the roof-painting metaphor?",
+      "text": "Каков смысл метафоры ремонта крыши покраской стены?",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.explanation": {
+      "source": "Melainkan narrows the criticism toward relevance.",
+      "text": "Melainkan сужает критику до вопроса уместности меры.",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.0": {
+      "source": "It recommends repainting the building",
+      "text": "Она рекомендует перекрасить здание",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.1": {
+      "source": "It questions whether the remedy targets the real problem",
+      "text": "Она ставит под сомнение, направлена ли мера на реальную проблему",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.2": {
+      "source": "It criticizes all team effort",
+      "text": "Она критикует все усилия команды",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.audio.translation": {
+      "source": "The chair likened the extra meeting to fixing a leaking roof by painting the wall. She was not belittling the team’s work but questioning what the remedy targets.",
+      "text": "Председатель сравнила дополнительное совещание с ремонтом протекающей крыши путём покраски стены. Она не преуменьшала работу команды, а ставила под сомнение направленность предложенной меры.",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.question": {
+      "source": "Which observation supports an interpretation of the bowl?",
+      "text": "Какое наблюдение подкрепляет интерпретацию миски?",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.explanation": {
+      "source": "Repeated emptiness and the contrasting event support interpretation.",
+      "text": "Повторяющаяся пустота и контрастное событие подкрепляют интерпретацию.",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.0": {
+      "source": "Nara gives it away to visitors",
+      "text": "Нара отдаёт её посетителям",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.1": {
+      "source": "It remains empty even when guests bring food",
+      "text": "Она остаётся пустой, даже когда гости приносят еду",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.2": {
+      "source": "It is full every night",
+      "text": "Каждый вечер она полна",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.audio.translation": {
+      "source": "In this short story Nara leaves an empty bowl on the table each evening. It is never filled, even when a guest brings food.",
+      "text": "В этом рассказе Нара каждый вечер оставляет на столе пустую миску. Её никогда не наполняют, даже если гость приносит еду.",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.question": {
+      "source": "What limits the exception in the policy?",
+      "text": "Что ограничивает исключение в правилах?",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.explanation": {
+      "source": "Semata-mata narrows purpose.",
+      "text": "Semata-mata сужает цель.",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.0": {
+      "source": "All copies made by anyone",
+      "text": "Все копии, сделанные кем угодно",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.1": {
+      "source": "Any archival use",
+      "text": "Любое архивное использование",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.2": {
+      "source": "Copies made solely for recovery from damage",
+      "text": "Копии, сделанные исключительно для восстановления повреждений",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.audio.translation": {
+      "source": "The archive policy says documents may be copied after written permission is obtained, except copies made solely for recovery from damage.",
+      "text": "Правила архива гласят, что документы разрешено копировать после получения письменного разрешения, за исключением копий, сделанных исключительно для восстановления повреждённых материалов.",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.question": {
+      "source": "What premise is carried by the question about stopping neglect?",
+      "text": "Какую предпосылку содержит вопрос о прекращении игнорирования?",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.explanation": {
+      "source": "Berhenti presupposes a prior activity.",
+      "text": "Berhenti предполагает предшествующее действие.",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.0": {
+      "source": "That the question is a neutral request for a date",
+      "text": "Что вопрос — нейтральный запрос даты",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.1": {
+      "source": "That the committee has been neglecting input",
+      "text": "Что комитет игнорировал мнения",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.2": {
+      "source": "That neglect has been disproved",
+      "text": "Что игнорирование опровергнуто",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.audio.translation": {
+      "source": "In a question session someone asks when the committee will stop ignoring residents’ input. The question carries an assumption not presented as a separate claim.",
+      "text": "Во время сессии вопросов кто-то спрашивает, когда комитет перестанет игнорировать мнение жителей. Вопрос содержит допущение, не сформулированное как отдельное утверждение.",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.question": {
+      "source": "What can “perhaps another time” imply here?",
+      "text": "Что здесь может подразумевать «может быть, в другой раз»?",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.explanation": {
+      "source": "Context produces an indirect refusal.",
+      "text": "Контекст создаёт косвенный отказ.",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.0": {
+      "source": "A request to change the venue immediately",
+      "text": "Просьба немедленно сменить место",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.1": {
+      "source": "A polite refusal rather than a definite commitment",
+      "text": "Вежливый отказ, а не конкретное обязательство",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.2": {
+      "source": "A confirmed appointment",
+      "text": "Подтверждённая встреча",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.audio.translation": {
+      "source": "In an invitation the host says to come anytime. The guest replies “perhaps another time,” then redirects the conversation to family.",
+      "text": "Хозяин приглашает гостя приходить в любое время. Гость отвечает «может быть, в другой раз», затем переводит разговор на семью.",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.question": {
+      "source": "What is the actual conflict?",
+      "text": "В чём действительный конфликт?",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.explanation": {
+      "source": "One side emphasizes access; the other staffing constraints.",
+      "text": "Одна сторона подчёркивает доступность, другая — кадровые ограничения.",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.0": {
+      "source": "Access hours versus available supporting staff",
+      "text": "Часы доступа и наличие сотрудников поддержки",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.1": {
+      "source": "Agreement to close forever",
+      "text": "Согласие закрыться навсегда",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.2": {
+      "source": "Disagreement about the building color",
+      "text": "Разногласие о цвете здания",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.audio.translation": {
+      "source": "One group wants a facility open all day for access, while managers want time limits because support staff are available only at certain hours.",
+      "text": "Одна группа хочет открыть учреждение на весь день для обеспечения доступа, администрация хочет ограничить время, поскольку сотрудники поддержки доступны только в определённые часы.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.question": {
+      "source": "Pangkal persoalan means…",
+      "text": "Pangkal persoalan означает…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.explanation": {
+      "source": "Pangkal refers to the underlying origin.",
+      "text": "Pangkal относится к первоисточнику проблемы.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.0": {
+      "source": "A temporary exception",
+      "text": "Временное исключение",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.1": {
+      "source": "Root of the problem",
+      "text": "Корень проблемы",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.2": {
+      "source": "A cosmetic result",
+      "text": "Косметический результат",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.question": {
+      "source": "Pembacaan in literary discussion means…",
+      "text": "Pembacaan в литературной дискуссии означает…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.explanation": {
+      "source": "The term describes an interpretation.",
+      "text": "Термин описывает интерпретацию.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.0": {
+      "source": "An inventory total",
+      "text": "Итог инвентаризации",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.1": {
+      "source": "Interpretive reading",
+      "text": "Интерпретационное прочтение",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.2": {
+      "source": "The physical book cover",
+      "text": "Физическая обложка книги",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.question": {
+      "source": "Cakupan means…",
+      "text": "Cakupan означает…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.explanation": {
+      "source": "Cakupan defines the extent of something.",
+      "text": "Cakupan определяет границы чего-либо.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.0": {
+      "source": "Scope",
+      "text": "Область охвата",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.1": {
+      "source": "Approval",
+      "text": "Одобрение",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.2": {
+      "source": "An irrelevant detail",
+      "text": "Несвязанная деталь",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.question": {
+      "source": "Anggapan tersembunyi means…",
+      "text": "Anggapan tersembunyi означает…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.explanation": {
+      "source": "It refers to an unstated premise.",
+      "text": "Выражение относится к неявной предпосылке.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.0": {
+      "source": "Implicit assumption",
+      "text": "Неявное допущение",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.1": {
+      "source": "Explicit numerical result",
+      "text": "Явно указанный числовой результат",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.2": {
+      "source": "Proven conclusion",
+      "text": "Доказанный вывод",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.question": {
+      "source": "Penolakan halus refers to…",
+      "text": "Penolakan halus относится к…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.explanation": {
+      "source": "Halus describes its indirect or gentle delivery.",
+      "text": "Halus описывает косвенную или мягкую форму выражения.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.0": {
+      "source": "A literal guarantee",
+      "text": "Буквальной гарантии",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.1": {
+      "source": "Tactful refusal",
+      "text": "Тактичному отказу",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.2": {
+      "source": "Formal approval",
+      "text": "Официальному одобрению",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.question": {
+      "source": "Semata-mata means…",
+      "text": "Semata-mata означает…",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.explanation": {
+      "source": "It strictly limits the relevant purpose.",
+      "text": "Выражение строго ограничивает соответствующую цель.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.0": {
+      "source": "Usually",
+      "text": "Обычно",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.1": {
+      "source": "Incidentally",
+      "text": "Попутно",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.2": {
+      "source": "Solely",
+      "text": "Исключительно",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.question": {
+      "source": "Which reformulation preserves a restricted exception?",
+      "text": "Какая переформулировка сохраняет ограниченное исключение?",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.explanation": {
+      "source": "Hanya preserves the restrictive scope.",
+      "text": "Hanya сохраняет ограничительный охват.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.option.0": {
+      "source": "Pemulihan sistem tidak pernah dibolehkan.",
+      "text": "Pemulihan sistem tidak pernah dibolehkan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-19.option.1": {
+      "source": "Pengecualian berlaku hanya untuk pemulihan sistem.",
+      "text": "Pengecualian berlaku hanya untuk pemulihan sistem.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-19.option.2": {
+      "source": "Pengecualian berlaku untuk semua tujuan.",
+      "text": "Pengecualian berlaku untuk semua tujuan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-20.question": {
+      "source": "Complete: Ia tidak menolak tujuannya, ___ cara mencapainya.",
+      "text": "Дополните: Ia tidak menolak tujuannya, ___ cara mencapainya.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-20.explanation": {
+      "source": "Melainkan redirects the criticism.",
+      "text": "Melainkan перенаправляет критику.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-20.option.0": {
+      "source": "karena menjamin",
+      "text": "karena menjamin",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-20.option.1": {
+      "source": "sehingga menyetujui",
+      "text": "sehingga menyetujui",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-20.option.2": {
+      "source": "melainkan mempertanyakan",
+      "text": "melainkan mempertanyakan",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-21.question": {
+      "source": "Which sentence separates a question’s presupposition from proof?",
+      "text": "Какое предложение отделяет пресуппозицию вопроса от доказательства?",
+      "action": "translate"
+    },
+    "exam.C2.grammar-21.explanation": {
+      "source": "An assumption is not automatically evidence.",
+      "text": "Допущение не является автоматически доказательством.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-21.option.0": {
+      "source": "Pertanyaan itu membuktikan pengabaian.",
+      "text": "Pertanyaan itu membuktikan pengabaian.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-21.option.1": {
+      "source": "Pertanyaan itu tidak membawa anggapan apa pun.",
+      "text": "Pertanyaan itu tidak membawa anggapan apa pun.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-21.option.2": {
+      "source": "Pertanyaan itu mengandaikan pengabaian; hal itu belum terbukti.",
+      "text": "Pertanyaan itu mengandaikan pengabaian; hal itu belum terbukti.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-22.question": {
+      "source": "Choose the best qualified interpretive claim.",
+      "text": "Выберите лучшее интерпретационное утверждение с оговорками.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-22.explanation": {
+      "source": "Dapat dibaca and the evidence preserve interpretive openness.",
+      "text": "Dapat dibaca и доказательства сохраняют открытость интерпретации.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-22.option.0": {
+      "source": "Motif itu pasti hanya berarti satu hal.",
+      "text": "Motif itu pasti hanya berarti satu hal.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-22.option.1": {
+      "source": "Motif itu tidak mungkin bermakna.",
+      "text": "Motif itu tidak mungkin bermakna.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-22.option.2": {
+      "source": "Motif itu dapat dibaca sebagai lambang kehilangan, mengingat kemunculannya berulang.",
+      "text": "Motif itu dapat dibaca sebagai lambang kehilangan, mengingat kemunculannya berulang.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-23.question": {
+      "source": "Which phrase signals indirect disagreement without overstating it?",
+      "text": "Какая фраза выражает косвенное несогласие, не преувеличивая его?",
+      "action": "translate"
+    },
+    "exam.C2.grammar-23.explanation": {
+      "source": "Barangkali introduces a tactful qualified suggestion.",
+      "text": "Barangkali вводит тактичное предложение с оговоркой.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-23.option.0": {
+      "source": "Saya memahami tujuannya; barangkali penerapannya perlu ditinjau.",
+      "text": "Saya memahami tujuannya; barangkali penerapannya perlu ditinjau.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-23.option.1": {
+      "source": "Tujuannya pasti salah total.",
+      "text": "Tujuannya pasti salah total.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-23.option.2": {
+      "source": "Saya setuju tanpa keberatan apa pun.",
+      "text": "Saya setuju tanpa keberatan apa pun.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-24.question": {
+      "source": "Choose the logical distinction.",
+      "text": "Выберите логическое разграничение.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-24.explanation": {
+      "source": "Tidak dengan sendirinya denies automatic entailment.",
+      "text": "Tidak dengan sendirinya отрицает автоматическое следствие.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-24.option.0": {
+      "source": "Keterbukaan selalu sama dengan keterwakilan.",
+      "text": "Keterbukaan selalu sama dengan keterwakilan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-24.option.1": {
+      "source": "Keterbukaan menghapus semua masalah.",
+      "text": "Keterbukaan menghapus semua masalah.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "exam.C2.grammar-24.option.2": {
+      "source": "Keterbukaan memperluas akses, tetapi tidak dengan sendirinya menjamin keterwakilan.",
+      "text": "Keterbukaan memperluas akses, tetapi tidak dengan sendirinya menjamin keterwakilan.",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "skill.reading": {
+      "source": "Reading",
+      "text": "Чтение",
+      "action": "translate"
+    },
+    "skill.listening": {
+      "source": "Listening",
+      "text": "Аудирование",
+      "action": "translate"
+    },
+    "skill.vocabulary": {
+      "source": "Vocabulary",
+      "text": "Лексика",
+      "action": "translate"
+    },
+    "skill.grammar": {
+      "source": "Grammar",
+      "text": "Грамматика",
+      "action": "translate"
+    },
+    "writingRubric.0": {
+      "source": "Responds to the complete task",
+      "text": "Полностью отвечает на задание",
+      "action": "translate"
+    },
+    "writingRubric.1": {
+      "source": "Ideas are clearly organised",
+      "text": "Мысли ясно структурированы",
+      "action": "translate"
+    },
+    "writingRubric.2": {
+      "source": "Appropriate vocabulary and register",
+      "text": "Уместная лексика и регистр",
+      "action": "translate"
+    },
+    "writingRubric.3": {
+      "source": "Grammar and spelling support meaning",
+      "text": "Грамматика и орфография помогают передать смысл",
+      "action": "translate"
+    },
+    "speakingRubric.0": {
+      "source": "Covers every required point",
+      "text": "Охватывает все требуемые пункты",
+      "action": "translate"
+    },
+    "speakingRubric.1": {
+      "source": "Ideas connect clearly",
+      "text": "Мысли связаны ясно",
+      "action": "translate"
+    },
+    "speakingRubric.2": {
+      "source": "Pronunciation is understandable",
+      "text": "Произношение понятно",
+      "action": "translate"
+    },
+    "speakingRubric.3": {
+      "source": "Vocabulary and grammar support meaning",
+      "text": "Лексика и грамматика помогают передать смысл",
+      "action": "translate"
+    },
+    "category.basics.title": {
+      "source": "Indonesia 101",
+      "text": "Знакомство с Индонезией",
+      "action": "translate"
+    },
+    "category.basics.description": {
+      "source": "The essentials: identity, language and everyday life.",
+      "text": "Основы: идентичность, язык и повседневная жизнь.",
+      "action": "translate"
+    },
+    "category.languages.title": {
+      "source": "Languages of Indonesia",
+      "text": "Языки Индонезии",
+      "action": "translate"
+    },
+    "category.languages.description": {
+      "source": "Bahasa Indonesia, regional languages and poetry.",
+      "text": "Индонезийский язык, региональные языки и поэзия.",
+      "action": "translate"
+    },
+    "category.geography.title": {
+      "source": "Geography & Regions",
+      "text": "География и регионы",
+      "action": "translate"
+    },
+    "category.geography.description": {
+      "source": "Islands, regions and time zones.",
+      "text": "Острова, регионы и часовые пояса.",
+      "action": "translate"
+    },
+    "category.history.title": {
+      "source": "History of Indonesia",
+      "text": "История Индонезии",
+      "action": "translate"
+    },
+    "category.history.description": {
+      "source": "From historic monuments to independence.",
+      "text": "От исторических памятников до независимости.",
+      "action": "translate"
+    },
+    "category.culture.title": {
+      "source": "Culture & Traditions",
+      "text": "Культура и традиции",
+      "action": "translate"
+    },
+    "category.culture.description": {
+      "source": "Local traditions and shared values.",
+      "text": "Местные традиции и общие ценности.",
+      "action": "translate"
+    },
+    "category.food.title": {
+      "source": "Indonesian Cuisine",
+      "text": "Индонезийская кухня",
+      "action": "translate"
+    },
+    "category.food.description": {
+      "source": "Regional flavors and everyday meals.",
+      "text": "Региональные вкусы и повседневные блюда.",
+      "action": "translate"
+    },
+    "category.etiquette.title": {
+      "source": "Etiquette & Daily Life",
+      "text": "Этикет и повседневная жизнь",
+      "action": "translate"
+    },
+    "category.etiquette.description": {
+      "source": "Communicate with care and respect.",
+      "text": "Общайтесь внимательно и уважительно.",
+      "action": "translate"
+    },
+    "category.travel.title": {
+      "source": "Travel & Destinations",
+      "text": "Путешествия и достопримечательности",
+      "action": "translate"
+    },
+    "category.travel.description": {
+      "source": "Heritage sites, nature and visiting responsibly.",
+      "text": "Объекты наследия, природа и ответственное посещение.",
+      "action": "translate"
+    },
+    "category.arts.title": {
+      "source": "Arts & Entertainment",
+      "text": "Искусство и развлечения",
+      "action": "translate"
+    },
+    "category.arts.description": {
+      "source": "Textiles, music and storytelling.",
+      "text": "Текстиль, музыка и рассказывание историй.",
+      "action": "translate"
+    },
+    "category.facts.title": {
+      "source": "Interesting Facts",
+      "text": "Интересные факты",
+      "action": "translate"
+    },
+    "category.facts.description": {
+      "source": "Small discoveries about a diverse country.",
+      "text": "Небольшие открытия о разнообразной стране.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.title": {
+      "source": "Indonesia at a glance",
+      "text": "Кратко об Индонезии",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.summary": {
+      "source": "Meet the country behind the language.",
+      "text": "Познакомьтесь со страной, стоящей за языком.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.fact": {
+      "source": "Indonesia’s national motto celebrates unity while recognizing differences.",
+      "text": "Национальный девиз Индонезии прославляет единство и признаёт различия.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.0": {
+      "source": "Indonesia is a Southeast Asian archipelago lying between the Indian Ocean and the Pacific Ocean. Its many islands connect communities through trade, migration and shared public institutions.",
+      "text": "Индонезия — архипелаг в Юго-Восточной Азии между Индийским и Тихим океанами. Множество её островов связывает сообщества посредством торговли, миграции и общих государственных институтов.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.1": {
+      "source": "The national flag is red above white, and the currency is the rupiah. Bahasa Indonesia is the common national language. The motto on the Garuda emblem, Bhinneka Tunggal Ika, invites people to see diversity as part of a shared identity.",
+      "text": "Национальный флаг состоит из красной верхней и белой нижней полос, а валюта — рупия. Индонезийский язык (Bahasa Indonesia) — общий национальный язык. Девиз на гербе Гаруда, Bhinneka Tunggal Ika, призывает воспринимать разнообразие как часть общей идентичности.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.paragraph.2": {
+      "source": "There is no single Indonesian way of life. Food, home languages, clothing and customs can change considerably between places. Approach each new community with curiosity rather than assumptions.",
+      "text": "Единого индонезийского образа жизни не существует. Еда, семейные языки, одежда и обычаи могут сильно различаться в разных местах. Подходите к каждому новому сообществу с любознательностью, а не с предубеждениями.",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.0": {
+      "source": "country",
+      "text": "страна",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.1": {
+      "source": "flag",
+      "text": "флаг",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.2": {
+      "source": "island",
+      "text": "остров",
+      "action": "translate"
+    },
+    "article.country-at-a-glance.word.3": {
+      "source": "Indonesian currency",
+      "text": "индонезийская валюта",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.title": {
+      "source": "One language, many voices",
+      "text": "Один язык, множество голосов",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.summary": {
+      "source": "How Indonesian connects multilingual communities.",
+      "text": "Как индонезийский язык объединяет многоязычные сообщества.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.fact": {
+      "source": "Many Indonesians switch languages depending on who they are speaking to.",
+      "text": "Многие индонезийцы переключаются между языками в зависимости от собеседника.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.0": {
+      "source": "Bahasa Indonesia is the national and official language used in schools, government and much of the media. It enables communication between people who may have grown up speaking different languages.",
+      "text": "Индонезийский язык (Bahasa Indonesia) — национальный и официальный язык, используемый в школах, органах власти и значительной части СМИ. Он позволяет общаться людям, выросшим с разными языками.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.1": {
+      "source": "Indonesian is not the only language spoken in Indonesia. Many families also use regional languages such as Javanese or Sundanese. A person may speak a regional language at home and Indonesian with classmates or colleagues.",
+      "text": "Индонезийский — не единственный язык в Индонезии. Многие семьи также пользуются региональными языками, например яванским или сунданским. Человек может говорить дома на региональном языке, а с одноклассниками или коллегами — на индонезийском.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.paragraph.2": {
+      "source": "As a learner, use the Indonesian you know and listen to how people respond. Ask what a local word means instead of assuming that every unfamiliar expression is standard Indonesian.",
+      "text": "Изучая язык, используйте знакомые индонезийские слова и прислушивайтесь к ответам людей. Спрашивайте о значении местного слова, а не предполагайте, что каждое незнакомое выражение относится к стандартному индонезийскому.",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.0": {
+      "source": "language",
+      "text": "язык",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.1": {
+      "source": "regional language",
+      "text": "региональный язык",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.2": {
+      "source": "to speak",
+      "text": "говорить",
+      "action": "translate"
+    },
+    "article.one-language-many-voices.word.3": {
+      "source": "meaning",
+      "text": "значение",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.title": {
+      "source": "Money and everyday essentials",
+      "text": "Деньги и повседневные основы",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.summary": {
+      "source": "Recognize prices and everyday signs.",
+      "text": "Научитесь распознавать цены и повседневные вывески.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.fact": {
+      "source": "Rp is the usual symbol for the Indonesian rupiah.",
+      "text": "Rp — обычное обозначение индонезийской рупии.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.0": {
+      "source": "Prices in Indonesia use rupiah (Rp, or IDR internationally). A written price such as Rp10.000 uses a dot to separate thousands. It means ten thousand rupiah, not ten rupiah.",
+      "text": "Цены в Индонезии указывают в рупиях (Rp, а в международном обозначении IDR). В цене Rp10.000 точка разделяет тысячи. Это десять тысяч рупий, а не десять.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.1": {
+      "source": "In everyday situations, notice signs such as masuk (entrance), keluar (exit), buka (open) and tutup (closed). They are useful outside a classroom.",
+      "text": "В повседневных ситуациях обращайте внимание на надписи masuk (вход), keluar (выход), buka (открыто) и tutup (закрыто). Они пригодятся за пределами урока.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.paragraph.2": {
+      "source": "Payment methods vary by shop and location. Ask whether a seller accepts your preferred method. For actual exchange rates, check a current source; a printed language example is not a currency conversion.",
+      "text": "Способы оплаты различаются в зависимости от магазина и места. Спросите, принимает ли продавец предпочтительный для вас способ оплаты. Для актуального обменного курса обратитесь к действующему источнику; пример из учебного материала не является расчётом обмена валют.",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.0": {
+      "source": "price",
+      "text": "цена",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.1": {
+      "source": "enter",
+      "text": "входить",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.2": {
+      "source": "exit",
+      "text": "выходить",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.3": {
+      "source": "open",
+      "text": "открыто",
+      "action": "translate"
+    },
+    "article.money-and-everyday-essentials.word.4": {
+      "source": "closed",
+      "text": "закрыто",
+      "action": "translate"
+    },
+    "article.islands-and-regions.title": {
+      "source": "An archipelago of regions",
+      "text": "Архипелаг регионов",
+      "action": "translate"
+    },
+    "article.islands-and-regions.summary": {
+      "source": "Look beyond a single island.",
+      "text": "Познакомьтесь не только с одним островом.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.fact": {
+      "source": "Kalimantan refers to the Indonesian part of the island of Borneo.",
+      "text": "Калимантан — индонезийская часть острова Борнео.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.0": {
+      "source": "Thousands of islands make up Indonesia. Sumatra lies to the west of Java, while Kalimantan is the Indonesian part of Borneo. Sulawesi has a distinctive shape with long peninsulas.",
+      "text": "Индонезия состоит из тысяч островов. Суматра лежит к западу от Явы, а Калимантан — индонезийская часть Борнео. Сулавеси отличается характерной формой с вытянутыми полуостровами.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.1": {
+      "source": "Bali and the Nusa Tenggara islands lie east of Java. Farther east are the Maluku islands and the Indonesian provinces on and around western New Guinea. Each region contains varied landscapes, languages and communities.",
+      "text": "Бали и острова Нуса-Тенгара лежат к востоку от Явы. Ещё восточнее находятся Молуккские острова и индонезийские провинции на западе Новой Гвинеи и вокруг неё. Каждый регион отличается разнообразием ландшафтов, языков и сообществ.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.paragraph.2": {
+      "source": "The sea connects as well as separates islands. In Indonesian, pulau is an island, laut is a sea and selat is a strait. These words are useful when reading maps or travel descriptions.",
+      "text": "Море одновременно соединяет и разделяет острова. В индонезийском языке pulau — остров, laut — море, а selat — пролив. Эти слова полезны при чтении карт или описаний путешествий.",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.0": {
+      "source": "island",
+      "text": "остров",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.1": {
+      "source": "sea",
+      "text": "море",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.2": {
+      "source": "strait",
+      "text": "пролив",
+      "action": "translate"
+    },
+    "article.islands-and-regions.word.3": {
+      "source": "archipelago",
+      "text": "архипелаг",
+      "action": "translate"
+    },
+    "article.three-time-zones.title": {
+      "source": "Three time zones",
+      "text": "Три часовых пояса",
+      "action": "translate"
+    },
+    "article.three-time-zones.summary": {
+      "source": "Understand WIB, WITA and WIT.",
+      "text": "Разберитесь в WIB, WITA и WIT.",
+      "action": "translate"
+    },
+    "article.three-time-zones.fact": {
+      "source": "There is a two-hour difference between WIB and WIT.",
+      "text": "Между WIB и WIT разница в два часа.",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.0": {
+      "source": "Indonesia is spread wide enough to use three time zones: Waktu Indonesia Barat (WIB, UTC+7), Waktu Indonesia Tengah (WITA, UTC+8) and Waktu Indonesia Timur (WIT, UTC+9).",
+      "text": "Индонезия настолько протяжённая, что использует три часовых пояса: Waktu Indonesia Barat (WIB, UTC+7), Waktu Indonesia Tengah (WITA, UTC+8) и Waktu Indonesia Timur (WIT, UTC+9).",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.1": {
+      "source": "Jakarta and much of western Indonesia use WIB; Bali uses WITA; Papua uses WIT. When it is noon in Jakarta, it is 1 p.m. in Bali and 2 p.m. in Papua.",
+      "text": "Джакарта и значительная часть западной Индонезии используют WIB; Бали — WITA; Папуа — WIT. Когда в Джакарте полдень, на Бали 13:00, а в Папуа 14:00.",
+      "action": "translate"
+    },
+    "article.three-time-zones.paragraph.2": {
+      "source": "When arranging a call or a trip, confirm which local time is meant. The phrase jam berapa? asks what time it is or what time an event happens.",
+      "text": "Организуя звонок или поездку, уточняйте, какое местное время имеется в виду. Вопрос jam berapa? означает «который час?» или «во сколько состоится мероприятие?».",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.0": {
+      "source": "time",
+      "text": "время",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.1": {
+      "source": "west",
+      "text": "запад",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.2": {
+      "source": "central",
+      "text": "центральный",
+      "action": "translate"
+    },
+    "article.three-time-zones.word.3": {
+      "source": "east",
+      "text": "восток",
+      "action": "translate"
+    },
+    "article.proclamation.title": {
+      "source": "The road to independence",
+      "text": "Путь к независимости",
+      "action": "translate"
+    },
+    "article.proclamation.summary": {
+      "source": "Why 17 August matters.",
+      "text": "Почему важно 17 августа.",
+      "action": "translate"
+    },
+    "article.proclamation.fact": {
+      "source": "Indonesian Independence Day falls on 17 August.",
+      "text": "День независимости Индонезии отмечают 17 августа.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.0": {
+      "source": "The modern Indonesian republic emerged after a long period of colonial rule and a struggle for self-determination. During the Second World War, Japan occupied the Dutch East Indies.",
+      "text": "Современная Индонезийская Республика возникла после длительного периода колониального правления и борьбы за самоопределение. Во время Второй мировой войны Япония оккупировала Нидерландскую Ост-Индию.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.1": {
+      "source": "On 17 August 1945, Sukarno and Mohammad Hatta proclaimed Indonesia independent. The declaration became a defining moment in the creation of the republic; the struggle for international recognition continued afterward.",
+      "text": "17 августа 1945 года Сукарно и Мохаммад Хатта провозгласили независимость Индонезии. Декларация стала определяющим моментом создания республики; борьба за международное признание продолжалась и после этого.",
+      "action": "translate"
+    },
+    "article.proclamation.paragraph.2": {
+      "source": "Today, the date is celebrated as Independence Day. Communities may hold flag ceremonies and neighborhood games. The word merdeka expresses freedom or independence.",
+      "text": "Сегодня эту дату отмечают как День независимости. Сообщества могут проводить церемонии поднятия флага и игры для жителей района. Слово merdeka выражает свободу или независимость.",
+      "action": "translate"
+    },
+    "article.proclamation.word.0": {
+      "source": "independent",
+      "text": "независимый",
+      "action": "translate"
+    },
+    "article.proclamation.word.1": {
+      "source": "independence",
+      "text": "независимость",
+      "action": "translate"
+    },
+    "article.proclamation.word.2": {
+      "source": "ceremony",
+      "text": "церемония",
+      "action": "translate"
+    },
+    "article.proclamation.word.3": {
+      "source": "history",
+      "text": "история",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.title": {
+      "source": "Stories carved in stone",
+      "text": "Истории, высеченные в камне",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.summary": {
+      "source": "Two historic monuments on Java.",
+      "text": "Два исторических памятника на Яве.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.fact": {
+      "source": "Both Borobudur and Prambanan became UNESCO World Heritage properties in 1991.",
+      "text": "И Боробудур, и Прамбанан стали объектами Всемирного наследия ЮНЕСКО в 1991 году.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.0": {
+      "source": "Borobudur and Prambanan are major monuments of Java’s historical religious and artistic life. Borobudur is a Buddhist monument whose construction dates to the eighth and ninth centuries.",
+      "text": "Боробудур и Прамбанан — крупные памятники исторической религиозной и художественной жизни Явы. Боробудур — буддийский памятник, строительство которого относится к VIII–IX векам.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.1": {
+      "source": "Prambanan is a Hindu temple complex associated particularly with Shiva. Reliefs, towers and carefully arranged structures show the achievements of earlier societies in Java.",
+      "text": "Прамбанан — индуистский храмовый комплекс, связанный прежде всего с Шивой. Барельефы, башни и тщательно расположенные сооружения демонстрируют достижения прежних обществ Явы.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.paragraph.2": {
+      "source": "These places help visitors see Indonesia as a country whose history reaches far beyond the modern republic. Both are internationally recognized heritage sites.",
+      "text": "Эти места помогают посетителям увидеть, что история Индонезии выходит далеко за пределы существования современной республики. Оба памятника являются международно признанными объектами наследия.",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.0": {
+      "source": "temple monument",
+      "text": "храмовый памятник",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.1": {
+      "source": "stone",
+      "text": "камень",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.2": {
+      "source": "history",
+      "text": "история",
+      "action": "translate"
+    },
+    "article.temples-and-the-past.word.3": {
+      "source": "heritage",
+      "text": "наследие",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.title": {
+      "source": "Living with diversity",
+      "text": "Жизнь в разнообразии",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.summary": {
+      "source": "A shared identity with many local practices.",
+      "text": "Общая идентичность и множество местных практик.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.fact": {
+      "source": "Gotong royong describes cooperative community work.",
+      "text": "Gotong royong обозначает взаимопомощь в рамках сообщества.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.0": {
+      "source": "Indonesia’s motto, Bhinneka Tunggal Ika, emphasizes belonging across differences. Many communities have distinctive local languages, ceremonies, clothing and social practices.",
+      "text": "Девиз Индонезии, Bhinneka Tunggal Ika, подчёркивает общность вопреки различиям. Многие сообщества обладают отличительными местными языками, церемониями, одеждой и социальными практиками.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.1": {
+      "source": "Gotong royong is a useful expression for working together to help a community. It can describe neighbors cleaning a shared space or people collaborating on a local event.",
+      "text": "Gotong royong — полезное выражение для совместного труда на благо сообщества. Оно может описывать, как соседи убирают общее пространство или жители сообща организуют местное мероприятие.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.paragraph.2": {
+      "source": "Not everyone observes the same traditions. When you visit, ask about the particular setting and follow the guidance of the people who host you.",
+      "text": "Не все соблюдают одни и те же традиции. Во время посещения уточняйте правила конкретной обстановки и следуйте рекомендациям принимающих вас людей.",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.0": {
+      "source": "mutual help",
+      "text": "взаимопомощь",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.1": {
+      "source": "local custom",
+      "text": "местный обычай",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.2": {
+      "source": "community",
+      "text": "сообщество",
+      "action": "translate"
+    },
+    "article.unity-in-diversity.word.3": {
+      "source": "different",
+      "text": "разный",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.title": {
+      "source": "Nyepi and local celebrations",
+      "text": "Ньепи и местные праздники",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.summary": {
+      "source": "Understand one of Bali’s important traditions.",
+      "text": "Познакомьтесь с одной из важных традиций Бали.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.fact": {
+      "source": "Balinese Hindu communities welcome their New Year with a period of quiet reflection.",
+      "text": "Балийские индуисты встречают Новый год периодом тишины и размышлений.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.0": {
+      "source": "Nyepi is the Balinese Hindu New Year and is associated with silence and reflection. It is very different from a festive countdown with fireworks.",
+      "text": "Ньепи — балийский индуистский Новый год, связанный с тишиной и размышлениями. Он совсем не похож на праздничный обратный отсчёт с фейерверками.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.1": {
+      "source": "On Nyepi, people in Bali observe restrictions on normal public activity. If visiting the island around the holiday, consult local guidance and your accommodation about arrangements.",
+      "text": "Во время Ньепи жители Бали соблюдают ограничения обычной общественной деятельности. Если посещаете остров в период праздника, ознакомьтесь с местными рекомендациями и уточните порядок действий в месте проживания.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.paragraph.2": {
+      "source": "Religious and cultural holidays across Indonesia reflect local traditions and different faiths. Learn the meaning of an occasion before joining or taking photographs.",
+      "text": "Религиозные и культурные праздники в разных частях Индонезии отражают местные традиции и разные верования. Узнайте смысл события, прежде чем участвовать в нём или фотографировать.",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.0": {
+      "source": "religious holiday",
+      "text": "религиозный праздник",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.1": {
+      "source": "quiet",
+      "text": "тихий",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.2": {
+      "source": "tradition",
+      "text": "традиция",
+      "action": "translate"
+    },
+    "article.nyepi-and-celebrations.word.3": {
+      "source": "to respect",
+      "text": "уважать",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.title": {
+      "source": "Rendang and Minangkabau food",
+      "text": "Ренданг и кухня минангкабау",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.summary": {
+      "source": "Discover the flavors of West Sumatra.",
+      "text": "Откройте для себя вкусы Западной Суматры.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.fact": {
+      "source": "Rendang is closely associated with the Minangkabau culinary tradition.",
+      "text": "Ренданг тесно связан с кулинарной традицией минангкабау.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.0": {
+      "source": "Rendang is associated with Minangkabau cooking from West Sumatra. Meat is traditionally simmered with coconut milk and spices until it takes on the rich flavor of the seasoning.",
+      "text": "Ренданг связан с кухней минангкабау из Западной Суматры. Традиционно мясо долго тушат с кокосовым молоком и специями, пока оно не впитает насыщенный вкус приправ.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.1": {
+      "source": "Minangkabau restaurants are familiar far beyond their home region. They offer a variety of dishes that can include vegetables, fish and different preparations of meat.",
+      "text": "Рестораны кухни минангкабау известны далеко за пределами родного региона. Они предлагают разнообразные блюда, среди которых овощи, рыба и мясо, приготовленное разными способами.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.paragraph.2": {
+      "source": "When ordering, ask about ingredients and the level of chili. The same dish may have different recipes, so do not infer ingredients from a dish name alone.",
+      "text": "При заказе спрашивайте об ингредиентах и количестве острого перца. Одно блюдо может готовиться по разным рецептам, поэтому не делайте выводов об ингредиентах только по названию.",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.0": {
+      "source": "coconut milk",
+      "text": "кокосовое молоко",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.1": {
+      "source": "spice",
+      "text": "специя",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.2": {
+      "source": "meat",
+      "text": "мясо",
+      "action": "translate"
+    },
+    "article.rendang-and-padang.word.3": {
+      "source": "spicy",
+      "text": "острый",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.title": {
+      "source": "Everyday meals and street food",
+      "text": "Повседневная еда и уличная кухня",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.summary": {
+      "source": "Recognize common dish names.",
+      "text": "Научитесь узнавать названия распространённых блюд.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.fact": {
+      "source": "Soto is not one fixed recipe: different regions have their own styles.",
+      "text": "Сото — не один неизменный рецепт: в разных регионах свои варианты.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.0": {
+      "source": "Nasi goreng is fried rice, usually seasoned and served with additions chosen by the cook. Sate refers to skewered food; sauces and ingredients vary from place to place.",
+      "text": "Nasi goreng — жареный рис, обычно с приправами и добавками по выбору повара. Sate обозначает блюда на шпажках; соусы и ингредиенты различаются от места к месту.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.1": {
+      "source": "Gado-gado combines vegetables with a peanut-based dressing. Soto refers to a family of soups with distinctive regional styles.",
+      "text": "Gado-gado сочетает овощи с заправкой на основе арахиса. Soto обозначает целое семейство супов с характерными региональными особенностями.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.paragraph.2": {
+      "source": "A warung is a small local shop or eatery. Try using the phrase Saya mau pesan… (I would like to order…). Ask about allergens or dietary requirements explicitly rather than relying on a general translation.",
+      "text": "Warung — небольшой местный магазин или закусочная. Попробуйте фразу Saya mau pesan… (Я хотел бы заказать…). Спрашивайте об аллергенах или диетических требованиях прямо, а не полагайтесь на общий перевод.",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.0": {
+      "source": "cooked rice",
+      "text": "варёный рис",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.1": {
+      "source": "fried",
+      "text": "жареный",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.2": {
+      "source": "small shop or eatery",
+      "text": "небольшой магазин или закусочная",
+      "action": "translate"
+    },
+    "article.rice-and-street-food.word.3": {
+      "source": "to order",
+      "text": "заказывать",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.title": {
+      "source": "Greetings and respectful address",
+      "text": "Приветствия и уважительные обращения",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.summary": {
+      "source": "Choose words for the relationship.",
+      "text": "Выбирайте слова в соответствии с отношениями.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.fact": {
+      "source": "Pak and Bu are useful respectful forms of address, not only family words.",
+      "text": "Pak и Bu — полезные уважительные формы обращения, а не только слова родства.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.0": {
+      "source": "Selamat pagi is a morning greeting. Permisi is helpful when passing someone or getting their attention. Saying terima kasih makes a simple transaction feel more considerate.",
+      "text": "Selamat pagi — утреннее приветствие. Permisi пригодится, когда нужно пройти мимо кого-то или привлечь внимание. Слова terima kasih делают простую сделку более внимательной к собеседнику.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.1": {
+      "source": "Pak (from Bapak) and Bu (from Ibu) are polite forms of address often used for adults. Kak can be used in some familiar service or social situations. Names and forms of address depend on the relationship.",
+      "text": "Pak (от Bapak) и Bu (от Ibu) — вежливые формы обращения, часто употребляемые по отношению к взрослым. Kak может использоваться в некоторых непринуждённых социальных ситуациях и при обслуживании. Имена и обращения зависят от отношений.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.paragraph.2": {
+      "source": "When uncertain, begin with a polite form and let the other person guide you. A friendly tone and respectful distance matter as much as the exact expression.",
+      "text": "Если сомневаетесь, начните с вежливой формы и следуйте предпочтению собеседника. Доброжелательный тон и уважительная дистанция не менее важны, чем точное выражение.",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.0": {
+      "source": "excuse me",
+      "text": "извините / разрешите",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.1": {
+      "source": "thank you",
+      "text": "спасибо",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.2": {
+      "source": "Mr / respectful address",
+      "text": "господин / уважительное обращение",
+      "action": "translate"
+    },
+    "article.greeting-with-respect.word.3": {
+      "source": "Ms / respectful address",
+      "text": "госпожа / уважительное обращение",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.title": {
+      "source": "Being a considerate guest",
+      "text": "Как быть внимательным гостем",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.summary": {
+      "source": "Small habits for visiting homes and sacred places.",
+      "text": "Небольшие привычки при посещении домов и священных мест.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.fact": {
+      "source": "Boleh saya…? is an easy way to ask permission politely.",
+      "text": "Boleh saya…? — простой способ вежливо попросить разрешения.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.0": {
+      "source": "Observe how your host handles shoes before entering their home, and ask if you are unsure. Customs differ between households and locations.",
+      "text": "Обращайте внимание на то, как хозяин обращается с обувью перед входом в дом, и спрашивайте, если сомневаетесь. Обычаи различаются в разных семьях и местах.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.1": {
+      "source": "At sacred sites, follow posted clothing, access and photography instructions. In many Balinese temples, modest clothing and attention to ceremonies are especially important.",
+      "text": "В священных местах соблюдайте указания по одежде, доступу и фотографированию. Во многих балийских храмах особенно важны скромная одежда и внимание к церемониям.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.paragraph.2": {
+      "source": "A useful phrase is Boleh saya…? (May I…?). Use it to ask permission rather than treating a person or a ceremony as a tourist attraction.",
+      "text": "Полезная фраза — Boleh saya…? (Могу ли я…?). Используйте её, чтобы попросить разрешения, а не относитесь к людям или церемониям как к туристической достопримечательности.",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.0": {
+      "source": "guest",
+      "text": "гость",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.1": {
+      "source": "shoes",
+      "text": "обувь",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.2": {
+      "source": "may / allowed",
+      "text": "можно / разрешено",
+      "action": "translate"
+    },
+    "article.visiting-and-respect.word.3": {
+      "source": "permission",
+      "text": "разрешение",
+      "action": "translate"
+    },
+    "article.central-java-heritage.title": {
+      "source": "Borobudur and Prambanan",
+      "text": "Боробудур и Прамбанан",
+      "action": "translate"
+    },
+    "article.central-java-heritage.summary": {
+      "source": "Explore heritage with attention to its meaning.",
+      "text": "Изучайте наследие, обращая внимание на его значение.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.fact": {
+      "source": "Borobudur is Buddhist, while the central Prambanan complex is Hindu.",
+      "text": "Боробудур — буддийский памятник, а центральный комплекс Прамбанана — индуистский.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.0": {
+      "source": "Borobudur is a Buddhist monument in Central Java. Its terraces and stone reliefs form a carefully planned journey through Buddhist imagery.",
+      "text": "Боробудур — буддийский памятник в Центральной Яве. Его террасы и каменные барельефы образуют тщательно спланированный путь через буддийские образы.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.1": {
+      "source": "Prambanan is another important temple complex in Java, known for Hindu architecture. Visiting the two sites can help you recognize distinct historical traditions.",
+      "text": "Прамбанан — ещё один важный храмовый комплекс на Яве, известный индуистской архитектурой. Посещение обоих мест помогает распознавать разные исторические традиции.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.paragraph.2": {
+      "source": "Access rules, tickets and opening times can change. Check the site operator’s current information before travel, and observe directions intended to protect the monuments.",
+      "text": "Правила доступа, стоимость билетов и часы работы могут меняться. Перед поездкой проверьте актуальную информацию у администрации объекта и соблюдайте указания по охране памятников.",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.0": {
+      "source": "carved relief",
+      "text": "резной барельеф",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.1": {
+      "source": "tourism",
+      "text": "туризм",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.2": {
+      "source": "visitor",
+      "text": "посетитель",
+      "action": "translate"
+    },
+    "article.central-java-heritage.word.3": {
+      "source": "guide",
+      "text": "гид",
+      "action": "translate"
+    },
+    "article.komodo-nature.title": {
+      "source": "Komodo and island nature",
+      "text": "Комодо и островная природа",
+      "action": "translate"
+    },
+    "article.komodo-nature.summary": {
+      "source": "Meet an exceptional island ecosystem.",
+      "text": "Познакомьтесь с уникальной островной экосистемой.",
+      "action": "translate"
+    },
+    "article.komodo-nature.fact": {
+      "source": "Wild Komodo dragons live on several islands in eastern Indonesia.",
+      "text": "Дикие комодские вараны обитают на нескольких островах восточной Индонезии.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.0": {
+      "source": "Komodo National Park lies between Sumbawa and Flores. Its islands include Komodo, Rinca and Padar, with dry landscapes as well as marine habitats.",
+      "text": "Национальный парк Комодо находится между Сумбавой и Флоресом. Среди его островов — Комодо, Ринча и Падар, где есть засушливые ландшафты и морские места обитания.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.1": {
+      "source": "The park protects wild Komodo dragons and other wildlife. Reef ecosystems are an important part of the surrounding waters.",
+      "text": "Парк защищает диких комодских варанов и других животных. Экосистемы рифов составляют важную часть окружающих вод.",
+      "action": "translate"
+    },
+    "article.komodo-nature.paragraph.2": {
+      "source": "Respect conservation restrictions and the instructions of local guides. Nature travel is an opportunity to learn about a place, not a reason to disturb its wildlife.",
+      "text": "Соблюдайте природоохранные ограничения и указания местных гидов. Путешествия на природу — возможность узнать место, а не повод тревожить диких животных.",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.0": {
+      "source": "national park",
+      "text": "национальный парк",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.1": {
+      "source": "wildlife",
+      "text": "дикая природа",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.2": {
+      "source": "coral reef",
+      "text": "коралловый риф",
+      "action": "translate"
+    },
+    "article.komodo-nature.word.3": {
+      "source": "nature",
+      "text": "природа",
+      "action": "translate"
+    },
+    "article.batik.title": {
+      "source": "Batik: stories in cloth",
+      "text": "Батик: истории на ткани",
+      "action": "translate"
+    },
+    "article.batik.summary": {
+      "source": "Learn how a traditional textile is made.",
+      "text": "Узнайте, как создают традиционные ткани.",
+      "action": "translate"
+    },
+    "article.batik.fact": {
+      "source": "Wax is used to resist dye when making traditional batik.",
+      "text": "При изготовлении традиционного батика воск используется для защиты от красителя.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.0": {
+      "source": "Batik artists control which areas of fabric receive color by applying wax before dyeing. Repeating this process can produce designs with several colors.",
+      "text": "Мастера батика управляют тем, какие участки ткани окрашиваются, нанося воск перед окрашиванием. Повторение процесса даёт возможность создавать узоры нескольких цветов.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.1": {
+      "source": "Different communities and workshops have developed their own pattern traditions. Some designs have ceremonial meanings; others are used in ordinary clothing.",
+      "text": "Разные сообщества и мастерские выработали собственные традиции узоров. Некоторые рисунки имеют церемониальное значение, другие используются в повседневной одежде.",
+      "action": "translate"
+    },
+    "article.batik.paragraph.2": {
+      "source": "UNESCO inscribed Indonesian Batik as intangible cultural heritage in 2009. That recognition concerns the knowledge, practice and meanings of the craft, not just the finished fabric.",
+      "text": "В 2009 году ЮНЕСКО включила индонезийский батик в список нематериального культурного наследия. Признание касается знаний, практик и смыслов ремесла, а не только готовой ткани.",
+      "action": "translate"
+    },
+    "article.batik.word.0": {
+      "source": "cloth",
+      "text": "ткань",
+      "action": "translate"
+    },
+    "article.batik.word.1": {
+      "source": "wax",
+      "text": "воск",
+      "action": "translate"
+    },
+    "article.batik.word.2": {
+      "source": "color",
+      "text": "цвет",
+      "action": "translate"
+    },
+    "article.batik.word.3": {
+      "source": "pattern",
+      "text": "узор",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.title": {
+      "source": "Making music together",
+      "text": "Совместное музицирование",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.summary": {
+      "source": "Two important Indonesian music traditions.",
+      "text": "Две важные индонезийские музыкальные традиции.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.fact": {
+      "source": "Angklung ensembles depend on players coordinating individual musical parts.",
+      "text": "Ансамбли ангклунга зависят от слаженности отдельных музыкальных партий.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.0": {
+      "source": "An angklung uses bamboo tubes that sound when the frame moves. In an ensemble, players coordinate the different pitches to make music together.",
+      "text": "Ангклунг состоит из бамбуковых трубок, звучащих при движении рамы. В ансамбле исполнители согласуют звуки разной высоты, чтобы вместе создавать музыку.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.1": {
+      "source": "Gamelan is a musical ensemble with instruments including gongs and tuned percussion. Styles, instruments and occasions vary among communities.",
+      "text": "Гамелан — музыкальный ансамбль, включающий такие инструменты, как гонги и настроенные ударные. Стили, инструменты и поводы для исполнения различаются между сообществами.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.paragraph.2": {
+      "source": "Both traditions involve knowledge handed from musicians to learners. Listen for the way individual parts fit together rather than focusing only on a single melody.",
+      "text": "Обе традиции включают передачу знаний от музыкантов к ученикам. Прислушивайтесь к тому, как отдельные партии складываются вместе, а не только к отдельной мелодии.",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.0": {
+      "source": "bamboo",
+      "text": "бамбук",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.1": {
+      "source": "musical instrument",
+      "text": "музыкальный инструмент",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.2": {
+      "source": "pitch",
+      "text": "высота звука",
+      "action": "translate"
+    },
+    "article.angklung-and-gamelan.word.3": {
+      "source": "together",
+      "text": "вместе",
+      "action": "translate"
+    },
+    "article.wayang.title": {
+      "source": "Wayang and storytelling",
+      "text": "Ваянг и искусство повествования",
+      "action": "translate"
+    },
+    "article.wayang.summary": {
+      "source": "More than a puppet show.",
+      "text": "Больше, чем кукольное представление.",
+      "action": "translate"
+    },
+    "article.wayang.fact": {
+      "source": "Wayang kulit uses shadows created with flat leather puppets.",
+      "text": "В ваянг-кулите используют тени, создаваемые плоскими кожаными куклами.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.0": {
+      "source": "Wayang is a family of performance traditions involving puppets and storytelling. Wayang kulit uses flat leather puppets, while other styles use carved wooden figures.",
+      "text": "Ваянг — семейство театральных традиций с куклами и повествованием. В ваянг-кулите используют плоские кожаные куклы, в других разновидностях — резные деревянные фигурки.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.1": {
+      "source": "A dalang directs the performance and brings the characters to life. Music and local performance conventions contribute to the experience.",
+      "text": "Даланг руководит представлением и оживляет персонажей. Музыка и местные традиции исполнения дополняют впечатление.",
+      "action": "translate"
+    },
+    "article.wayang.paragraph.2": {
+      "source": "Wayang can communicate humor, moral questions and social commentary. The tradition has developed different forms as it has spread across communities.",
+      "text": "Ваянг способен передавать юмор, этические вопросы и социальный комментарий. По мере распространения в разных сообществах традиция приобрела разные формы.",
+      "action": "translate"
+    },
+    "article.wayang.word.0": {
+      "source": "traditional puppet theatre",
+      "text": "традиционный кукольный театр",
+      "action": "translate"
+    },
+    "article.wayang.word.1": {
+      "source": "puppeteer",
+      "text": "кукловод",
+      "action": "translate"
+    },
+    "article.wayang.word.2": {
+      "source": "story",
+      "text": "история",
+      "action": "translate"
+    },
+    "article.wayang.word.3": {
+      "source": "shadow",
+      "text": "тень",
+      "action": "translate"
+    },
+    "article.intangible-heritage.title": {
+      "source": "Heritage that people practice",
+      "text": "Наследие, которое практикуют люди",
+      "action": "translate"
+    },
+    "article.intangible-heritage.summary": {
+      "source": "Understand a different kind of heritage.",
+      "text": "Познакомьтесь с другим видом наследия.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.fact": {
+      "source": "World Heritage places and intangible heritage practices are distinct UNESCO recognition systems.",
+      "text": "Объекты Всемирного наследия и практики нематериального наследия — разные системы признания ЮНЕСКО.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.0": {
+      "source": "Cultural heritage includes more than buildings and objects. It can also consist of skills, knowledge and practices carried on by communities.",
+      "text": "Культурное наследие включает не только здания и предметы. Оно может состоять из навыков, знаний и практик, продолжаемых сообществами.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.1": {
+      "source": "UNESCO’s intangible heritage listings for Indonesia include traditions such as batik, angklung and gamelan. Each represents practices whose continuity depends on people learning and sharing them.",
+      "text": "Списки нематериального наследия ЮНЕСКО в Индонезии включают такие традиции, как батик, ангклунг и гамелан. Каждая представляет практики, непрерывность которых зависит от того, что люди их изучают и передают друг другу.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.paragraph.2": {
+      "source": "Compare this with a World Heritage property such as Borobudur. One emphasis is on living cultural practices; the other concerns an internationally significant place.",
+      "text": "Сравните это с объектом Всемирного наследия, например Боробудуром. В одном случае акцент на живых культурных практиках, в другом — на международно значимом месте.",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.0": {
+      "source": "cultural heritage",
+      "text": "культурное наследие",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.1": {
+      "source": "skill",
+      "text": "навык",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.2": {
+      "source": "knowledge",
+      "text": "знание",
+      "action": "translate"
+    },
+    "article.intangible-heritage.word.3": {
+      "source": "to preserve",
+      "text": "сохранять",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.title": {
+      "source": "Words you will encounter",
+      "text": "Слова, которые вам встретятся",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.summary": {
+      "source": "Recognize names and expressions connected with Indonesia.",
+      "text": "Распознавайте названия и выражения, связанные с Индонезией.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.fact": {
+      "source": "Merah Putih is a common name for Indonesia’s red-and-white flag.",
+      "text": "Merah Putih — распространённое название красно-белого флага Индонезии.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.0": {
+      "source": "Nusantara is a term often associated with the Indonesian archipelago. You may meet it in the names of books, food businesses and cultural programs.",
+      "text": "Nusantara — термин, часто связанный с индонезийским архипелагом. Вы можете встретить его в названиях книг, предприятий питания и культурных программ.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.1": {
+      "source": "Garuda Pancasila is the national emblem. Its ribbon bears the motto Bhinneka Tunggal Ika, and the flag is often called Merah Putih, literally red and white.",
+      "text": "Гаруда Панчасила — национальный герб. На его ленте девиз Bhinneka Tunggal Ika, а флаг часто называют Merah Putih, буквально «красный и белый».",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.paragraph.2": {
+      "source": "Try spotting these expressions when reading Indonesian signs or descriptions. Learning the cultural meaning behind a phrase helps you understand more than its literal translation.",
+      "text": "Попробуйте находить эти выражения при чтении индонезийских вывесок или описаний. Знание культурного смысла фразы помогает понять больше, чем буквальный перевод.",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.0": {
+      "source": "archipelago / cultural term",
+      "text": "архипелаг / культурный термин",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.1": {
+      "source": "red",
+      "text": "красный",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.2": {
+      "source": "white",
+      "text": "белый",
+      "action": "translate"
+    },
+    "article.names-of-indonesia.word.3": {
+      "source": "motto",
+      "text": "девиз",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.title": {
+      "source": "Indonesian on the world stage",
+      "text": "Индонезийский язык на мировой арене",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.summary": {
+      "source": "A milestone for Bahasa Indonesia in international diplomacy.",
+      "text": "Важный этап для Bahasa Indonesia в международной дипломатии.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.fact": {
+      "source": "Indonesian is an official language of the UNESCO General Conference.",
+      "text": "Индонезийский — официальный язык Генеральной конференции ЮНЕСКО.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.0": {
+      "source": "In November 2023, UNESCO recognized Indonesian as an official language of its General Conference. The decision is a milestone for the language in international discussions about education, science and culture.",
+      "text": "В ноябре 2023 года ЮНЕСКО признала индонезийский официальным языком своей Генеральной конференции. Это решение — важный этап для языка в международных обсуждениях образования, науки и культуры.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.1": {
+      "source": "This status applies to the General Conference, not to all United Nations bodies. For Indonesian learners, the recognition illustrates how a language used in daily life can also serve formal international communication.",
+      "text": "Этот статус относится к Генеральной конференции, а не ко всем органам ООН. Для изучающих индонезийский признание показывает, как язык повседневной жизни способен служить и официальному международному общению.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.paragraph.2": {
+      "source": "Indonesian has a long history as a language of connection. Learning both everyday expressions and formal registers opens doors to conversations with speakers across the country and abroad.",
+      "text": "У индонезийского языка долгая история как средства общения. Изучение повседневных выражений и официальных регистров открывает возможности разговаривать с носителями языка по всей стране и за рубежом.",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.0": {
+      "source": "official language",
+      "text": "официальный язык",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.1": {
+      "source": "conference session",
+      "text": "сессия конференции",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.2": {
+      "source": "education",
+      "text": "образование",
+      "action": "translate"
+    },
+    "article.indonesian-at-unesco.word.3": {
+      "source": "world",
+      "text": "мир",
+      "action": "translate"
+    },
+    "article.regional-languages.title": {
+      "source": "Many languages, one Indonesia",
+      "text": "Много языков — одна Индонезия",
+      "action": "translate"
+    },
+    "article.regional-languages.summary": {
+      "source": "Explore Javanese, Sundanese and other living languages.",
+      "text": "Познакомьтесь с яванским, сунданским и другими живыми языками.",
+      "action": "translate"
+    },
+    "article.regional-languages.fact": {
+      "source": "A 2026 government report identified hundreds of regional languages in Indonesia.",
+      "text": "В правительственном отчёте 2026 года указаны сотни региональных языков Индонезии.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.0": {
+      "source": "Indonesia is home to hundreds of regional languages. A February 2026 report from Badan Bahasa referred to 718 regional languages and described revitalization work involving local governments, young people and teachers.",
+      "text": "В Индонезии говорят на сотнях региональных языков. В отчёте Badan Bahasa за февраль 2026 года упоминалось 718 региональных языков и описывалась работа по их возрождению с участием местных властей, молодёжи и преподавателей.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.1": {
+      "source": "Javanese and Sundanese are widely spoken in parts of Java; Balinese is used in Bali, and Minangkabau in West Sumatra. The Batak and Papuan language communities also contain many distinct languages, not just dialects of Indonesian.",
+      "text": "Яванский и сунданский широко распространены в некоторых частях Явы; балийский используется на Бали, а минангкабау — в Западной Суматре. Батакские и папуасские языковые сообщества также включают множество самостоятельных языков, а не только диалекты индонезийского.",
+      "action": "translate"
+    },
+    "article.regional-languages.paragraph.2": {
+      "source": "Many people use different languages for family, school, work or traditional ceremonies. Respect local choices and remember that language preservation depends on communities continuing to learn and use their own languages.",
+      "text": "Многие используют разные языки в семье, школе, на работе или на традиционных церемониях. Уважайте местный выбор и помните, что сохранение языка зависит от того, продолжают ли сообщества изучать и использовать родные языки.",
+      "action": "translate"
+    },
+    "article.regional-languages.word.0": {
+      "source": "regional language",
+      "text": "региональный язык",
+      "action": "translate"
+    },
+    "article.regional-languages.word.1": {
+      "source": "speaker",
+      "text": "носитель языка",
+      "action": "translate"
+    },
+    "article.regional-languages.word.2": {
+      "source": "writing system",
+      "text": "письменность",
+      "action": "translate"
+    },
+    "article.regional-languages.word.3": {
+      "source": "to preserve",
+      "text": "сохранять",
+      "action": "translate"
+    },
+    "article.pantun.title": {
+      "source": "Pantun: poetry in conversation",
+      "text": "Пантун: поэзия в разговоре",
+      "action": "translate"
+    },
+    "article.pantun.summary": {
+      "source": "A shared Malay poetic tradition that connects people.",
+      "text": "Общая малайская поэтическая традиция, объединяющая людей.",
+      "action": "translate"
+    },
+    "article.pantun.fact": {
+      "source": "Pantun recognition by UNESCO was extended to Brunei Darussalam in 2025.",
+      "text": "В 2025 году признание пантуна ЮНЕСКО было расширено и на Бруней-Даруссалам.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.0": {
+      "source": "Pantun is a Malay verse tradition practiced across communities in Southeast Asia. A common form has four lines, with an ABAB rhyme pattern. The opening pair often sets a scene, while the final pair expresses the intended message.",
+      "text": "Пантун — малайская стихотворная традиция, практикуемая разными сообществами в Юго-Восточной Азии. Распространённая форма состоит из четырёх строк с рифмовкой ABAB. Первые две строки часто описывают сцену, а последние две выражают основной посыл.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.1": {
+      "source": "Pantun may appear at ceremonies, social gatherings or friendly exchanges. It allows people to convey advice, affection or humor gracefully through rhythm, imagery and wordplay.",
+      "text": "Пантун может звучать на церемониях, общественных встречах или в дружеских разговорах. Он позволяет изящно передавать совет, привязанность или юмор посредством ритма, образов и игры слов.",
+      "action": "translate"
+    },
+    "article.pantun.paragraph.2": {
+      "source": "Indonesia and Malaysia received UNESCO intangible heritage recognition for pantun in 2020. The inscription was extended to include Brunei Darussalam in 2025, highlighting a tradition that crosses national borders.",
+      "text": "Индонезия и Малайзия получили признание пантуна ЮНЕСКО как нематериального наследия в 2020 году. В 2025 году включение в список было расширено на Бруней-Даруссалам, подчёркивая традицию, пересекающую национальные границы.",
+      "action": "translate"
+    },
+    "article.pantun.word.0": {
+      "source": "traditional verse",
+      "text": "традиционное стихотворение",
+      "action": "translate"
+    },
+    "article.pantun.word.1": {
+      "source": "rhyme",
+      "text": "рифма",
+      "action": "translate"
+    },
+    "article.pantun.word.2": {
+      "source": "line",
+      "text": "строка",
+      "action": "translate"
+    },
+    "article.pantun.word.3": {
+      "source": "message",
+      "text": "посыл",
+      "action": "translate"
+    },
+    "article.tempe.title": {
+      "source": "Tempe: a living Indonesian food tradition",
+      "text": "Темпе: живая индонезийская кулинарная традиция",
+      "action": "translate"
+    },
+    "article.tempe.summary": {
+      "source": "Fermented soybeans, shared skills and a UNESCO milestone.",
+      "text": "Ферментированные соевые бобы, общие навыки и признание ЮНЕСКО.",
+      "action": "translate"
+    },
+    "article.tempe.fact": {
+      "source": "UNESCO recognized the culture of tempe in December 2026.",
+      "text": "ЮНЕСКО признала культуру темпе в декабре 2026 года.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.0": {
+      "source": "Tempe is a fermented food commonly made from soybeans. A culture of beneficial molds binds the beans into a firm cake that can be sliced, fried, simmered or seasoned in many different ways.",
+      "text": "Темпе — ферментированный продукт, обычно изготовляемый из соевых бобов. Культура полезных плесневых грибов соединяет бобы в плотный брикет, который можно резать, жарить, тушить и приправлять по-разному.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.1": {
+      "source": "On 2 December 2026, UNESCO recognized the culture of tempe on its intangible cultural heritage list. The recognition concerns the knowledge and practices around tempe, rather than a commercial brand or a single recipe.",
+      "text": "2 декабря 2026 года ЮНЕСКО признала культуру темпе, включив её в список нематериального культурного наследия. Признание касается знаний и практик, связанных с темпе, а не коммерческого бренда или единственного рецепта.",
+      "action": "translate"
+    },
+    "article.tempe.paragraph.2": {
+      "source": "Tempe can be found in markets, home kitchens and restaurants across Indonesia. To practice your Indonesian, try identifying how different dishes are prepared and ask a cook about their preferred seasoning.",
+      "text": "Темпе можно встретить на рынках, в домашних кухнях и ресторанах всей Индонезии. Чтобы попрактиковаться в индонезийском, попробуйте определить способы приготовления различных блюд и спросите повара о его любимых приправах.",
+      "action": "translate"
+    },
+    "article.tempe.word.0": {
+      "source": "fermented soybean cake",
+      "text": "брикет из ферментированной сои",
+      "action": "translate"
+    },
+    "article.tempe.word.1": {
+      "source": "soybean",
+      "text": "соевый боб",
+      "action": "translate"
+    },
+    "article.tempe.word.2": {
+      "source": "starter culture",
+      "text": "закваска",
+      "action": "translate"
+    },
+    "article.tempe.word.3": {
+      "source": "seasoning",
+      "text": "приправа",
+      "action": "translate"
+    },
+    "article.kebaya.title": {
+      "source": "Kebaya: clothing, craft and identity",
+      "text": "Кебая: одежда, ремесло и идентичность",
+      "action": "translate"
+    },
+    "article.kebaya.summary": {
+      "source": "The heritage of a garment shared across Southeast Asia.",
+      "text": "Наследие предмета одежды, распространённого в Юго-Восточной Азии.",
+      "action": "translate"
+    },
+    "article.kebaya.fact": {
+      "source": "Five Southeast Asian countries jointly share UNESCO recognition for kebaya traditions.",
+      "text": "Пять стран Юго-Восточной Азии совместно получили признание традиций кебаи ЮНЕСКО.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.0": {
+      "source": "Kebaya is a traditional garment with many regional forms. It is often worn with a sarong or other traditional cloth at celebrations and ceremonies, although designs and occasions differ among communities.",
+      "text": "Кебая — традиционный предмет одежды с множеством региональных форм. Её часто носят с саронгом или другой традиционной тканью на праздниках и церемониях, хотя модели и поводы различаются в разных сообществах.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.1": {
+      "source": "In 2024, UNESCO inscribed the knowledge, skills, traditions and practices associated with kebaya through a joint submission from Brunei Darussalam, Indonesia, Malaysia, Singapore and Thailand.",
+      "text": "В 2024 году ЮНЕСКО включила знания, навыки, традиции и практики, связанные с кебаей, по совместной заявке Брунея-Даруссалама, Индонезии, Малайзии, Сингапура и Таиланда.",
+      "action": "translate"
+    },
+    "article.kebaya.paragraph.2": {
+      "source": "The heritage includes techniques of designing, making and wearing the garment, as well as the social connections surrounding it. A kebaya can express personal style and local identity without representing every Indonesian tradition.",
+      "text": "Это наследие включает способы проектирования, изготовления и ношения одежды, а также социальные связи вокруг неё. Кебая может выражать личный стиль и местную идентичность, не представляя все индонезийские традиции.",
+      "action": "translate"
+    },
+    "article.kebaya.word.0": {
+      "source": "traditional blouse",
+      "text": "традиционная блуза",
+      "action": "translate"
+    },
+    "article.kebaya.word.1": {
+      "source": "cloth",
+      "text": "ткань",
+      "action": "translate"
+    },
+    "article.kebaya.word.2": {
+      "source": "to sew",
+      "text": "шить",
+      "action": "translate"
+    },
+    "article.kebaya.word.3": {
+      "source": "clothing",
+      "text": "одежда",
+      "action": "translate"
+    },
+    "cultureQuiz.0.question": {
+      "source": "What colors are on the Indonesian flag?",
+      "text": "Какие цвета есть на индонезийском флаге?",
+      "action": "translate"
+    },
+    "cultureQuiz.0.explanation": {
+      "source": "Red is the upper band and white is the lower band.",
+      "text": "Красная полоса сверху, белая снизу.",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.0": {
+      "source": "Blue and white",
+      "text": "Синий и белый",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.1": {
+      "source": "Red and white",
+      "text": "Красный и белый",
+      "action": "translate"
+    },
+    "cultureQuiz.0.option.2": {
+      "source": "Green and red",
+      "text": "Зелёный и красный",
+      "action": "translate"
+    },
+    "cultureQuiz.1.question": {
+      "source": "What is the national language?",
+      "text": "Какой язык является национальным?",
+      "action": "translate"
+    },
+    "cultureQuiz.1.explanation": {
+      "source": "Indonesian connects people across language communities.",
+      "text": "Индонезийский объединяет людей разных языковых сообществ.",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.0": {
+      "source": "Javanese",
+      "text": "Яванский",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.1": {
+      "source": "Sundanese",
+      "text": "Сунданский",
+      "action": "translate"
+    },
+    "cultureQuiz.1.option.2": {
+      "source": "Indonesian",
+      "text": "Индонезийский",
+      "action": "translate"
+    },
+    "cultureQuiz.2.question": {
+      "source": "What does Rp stand for?",
+      "text": "Что означает Rp?",
+      "action": "translate"
+    },
+    "cultureQuiz.2.explanation": {
+      "source": "Rupiah is the currency of Indonesia.",
+      "text": "Рупия — валюта Индонезии.",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.0": {
+      "source": "Rupiah",
+      "text": "Рупия",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.1": {
+      "source": "Regional passport",
+      "text": "Региональный паспорт",
+      "action": "translate"
+    },
+    "cultureQuiz.2.option.2": {
+      "source": "Rice portion",
+      "text": "Порция риса",
+      "action": "translate"
+    },
+    "cultureQuiz.3.question": {
+      "source": "Kalimantan is the Indonesian part of which island?",
+      "text": "Калимантан — индонезийская часть какого острова?",
+      "action": "translate"
+    },
+    "cultureQuiz.3.explanation": {
+      "source": "Kalimantan is the Indonesian part of Borneo.",
+      "text": "Калимантан — индонезийская часть Борнео.",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.0": {
+      "source": "Java",
+      "text": "Ява",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.1": {
+      "source": "Borneo",
+      "text": "Борнео",
+      "action": "translate"
+    },
+    "cultureQuiz.3.option.2": {
+      "source": "Bali",
+      "text": "Бали",
+      "action": "translate"
+    },
+    "cultureQuiz.4.question": {
+      "source": "When it is noon in Jakarta, what time is it in Bali?",
+      "text": "Когда в Джакарте полдень, сколько времени на Бали?",
+      "action": "translate"
+    },
+    "cultureQuiz.4.explanation": {
+      "source": "Bali uses WITA, one hour ahead of WIB.",
+      "text": "Бали использует WITA, который на час опережает WIB.",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.0": {
+      "source": "11 a.m.",
+      "text": "11 утра",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.1": {
+      "source": "Noon",
+      "text": "Полдень",
+      "action": "translate"
+    },
+    "cultureQuiz.4.option.2": {
+      "source": "1 p.m.",
+      "text": "13:00",
+      "action": "translate"
+    },
+    "cultureQuiz.5.question": {
+      "source": "When is Indonesian Independence Day?",
+      "text": "Когда День независимости Индонезии?",
+      "action": "translate"
+    },
+    "cultureQuiz.5.explanation": {
+      "source": "Indonesia proclaimed independence on 17 August 1945.",
+      "text": "Индонезия провозгласила независимость 17 августа 1945 года.",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.0": {
+      "source": "17 August",
+      "text": "17 августа",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.1": {
+      "source": "1 January",
+      "text": "1 января",
+      "action": "translate"
+    },
+    "cultureQuiz.5.option.2": {
+      "source": "10 November",
+      "text": "10 ноября",
+      "action": "translate"
+    },
+    "cultureQuiz.6.question": {
+      "source": "What does gotong royong describe?",
+      "text": "Что обозначает gotong royong?",
+      "action": "translate"
+    },
+    "cultureQuiz.6.explanation": {
+      "source": "It describes community cooperation and mutual help.",
+      "text": "Это сотрудничество и взаимопомощь в сообществе.",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.0": {
+      "source": "Individual competition",
+      "text": "Индивидуальное соревнование",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.1": {
+      "source": "Working together to help",
+      "text": "Совместную работу ради взаимопомощи",
+      "action": "translate"
+    },
+    "cultureQuiz.6.option.2": {
+      "source": "An instrument",
+      "text": "Инструмент",
+      "action": "translate"
+    },
+    "cultureQuiz.7.question": {
+      "source": "Which tradition is associated with silence and reflection in Bali?",
+      "text": "Какая традиция связана с тишиной и размышлениями на Бали?",
+      "action": "translate"
+    },
+    "cultureQuiz.7.explanation": {
+      "source": "Nyepi marks the Balinese Hindu New Year.",
+      "text": "Ньепи знаменует балийский индуистский Новый год.",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.0": {
+      "source": "Rendang",
+      "text": "Ренданг",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.1": {
+      "source": "Wayang",
+      "text": "Ваянг",
+      "action": "translate"
+    },
+    "cultureQuiz.7.option.2": {
+      "source": "Nyepi",
+      "text": "Ньепи",
+      "action": "translate"
+    },
+    "cultureQuiz.8.question": {
+      "source": "Which regional food tradition is associated with rendang?",
+      "text": "С какой региональной кулинарной традицией связан ренданг?",
+      "action": "translate"
+    },
+    "cultureQuiz.8.explanation": {
+      "source": "Rendang is closely connected with Minangkabau cooking.",
+      "text": "Ренданг тесно связан с кухней минангкабау.",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.0": {
+      "source": "Minangkabau",
+      "text": "Минангкабау",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.1": {
+      "source": "Papuan",
+      "text": "Папуасская",
+      "action": "translate"
+    },
+    "cultureQuiz.8.option.2": {
+      "source": "Balinese",
+      "text": "Балийская",
+      "action": "translate"
+    },
+    "cultureQuiz.9.question": {
+      "source": "What is a polite way to say excuse me?",
+      "text": "Как вежливо сказать «извините»?",
+      "action": "translate"
+    },
+    "cultureQuiz.9.explanation": {
+      "source": "Permisi is useful to get attention or pass someone.",
+      "text": "Permisi пригодится, чтобы привлечь внимание или пройти мимо кого-либо.",
+      "action": "translate"
+    },
+    "cultureQuiz.9.option.0": {
+      "source": "Goreng",
+      "text": "Goreng",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.9.option.1": {
+      "source": "Permisi",
+      "text": "Permisi",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.9.option.2": {
+      "source": "Laut",
+      "text": "Laut",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.10.question": {
+      "source": "What is Komodo National Park known for protecting?",
+      "text": "Охраной каких животных известен Национальный парк Комодо?",
+      "action": "translate"
+    },
+    "cultureQuiz.10.explanation": {
+      "source": "The park protects wild Komodo dragons and other wildlife.",
+      "text": "Парк защищает диких комодских варанов и других животных.",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.0": {
+      "source": "Polar bears",
+      "text": "Белые медведи",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.1": {
+      "source": "Penguins",
+      "text": "Пингвины",
+      "action": "translate"
+    },
+    "cultureQuiz.10.option.2": {
+      "source": "Komodo dragons",
+      "text": "Комодские вараны",
+      "action": "translate"
+    },
+    "cultureQuiz.11.question": {
+      "source": "What is applied to resist dye in traditional batik?",
+      "text": "Что наносят для защиты ткани от красителя в традиционном батике?",
+      "action": "translate"
+    },
+    "cultureQuiz.11.explanation": {
+      "source": "Wax protects areas of the fabric from dye.",
+      "text": "Воск защищает участки ткани от красителя.",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.0": {
+      "source": "Wax",
+      "text": "Воск",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.1": {
+      "source": "Salt",
+      "text": "Соль",
+      "action": "translate"
+    },
+    "cultureQuiz.11.option.2": {
+      "source": "Sand",
+      "text": "Песок",
+      "action": "translate"
+    },
+    "cultureQuiz.12.question": {
+      "source": "What material is used for the sounding tubes of angklung?",
+      "text": "Какой материал используют для звучащих трубок ангклунга?",
+      "action": "translate"
+    },
+    "cultureQuiz.12.explanation": {
+      "source": "Angklung uses bamboo tubes.",
+      "text": "В ангклунге используются бамбуковые трубки.",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.0": {
+      "source": "Glass",
+      "text": "Стекло",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.1": {
+      "source": "Bamboo",
+      "text": "Бамбук",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.2": {
+      "source": "Marble",
+      "text": "Мрамор",
+      "action": "translate"
+    },
+    "cultureQuiz.13.question": {
+      "source": "Who directs a traditional wayang puppet performance?",
+      "text": "Кто руководит традиционным кукольным представлением ваянг?",
+      "action": "translate"
+    },
+    "cultureQuiz.13.explanation": {
+      "source": "Dalang is the puppeteer and storyteller.",
+      "text": "Dalang — кукловод и рассказчик.",
+      "action": "translate"
+    },
+    "cultureQuiz.13.option.0": {
+      "source": "Tamu",
+      "text": "Tamu",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.13.option.1": {
+      "source": "Pemandu",
+      "text": "Pemandu",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.13.option.2": {
+      "source": "Dalang",
+      "text": "Dalang",
+      "action": "keep",
+      "reason": "Индонезийский вариант ответа, который проверяется в упражнении."
+    },
+    "cultureQuiz.14.question": {
+      "source": "Which religious tradition is Borobudur associated with?",
+      "text": "С какой религиозной традицией связан Боробудур?",
+      "action": "translate"
+    },
+    "cultureQuiz.14.explanation": {
+      "source": "Borobudur is a Buddhist monument.",
+      "text": "Боробудур — буддийский памятник.",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.0": {
+      "source": "Buddhist",
+      "text": "Буддизм",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.1": {
+      "source": "Hindu",
+      "text": "Индуизм",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.2": {
+      "source": "Islamic",
+      "text": "Ислам",
+      "action": "translate"
+    },
+    "cultureQuiz.15.question": {
+      "source": "Which is an example of intangible cultural heritage?",
+      "text": "Что является примером нематериального культурного наследия?",
+      "action": "translate"
+    },
+    "cultureQuiz.15.explanation": {
+      "source": "Intangible heritage concerns living skills, knowledge and traditions.",
+      "text": "Нематериальное наследие касается живых навыков, знаний и традиций.",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.0": {
+      "source": "A mountain",
+      "text": "Гора",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.1": {
+      "source": "The practice of making batik",
+      "text": "Практика изготовления батика",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.2": {
+      "source": "A stone tower",
+      "text": "Каменная башня",
+      "action": "translate"
+    },
+    "news.tempe.headline": {
+      "source": "Culture of tempe receives UNESCO recognition",
+      "text": "Культура темпе получила признание ЮНЕСКО",
+      "action": "translate"
+    },
+    "news.tempe.date": {
+      "source": "2 Dec 2026",
+      "text": "2 дек. 2026",
+      "action": "translate"
+    },
+    "news.regional-languages.headline": {
+      "source": "Preserving hundreds of regional languages",
+      "text": "Сохранение сотен региональных языков",
+      "action": "translate"
+    },
+    "news.regional-languages.date": {
+      "source": "19 Feb 2026",
+      "text": "19 февр. 2026",
+      "action": "translate"
+    },
+    "news.pantun.headline": {
+      "source": "Pantun heritage extends to Brunei Darussalam",
+      "text": "Признание пантуна расширено на Бруней-Даруссалам",
+      "action": "translate"
+    },
+    "news.pantun.date": {
+      "source": "2025",
+      "text": "2025",
+      "action": "unchanged",
+      "reason": "Индонезийский термин или значение, которое сохраняется без изменений."
+    },
+    "news.kebaya.headline": {
+      "source": "Five countries celebrate shared kebaya heritage",
+      "text": "Пять стран отмечают общее наследие кебаи",
+      "action": "translate"
+    },
+    "news.kebaya.date": {
+      "source": "2024",
+      "text": "2024",
+      "action": "unchanged",
+      "reason": "Индонезийский термин или значение, которое сохраняется без изменений."
+    },
+    "news.indonesian-at-unesco.headline": {
+      "source": "Indonesian becomes an official UNESCO General Conference language",
+      "text": "Индонезийский становится официальным языком Генеральной конференции ЮНЕСКО",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.date": {
+      "source": "20 Nov 2023",
+      "text": "20 нояб. 2023",
+      "action": "translate"
+    },
+    "slang.0.2": {
+      "source": "no / not",
+      "text": "нет / не",
+      "action": "translate"
+    },
+    "slang.0.4": {
+      "source": "I do not know.",
+      "text": "Я не знаю.",
+      "action": "translate"
+    },
+    "slang.0.5": {
+      "source": "Very common in everyday speech; use tidak in formal writing.",
+      "text": "Очень распространено в повседневной речи; в официальном письме используйте tidak.",
+      "action": "translate"
+    },
+    "slang.1.2": {
+      "source": "already",
+      "text": "уже",
+      "action": "translate"
+    },
+    "slang.1.4": {
+      "source": "I have already eaten.",
+      "text": "Я уже поел.",
+      "action": "translate"
+    },
+    "slang.1.5": {
+      "source": "Informal shortening.",
+      "text": "Разговорное сокращение.",
+      "action": "translate"
+    },
+    "slang.2.2": {
+      "source": "just / only",
+      "text": "просто / только",
+      "action": "translate"
+    },
+    "slang.2.4": {
+      "source": "Just here.",
+      "text": "Просто здесь.",
+      "action": "translate"
+    },
+    "slang.2.5": {
+      "source": "Common in relaxed conversation.",
+      "text": "Распространено в непринуждённом разговоре.",
+      "action": "translate"
+    },
+    "slang.3.2": {
+      "source": "very / really",
+      "text": "очень / действительно",
+      "action": "translate"
+    },
+    "slang.3.4": {
+      "source": "Really delicious!",
+      "text": "Очень вкусно!",
+      "action": "translate"
+    },
+    "slang.3.5": {
+      "source": "Usually follows the adjective.",
+      "text": "Обычно следует за прилагательным.",
+      "action": "translate"
+    },
+    "slang.4.2": {
+      "source": "how",
+      "text": "как",
+      "action": "translate"
+    },
+    "slang.4.4": {
+      "source": "How are you?",
+      "text": "Как дела?",
+      "action": "translate"
+    },
+    "slang.4.5": {
+      "source": "Informal question form.",
+      "text": "Разговорная вопросительная форма.",
+      "action": "translate"
+    },
+    "slang.5.2": {
+      "source": "like / similar to",
+      "text": "как / похожий на",
+      "action": "translate"
+    },
+    "slang.5.4": {
+      "source": "It looks like rain.",
+      "text": "Похоже, будет дождь.",
+      "action": "translate"
+    },
+    "slang.5.5": {
+      "source": "Use seperti for formal writing.",
+      "text": "В официальном письме используйте seperti.",
+      "action": "translate"
+    },
+    "slang.6.2": {
+      "source": "I",
+      "text": "я",
+      "action": "translate"
+    },
+    "slang.6.4": {
+      "source": "I want to go home.",
+      "text": "Я хочу домой.",
+      "action": "translate"
+    },
+    "slang.6.5": {
+      "source": "Associated with Jakarta and familiar peer groups; not for every relationship.",
+      "text": "Связано с Джакартой и близкими ровесниками; подходит не для всех отношений.",
+      "action": "translate"
+    },
+    "slang.7.2": {
+      "source": "you",
+      "text": "ты",
+      "action": "translate"
+    },
+    "slang.7.4": {
+      "source": "Have you eaten?",
+      "text": "Ты уже поел?",
+      "action": "translate"
+    },
+    "slang.7.5": {
+      "source": "Familiar speech, particularly around Jakarta; avoid with strangers or elders unless invited.",
+      "text": "Неформальная речь, особенно в районе Джакарты; избегайте с незнакомыми и старшими людьми, если они сами не предложили такую форму.",
+      "action": "translate"
+    },
+    "slang.8.2": {
+      "source": "it is okay",
+      "text": "ничего страшного / всё нормально",
+      "action": "translate"
+    },
+    "slang.8.4": {
+      "source": "It is okay, just relax.",
+      "text": "Всё нормально, расслабься.",
+      "action": "translate"
+    },
+    "slang.8.5": {
+      "source": "Informal text-message spelling.",
+      "text": "Разговорное написание в текстовых сообщениях.",
+      "action": "translate"
+    },
+    "slang.9.2": {
+      "source": "understand",
+      "text": "понимать",
+      "action": "translate"
+    },
+    "slang.9.4": {
+      "source": "I only just understood.",
+      "text": "Я только что понял.",
+      "action": "translate"
+    },
+    "slang.9.5": {
+      "source": "Common colloquial shortening.",
+      "text": "Распространённое разговорное сокращение.",
+      "action": "translate"
+    },
+    "slang.10.2": {
+      "source": "a moment",
+      "text": "минутку",
+      "action": "translate"
+    },
+    "slang.10.4": {
+      "source": "Wait a moment.",
+      "text": "Подождите минутку.",
+      "action": "translate"
+    },
+    "slang.10.5": {
+      "source": "Use sebentar in more careful speech.",
+      "text": "В более тщательной речи используйте sebentar.",
+      "action": "translate"
+    },
+    "slang.11.2": {
+      "source": "thanks",
+      "text": "спасибо",
+      "action": "translate"
+    },
+    "slang.11.4": {
+      "source": "Thanks!",
+      "text": "Спасибо!",
+      "action": "translate"
+    },
+    "slang.11.5": {
+      "source": "Relaxed alternative; terima kasih is safer with unfamiliar people.",
+      "text": "Непринуждённая форма; с незнакомыми людьми безопаснее употреблять terima kasih.",
+      "action": "translate"
+    },
+    "source.profile.label": {
+      "source": "Ministry of Foreign Affairs · About Indonesia",
+      "text": "Министерство иностранных дел · Об Индонезии",
+      "action": "translate"
+    },
+    "source.identity.label": {
+      "source": "Ministry of Foreign Affairs · National identity",
+      "text": "Министерство иностранных дел · Национальная идентичность",
+      "action": "translate"
+    },
+    "source.history.label": {
+      "source": "Ministry of Foreign Affairs · Indonesia in a nutshell",
+      "text": "Министерство иностранных дел · Кратко об Индонезии",
+      "action": "translate"
+    },
+    "source.language.label": {
+      "source": "Indonesia Travel · Indonesian language",
+      "text": "Indonesia Travel · Индонезийский язык",
+      "action": "translate"
+    },
+    "source.people.label": {
+      "source": "Indonesia Travel · People & culture",
+      "text": "Indonesia Travel · Люди и культура",
+      "action": "translate"
+    },
+    "source.time.label": {
+      "source": "Indonesia Travel · Time differences",
+      "text": "Indonesia Travel · Разница во времени",
+      "action": "translate"
+    },
+    "source.currency.label": {
+      "source": "Indonesia Travel · Currency",
+      "text": "Indonesia Travel · Валюта",
+      "action": "translate"
+    },
+    "source.batik.label": {
+      "source": "UNESCO · Indonesian Batik",
+      "text": "ЮНЕСКО · Индонезийский батик",
+      "action": "translate"
+    },
+    "source.angklung.label": {
+      "source": "UNESCO · Indonesian Angklung",
+      "text": "ЮНЕСКО · Индонезийский ангклунг",
+      "action": "translate"
+    },
+    "source.wayang.label": {
+      "source": "UNESCO · Wayang puppet theatre",
+      "text": "ЮНЕСКО · Кукольный театр ваянг",
+      "action": "translate"
+    },
+    "source.gamelan.label": {
+      "source": "UNESCO · Gamelan",
+      "text": "ЮНЕСКО · Гамелан",
+      "action": "translate"
+    },
+    "source.heritage.label": {
+      "source": "UNESCO · Indonesian cultural heritage",
+      "text": "ЮНЕСКО · Культурное наследие Индонезии",
+      "action": "translate"
+    },
+    "source.rendang.label": {
+      "source": "Indonesia Travel · Rendang",
+      "text": "Indonesia Travel · Ренданг",
+      "action": "translate"
+    },
+    "source.cuisine.label": {
+      "source": "Indonesia Travel · Indonesian cuisine",
+      "text": "Indonesia Travel · Индонезийская кухня",
+      "action": "translate"
+    },
+    "source.temple.label": {
+      "source": "Indonesia Travel · Responsible cultural travel",
+      "text": "Indonesia Travel · Ответственный культурный туризм",
+      "action": "translate"
+    },
+    "source.nyepi.label": {
+      "source": "Indonesia Travel · Nyepi",
+      "text": "Indonesia Travel · Ньепи",
+      "action": "translate"
+    },
+    "source.borobudur.label": {
+      "source": "UNESCO · Borobudur",
+      "text": "ЮНЕСКО · Боробудур",
+      "action": "translate"
+    },
+    "source.prambanan.label": {
+      "source": "UNESCO · Prambanan",
+      "text": "ЮНЕСКО · Прамбанан",
+      "action": "translate"
+    },
+    "source.komodo.label": {
+      "source": "UNESCO · Komodo National Park",
+      "text": "ЮНЕСКО · Национальный парк Комодо",
+      "action": "translate"
+    },
+    "source.world.label": {
+      "source": "UNESCO · Indonesia World Heritage",
+      "text": "ЮНЕСКО · Всемирное наследие Индонезии",
+      "action": "translate"
+    },
+    "source.slang.label": {
+      "source": "Queensland Curriculum & Assessment Authority · Indonesian syllabus",
+      "text": "Управление учебных программ и оценки Квинсленда · Программа индонезийского языка",
+      "action": "translate"
+    },
+    "source.unescoLanguage.label": {
+      "source": "UNESCO · General Conference official languages",
+      "text": "ЮНЕСКО · Официальные языки Генеральной конференции",
+      "action": "translate"
+    },
+    "source.languageNews.label": {
+      "source": "ANTARA · Indonesian at UNESCO, November 2023",
+      "text": "ANTARA · Индонезийский язык в ЮНЕСКО, ноябрь 2023 г.",
+      "action": "translate"
+    },
+    "source.regional.label": {
+      "source": "Badan Bahasa · Regional language revitalization, February 2026",
+      "text": "Badan Bahasa · Возрождение региональных языков, февраль 2026 г.",
+      "action": "translate"
+    },
+    "source.tempe.label": {
+      "source": "UNESCO · Culture of tempe",
+      "text": "ЮНЕСКО · Культура темпе",
+      "action": "translate"
+    },
+    "source.tempeNews.label": {
+      "source": "ANTARA · Tempe heritage recognition, December 2026",
+      "text": "ANTARA · Признание наследия темпе, декабрь 2026 г.",
+      "action": "translate"
+    },
+    "source.kebaya.label": {
+      "source": "UNESCO · Kebaya knowledge, skills and traditions",
+      "text": "ЮНЕСКО · Знания, навыки и традиции кебаи",
+      "action": "translate"
+    },
+    "source.kebayaNews.label": {
+      "source": "ANTARA · Kebaya heritage recognition, December 2024",
+      "text": "ANTARA · Признание наследия кебаи, декабрь 2024 г.",
+      "action": "translate"
+    },
+    "source.pantun.label": {
+      "source": "UNESCO · Pantun",
+      "text": "ЮНЕСКО · Пантун",
+      "action": "translate"
+    },
+    "source.pantunDecision.label": {
+      "source": "UNESCO · 2025 Pantun extension decision",
+      "text": "ЮНЕСКО · Решение о расширении признания пантуна 2025 г.",
+      "action": "translate"
+    },
+    "source.colloquial.label": {
+      "source": "Speak Indo · Colloquial vs formal",
+      "text": "Speak Indo · Разговорный и официальный язык",
+      "action": "translate"
+    },
+    "photo.basics.caption": {
+      "source": "Jakarta city skyline",
+      "text": "Панорама Джакарты",
+      "action": "translate"
+    },
+    "photo.geography.caption": {
+      "source": "The islands of Misool, Raja Ampat",
+      "text": "Острова Мисоол, Раджа-Ампат",
+      "action": "translate"
+    },
+    "photo.history.caption": {
+      "source": "Borobudur temple in Central Java",
+      "text": "Храм Боробудур в Центральной Яве",
+      "action": "translate"
+    },
+    "photo.culture.caption": {
+      "source": "Saman dance from Aceh",
+      "text": "Танец саман из Ачеха",
+      "action": "translate"
+    },
+    "photo.etiquette.caption": {
+      "source": "A market in Java",
+      "text": "Рынок на Яве",
+      "action": "translate"
+    },
+    "photo.travel.caption": {
+      "source": "Mount Bromo at sunrise",
+      "text": "Вулкан Бромо на рассвете",
+      "action": "translate"
+    },
+    "photo.arts.caption": {
+      "source": "A batik artisan in Cirebon",
+      "text": "Мастер батика в Чиребоне",
+      "action": "translate"
+    },
+    "photo.facts.caption": {
+      "source": "A Komodo dragon on Komodo Island",
+      "text": "Комодский варан на острове Комодо",
+      "action": "translate"
+    },
+    "photo.language.caption": {
+      "source": "A manuscript in Javanese script",
+      "text": "Рукопись яванским письмом",
+      "action": "translate"
+    },
+    "photo.food.caption": {
+      "source": "West Sumatran rendang",
+      "text": "Ренданг Западной Суматры",
+      "action": "translate"
+    },
+    "photo.tempe.caption": {
+      "source": "Tempe mendoan with sweet soy sauce",
+      "text": "Темпе мендоан со сладким соевым соусом",
+      "action": "translate"
+    },
+    "photo.kebaya.caption": {
+      "source": "Indonesian kebaya",
+      "text": "Индонезийская кебая",
+      "action": "translate"
     }
   }
 }
