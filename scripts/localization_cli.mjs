@@ -1,6 +1,6 @@
 import {mkdirSync, readFileSync, writeFileSync, existsSync, renameSync} from 'node:fs';
 import {resolve} from 'node:path';
-import {auditPack, compileContent, contentCatalog, fingerprint, targetLocales} from './localization_catalog.mjs';
+import {auditPack, compileContent, contentCatalog, coverageFor, fingerprint, targetLocales} from './localization_catalog.mjs';
 const [command, arg, output] = process.argv.slice(2);
 const read = path => JSON.parse(readFileSync(path,'utf8'));
 const save = (path,data) => writeFileSync(path,JSON.stringify(data,null,2)+'\n');
@@ -30,6 +30,12 @@ switch(command){
     }
     console.table(summary);
     if(strict && summary.some(x=>!x.complete)) process.exitCode=1;
+    break;
+  }
+  case 'coverage': {
+    const result=targetLocales.map(locale=>coverageFor(read(byLocale(locale))));
+    console.table(result.map(x=>({locale:x.locale,...Object.fromEntries(x.levels.map(l=>[l.level,l.lessonsComplete+'/'+l.lessonsTotal])),valid:x.valid,required:x.required,missing:x.missing,errors:x.invalid+x.stale+x.unknown})));
+    if(arg)save(arg,result);
     break;
   }
   case 'batches': {
@@ -91,5 +97,5 @@ switch(command){
     save(output,compiled);
     break;
   }
-  default: throw Error('Commands: export, template, audit, batches, merge, compile');
+  default: throw Error('Commands: export, template, audit, coverage, batches, merge, compile');
 }

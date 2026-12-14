@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {auditPack,auditSourceFields,buildCatalog,compileContent,contentCatalog,fingerprint,sourceData,targetLocales} from '../scripts/localization_catalog.mjs';
+import {auditPack,auditSourceFields,buildCatalog,compileContent,contentCatalog,coverageFor,fingerprint,sourceData,targetLocales} from '../scripts/localization_catalog.mjs';
 import {locales,resolveLocale} from '../src/locales.js';
 const packFor=locale=>JSON.parse(readFileSync(new URL('../localization/drafts/'+locale+'.json',import.meta.url),'utf8'));
 const get=(obj,path)=>path.reduce((x,k)=>x[k],obj);
@@ -31,24 +31,29 @@ test('All nine requested locales exist; incomplete translations cannot be select
   assert.deepEqual(locales.filter(l=>l.available).map(l=>l.id),['en']);
   for(const locale of targetLocales)assert.equal(resolveLocale(locale),'en');
 });
-test('Drafts cover the entire roadmap and first lesson in each language, with honest missing counts',()=>{
-  const required=contentCatalog.filter(r=>r.key.startsWith('level.')||r.key.startsWith('lesson.a1-01-01.'));
-  assert.equal(required.length,107);
+test('Every locale covers the complete A1 and A2 curricula and roadmap, with actual missing counts',()=>{
+  const required=contentCatalog.filter(r=>r.key.startsWith('level.')||r.key.startsWith('lesson.a1-')||r.key.startsWith('lesson.a2-'));
+  assert.equal(required.length,2594);
   for(const locale of targetLocales){
-    const pack=packFor(locale),audit=auditPack(pack);
+    const pack=packFor(locale),audit=auditPack(pack),coverage=coverageFor(pack);
     assert.equal(pack.locale,locale);
-    assert.equal(audit.valid.length,107);
-    assert.equal(audit.missing.length,9394);
+    assert.ok(audit.valid.length>=required.length);
+    assert.equal(audit.missing.length,audit.required-audit.valid.length);
     assert.deepEqual(audit.invalid,[]);assert.deepEqual(audit.stale,[]);assert.deepEqual(audit.unknown,[]);
-    assert.equal(audit.complete,false);
-    assert.equal(auditPack(pack,required).complete,true);
+    const present=new Set(audit.valid);
+    assert.ok(required.every(r=>present.has(r.key)),locale);
+    assert.equal(coverage.levels[0].lessonsComplete,40);
+    assert.equal(coverage.levels[0].unitsComplete,10);
+    assert.equal(coverage.levels[1].lessonsComplete,40);
+    assert.equal(coverage.levels[1].unitsComplete,10);
+    // Original first-lesson Indonesian answer options must remain verbatim.
     for(const [key,e] of Object.entries(pack.entries)){
-      if(/\.quiz\.[01]\.option\./.test(key)){
+      if(/^lesson\.a1-01-01\.quiz\.[01]\.option\./.test(key)){
         assert.equal(e.action,'keep');
         assert.equal(e.text,e.source);
       }
     }
-    assert.throws(()=>compileContent(pack),/Incomplete/);
+    if(!audit.complete)assert.throws(()=>compileContent(pack),/Incomplete/);
   }
 });
 test('Audit rejects stale source text, empty translations, accidental English copies and unknown keys',()=>{

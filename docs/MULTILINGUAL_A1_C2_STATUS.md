@@ -23,18 +23,23 @@ The source catalog covers 64 units, 256 course lessons (A1–C2), six level exam
 
 - Stable field-addressed source catalog and explicit protection rules. Newly introduced string fields fail the source classification guard until handled.
 - Authoring CLI for inventory export, empty templates, missing-entry batches, conflict-safe merge, audit and strict compile.
-- Nine draft packs each covering all 76 level/roadmap fields and all 31 fields of lesson a1-01-01, including explicit preservation decisions for six Indonesian quiz options.
+- Nine draft packs containing all 76 roadmap fields and progressive lesson-level translations through the checkpoint below. Authored directly by ChatGPT, including internal ChatGPT agents; no external translation service was used. Existing valid entries are preserved during resumption.
 - Added Dutch, Arabic and Russian to the planned locale registry. Arabic has RTL direction metadata only; no Arabic layout is enabled.
 - UI source candidate exporter for four rendering/audio modules, the HTML shell and PWA manifest. It returns 1,033 candidates for review, including technical identifiers and raw template fragments. These are **not** verified translated UI keys.
 
-| Metric | Per target locale | All nine new locales |
-|---|---:|---:|
-| Required content entries | 9,501 | 85,509 |
-| Structurally valid draft entries | 107 | 963 |
-| Remaining content entries | 9,394 | 84,546 |
-| Invalid, stale, unknown entries | 0 | 0 |
+| Locale | A1 | A2 | B1 | B2 | C1 | C2 | Valid entries | Missing | Errors |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ja | 40/40 | 40/40 | 48/48 | 16/48 | 0/40 | 0/40 | 4691 | 4810 | 0 |
+| ko | 40/40 | 40/40 | 48/48 | 0/48 | 0/40 | 0/40 | 4179 | 5322 | 0 |
+| zh-Hans | 40/40 | 40/40 | 48/48 | 0/48 | 0/40 | 0/40 | 4179 | 5322 | 0 |
+| de | 40/40 | 40/40 | 40/48 | 4/48 | 0/40 | 0/40 | 4043 | 5458 | 0 |
+| fr | 40/40 | 40/40 | 48/48 | 8/48 | 0/40 | 0/40 | 4435 | 5066 | 0 |
+| es | 40/40 | 40/40 | 48/48 | 0/48 | 0/40 | 0/40 | 4179 | 5322 | 0 |
+| nl | 40/40 | 40/40 | 32/48 | 0/48 | 0/40 | 0/40 | 3651 | 5850 | 0 |
+| ar | 40/40 | 40/40 | 36/48 | 0/48 | 0/40 | 0/40 | 3783 | 5718 | 0 |
+| ru | 40/40 | 40/40 | 48/48 | 32/48 | 0/40 | 0/40 | 5203 | 4298 | 0 |
 
-Structural coverage is 1.13% per locale, not a linguistic quality score. Only English remains selectable. No automatic English copies are counted as translations. The nine drafts are not bundled with the production app.
+**Total: 38,343 / 85,509 entries (44.84% structural coverage), 47,166 missing, 0 audit errors.** Coverage is not a linguistic quality score. Only English remains selectable. No automatic English copies are counted as translations. The nine drafts are not bundled with the production app.
 
 ## Continue authoring
 
@@ -66,6 +71,6 @@ A strict audit intentionally exits nonzero until **every** locale is complete. C
 - No audio, canonical course data, scores or progress storage schema changes.
 - No production merge or deployment.
 
-## Blocker
+## Remaining work
 
-An external translation model/API is not available in the current execution environment; attempts to reach model/package/translation services timed out. No full A1–C2 translation is claimed. The remaining drafts, UI integration and multilingual native-speaker review are pending.
+Continue only missing entries using the catalog and coverage command; the user requested direct ChatGPT authoring without external translation services. The remaining lesson and nonlesson drafts, UI integration and multilingual linguistic review are pending. Do not merge or deploy incomplete packs.

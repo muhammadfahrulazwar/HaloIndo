@@ -157,3 +157,30 @@ export function compileContent(pack,data=sourceData) {
   }
   return result;
 }
+
+// Complete means all fields of an individual lesson are structurally valid,
+// not merely that one translated title or vocabulary item exists.
+export function coverageFor(pack,data=sourceData,rows=buildCatalog(data)) {
+  const audit=auditPack(pack,rows);
+  const valid=new Set(audit.valid);
+  const byLesson=new Map();
+  for(const row of rows){
+    if(!row.key.startsWith('lesson.'))continue;
+    const id=row.key.split('.')[1];
+    if(!byLesson.has(id))byLesson.set(id,[]);
+    byLesson.get(id).push(row.key);
+  }
+  const levels=data.levels.map(level=>{
+    const matching=data.lessons.filter(l=>l.id.startsWith(level.id.toLowerCase()+'-'));
+    const complete=matching.filter(l=>byLesson.has(l.id)&&byLesson.get(l.id).every(k=>valid.has(k)));
+    const done=new Set(complete.map(l=>l.id));
+    const completeUnits=level.units.filter((_,i)=>{
+      const prefix=level.id.toLowerCase()+'-'+String(i+1).padStart(2,'0')+'-';
+      const group=matching.filter(l=>l.id.startsWith(prefix));
+      return group.length>0&&group.every(l=>done.has(l.id));
+    }).length;
+    return {level:level.id,lessonsComplete:complete.length,lessonsTotal:matching.length,unitsComplete:completeUnits,unitsTotal:level.units.length};
+  });
+  return {locale:pack.locale,valid:audit.valid.length,required:audit.required,missing:audit.missing.length,
+    invalid:audit.invalid.length,stale:audit.stale.length,unknown:audit.unknown.length,complete:audit.complete,levels};
+}
