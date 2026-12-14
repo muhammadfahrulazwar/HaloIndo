@@ -1,9 +1,10 @@
-import {c2AudioManifest} from './audio-manifest-c2.js?v=1.0.0';
-import {audioManifest as a1AudioManifest} from './audio-manifest.js?v=1.0.0';
-import {a2AudioManifest} from './audio-manifest-a2.js?v=1.0.0';
-import {b1AudioManifest} from './audio-manifest-b1.js?v=1.0.0';
-import {b2AudioManifest} from './audio-manifest-b2.js?v=1.0.0';
-import {c1AudioManifest} from './audio-manifest-c1.js?v=1.0.0';
+import {t} from './ui.js?v=1.1.0';
+import {c2AudioManifest} from './audio-manifest-c2.js?v=1.1.0';
+import {audioManifest as a1AudioManifest} from './audio-manifest.js?v=1.1.0';
+import {a2AudioManifest} from './audio-manifest-a2.js?v=1.1.0';
+import {b1AudioManifest} from './audio-manifest-b1.js?v=1.1.0';
+import {b2AudioManifest} from './audio-manifest-b2.js?v=1.1.0';
+import {c1AudioManifest} from './audio-manifest-c1.js?v=1.1.0';
 export const audioManifest={...a1AudioManifest,clips:{...a1AudioManifest.clips,...a2AudioManifest.clips,...b1AudioManifest.clips,...b2AudioManifest.clips,...c1AudioManifest.clips,...c2AudioManifest.clips}};
 export const AUDIO_CACHE='haloindo-audio-v1';
 export const normalizeAudioText=text=>String(text).normalize('NFC').trim().replace(/\s+/gu,' ');
@@ -69,8 +70,8 @@ export class AudioPlayer{
     this.audio=new Audio();
     this.audio.preload='none';
     this.status=status;this.onActive=onActive;this.token=0;this.url=null;this.abort=null;
-    this.audio.addEventListener('ended',()=>{this.stop();this.status('Finished.');});
-    this.audio.addEventListener('error',()=>{if(this.url){this.stop();this.status('Audio could not be played.');}});
+    this.audio.addEventListener('ended',()=>{this.stop();this.status(t('Finished.'));});
+    this.audio.addEventListener('error',()=>{if(this.url){this.stop();this.status(t("Audio could not be played."));}});
   }
   stop(){
     this.token++;
@@ -83,8 +84,8 @@ export class AudioPlayer{
   async play(text,voice,rate,button){
     this.stop();const token=this.token;const abort=new AbortController();this.abort=abort;
     const clip=clipFor(text,voice);
-    if(!clip){this.status('Recorded audio is not available in this build.');return false;}
-    this.status('Loading audio…');
+    if(!clip){this.status(t("Recorded audio is not available in this build."));return false;}
+    this.status(t("Loading audio…"));
     this.onActive(button);
     try{
       const blob=await getClip(clip,{signal:abort.signal});
@@ -92,10 +93,10 @@ export class AudioPlayer{
       this.url=URL.createObjectURL(blob);this.audio.src=this.url;this.setRate(rate);
       await this.audio.play();
       if(token!==this.token)return false;
-      this.status('Playing '+audioManifest.voices[voice].name+' · '+rate+'×');
+      this.status(t('Playing {name} · {rate}×',{name:audioManifest.voices[voice].name,rate}));
       return true;
     }catch(error){
-      if(token===this.token){this.stop();this.status(navigator.onLine?'Could not play audio. Try again.':'Audio is not downloaded. Connect and download this unit.');}
+      if(token===this.token){this.stop();this.status(navigator.onLine?t("Could not play audio. Try again."):t("Audio is not downloaded. Connect and download this unit."));}
       return false;
     }
   }

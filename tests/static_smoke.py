@@ -9,7 +9,7 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,dire
 try:
     base=f'http://127.0.0.1:{srv.server_port}/';html=(root/'index.html').read_text();sw=(root/'sw.js').read_text();manifest=json.loads((root/'manifest.webmanifest').read_text())
     assert manifest['scope']==manifest['start_url']=='./'
-    assert manifest['name']=='HaloIndo — Learn Indonesian' and manifest['short_name']=='HaloIndo'
+    assert manifest['name']=='HaloIndo' and manifest['short_name']=='HaloIndo'
     assert '<title>HaloIndo — Learn Indonesian</title>' in html
     version=json.loads((root/'package.json').read_text())['version']
     assert f"const CACHE='haloindo-v{version}';" in sw
@@ -22,6 +22,7 @@ try:
     for asset in re.findall(r'(?:src|href)="([^"#]+)"',html):
         assert (root/urlsplit(asset).path).exists(),asset
     runtime = ['src/'+file.name for file in (root/'src').glob('*.js')] + ['styles.css']
+    runtime += ['localization/runtime/'+file.name for file in (root/'localization/runtime').glob('*.json')]
     assert {f'./{asset}?v={version}' for asset in runtime} == {asset for asset in files if '?v=' in asset}
     for asset in ['src/app.js','styles.css']:
         assert f'"{asset}?v={version}"' in html

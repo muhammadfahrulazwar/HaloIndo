@@ -96,7 +96,7 @@ try:
         assert page.locator('#audio-rate').input_value()=='1.25'
         page.goto(base+'#more/language')
         assert page.locator('input[name=more-language][value=en]').is_checked()
-        assert page.locator('input[name=more-language]:disabled').count()==6
+        assert page.locator('input[name=more-language]').count()==10
         page.goto(base+'#more/settings')
         with page.expect_download() as saved:
             page.get_by_role('button',name='Export culture, preferences & exams').click()
