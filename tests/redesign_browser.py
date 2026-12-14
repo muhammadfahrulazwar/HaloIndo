@@ -114,7 +114,7 @@ try:
         page.get_by_role('heading',name='Language',exact=True).wait_for()
         route(page,'#more')
         page.wait_for_function("document.querySelector('.more-hero-photo img').complete && document.querySelector('.more-hero-photo img').naturalWidth>0")
-        assert page.locator('.more-hero-photo img').get_attribute('src').endswith('archipelago-atelier.webp')
+        assert page.locator('.more-hero-photo img').get_attribute('src').endswith('scene2.webp')
         manifest=page.evaluate("async()=>await (await fetch('manifest.webmanifest')).json()")
         assert [i['sizes'] for i in manifest['icons']]==['192x192','512x512','512x512']
         assert manifest['name']=='HaloIndo' and manifest['short_name']=='HaloIndo'
