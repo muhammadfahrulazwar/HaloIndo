@@ -1,6 +1,6 @@
-import {t,h} from './ui.js?v=1.1.1';
-import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories,photos,choiceAttributes} from './content.js?v=1.1.1';
-import {locales} from './locales.js?v=1.1.1';
+import {t,h} from './ui.js?v=1.1.2';
+import {articles,categories,articleById,categoryById,articlesFor,searchArticles,dailyArticle,culturalQuiz,slang,sources,newsStories,photos,choiceAttributes} from './content.js?v=1.1.2';
+import {locales} from './locales.js?v=1.1.2';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const repo='https://github.com/muhammadfahrulazwar/HaloIndo';
 const route=(id='')=>'#more'+(id?'/'+id:'');

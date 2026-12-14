@@ -52,7 +52,7 @@ try:
   assert page.locator(f'input[name=q0][value="{answers[0]}"]').is_checked()
   for i,n in enumerate(answers):page.locator(f'input[name=q{i}][value="{n}"]').check()
   page.get_by_role('button',name='Check answers').click()
-  assert '100%' in page.locator('#quiz-result').inner_text()
+  expect(page.locator('#quiz-result')).to_contain_text('100%')
   page.get_by_role('link',name='Next lesson').click()
   visible_step('dialogue')
   assert page.locator('input[name=q0]:checked').count()==0

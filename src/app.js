@@ -1,15 +1,15 @@
-import {label, glyph, unitIcon, illustration, refreshChrome, welcome, practiceLinks, audioControls} from './journal.js?v=1.1.1';
-import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.1.1';
+import {label, glyph, unitIcon, illustration, refreshChrome, welcome, practiceLinks, audioControls} from './journal.js?v=1.1.2';
+import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.1.2';
 import {levels,lessons,lessonById,totalUnits,targetLessons,lessonsForUnit,vocabularyCards,
-  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.1.1';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.1.1';
-import {loadProgress,saveProgress,isComplete,recordResult,calculateScore,toggleCard} from './progress.js?v=1.1.1';
-import {renderMore,displayCultureResult} from './more.js?v=1.1.1';
-import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.1.1';
-import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.1.1';
-import {examOverview,renderExam,remainingTime} from './exams.js?v=1.1.1';
-import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.1.1';
-import {locales,resolveLocale} from './locales.js?v=1.1.1';
+  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.1.2';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.1.2';
+import {STORAGE_KEY,loadProgress,updateProgress,isComplete,recordResult,calculateScore,setCard} from './progress.js?v=1.1.2';
+import {renderMore,displayCultureResult} from './more.js?v=1.1.2';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.1.2';
+import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.1.2';
+import {examOverview,renderExam,remainingTime} from './exams.js?v=1.1.2';
+import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.1.2';
+import {locales,resolveLocale} from './locales.js?v=1.1.2';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let reader=loadReader(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
@@ -101,12 +101,12 @@ async function refreshOfflineStatus(){
     if(!('serviceWorker' in navigator)||!('caches' in window)){
       status.textContent=t("Offline app storage is unavailable in this browser.");return;
     }
-    const shell='haloindo-v1.1.1';
+    const shell='haloindo-v1.1.2';
     const ready=navigator.serviceWorker.controller&&await caches.has(shell);
     const cache=ready?await caches.open(shell):null;
     const translations=locales.filter(l=>l.available&&l.id!=='en').map(l=>localeContentURL(l.id));
-    const assets=['./index.html','./src/app.js?v=1.1.1','./src/content.js?v=1.1.1',
-      './src/ui.js?v=1.1.1','./src/ui-messages.js?v=1.1.1',...translations];
+    const assets=['./index.html','./src/app.js?v=1.1.2','./src/content.js?v=1.1.2',
+      './src/ui.js?v=1.1.2','./src/ui-messages.js?v=1.1.2',...translations];
     const complete=cache&&(await Promise.all(assets.map(url=>cache.match(url)))).every(Boolean);
     if(status.isConnected)status.textContent=complete?t("App content is available offline."):t("App content is not ready offline yet. Connect, reload the app, then check again.");
   }catch{if(status.isConnected)status.textContent=t("Could not check offline storage.");}
@@ -201,7 +201,19 @@ function toggleDialogue(b){
  advanceDialogue();
 }
 
-function persist(){if(!saveProgress(storage,progress)){const status=document.getElementById('status');if(status)status.textContent=t("Progress could not be saved on this device.");}}
+async function persist(change){
+  let result;
+  try{result=await updateProgress(storage,change,{locks:navigator.locks,fallback:progress});}
+  catch{result={progress:change(progress),saved:false};}
+  progress=result.progress;
+  if(!result.saved){const status=document.getElementById('status');if(status)status.textContent=t("Progress could not be saved on this device.");}
+}
+window.addEventListener('storage',event=>{
+  if(event.storageArea!==window.localStorage||![STORAGE_KEY,null].includes(event.key))return;
+  // Do not rerender an active quiz or stop audio. The next render uses the
+  // latest state, and each write rereads again under the lock.
+  progress=loadProgress(storage);
+});
 function setNav(view){document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.view===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});}
 const stages=[
   {name:'Foundation',range:'A1–A2',ids:['A1','A2'],className:'foundation'},
@@ -394,7 +406,7 @@ main.addEventListener('change',e=>{
   if(e.target.id==='audio-voice'){voiceChoice=e.target.value;stopPlayback();setAudioStatus(t("Voice selected."));try{localStorage.setItem('haloindo.audio.voice',voiceChoice);}catch{}}
   if(e.target.id==='audio-rate'){playRate=Number(e.target.value);audioPlayer.setRate(playRate);try{localStorage.setItem('haloindo.audio.rate',String(playRate));}catch{}}
 });
-main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+main.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
   if(b.hasAttribute('data-dialogue-play')){toggleDialogue(b);return;}
   if(b.hasAttribute('data-translation')){
     const hidden=b.getAttribute('aria-pressed')!=='true';
@@ -434,7 +446,13 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
     form.querySelectorAll('[data-explanation]').forEach(o=>{o.hidden=true;o.textContent='';});
     main.querySelector('#culture-result').textContent='';form.querySelector('input')?.focus();return;
   }
-  if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){progress=toggleCard(progress,b.dataset.card);persist();if(main.dataset.view==='cards'&&!location.hash.startsWith('#cards/unit/')){
+  if(b.dataset.speak){speak(b.dataset.speak,b.dataset.speaker,b);return}if(b.hasAttribute('data-download-unit')){downloadUnit(b);return}if(b.dataset.card){
+  const word=b.dataset.card,wantsSaved=b.getAttribute('aria-pressed')!=='true';
+  b.disabled=true;
+  try{await persist(current=>setCard(current,word,wantsSaved));}
+  finally{b.disabled=false;}
+  if(!b.isConnected)return;
+  if(main.dataset.view==='cards'&&!location.hash.startsWith('#cards/unit/')){
     cardFlipped=false;
     render();
   }else{
@@ -444,7 +462,7 @@ main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
     b.setAttribute('aria-pressed',String(saved));
     if(!b.classList.contains('j-bookmark'))b.textContent=saved?t('✓ Saved'):t('+ Save');
   }return}if(b.hasAttribute('data-flip')){cardFlipped=!cardFlipped;render();return}if(b.hasAttribute('data-card-prev')||b.hasAttribute('data-card-next')){cardIndex+=b.hasAttribute('data-card-prev')?-1:1;cardFlipped=false;render();return}if(b.id==='export'){const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='haloindo-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),0)}});
-main.addEventListener('submit',e=>{
+main.addEventListener('submit',async e=>{
   if(e.target.id==='level-exam'){e.preventDefault();finishAttempt(e.target.dataset.level);return;}
 
   if(e.target.id==='culture-search'){
@@ -462,7 +480,7 @@ main.addEventListener('submit',e=>{
     const best=main.querySelector('.more-best');if(best)best.textContent=t('Best score: {score}%',{score:moreState.bestQuiz});
     return;
   }
-  if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);progress=recordResult(progress,l.id,score);persist();if(score>=70){reader={...reader,answers:{}};persistReader();}e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${score}% · ${score>=70?t("Lesson completed!"):t("Keep practicing. Try again.")}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?t("Next lesson →"):t("View progress")}</a></div>`:''}`;});
+  if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);await persist(current=>recordResult(current,l.id,score));if(!e.target.isConnected)return;if(score>=70){reader={...reader,answers:{}};persistReader();}e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${score}% · ${score>=70?t("Lesson completed!"):t("Keep practicing. Try again.")}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?t("Next lesson →"):t("View progress")}</a></div>`:''}`;});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
 async function start(){
   const requested=moreState.language;

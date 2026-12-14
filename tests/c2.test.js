@@ -116,13 +116,12 @@ test('C2 audio gate verifies exact coverage, all SHA-256 hashes and release coun
   for (let unit = 0; unit < 10; unit++) assert.ok(isUnitAudioReady(lessonsForUnit('C2', unit)));
 });
 
-test('Production v0.7.0 A1–C1 lesson modules, progress storage and manifests remain byte-identical',()=>{
+test('Production v0.7.0 A1–C1 lesson modules and audio manifests remain byte-identical',()=>{
   assert.equal(createHash('sha256').update(readFileSync('src/a1-more.js')).digest('hex'),'d77f1094ed44cc7ed3d5955ef9a4aebfe5edfd8ddf0b7cf77bd43d23c6e4a367');
   assert.equal(createHash('sha256').update(readFileSync('src/a2.js')).digest('hex'),'c71967da541aba05133a434856ed72bff1f7fae10a2223662797f0fd7dda6d00');
   assert.equal(createHash('sha256').update(readFileSync('src/b1.js')).digest('hex'),'d07bab3c633beb4a19856cc0c90bf2a68754b3f631e882f0834c5255eb51e8e4');
   assert.equal(createHash('sha256').update(readFileSync('src/b2.js')).digest('hex'),'835e3434aa6f17111daa6a046ff6d8ab681f522e37ae6fc205377c09ed6fc761');
   assert.equal(createHash('sha256').update(readFileSync('src/c1.js')).digest('hex'),'fbc50bbe43aefcdf32e867414bf1c888f3a6e97db490c7adf2a6a01773a31ed2');
-  assert.equal(createHash('sha256').update(readFileSync('src/progress.js')).digest('hex'),'08982069298c28f6ee20f88b05c9e90c009d3ec4719b4fc6b24e8db98b113bd3');
   assert.equal(createHash('sha256').update(readFileSync('src/audio-manifest-a2.js')).digest('hex'),'1a5c890fa8b77175d4b15ddeea08dd53ca0ec7bf5b86ea2b3c46a394388a9453');
   assert.equal(createHash('sha256').update(readFileSync('src/audio-manifest-b1.js')).digest('hex'),'7cadf77793ff6986e847fb15e2c7c448f63f6ef408f606c4ccb25e52c7b0db40');
   assert.equal(createHash('sha256').update(readFileSync('src/audio-manifest-b2.js')).digest('hex'),'f79f42f2316eecbe316361f7ad7689331d0545eb2fde8b8121edbb1f651cb252');

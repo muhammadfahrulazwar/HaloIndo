@@ -1,7 +1,7 @@
 """v1.0 redesign: same-origin upgrade, responsive theme, functional jump buttons and PWA identity."""
 import json,sys
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 from audio_upgrade_support import serve_upgrade, cache_snapshot, save_lesson, download_unit
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -70,7 +70,7 @@ try:
         route(page,'#more/saved')
         page.get_by_role('link',name='Batik: stories in cloth',exact=False).wait_for()
         route(page,'#lesson/a1-01-01')
-        assert page.locator('[data-card="Halo"]').get_attribute('aria-pressed')=='true'
+        expect(page.locator('[data-card="Halo"]')).to_have_attribute('aria-pressed','true')
         page.get_by_role('button',name='Notes',exact=True).click()
         page.wait_for_function("document.activeElement.id==='lesson-notes'")
         page.get_by_role('button',name='Vocabulary',exact=True).click()
