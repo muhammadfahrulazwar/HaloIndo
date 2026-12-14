@@ -98,9 +98,9 @@ try:
         assert page.locator('.level-card').count()==6
         assert page.locator('.study-card .primary').count()==1
         assert page.locator('.study-card .primary').bounding_box()['y']+page.locator('.study-card .primary').bounding_box()['height']<page.locator('nav').bounding_box()['y']
-        assert page.locator('.quick-review').get_attribute('href')=='#cards'
-        assert page.locator('.today-discover').get_attribute('href')=='#more/explore'
-        assert page.locator('.home-cover').get_attribute('src').endswith('conversation-atelier.webp')
+        assert page.locator('nav a[href="#cards"]').get_attribute('href')=='#cards'
+        assert page.locator('.j-link').get_attribute('href')=='#more/explore'
+        assert page.locator('.j-place img').first.get_attribute('src').endswith('scene1.webp')
         route(page,'#progress')
         assert page.locator('.level-breakdown-list>a').count()==6
         route(page,'#cards')
@@ -108,7 +108,7 @@ try:
         assert page.locator('.card-face [lang=en]').count()==1
         page.locator('[data-flip]').click()
         route(page,'#home')
-        page.wait_for_function("document.querySelector('.home-cover').complete && document.querySelector('.home-cover').naturalWidth>0")
+        page.wait_for_function("document.querySelector('.j-place img').complete && document.querySelector('.j-place img').naturalWidth>0")
         page.wait_for_function("document.fonts.check('400 16px Halo Sans')")
         page.get_by_role('link',name='Explanation language: English').click()
         page.get_by_role('heading',name='Language',exact=True).wait_for()
@@ -123,7 +123,7 @@ try:
         context.set_offline(True)
         route(page,'#home')
         page.reload()
-        page.wait_for_function("document.querySelector('.home-cover')?.complete && document.querySelector('.home-cover')?.naturalWidth>0 && document.fonts.check('400 16px Halo Sans')")
+        page.wait_for_function("document.querySelector('.j-place img')?.complete && document.querySelector('.j-place img')?.naturalWidth>0 && document.fonts.check('400 16px Halo Sans')")
         route(page,'#lesson/a1-01-01')
         page.reload()
         page.locator('[data-lesson-id="a1-01-01"]').wait_for()
