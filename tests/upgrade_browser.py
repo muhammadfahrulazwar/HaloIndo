@@ -67,12 +67,16 @@ try:
             raise
         assert page.locator(".unit.ready").count()==10
         assert page.locator(".lesson-row").count()==40
-        page.wait_for_function("""async version=>{const k=await caches.keys();return k.includes('haloindo-v'+version)&&!k.includes('haloindo-v0.3.0')&&!!navigator.serviceWorker.controller;}""",arg=VERSION)
+        page.wait_for_function("""async version=>{const k=await caches.keys();const registration=await navigator.serviceWorker.getRegistration();const controller=navigator.serviceWorker.controller;return k.includes('haloindo-v'+version)&&!k.includes('haloindo-v0.3.0')&&controller?.state==='activated'&&registration?.active===controller;}""",arg=VERSION)
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed['a1-01-01']")==100
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).cards.Halo")
         after=page.evaluate("""async()=>{const c=await caches.open('haloindo-audio-v1');const entries=await c.keys();return (await Promise.all(entries.map(async r=>[r.url,(await (await c.match(r)).arrayBuffer()).byteLength]))).sort((a,b)=>a[0].localeCompare(b[0]));}""")
         assert before==after
         # The updated course and preserved progress must work without network.
+        assert page.evaluate("""async version=>{
+            const cache=await caches.open('haloindo-v'+version);
+            return (await (await cache.match('./index.html')).text()).includes('src/app.js?v='+version);
+        }""", VERSION)
         ctx.set_offline(True);page.reload()
         page.get_by_text("10 of 10 available",exact=True).wait_for()
         page.goto(base+"#lesson/a2-01-01")

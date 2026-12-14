@@ -158,6 +158,12 @@ export function compileContent(pack,data=sourceData) {
   return result;
 }
 
+export function compileRuntimePack(pack){
+  const data=compileContent(pack);
+  const keptChoices=contentCatalog.filter(row=>pack.entries[row.key].action==='keep').map(row=>row.key);
+  return {version:1,locale:pack.locale,data,keptChoices};
+}
+
 // Complete means all fields of an individual lesson are structurally valid,
 // not merely that one translated title or vocabulary item exists.
 export function coverageFor(pack,data=sourceData,rows=buildCatalog(data)) {

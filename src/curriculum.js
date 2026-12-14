@@ -1,9 +1,9 @@
-import {c2Lessons} from './c2.js?v=1.0.0';
-import {c1Lessons} from './c1.js?v=1.0.0';
-import {b2Lessons} from './b2.js?v=1.0.0';
-import {b1Lessons} from './b1.js?v=1.0.0';
-import {a2Lessons} from './a2.js?v=1.0.0';
-import {a1More} from './a1-more.js?v=1.0.0';
+import {c2Lessons} from './c2.js?v=1.1.0';
+import {c1Lessons} from './c1.js?v=1.1.0';
+import {b2Lessons} from './b2.js?v=1.1.0';
+import {b1Lessons} from './b1.js?v=1.1.0';
+import {a2Lessons} from './a2.js?v=1.1.0';
+import {a1More} from './a1-more.js?v=1.1.0';
 // Original Halo Indo curriculum proposal. Planned units contain no fictitious lessons.
 export const levels = [
   { id: 'A1', name: 'Beginner', goal: 'Introduce yourself and navigate simple everyday encounters.', units: ['First words', 'Numbers and prices', 'Family and people', 'Time and routines', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'A1 review'] },
@@ -20,15 +20,16 @@ const firstLessons = [
   {id:'a1-01-04',title:'Polite everyday phrases',subtitle:'Ask for help, apologize and say goodbye.',dialogue:[['A','Permisi, boleh saya bertanya?','Excuse me, may I ask a question?'],['B','Tentu.','Of course.'],['A','Maaf, saya belum mengerti.','Sorry, I don’t understand yet.'],['B','Tidak apa-apa.','It’s okay.'],['A','Terima kasih. Sampai jumpa!','Thank you. See you!']],notes:[['Making a polite request','Permisi gets someone’s attention politely. Tolong is useful for a request, and boleh saya…? asks permission.'],['Showing understanding','Belum means not yet. Saya belum mengerti tells someone you do not understand yet, leaving room for learning.']],words:[['Permisi','Excuse me'],['Tolong','Please / help'],['Maaf','Sorry'],['Boleh','May / allowed'],['Bertanya','To ask a question'],['Tentu','Of course'],['Belum','Not yet'],['Mengerti','To understand'],['Tidak apa-apa','It’s okay'],['Sampai jumpa','See you']],quiz:[{q:'Which expression is useful to get someone’s attention politely?',options:['Permisi','Sampai jumpa','Belum'],answer:0},{q:'Translate “Maaf, saya belum mengerti.”',options:['Sorry, I know your name.','Sorry, I don’t understand yet.','Excuse me, I can go.'],answer:1},{q:'What does “Sampai jumpa” mean?',options:['Thank you','Good morning','See you'],answer:2}]}
 ];
 export const lessons=[...firstLessons,...a1More,...a2Lessons,...b1Lessons,...b2Lessons,...c1Lessons,...c2Lessons];
-export const lessonsForUnit=(level,index)=>lessons.filter(l=>l.id.startsWith(`${level.toLowerCase()}-${String(index+1).padStart(2,'0')}-`));
+export const lessonsForUnit=(level,index,items=lessons)=>items.filter(l=>l.id.startsWith(`${level.toLowerCase()}-${String(index+1).padStart(2,'0')}-`));
 export const totalUnits=levels.reduce((n,l)=>n+l.units.length,0);
 export const targetLessons=totalUnits*4;
 export const lessonById=id=>lessons.find(l=>l.id===id);
-export const allWords = lessons.flatMap(l=>l.words.map(([id,en])=>({id,en,lessonId:l.id})));
+export const wordsFromLessons=items=>items.flatMap(l=>l.words.map(([id,en])=>({id,en,lessonId:l.id})));
+export const allWords=wordsFromLessons(lessons);
 // Preserve existing saved-word keys while keeping all distinct learned meanings.
-export function vocabularyCards(saved){
+export function vocabularyCards(saved,words=allWords){
   const cards=new Map();
-  for(const word of allWords){
+  for(const word of words){
     if(!saved[word.id])continue;
     if(!cards.has(word.id))cards.set(word.id,{id:word.id,meanings:new Set(),lessonId:word.lessonId});
     cards.get(word.id).meanings.add(word.en);

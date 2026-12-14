@@ -80,8 +80,9 @@ test('All photographs are local, licensed and fit a 400 KiB budget',()=>{
  let bytes=0;for(const p of Object.values(photos)){assert.match(p.source,/^https:\/\/commons.wikimedia.org/);assert.ok(p.author&&p.caption&&p.license);assert.equal(statSync(new URL('../'+p.path,import.meta.url)).size,p.bytes);bytes+=p.bytes;}
  assert.ok(Object.keys(photos).length>=10);assert.ok(bytes<400*1024,bytes);
 });
-test('Only English is enabled; prior preferences and planned locales fall back safely',()=>{
- assert.equal(locales.filter(l=>l.available).length,1);assert.equal(resolveLocale('zh-Hans'),'en');assert.equal(resolveLocale('es'),'en');
+test('Language preferences preserve enabled locales and reject unknown locales',()=>{
+ for(const locale of locales)
+   assert.equal(parseMore(JSON.stringify({version:1,language:locale.id}),ids).language,resolveLocale(locale.id));
  assert.equal(parseMore(JSON.stringify({version:1,language:'xx',theme:'night'}),ids).language,'en');
  assert.match(renderMore(['language'],defaultMore(),{}),/简体中文/);
 });

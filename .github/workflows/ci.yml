@@ -26,6 +26,7 @@ jobs:
           else
             npm test
           fi
+      - run: node scripts/localization_cli.mjs audit --strict
       - run: python3 tests/static_smoke.py
   browser:
     runs-on: ubuntu-24.04
@@ -110,6 +111,7 @@ jobs:
           persist-credentials: false
       - run: python tests/redesign_browser.py legacy-v0100
       - run: python tests/daily_browser.py
+      - run: python tests/localization_browser.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

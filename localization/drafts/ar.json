@@ -44974,6 +44974,3206 @@
       "text": "daripada",
       "action": "keep",
       "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.writing": {
+      "source": "Write 120–160 words about a community activity that faced a problem. Explain the sequence, response and recommendation.",
+      "text": "اكتب من 120 إلى 160 كلمة عن نشاط مجتمعي واجه مشكلة. وضّح تسلسل الأحداث وكيف جرى التعامل معها، وقدّم توصية.",
+      "action": "translate"
+    },
+    "exam.B1.speaking": {
+      "source": "Tell a two-minute story about a disruption and how you solved it; explain what you would do differently.",
+      "text": "اروِ في دقيقتين قصة عن أمر عطّل خططك وكيف عالجته، وبيّن ما كنت ستفعله بطريقة مختلفة.",
+      "action": "translate"
+    },
+    "exam.B1.sample": {
+      "source": "Use chronology, causes, contrast and a concrete recommendation; connect paragraphs with logical transitions.",
+      "text": "راعِ التسلسل الزمني، واذكر الأسباب وأوجه التباين وتوصية محددة، واربط الفقرات بأدوات انتقال منطقية.",
+      "action": "translate"
+    },
+    "exam.B1.reading-1.question": {
+      "source": "What prompted the trial?",
+      "text": "ما الذي دفع إلى بدء التجربة؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-1.explanation": {
+      "source": "Warga mengusulkan jam tambahan identifies the initiative.",
+      "text": "تشير Warga mengusulkan jam tambahan إلى مبادرة السكان باقتراح ساعات إضافية.",
+      "action": "translate"
+    },
+    "exam.B1.reading-1.option.0": {
+      "source": "A new building",
+      "text": "مبنى جديد",
+      "action": "translate"
+    },
+    "exam.B1.reading-1.option.1": {
+      "source": "A fall in book prices",
+      "text": "انخفاض أسعار الكتب",
+      "action": "translate"
+    },
+    "exam.B1.reading-1.option.2": {
+      "source": "A community proposal",
+      "text": "اقتراح من السكان",
+      "action": "translate"
+    },
+    "exam.B1.reading-2.question": {
+      "source": "What problem emerged?",
+      "text": "ما المشكلة التي ظهرت؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-2.explanation": {
+      "source": "Petugas merasa jadwal baru terlalu padat.",
+      "text": "تعني Petugas merasa jadwal baru terlalu padat أن الموظفين وجدوا الجدول الجديد مزدحمًا أكثر من اللازم.",
+      "action": "translate"
+    },
+    "exam.B1.reading-2.option.0": {
+      "source": "Visitors disliked Saturdays",
+      "text": "لم يحبّ الزوار يوم السبت",
+      "action": "translate"
+    },
+    "exam.B1.reading-2.option.1": {
+      "source": "Books were unavailable",
+      "text": "لم تكن الكتب متاحة",
+      "action": "translate"
+    },
+    "exam.B1.reading-2.option.2": {
+      "source": "Staff found their schedule too busy",
+      "text": "وجد الموظفون جدولهم مزدحمًا أكثر من اللازم",
+      "action": "translate"
+    },
+    "exam.B1.reading-3.question": {
+      "source": "What will happen next?",
+      "text": "ماذا سيحدث بعد ذلك؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-3.explanation": {
+      "source": "A planned evaluation comes before extension.",
+      "text": "من المقرر إجراء تقييم قبل تمديد العمل بالجدول.",
+      "action": "translate"
+    },
+    "exam.B1.reading-3.option.0": {
+      "source": "The library will close",
+      "text": "ستُغلق المكتبة",
+      "action": "translate"
+    },
+    "exam.B1.reading-3.option.1": {
+      "source": "The schedule will be evaluated",
+      "text": "سيُقيّم الجدول",
+      "action": "translate"
+    },
+    "exam.B1.reading-3.option.2": {
+      "source": "Saturday opening will be permanent immediately",
+      "text": "ستفتح المكتبة أيام السبت بصفة دائمة فورًا",
+      "action": "translate"
+    },
+    "exam.B1.reading-4.question": {
+      "source": "Why was the event postponed?",
+      "text": "لماذا أُجّلت الفعالية؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-4.explanation": {
+      "source": "Hujan menyebabkan kegiatan ditunda states the cause.",
+      "text": "توضح Hujan menyebabkan kegiatan ditunda أن المطر كان سبب تأجيل النشاط.",
+      "action": "translate"
+    },
+    "exam.B1.reading-4.option.0": {
+      "source": "A missing announcement",
+      "text": "عدم صدور إعلان",
+      "action": "translate"
+    },
+    "exam.B1.reading-4.option.1": {
+      "source": "Rain",
+      "text": "المطر",
+      "action": "translate"
+    },
+    "exam.B1.reading-4.option.2": {
+      "source": "A lack of interest",
+      "text": "قلّة الاهتمام",
+      "action": "translate"
+    },
+    "exam.B1.reading-5.question": {
+      "source": "How did the group use the delay?",
+      "text": "كيف استفادت المجموعة من التأجيل؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-5.explanation": {
+      "source": "They made planning preparations.",
+      "text": "استفادوا منه في التخطيط والاستعداد.",
+      "action": "translate"
+    },
+    "exam.B1.reading-5.option.0": {
+      "source": "Buy a new river",
+      "text": "شراء نهر جديد",
+      "action": "translate"
+    },
+    "exam.B1.reading-5.option.1": {
+      "source": "Prepare equipment and divide tasks",
+      "text": "تجهيز الأدوات وتقسيم المهام",
+      "action": "translate"
+    },
+    "exam.B1.reading-5.option.2": {
+      "source": "Cancel the project permanently",
+      "text": "إلغاء المشروع نهائيًا",
+      "action": "translate"
+    },
+    "exam.B1.reading-6.question": {
+      "source": "What should participants do?",
+      "text": "ماذا ينبغي للمشاركين أن يفعلوا؟",
+      "action": "translate"
+    },
+    "exam.B1.reading-6.explanation": {
+      "source": "Tetap memantau pengumuman asks participants to monitor notices.",
+      "text": "تطلب عبارة Tetap memantau pengumuman من المشاركين مواصلة متابعة الإعلانات.",
+      "action": "translate"
+    },
+    "exam.B1.reading-6.option.0": {
+      "source": "Watch for updates",
+      "text": "متابعة المستجدات",
+      "action": "translate"
+    },
+    "exam.B1.reading-6.option.1": {
+      "source": "Arrive regardless of weather",
+      "text": "الحضور بغض النظر عن الطقس",
+      "action": "translate"
+    },
+    "exam.B1.reading-6.option.2": {
+      "source": "Ignore the coordinator",
+      "text": "تجاهل المنسق",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.question": {
+      "source": "What was happening when the lights went out?",
+      "text": "ماذا كان يحدث حين انطفأت الأنوار؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.explanation": {
+      "source": "Sedang memilih marks an ongoing action.",
+      "text": "تدل Sedang memilih على فعل كان جاريًا.",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.option.0": {
+      "source": "Walking home",
+      "text": "المشي إلى البيت",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.option.1": {
+      "source": "Choosing a book in the library",
+      "text": "اختيار كتاب في المكتبة",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.option.2": {
+      "source": "Returning a book tomorrow",
+      "text": "إعادة كتاب غدًا",
+      "action": "translate"
+    },
+    "exam.B1.listening-7.audio.translation": {
+      "source": "When the lights went out, I was choosing a book in the library.",
+      "text": "حين انطفأت الأنوار، كنت أختار كتابًا في المكتبة.",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.question": {
+      "source": "What preference is expressed?",
+      "text": "ما التفضيل الذي يعبّر عنه المتحدث؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.explanation": {
+      "source": "Lebih suka… daripada contrasts preferences.",
+      "text": "تقارن Lebih suka… daripada بين خيارين لتحديد المفضّل.",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.option.0": {
+      "source": "Studying inside instead of outside",
+      "text": "الدراسة في الداخل بدلًا من الخارج",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.option.1": {
+      "source": "Drawing only at night",
+      "text": "الرسم في الليل فقط",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.option.2": {
+      "source": "Sketching outside rather than in a room",
+      "text": "الرسم في الخارج بدلًا من الرسم داخل غرفة",
+      "action": "translate"
+    },
+    "exam.B1.listening-8.audio.translation": {
+      "source": "When I have free time, I prefer drawing outside to drawing in my room.",
+      "text": "عندما يتوفر لي وقت فراغ، أفضّل الرسم في الخارج على الرسم في غرفتي.",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.question": {
+      "source": "What is the speaker concerned about?",
+      "text": "ما الأمر الذي يقلق المتحدث؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.explanation": {
+      "source": "Masih sempat berganti kereta asks about a connection.",
+      "text": "تُستخدم Masih sempat berganti kereta للسؤال عما إذا كان الوقت ما زال يسمح بتبديل القطار.",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.option.0": {
+      "source": "Whether there is a seat",
+      "text": "ما إذا كان يوجد مقعد",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.option.1": {
+      "source": "Whether the ticket is refundable",
+      "text": "ما إذا كان يمكن استرداد ثمن التذكرة",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.option.2": {
+      "source": "Whether a train connection is still possible",
+      "text": "ما إذا كان لا يزال بالإمكان اللحاق بالقطار التالي",
+      "action": "translate"
+    },
+    "exam.B1.listening-9.audio.translation": {
+      "source": "Excuse me, my train is delayed due to a track disruption. Will I still have time to transfer in Cirebon?",
+      "text": "عذرًا، تأخّر قطاري بسبب مشكلة على السكة. هل ما زال لدي وقت لتبديل القطار في تشيريبون؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.question": {
+      "source": "Which tasks are mentioned?",
+      "text": "ما المهمتان المذكورتان؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.explanation": {
+      "source": "Ringkasan and daftar peserta are the two tasks.",
+      "text": "تتعلق المهمتان بكلٍّ من Ringkasan («الملخص») وdaftar peserta («قائمة المشاركين»).",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.option.0": {
+      "source": "Write an essay and interview staff",
+      "text": "كتابة مقال وإجراء مقابلات مع الموظفين",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.option.1": {
+      "source": "Finish a summary and check participants",
+      "text": "إكمال الملخص ومراجعة قائمة المشاركين",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.option.2": {
+      "source": "Send an invoice and close a shop",
+      "text": "إرسال فاتورة وإغلاق متجر",
+      "action": "translate"
+    },
+    "exam.B1.listening-10.audio.translation": {
+      "source": "This afternoon I need to finish the summary and check the participant list.",
+      "text": "عليّ بعد ظهر اليوم إكمال الملخص ومراجعة قائمة المشاركين.",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.question": {
+      "source": "Why is the library closing briefly?",
+      "text": "لماذا ستُغلق المكتبة لفترة قصيرة؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.explanation": {
+      "source": "Karena perbaikan atap supplies the reason.",
+      "text": "توضح Karena perbaikan atap أن السبب هو إصلاح السقف.",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.option.0": {
+      "source": "Roof repairs",
+      "text": "إصلاح السقف",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.option.1": {
+      "source": "Staff holidays",
+      "text": "إجازات الموظفين",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.option.2": {
+      "source": "New books",
+      "text": "وصول كتب جديدة",
+      "action": "translate"
+    },
+    "exam.B1.listening-11.audio.translation": {
+      "source": "In the announcement just now, the library was reported closed for two days for roof repairs.",
+      "text": "جاء في الإعلان قبل قليل أن المكتبة ستُغلق يومين بسبب إصلاحات في السقف.",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.question": {
+      "source": "What contrasting needs are described?",
+      "text": "ما الحاجتان المتباينتان المذكورتان؟",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.explanation": {
+      "source": "Sementara pairs two different needs.",
+      "text": "تربط Sementara بين حاجتين مختلفتين وتبيّن التباين بينهما.",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.option.0": {
+      "source": "Indoor versus outdoor sports",
+      "text": "الرياضة في الداخل مقابل الرياضة في الخارج",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.option.1": {
+      "source": "Morning versus evening meals",
+      "text": "الوجبات الصباحية مقابل الوجبات المسائية",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.option.2": {
+      "source": "Quiet space versus discussion space",
+      "text": "مكان هادئ مقابل مكان للنقاش",
+      "action": "translate"
+    },
+    "exam.B1.listening-12.audio.translation": {
+      "source": "Some members want a quiet space, whereas others need to discuss things.",
+      "text": "يريد بعض الأعضاء مكانًا هادئًا، بينما يحتاج آخرون إلى مكان يتناقشون فيه.",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-13.question": {
+      "source": "Tertunda means…",
+      "text": "ما معنى «Tertunda»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-13.explanation": {
+      "source": "Tertunda = delayed.",
+      "text": "تعني Tertunda «متأخّرًا أو مؤجّلًا».",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-13.option.0": {
+      "source": "Delayed",
+      "text": "مؤجَّل",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-13.option.1": {
+      "source": "Approved",
+      "text": "مُعتمَد",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-13.option.2": {
+      "source": "Forgotten",
+      "text": "منسيّ",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-14.question": {
+      "source": "Ringkasan is…",
+      "text": "ما معنى «Ringkasan»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-14.explanation": {
+      "source": "Ringkasan condenses main ideas.",
+      "text": "تُستخدم Ringkasan لملخّص يوجز الأفكار الرئيسية.",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-14.option.0": {
+      "source": "A summary",
+      "text": "ملخّص",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-14.option.1": {
+      "source": "A receipt",
+      "text": "إيصال",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-14.option.2": {
+      "source": "A warning",
+      "text": "تحذير",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-15.question": {
+      "source": "Pengumuman is…",
+      "text": "ما معنى «Pengumuman»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-15.explanation": {
+      "source": "Pengumuman is a public notice.",
+      "text": "تعني Pengumuman «إعلانًا عامًا».",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-15.option.0": {
+      "source": "Announcement",
+      "text": "إعلان",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-15.option.1": {
+      "source": "Complaint",
+      "text": "شكوى",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-15.option.2": {
+      "source": "Schedule conflict",
+      "text": "تعارض المواعيد",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-16.question": {
+      "source": "Senggang describes…",
+      "text": "ما الذي تصفه «Senggang»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-16.explanation": {
+      "source": "Senggang describes available time.",
+      "text": "تدل Senggang على الوقت المتاح.",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-16.option.0": {
+      "source": "An obstacle",
+      "text": "عائق",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-16.option.1": {
+      "source": "Free time",
+      "text": "وقت الفراغ",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-16.option.2": {
+      "source": "Urgent work",
+      "text": "عمل عاجل",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-17.question": {
+      "source": "“Perbaikan” refers to…",
+      "text": "إلى ماذا تشير «Perbaikan»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-17.explanation": {
+      "source": "Perbaikan denotes fixing or improving.",
+      "text": "تدل Perbaikan على إصلاح شيء أو تحسينه.",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-17.option.0": {
+      "source": "Cancellation",
+      "text": "إلغاء",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-17.option.1": {
+      "source": "Departure",
+      "text": "مغادرة",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-17.option.2": {
+      "source": "Repair or improvement",
+      "text": "إصلاح أو تحسين",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-18.question": {
+      "source": "“Memantau” means…",
+      "text": "ما معنى «Memantau»؟",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-18.explanation": {
+      "source": "Memantau is to monitor developments.",
+      "text": "تعني Memantau «يراقب المستجدات».",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-18.option.0": {
+      "source": "Promise",
+      "text": "يَعِد",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-18.option.1": {
+      "source": "Monitor",
+      "text": "يراقب",
+      "action": "translate"
+    },
+    "exam.B1.vocabulary-18.option.2": {
+      "source": "Refuse",
+      "text": "يرفض",
+      "action": "translate"
+    },
+    "exam.B1.grammar-19.question": {
+      "source": "Complete: Kegiatan ditunda ___ hujan deras.",
+      "text": "أكمل الجملة: Kegiatan ditunda ___ hujan deras.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-19.explanation": {
+      "source": "Akibat introduces a cause.",
+      "text": "تُستخدم Akibat لذكر السبب.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-19.option.0": {
+      "source": "walaupun",
+      "text": "walaupun",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-19.option.1": {
+      "source": "agar",
+      "text": "agar",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-19.option.2": {
+      "source": "akibat",
+      "text": "akibat",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-20.question": {
+      "source": "Which means a completed task is prioritized?",
+      "text": "أي عبارة تدل على إعطاء الأولوية لمهمة مكتملة؟",
+      "action": "translate"
+    },
+    "exam.B1.grammar-20.explanation": {
+      "source": "Di- makes the task the affected subject.",
+      "text": "تجعل السابقة di- المهمةَ الفاعلَ النحوي الذي يقع عليه الفعل.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-20.option.0": {
+      "source": "Tugas itu sedang dahulu.",
+      "text": "Tugas itu sedang dahulu.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-20.option.1": {
+      "source": "Tugas itu didahulukan.",
+      "text": "Tugas itu didahulukan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-20.option.2": {
+      "source": "Tugas itu mendahulukan.",
+      "text": "Tugas itu mendahulukan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-21.question": {
+      "source": "Complete: Saya sedang membaca ___ listrik padam.",
+      "text": "أكمل الجملة: Saya sedang membaca ___ listrik padam.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-21.explanation": {
+      "source": "Ketika locates an interrupting event.",
+      "text": "تحدد Ketika وقت وقوع حدث قاطع فعلًا كان جاريًا.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-21.option.0": {
+      "source": "ketika",
+      "text": "ketika",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-21.option.1": {
+      "source": "supaya",
+      "text": "supaya",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-21.option.2": {
+      "source": "sejak itu",
+      "text": "sejak itu",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-22.question": {
+      "source": "Choose a balanced contrast.",
+      "text": "اختر العبارة التي تعرض وجهَي التباين بصورة متوازنة.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-22.explanation": {
+      "source": "Sementara contrasts parallel groups.",
+      "text": "تُستخدم Sementara للمقابلة بين مجموعتين في تركيبين متوازيين.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-22.option.0": {
+      "source": "Sebagian ingin tenang karena yang lain tenang.",
+      "text": "Sebagian ingin tenang karena yang lain tenang.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-22.option.1": {
+      "source": "Sebagian ingin tenang agar yang lain ingin.",
+      "text": "Sebagian ingin tenang agar yang lain ingin.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-22.option.2": {
+      "source": "Sebagian ingin tenang, sementara yang lain ingin berdiskusi.",
+      "text": "Sebagian ingin tenang, sementara yang lain ingin berdiskusi.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-23.question": {
+      "source": "Complete: Acara tetap berjalan ___ hujan ringan.",
+      "text": "أكمل الجملة: Acara tetap berjalan ___ hujan ringan.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-23.explanation": {
+      "source": "Meskipun introduces a concession.",
+      "text": "تُستخدم Meskipun للتعبير عن حدوث الأمر رغم وجود عائق.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-23.option.0": {
+      "source": "sehingga",
+      "text": "sehingga",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-23.option.1": {
+      "source": "karena itu",
+      "text": "karena itu",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-23.option.2": {
+      "source": "meskipun",
+      "text": "meskipun",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-24.question": {
+      "source": "Complete: Kami menyusun daftar alat ___ pekerjaan lebih teratur.",
+      "text": "أكمل الجملة: Kami menyusun daftar alat ___ pekerjaan lebih teratur.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-24.explanation": {
+      "source": "Agar links the action to a purpose.",
+      "text": "تربط Agar الفعل بالغرض منه.",
+      "action": "translate"
+    },
+    "exam.B1.grammar-24.option.0": {
+      "source": "agar",
+      "text": "agar",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-24.option.1": {
+      "source": "padahal",
+      "text": "padahal",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B1.grammar-24.option.2": {
+      "source": "akibat",
+      "text": "akibat",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "cultureQuiz.12.question": {
+      "source": "What material is used for the sounding tubes of angklung?",
+      "text": "ما المادة التي تُصنع منها الأنابيب المصدرة للصوت في آلة الأنغكلونغ؟",
+      "action": "translate"
+    },
+    "cultureQuiz.12.explanation": {
+      "source": "Angklung uses bamboo tubes.",
+      "text": "تضم آلة الأنغكلونغ أنابيب من الخيزران.",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.0": {
+      "source": "Glass",
+      "text": "زجاج",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.1": {
+      "source": "Bamboo",
+      "text": "خيزران",
+      "action": "translate"
+    },
+    "cultureQuiz.12.option.2": {
+      "source": "Marble",
+      "text": "رخام",
+      "action": "translate"
+    },
+    "cultureQuiz.13.question": {
+      "source": "Who directs a traditional wayang puppet performance?",
+      "text": "من يدير عرض دمى الوايانغ التقليدي؟",
+      "action": "translate"
+    },
+    "cultureQuiz.13.explanation": {
+      "source": "Dalang is the puppeteer and storyteller.",
+      "text": "Dalang هو محرّك الدمى وراوي القصة.",
+      "action": "translate"
+    },
+    "cultureQuiz.13.option.0": {
+      "source": "Tamu",
+      "text": "Tamu",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "cultureQuiz.13.option.1": {
+      "source": "Pemandu",
+      "text": "Pemandu",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "cultureQuiz.13.option.2": {
+      "source": "Dalang",
+      "text": "Dalang",
+      "action": "keep",
+      "reason": "Indonesian answer choice or proper name retained as written."
+    },
+    "cultureQuiz.14.question": {
+      "source": "Which religious tradition is Borobudur associated with?",
+      "text": "ما التقليد الديني المرتبط ببوروبودور؟",
+      "action": "translate"
+    },
+    "cultureQuiz.14.explanation": {
+      "source": "Borobudur is a Buddhist monument.",
+      "text": "بوروبودور معلم بوذي.",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.0": {
+      "source": "Buddhist",
+      "text": "بوذي",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.1": {
+      "source": "Hindu",
+      "text": "هندوسي",
+      "action": "translate"
+    },
+    "cultureQuiz.14.option.2": {
+      "source": "Islamic",
+      "text": "إسلامي",
+      "action": "translate"
+    },
+    "cultureQuiz.15.question": {
+      "source": "Which is an example of intangible cultural heritage?",
+      "text": "أي مما يلي مثال على تراث ثقافي غير مادي؟",
+      "action": "translate"
+    },
+    "cultureQuiz.15.explanation": {
+      "source": "Intangible heritage concerns living skills, knowledge and traditions.",
+      "text": "يتعلق التراث غير المادي بالمهارات والمعارف والتقاليد الحية.",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.0": {
+      "source": "A mountain",
+      "text": "جبل",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.1": {
+      "source": "The practice of making batik",
+      "text": "ممارسة صنع الباتيك",
+      "action": "translate"
+    },
+    "cultureQuiz.15.option.2": {
+      "source": "A stone tower",
+      "text": "برج حجري",
+      "action": "translate"
+    },
+    "news.tempe.headline": {
+      "source": "Culture of tempe receives UNESCO recognition",
+      "text": "اليونسكو تعترف بثقافة التمبيه",
+      "action": "translate"
+    },
+    "news.tempe.date": {
+      "source": "2 Dec 2026",
+      "text": "2 ديسمبر 2026",
+      "action": "translate"
+    },
+    "news.regional-languages.headline": {
+      "source": "Preserving hundreds of regional languages",
+      "text": "صون مئات اللغات الإقليمية",
+      "action": "translate"
+    },
+    "news.regional-languages.date": {
+      "source": "19 Feb 2026",
+      "text": "19 فبراير 2026",
+      "action": "translate"
+    },
+    "news.pantun.headline": {
+      "source": "Pantun heritage extends to Brunei Darussalam",
+      "text": "توسيع إدراج تراث البانتون ليشمل بروناي دار السلام",
+      "action": "translate"
+    },
+    "news.pantun.date": {
+      "source": "2025",
+      "text": "٢٠٢٥",
+      "action": "translate"
+    },
+    "news.kebaya.headline": {
+      "source": "Five countries celebrate shared kebaya heritage",
+      "text": "خمس دول تحتفي بتراث الكيبايا المشترك",
+      "action": "translate"
+    },
+    "news.kebaya.date": {
+      "source": "2024",
+      "text": "٢٠٢٤",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.headline": {
+      "source": "Indonesian becomes an official UNESCO General Conference language",
+      "text": "الإندونيسية تصبح لغة رسمية في المؤتمر العام لليونسكو",
+      "action": "translate"
+    },
+    "news.indonesian-at-unesco.date": {
+      "source": "20 Nov 2023",
+      "text": "20 نوفمبر 2023",
+      "action": "translate"
+    },
+    "slang.0.2": {
+      "source": "no / not",
+      "text": "لا / ليس",
+      "action": "translate"
+    },
+    "slang.0.4": {
+      "source": "I do not know.",
+      "text": "لا أعرف.",
+      "action": "translate"
+    },
+    "slang.0.5": {
+      "source": "Very common in everyday speech; use tidak in formal writing.",
+      "text": "شائع جداً في الحديث اليومي. استخدم tidak في الكتابة الرسمية.",
+      "action": "translate"
+    },
+    "slang.1.2": {
+      "source": "already",
+      "text": "بالفعل",
+      "action": "translate"
+    },
+    "slang.1.4": {
+      "source": "I have already eaten.",
+      "text": "لقد أكلت بالفعل.",
+      "action": "translate"
+    },
+    "slang.1.5": {
+      "source": "Informal shortening.",
+      "text": "اختصار غير رسمي.",
+      "action": "translate"
+    },
+    "slang.2.2": {
+      "source": "just / only",
+      "text": "فقط",
+      "action": "translate"
+    },
+    "slang.2.4": {
+      "source": "Just here.",
+      "text": "هنا فقط.",
+      "action": "translate"
+    },
+    "slang.2.5": {
+      "source": "Common in relaxed conversation.",
+      "text": "شائع في الأحاديث العفوية.",
+      "action": "translate"
+    },
+    "slang.3.2": {
+      "source": "very / really",
+      "text": "جداً / حقاً",
+      "action": "translate"
+    },
+    "slang.3.4": {
+      "source": "Really delicious!",
+      "text": "لذيذ جداً!",
+      "action": "translate"
+    },
+    "slang.3.5": {
+      "source": "Usually follows the adjective.",
+      "text": "تأتي عادةً بعد الصفة.",
+      "action": "translate"
+    },
+    "slang.4.2": {
+      "source": "how",
+      "text": "كيف",
+      "action": "translate"
+    },
+    "slang.4.4": {
+      "source": "How are you?",
+      "text": "كيف حالك؟",
+      "action": "translate"
+    },
+    "slang.4.5": {
+      "source": "Informal question form.",
+      "text": "صيغة سؤال غير رسمية.",
+      "action": "translate"
+    },
+    "slang.5.2": {
+      "source": "like / similar to",
+      "text": "مثل / شبيه بـ",
+      "action": "translate"
+    },
+    "slang.5.4": {
+      "source": "It looks like rain.",
+      "text": "يبدو أن المطر قادم.",
+      "action": "translate"
+    },
+    "slang.5.5": {
+      "source": "Use seperti for formal writing.",
+      "text": "استخدم seperti في الكتابة الرسمية.",
+      "action": "translate"
+    },
+    "slang.6.2": {
+      "source": "I",
+      "text": "أنا",
+      "action": "translate"
+    },
+    "slang.6.4": {
+      "source": "I want to go home.",
+      "text": "أريد العودة إلى المنزل.",
+      "action": "translate"
+    },
+    "slang.6.5": {
+      "source": "Associated with Jakarta and familiar peer groups; not for every relationship.",
+      "text": "يرتبط بجاكرتا وبالحديث بين الأقران الذين تجمعهم الألفة. ولا يلائم كل العلاقات.",
+      "action": "translate"
+    },
+    "slang.7.2": {
+      "source": "you",
+      "text": "أنت",
+      "action": "translate"
+    },
+    "slang.7.4": {
+      "source": "Have you eaten?",
+      "text": "هل أكلت؟",
+      "action": "translate"
+    },
+    "slang.7.5": {
+      "source": "Familiar speech, particularly around Jakarta; avoid with strangers or elders unless invited.",
+      "text": "صيغة مألوفة، خصوصاً في جاكرتا وما حولها. تجنبها مع الغرباء وكبار السن ما لم يشجعوك على استخدامها.",
+      "action": "translate"
+    },
+    "slang.8.2": {
+      "source": "it is okay",
+      "text": "لا بأس",
+      "action": "translate"
+    },
+    "slang.8.4": {
+      "source": "It is okay, just relax.",
+      "text": "لا بأس، اهدأ فحسب.",
+      "action": "translate"
+    },
+    "slang.8.5": {
+      "source": "Informal text-message spelling.",
+      "text": "تهجئة غير رسمية في الرسائل النصية.",
+      "action": "translate"
+    },
+    "slang.9.2": {
+      "source": "understand",
+      "text": "يفهم",
+      "action": "translate"
+    },
+    "slang.9.4": {
+      "source": "I only just understood.",
+      "text": "لم أفهم إلا الآن.",
+      "action": "translate"
+    },
+    "slang.9.5": {
+      "source": "Common colloquial shortening.",
+      "text": "اختصار دارج وشائع.",
+      "action": "translate"
+    },
+    "slang.10.2": {
+      "source": "a moment",
+      "text": "لحظة",
+      "action": "translate"
+    },
+    "slang.10.4": {
+      "source": "Wait a moment.",
+      "text": "انتظر لحظة.",
+      "action": "translate"
+    },
+    "slang.10.5": {
+      "source": "Use sebentar in more careful speech.",
+      "text": "استخدم sebentar في الحديث الأكثر عنايةً بالصياغة.",
+      "action": "translate"
+    },
+    "slang.11.2": {
+      "source": "thanks",
+      "text": "شكراً",
+      "action": "translate"
+    },
+    "slang.11.4": {
+      "source": "Thanks!",
+      "text": "شكراً!",
+      "action": "translate"
+    },
+    "slang.11.5": {
+      "source": "Relaxed alternative; terima kasih is safer with unfamiliar people.",
+      "text": "بديل غير رسمي. وعبارة «terima kasih» أنسب مع من لا تعرفهم.",
+      "action": "translate"
+    },
+    "source.profile.label": {
+      "source": "Ministry of Foreign Affairs · About Indonesia",
+      "text": "وزارة الخارجية · نبذة عن إندونيسيا",
+      "action": "translate"
+    },
+    "source.identity.label": {
+      "source": "Ministry of Foreign Affairs · National identity",
+      "text": "وزارة الخارجية · الهوية الوطنية",
+      "action": "translate"
+    },
+    "source.history.label": {
+      "source": "Ministry of Foreign Affairs · Indonesia in a nutshell",
+      "text": "وزارة الخارجية · إندونيسيا بإيجاز",
+      "action": "translate"
+    },
+    "source.language.label": {
+      "source": "Indonesia Travel · Indonesian language",
+      "text": "Indonesia Travel · اللغة الإندونيسية",
+      "action": "translate"
+    },
+    "source.people.label": {
+      "source": "Indonesia Travel · People & culture",
+      "text": "Indonesia Travel · الناس والثقافة",
+      "action": "translate"
+    },
+    "source.time.label": {
+      "source": "Indonesia Travel · Time differences",
+      "text": "Indonesia Travel · فروق التوقيت",
+      "action": "translate"
+    },
+    "source.currency.label": {
+      "source": "Indonesia Travel · Currency",
+      "text": "Indonesia Travel · العملة",
+      "action": "translate"
+    },
+    "source.batik.label": {
+      "source": "UNESCO · Indonesian Batik",
+      "text": "اليونسكو · الباتيك الإندونيسي",
+      "action": "translate"
+    },
+    "source.angklung.label": {
+      "source": "UNESCO · Indonesian Angklung",
+      "text": "اليونسكو · الأنغكلونغ الإندونيسي",
+      "action": "translate"
+    },
+    "source.wayang.label": {
+      "source": "UNESCO · Wayang puppet theatre",
+      "text": "اليونسكو · مسرح دمى الوايانغ",
+      "action": "translate"
+    },
+    "source.gamelan.label": {
+      "source": "UNESCO · Gamelan",
+      "text": "اليونسكو · الغمِلان",
+      "action": "translate"
+    },
+    "source.heritage.label": {
+      "source": "UNESCO · Indonesian cultural heritage",
+      "text": "اليونسكو · التراث الثقافي الإندونيسي",
+      "action": "translate"
+    },
+    "source.rendang.label": {
+      "source": "Indonesia Travel · Rendang",
+      "text": "Indonesia Travel · الرندانغ",
+      "action": "translate"
+    },
+    "source.cuisine.label": {
+      "source": "Indonesia Travel · Indonesian cuisine",
+      "text": "Indonesia Travel · المطبخ الإندونيسي",
+      "action": "translate"
+    },
+    "source.temple.label": {
+      "source": "Indonesia Travel · Responsible cultural travel",
+      "text": "Indonesia Travel · السياحة الثقافية المسؤولة",
+      "action": "translate"
+    },
+    "source.nyepi.label": {
+      "source": "Indonesia Travel · Nyepi",
+      "text": "Indonesia Travel · نييبي",
+      "action": "translate"
+    },
+    "source.borobudur.label": {
+      "source": "UNESCO · Borobudur",
+      "text": "اليونسكو · بوروبودور",
+      "action": "translate"
+    },
+    "source.prambanan.label": {
+      "source": "UNESCO · Prambanan",
+      "text": "اليونسكو · برامبانان",
+      "action": "translate"
+    },
+    "source.komodo.label": {
+      "source": "UNESCO · Komodo National Park",
+      "text": "اليونسكو · حديقة كومودو الوطنية",
+      "action": "translate"
+    },
+    "source.world.label": {
+      "source": "UNESCO · Indonesia World Heritage",
+      "text": "اليونسكو · التراث العالمي في إندونيسيا",
+      "action": "translate"
+    },
+    "source.slang.label": {
+      "source": "Queensland Curriculum & Assessment Authority · Indonesian syllabus",
+      "text": "هيئة المناهج والتقييم في كوينزلاند · منهج اللغة الإندونيسية",
+      "action": "translate"
+    },
+    "source.unescoLanguage.label": {
+      "source": "UNESCO · General Conference official languages",
+      "text": "اليونسكو · اللغات الرسمية للمؤتمر العام",
+      "action": "translate"
+    },
+    "source.languageNews.label": {
+      "source": "ANTARA · Indonesian at UNESCO, November 2023",
+      "text": "ANTARA · الإندونيسية في اليونسكو، نوفمبر 2023",
+      "action": "translate"
+    },
+    "source.regional.label": {
+      "source": "Badan Bahasa · Regional language revitalization, February 2026",
+      "text": "Badan Bahasa · إحياء اللغات الإقليمية، فبراير 2026",
+      "action": "translate"
+    },
+    "source.tempe.label": {
+      "source": "UNESCO · Culture of tempe",
+      "text": "اليونسكو · ثقافة التمبيه",
+      "action": "translate"
+    },
+    "source.tempeNews.label": {
+      "source": "ANTARA · Tempe heritage recognition, December 2026",
+      "text": "ANTARA · الاعتراف بتراث التمبيه، ديسمبر 2026",
+      "action": "translate"
+    },
+    "source.kebaya.label": {
+      "source": "UNESCO · Kebaya knowledge, skills and traditions",
+      "text": "اليونسكو · معارف الكيبايا ومهاراتها وتقاليدها",
+      "action": "translate"
+    },
+    "source.kebayaNews.label": {
+      "source": "ANTARA · Kebaya heritage recognition, December 2024",
+      "text": "ANTARA · الاعتراف بتراث الكيبايا، ديسمبر 2024",
+      "action": "translate"
+    },
+    "source.pantun.label": {
+      "source": "UNESCO · Pantun",
+      "text": "اليونسكو · البانتون",
+      "action": "translate"
+    },
+    "source.pantunDecision.label": {
+      "source": "UNESCO · 2025 Pantun extension decision",
+      "text": "اليونسكو · قرار توسيع إدراج البانتون لعام 2025",
+      "action": "translate"
+    },
+    "source.colloquial.label": {
+      "source": "Speak Indo · Colloquial vs formal",
+      "text": "Speak Indo · اللغة الدارجة والرسمية",
+      "action": "translate"
+    },
+    "photo.basics.caption": {
+      "source": "Jakarta city skyline",
+      "text": "أفق مدينة جاكرتا",
+      "action": "translate"
+    },
+    "photo.geography.caption": {
+      "source": "The islands of Misool, Raja Ampat",
+      "text": "جزر ميسول في راجا أمبات",
+      "action": "translate"
+    },
+    "photo.history.caption": {
+      "source": "Borobudur temple in Central Java",
+      "text": "معبد بوروبودور في جاوة الوسطى",
+      "action": "translate"
+    },
+    "photo.culture.caption": {
+      "source": "Saman dance from Aceh",
+      "text": "رقصة سامان من آتشيه",
+      "action": "translate"
+    },
+    "photo.etiquette.caption": {
+      "source": "A market in Java",
+      "text": "سوق في جاوة",
+      "action": "translate"
+    },
+    "photo.travel.caption": {
+      "source": "Mount Bromo at sunrise",
+      "text": "جبل برومو عند الشروق",
+      "action": "translate"
+    },
+    "photo.arts.caption": {
+      "source": "A batik artisan in Cirebon",
+      "text": "حرفي باتيك في تشيريبون",
+      "action": "translate"
+    },
+    "photo.facts.caption": {
+      "source": "A Komodo dragon on Komodo Island",
+      "text": "تنين كومودو في جزيرة كومودو",
+      "action": "translate"
+    },
+    "photo.language.caption": {
+      "source": "A manuscript in Javanese script",
+      "text": "مخطوطة بالخط الجاوي",
+      "action": "translate"
+    },
+    "photo.food.caption": {
+      "source": "West Sumatran rendang",
+      "text": "رندانغ من سومطرة الغربية",
+      "action": "translate"
+    },
+    "photo.tempe.caption": {
+      "source": "Tempe mendoan with sweet soy sauce",
+      "text": "تمبيه ميندوان مع صلصة الصويا الحلوة",
+      "action": "translate"
+    },
+    "photo.kebaya.caption": {
+      "source": "Indonesian kebaya",
+      "text": "الكيبايا الإندونيسية",
+      "action": "translate"
+    },
+    "exam.B2.writing": {
+      "source": "Write 160–220 words comparing two approaches to a public service. State criteria, evidence, limitations and a recommendation.",
+      "text": "اكتب من 160 إلى 220 كلمة تقارن فيها بين طريقتين لتقديم خدمة عامة. اذكر المعايير والأدلة وحدود المقارنة وقدّم توصية.",
+      "action": "translate"
+    },
+    "exam.B2.speaking": {
+      "source": "Present a 2–3 minute argument for one option, acknowledge a counterargument, then explain what evidence would change your mind.",
+      "text": "دافع عن أحد الخيارين في عرض مدته دقيقتان إلى ثلاث دقائق، واعرض حجة معارضة، ثم وضّح ما الدليل الذي قد يغيّر رأيك.",
+      "action": "translate"
+    },
+    "exam.B2.sample": {
+      "source": "Use sedangkan, jika, berdasarkan and belum terkonfirmasi; separate observation from conclusion and qualify assumptions.",
+      "text": "استخدم sedangkan وjika وberdasarkan وbelum terkonfirmasi، وميّز بين الملاحظة والاستنتاج، وبيّن حدود افتراضاتك.",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.question": {
+      "source": "What finding is established?",
+      "text": "ما النتيجة التي ثبتت؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.explanation": {
+      "source": "Only the queue reduction is established.",
+      "text": "النتيجة الوحيدة المؤكدة هي تقلّص الطوابير.",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.0": {
+      "source": "All applicants succeeded",
+      "text": "نجح جميع مقدّمي الطلبات",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.1": {
+      "source": "Digital exclusion disappeared",
+      "text": "اختفى الإقصاء الرقمي",
+      "action": "translate"
+    },
+    "exam.B2.reading-1.option.2": {
+      "source": "Counter queues declined",
+      "text": "تقلّصت طوابير الانتظار عند الشبابيك",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.question": {
+      "source": "What remains unknown?",
+      "text": "ما الذي لا يزال مجهولًا؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.explanation": {
+      "source": "The text explicitly marks this gap.",
+      "text": "يذكر النص هذه الفجوة صراحةً.",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.0": {
+      "source": "Whether the service exists",
+      "text": "ما إذا كانت الخدمة موجودة",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.1": {
+      "source": "Whether there was a queue",
+      "text": "ما إذا كان هناك طابور",
+      "action": "translate"
+    },
+    "exam.B2.reading-2.option.2": {
+      "source": "Whether internet-limited applicants succeeded",
+      "text": "ما إذا كان مقدّمو الطلبات ذوو الوصول المحدود إلى الإنترنت قد نجحوا",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.question": {
+      "source": "Which measure is recommended?",
+      "text": "ما المقياس الموصى به؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.explanation": {
+      "source": "Completion better measures the intended outcome.",
+      "text": "يقيس إتمام الطلبات النتيجة المنشودة على نحو أدق.",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.0": {
+      "source": "Application completion rate",
+      "text": "معدّل إتمام الطلبات",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.1": {
+      "source": "Number of office visits alone",
+      "text": "عدد الزيارات إلى المكتب وحده",
+      "action": "translate"
+    },
+    "exam.B2.reading-3.option.2": {
+      "source": "Number of advertisements",
+      "text": "عدد الإعلانات",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.question": {
+      "source": "Under what condition does the model predict savings?",
+      "text": "تحت أي شرط يتنبأ النموذج بتحقيق وفورات؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.explanation": {
+      "source": "Jika restricts the prediction.",
+      "text": "تُستخدم Jika لتقييد التنبّؤ بشرط.",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.0": {
+      "source": "Customers never return containers",
+      "text": "لا يعيد الزبائن العبوات أبدًا",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.1": {
+      "source": "Containers are returned often",
+      "text": "تُعاد العبوات مرارًا",
+      "action": "translate"
+    },
+    "exam.B2.reading-4.option.2": {
+      "source": "All packaging is free",
+      "text": "جميع العبوات مجانية",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.question": {
+      "source": "What is missing from the model?",
+      "text": "ما الذي أغفله النموذج؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.explanation": {
+      "source": "The text identifies omitted collection costs.",
+      "text": "يشير النص إلى تكاليف الجمع التي أغفلها النموذج.",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.0": {
+      "source": "The initial price",
+      "text": "السعر الأولي",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.1": {
+      "source": "The number of containers",
+      "text": "عدد العبوات",
+      "action": "translate"
+    },
+    "exam.B2.reading-5.option.2": {
+      "source": "Remote-area collection costs",
+      "text": "تكاليف جمع العبوات في المناطق النائية",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.question": {
+      "source": "Why test separately?",
+      "text": "ما الغرض من إجراء اختبار منفصل؟",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.explanation": {
+      "source": "Separate testing addresses uncertainty.",
+      "text": "يساعد الاختبار المنفصل في التعامل مع عدم اليقين.",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.0": {
+      "source": "To remove customer choice",
+      "text": "لحرمان الزبون من حرية الاختيار",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.1": {
+      "source": "To validate assumptions in different conditions",
+      "text": "للتحقق من صحة الافتراضات في ظروف مختلفة",
+      "action": "translate"
+    },
+    "exam.B2.reading-6.option.2": {
+      "source": "To guarantee the result in advance",
+      "text": "لضمان النتيجة سلفًا",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.question": {
+      "source": "What does the tracking evidence establish?",
+      "text": "ماذا تثبت بيانات التتبّع؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.explanation": {
+      "source": "It reports tracking observations, not cause.",
+      "text": "تعرض بيانات التتبّع ما لوحظ دون أن تحدد السبب.",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.0": {
+      "source": "The goods are damaged",
+      "text": "تضررت البضائع",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.1": {
+      "source": "Both delayed shipments stopped at the same location",
+      "text": "توقفت الشحنتان المتأخرتان في الموقع نفسه",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.option.2": {
+      "source": "The exact cause of the delay is proven",
+      "text": "ثبت السبب الدقيق للتأخّر",
+      "action": "translate"
+    },
+    "exam.B2.listening-7.audio.translation": {
+      "source": "Two shipments from the eastern warehouse have missed their scheduled arrival. According to tracking records, both stopped at the same location.",
+      "text": "لم تصل شحنتان من المستودع الشرقي في الموعد المقرر. ووفقًا لسجلات التتبّع، توقفتا في الموقع نفسه.",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.question": {
+      "source": "Which advantage is attributed to the internship?",
+      "text": "ما الميزة المذكورة للتدريب العملي؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.explanation": {
+      "source": "Program magang offers experience and mentoring.",
+      "text": "يقدّم Program magang خبرة عملية وإرشادًا.",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.0": {
+      "source": "Hands-on experience and mentoring",
+      "text": "خبرة عملية وإرشاد",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.1": {
+      "source": "Lower tuition is guaranteed",
+      "text": "رسوم دراسية أقل مضمونة",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.option.2": {
+      "source": "Flexible working hours only",
+      "text": "ساعات عمل مرنة فقط",
+      "action": "translate"
+    },
+    "exam.B2.listening-8.audio.translation": {
+      "source": "The short course is easier to fit around work hours, whereas the internship offers hands-on experience and mentoring.",
+      "text": "يسهل التوفيق بين الدورة القصيرة وساعات العمل، بينما يوفّر التدريب العملي خبرة ميدانية وإرشادًا.",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.question": {
+      "source": "What is the advantage of the counter service?",
+      "text": "ما ميزة الخدمة عند الشباك؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.explanation": {
+      "source": "The speaker distinguishes assistance from speed.",
+      "text": "يميّز المتحدث بين المساعدة وسرعة إنجاز المعاملة.",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.0": {
+      "source": "It automatically approves every form",
+      "text": "توافق تلقائيًا على كل استمارة",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.1": {
+      "source": "It is always faster than online service",
+      "text": "هي دائمًا أسرع من الخدمة عبر الإنترنت",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.option.2": {
+      "source": "Staff can check paperwork before submission",
+      "text": "يستطيع الموظفون مراجعة المستندات قبل تقديمها",
+      "action": "translate"
+    },
+    "exam.B2.listening-9.audio.translation": {
+      "source": "Online submissions save time for residents who already have digital documents. At the counter, staff can help check paperwork before submission.",
+      "text": "يوفّر التقديم عبر الإنترنت الوقت على السكان الذين لديهم مستندات رقمية. وعند الشباك يستطيع الموظفون مساعدتهم في مراجعة المستندات قبل تقديمها.",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.question": {
+      "source": "What is the flaw in the headline?",
+      "text": "ما الخلل في عنوان الخبر؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.explanation": {
+      "source": "The report only compares two days.",
+      "text": "لا يقارن التقرير إلا بين يومين.",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.0": {
+      "source": "It presents a causal conclusion from a two-day comparison",
+      "text": "يستنتج علاقة سببية من مقارنة بين يومين",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.1": {
+      "source": "It gives no headline at all",
+      "text": "لا يورد أي عنوان أصلًا",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.option.2": {
+      "source": "It proves the park made traffic worse",
+      "text": "يثبت أن الحديقة زادت الازدحام",
+      "action": "translate"
+    },
+    "exam.B2.listening-10.audio.translation": {
+      "source": "The headline says the new park reduced congestion. But the report only compares traffic on two different days.",
+      "text": "يفيد العنوان بأن الحديقة الجديدة خفّفت الازدحام. غير أن التقرير يكتفي بمقارنة حركة المرور في يومين مختلفين.",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.question": {
+      "source": "When might reusable containers be cheaper?",
+      "text": "متى قد تكون العبوات القابلة لإعادة الاستخدام أقل تكلفة؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.explanation": {
+      "source": "The statement is conditional.",
+      "text": "الكلام مرتبط بتحقّق شرط.",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.0": {
+      "source": "If returned and reused often enough",
+      "text": "إذا أُعيدت واستُخدمت مجددًا مرات كافية",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.1": {
+      "source": "Immediately in every case",
+      "text": "على الفور في كل الأحوال",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.option.2": {
+      "source": "Only if never returned",
+      "text": "فقط إذا لم تُعَد أبدًا",
+      "action": "translate"
+    },
+    "exam.B2.listening-11.audio.translation": {
+      "source": "Reusable containers cost more up front but can save money if returned and used often enough.",
+      "text": "تكلفة العبوات القابلة لإعادة الاستخدام أعلى في البداية، لكنها قد توفّر المال إذا أُعيدت واستُخدمت من جديد مرات كافية.",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.question": {
+      "source": "Why was simpler guidance requested?",
+      "text": "لماذا طُلب دليل أبسط؟",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.explanation": {
+      "source": "The barrier is finding the first step.",
+      "text": "كانت الصعوبة تكمن في معرفة الخطوة الأولى.",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.0": {
+      "source": "Technical terms obscured the first step",
+      "text": "جعلت المصطلحات التقنية الخطوة الأولى غير واضحة",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.1": {
+      "source": "Users wanted more specialist vocabulary",
+      "text": "أراد المستخدمون مزيدًا من المصطلحات المتخصصة",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.option.2": {
+      "source": "Nobody needed the guidance",
+      "text": "لم يحتج أحد إلى الدليل",
+      "action": "translate"
+    },
+    "exam.B2.listening-12.audio.translation": {
+      "source": "Several participants requested a simpler guide because technical terms made the first step hard to find.",
+      "text": "طلب عدد من المشاركين دليلًا أبسط لأن المصطلحات التقنية صعّبت عليهم معرفة الخطوة الأولى.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.question": {
+      "source": "Pelacakan refers to…",
+      "text": "إلى ماذا تشير «Pelacakan»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.explanation": {
+      "source": "Pelacakan concerns following a location or status.",
+      "text": "تتعلق Pelacakan بتتبّع موقع شيء أو متابعة حالته.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.0": {
+      "source": "Negotiation",
+      "text": "التفاوض",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.1": {
+      "source": "Tracking",
+      "text": "التتبّع",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-13.option.2": {
+      "source": "Approval",
+      "text": "الموافقة",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.question": {
+      "source": "Pendampingan means…",
+      "text": "ما معنى «Pendampingan»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.explanation": {
+      "source": "Pendampingan supports someone through a process.",
+      "text": "تشير Pendampingan إلى مساعدة شخص خلال مراحل إجراء ما.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.0": {
+      "source": "Guidance or mentoring",
+      "text": "التوجيه أو الإرشاد",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.1": {
+      "source": "Cancellation",
+      "text": "الإلغاء",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-14.option.2": {
+      "source": "An expense",
+      "text": "نفقة",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.question": {
+      "source": "Permohonan means…",
+      "text": "ما معنى «Permohonan»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.explanation": {
+      "source": "Permohonan is a formal request.",
+      "text": "تعني Permohonan «طلبًا رسميًا».",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.0": {
+      "source": "Announcement",
+      "text": "إعلان",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.1": {
+      "source": "Rejection",
+      "text": "رفض",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-15.option.2": {
+      "source": "Application or request",
+      "text": "طلب أو التماس",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.question": {
+      "source": "Kemacetan refers to…",
+      "text": "إلى ماذا تشير «Kemacetan»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.explanation": {
+      "source": "Kemacetan often describes traffic congestion.",
+      "text": "تصف Kemacetan الازدحام المروري في كثير من الأحيان.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.0": {
+      "source": "Reliability",
+      "text": "الموثوقية",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.1": {
+      "source": "Congestion",
+      "text": "الازدحام",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-16.option.2": {
+      "source": "Availability",
+      "text": "التوافر",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.question": {
+      "source": "Ketersediaan means…",
+      "text": "ما معنى «Ketersediaan»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.explanation": {
+      "source": "Ketersediaan is whether something is available.",
+      "text": "تشير Ketersediaan إلى مدى توافر الشيء.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.0": {
+      "source": "Obligation",
+      "text": "الإلزام",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.1": {
+      "source": "Availability",
+      "text": "التوافر",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-17.option.2": {
+      "source": "Difficulty",
+      "text": "الصعوبة",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.question": {
+      "source": "“Asumsi” is…",
+      "text": "ما معنى «Asumsi»؟",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.explanation": {
+      "source": "An assumption is a premise used in reasoning.",
+      "text": "الافتراض مقدّمة يُبنى عليها الاستدلال.",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.0": {
+      "source": "A confirmed outcome",
+      "text": "نتيجة مؤكدة",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.1": {
+      "source": "An apology",
+      "text": "اعتذار",
+      "action": "translate"
+    },
+    "exam.B2.vocabulary-18.option.2": {
+      "source": "An assumption",
+      "text": "افتراض",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.question": {
+      "source": "Choose the cautious conclusion from two observations.",
+      "text": "اختر الاستنتاج المتحفّظ المبني على ملاحظتين.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.explanation": {
+      "source": "Mengindikasikan and belum membuktikan distinguish evidence from proof.",
+      "text": "تُميّز Mengindikasikan وbelum membuktikan بين المؤشر والدليل القاطع.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-19.option.0": {
+      "source": "Data mengindikasikan perubahan, tetapi belum membuktikan sebabnya.",
+      "text": "Data mengindikasikan perubahan, tetapi belum membuktikan sebabnya.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-19.option.1": {
+      "source": "Data pasti membuktikan semua sebab.",
+      "text": "Data pasti membuktikan semua sebab.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-19.option.2": {
+      "source": "Data tidak pernah menunjukkan perubahan.",
+      "text": "Data tidak pernah menunjukkan perubahan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-20.question": {
+      "source": "Complete: Penghematan mungkin tercapai ___ wadah dikembalikan.",
+      "text": "أكمل الجملة: Penghematan mungkin tercapai ___ wadah dikembalikan.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-20.explanation": {
+      "source": "Jika sets a condition.",
+      "text": "تُستخدم Jika لوضع شرط.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-20.option.0": {
+      "source": "meskipun tidak",
+      "text": "meskipun tidak",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-20.option.1": {
+      "source": "jika",
+      "text": "jika",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-20.option.2": {
+      "source": "padahal",
+      "text": "padahal",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-21.question": {
+      "source": "Choose the balanced comparison.",
+      "text": "اختر المقارنة المتوازنة.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-21.explanation": {
+      "source": "Sedangkan contrasts two criteria.",
+      "text": "تُبرز Sedangkan التباين بين معيارين.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-21.option.0": {
+      "source": "Layanan daring cepat agar loket cepat.",
+      "text": "Layanan daring cepat agar loket cepat.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-21.option.1": {
+      "source": "Layanan daring cepat sejak bantuan.",
+      "text": "Layanan daring cepat sejak bantuan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-21.option.2": {
+      "source": "Layanan daring cepat, sedangkan loket menawarkan bantuan.",
+      "text": "Layanan daring cepat, sedangkan loket menawarkan bantuan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-22.question": {
+      "source": "Complete: ___ semua cabang menyediakan layanan tersebut.",
+      "text": "أكمل الجملة: ___ semua cabang menyediakan layanan tersebut.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-22.explanation": {
+      "source": "Tidak semua restricts availability without saying none.",
+      "text": "تفيد Tidak semua أن الخدمة لا تتوافر في كل الفروع، دون نفيها عن جميع الفروع.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-22.option.0": {
+      "source": "Semua tidak semua",
+      "text": "Semua tidak semua",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-22.option.1": {
+      "source": "Tidak",
+      "text": "Tidak",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-22.option.2": {
+      "source": "Belum tentu semua selalu",
+      "text": "Belum tentu semua selalu",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-23.question": {
+      "source": "Choose the phrase that marks an inference.",
+      "text": "اختر العبارة الدالة على استنتاج.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-23.explanation": {
+      "source": "Berdasarkan and tampaknya mark a qualified inference.",
+      "text": "تُقدّم Berdasarkan وtampaknya استنتاجًا مقيّدًا بما تدعمه الأدلة.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-23.option.0": {
+      "source": "Sudah pasti tanpa data…",
+      "text": "Sudah pasti tanpa data…",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-23.option.1": {
+      "source": "Tidak ada alasan untuk memeriksa…",
+      "text": "Tidak ada alasan untuk memeriksa…",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-23.option.2": {
+      "source": "Berdasarkan data sementara, tampaknya…",
+      "text": "Berdasarkan data sementara, tampaknya…",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-24.question": {
+      "source": "Complete: Biaya perlu ditinjau ulang, ___ keputusan belum final.",
+      "text": "أكمل الجملة: Biaya perlu ditinjau ulang, ___ keputusan belum final.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-24.explanation": {
+      "source": "Oleh karena itu signals a consequence.",
+      "text": "تُستخدم Oleh karena itu للدلالة على نتيجة.",
+      "action": "translate"
+    },
+    "exam.B2.grammar-24.option.0": {
+      "source": "semenjak",
+      "text": "semenjak",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-24.option.1": {
+      "source": "oleh karena itu",
+      "text": "oleh karena itu",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.B2.grammar-24.option.2": {
+      "source": "daripada",
+      "text": "daripada",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.writing": {
+      "source": "Write 220–300 words evaluating a policy report. Distinguish the thesis, evidence, selection effects and a defensible alternative.",
+      "text": "اكتب من 220 إلى 300 كلمة لتقييم تقرير عن سياسة عامة. ميّز بين الأطروحة والأدلة وآثار آلية الاختيار، وقدّم بديلًا يمكن الدفاع عنه.",
+      "action": "translate"
+    },
+    "exam.C1.speaking": {
+      "source": "Give a three-minute analytical briefing. Steelman the strongest objection and state what your conclusion does not establish.",
+      "text": "قدّم إحاطة تحليلية في ثلاث دقائق. اعرض أقوى اعتراض بأقوى صياغة ممكنة، وحدّد ما لا يثبته استنتاجك.",
+      "action": "translate"
+    },
+    "exam.C1.sample": {
+      "source": "Use concessions and careful qualifiers; distinguish an indicator from an outcome and provisional acceptance from a final commitment.",
+      "text": "استخدم صيغ الإقرار الجزئي وعبارات تضبط نطاق الاستنتاج. ميّز بين المؤشر والنتيجة وبين القبول المبدئي والالتزام النهائي.",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.question": {
+      "source": "What is the central critique?",
+      "text": "ما محور النقد؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.explanation": {
+      "source": "The concession accepts speed but questions the outcome.",
+      "text": "يقرّ النص بتحسّن السرعة ويشكّك في دلالة النتيجة.",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.0": {
+      "source": "All administrative data are worthless",
+      "text": "جميع البيانات الإدارية لا قيمة لها",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.1": {
+      "source": "Complaints were never closed",
+      "text": "لم تُغلق أي شكوى على الإطلاق",
+      "action": "translate"
+    },
+    "exam.C1.reading-1.option.2": {
+      "source": "The reported proxy may not measure resolution quality",
+      "text": "قد لا يقيس المؤشر غير المباشر الوارد في التقرير جودة حلّ الشكاوى",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.question": {
+      "source": "What does the repeat-complaint increase suggest?",
+      "text": "إلى ماذا تشير زيادة الشكاوى المتكرّرة؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.explanation": {
+      "source": "The text treats it as a signal, not conclusive proof.",
+      "text": "يتعامل النص معها بوصفها مؤشرًا يستدعي الاهتمام، دون اعتبارها دليلًا قاطعًا.",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.0": {
+      "source": "Proof of fraud",
+      "text": "دليل على الاحتيال",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.1": {
+      "source": "Proof of better service",
+      "text": "دليل على تحسّن الخدمة",
+      "action": "translate"
+    },
+    "exam.C1.reading-2.option.2": {
+      "source": "A reason to investigate unresolved problems",
+      "text": "داعٍ إلى تقصّي المشكلات التي لم تُحلّ",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.question": {
+      "source": "Which evaluation approach follows?",
+      "text": "أي طريقة للتقييم تترتّب على ما سبق؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.explanation": {
+      "source": "The final sentence recommends linking measures.",
+      "text": "توصي الجملة الأخيرة بالربط بين المقاييس.",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.0": {
+      "source": "Connect operational measures with user experience",
+      "text": "ربط المقاييس التشغيلية بتجربة المستخدم",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.1": {
+      "source": "Stop collecting data",
+      "text": "التوقف عن جمع البيانات",
+      "action": "translate"
+    },
+    "exam.C1.reading-3.option.2": {
+      "source": "Use closure speed exclusively",
+      "text": "الاعتماد حصريًا على سرعة إغلاق الشكاوى",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.question": {
+      "source": "What exactly was accepted?",
+      "text": "ما الذي قُبل تحديدًا؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.explanation": {
+      "source": "Pada prinsipnya and dengan syarat limit assent.",
+      "text": "تضع عبارتا Pada prinsipnya وdengan syarat حدودًا للموافقة.",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.0": {
+      "source": "The principle, conditional on written responsibilities",
+      "text": "قُبل المبدأ بشرط توثيق المسؤوليات كتابةً",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.1": {
+      "source": "An unconditional final contract",
+      "text": "عقد نهائي غير مشروط",
+      "action": "translate"
+    },
+    "exam.C1.reading-4.option.2": {
+      "source": "Every future proposal",
+      "text": "كل مقترح سيُقدّم مستقبلًا",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.question": {
+      "source": "What is not implied by the agreement?",
+      "text": "ما الذي لا يفيده الاتفاق؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.explanation": {
+      "source": "Tidak serta-merta explicitly denies immediate effect.",
+      "text": "تنفي Tidak serta-merta السريان الفوري صراحةً.",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.0": {
+      "source": "An immediately effective contract",
+      "text": "عقد نافذ فورًا",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.1": {
+      "source": "Willingness to discuss",
+      "text": "الاستعداد للنقاش",
+      "action": "translate"
+    },
+    "exam.C1.reading-5.option.2": {
+      "source": "A condition for responsibilities",
+      "text": "وضع شرط بشأن المسؤوليات",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.question": {
+      "source": "What is the function of the last sentence?",
+      "text": "ما وظيفة الجملة الأخيرة؟",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.explanation": {
+      "source": "The clause distinguishes scope from intention.",
+      "text": "يميّز البند بين نطاق الاتفاق ونية الطرفين.",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.0": {
+      "source": "Require immediate cancellation",
+      "text": "اشتراط الإلغاء الفوري",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.1": {
+      "source": "Preserve room for renegotiation without rejecting goodwill",
+      "text": "إبقاء باب إعادة التفاوض مفتوحًا مع الإقرار بحسن النية",
+      "action": "translate"
+    },
+    "exam.C1.reading-6.option.2": {
+      "source": "Deny any past agreement",
+      "text": "إنكار حصول أي اتفاق سابق",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.question": {
+      "source": "What is the argument beneath the concession?",
+      "text": "ما الحجة التي يطرحها الكاتب بعد الإقرار المذكور؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.explanation": {
+      "source": "Kendati demikian pivots to representativeness.",
+      "text": "تنتقل Kendati demikian إلى مسألة مدى تمثيل نتائج البحث للمجموعة.",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.0": {
+      "source": "Search results may not represent the full archive",
+      "text": "قد لا تمثّل نتائج البحث محتوى الأرشيف بأكمله",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.1": {
+      "source": "Digital catalogues are inherently harmful",
+      "text": "الفهارس الرقمية ضارّة بطبيعتها",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.option.2": {
+      "source": "The archive should stop digitizing",
+      "text": "ينبغي للأرشيف التوقف عن الرقمنة",
+      "action": "translate"
+    },
+    "exam.C1.listening-7.audio.translation": {
+      "source": "The article acknowledges that a digital catalogue broadens access to archives. Even so, the author asks whether search results reflect the entire collection.",
+      "text": "يقرّ المقال بأن الفهرس الرقمي يوسّع الوصول إلى الأرشيف. ومع ذلك، يتساءل الكاتب عما إذا كانت نتائج البحث تعكس المجموعة بأكملها.",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.question": {
+      "source": "What makes the objection substantive?",
+      "text": "ما الذي يجعل الاعتراض جوهريًا؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.explanation": {
+      "source": "The speaker rejects a reductive account.",
+      "text": "يرفض المتحدث تفسير الاعتراض تفسيرًا اختزاليًا.",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.0": {
+      "source": "The measure is certain to succeed",
+      "text": "من المؤكد نجاح الإجراء",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.1": {
+      "source": "Small traders may lose supplier access",
+      "text": "قد يتعذّر على المورّدين الوصول إلى صغار التجار",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.option.2": {
+      "source": "The traders dislike all change",
+      "text": "يرفض التجار كل تغيير",
+      "action": "translate"
+    },
+    "exam.C1.listening-8.audio.translation": {
+      "source": "The objection to vehicle restrictions is more than resistance to change. Small traders worry suppliers will lose access when loading times move.",
+      "text": "الاعتراض على قيود سير المركبات يتجاوز مقاومة التغيير. يخشى صغار التجار ألا يتمكّن المورّدون من الوصول إليهم عند تغيير مواعيد التحميل.",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.question": {
+      "source": "What tension is highlighted?",
+      "text": "ما التباين الذي أُبرز؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.explanation": {
+      "source": "Justru contrasts the two indicators.",
+      "text": "تبرز Justru التباين بين المؤشرين.",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.0": {
+      "source": "Faster closure alongside more repeat complaints",
+      "text": "إغلاق الشكاوى أسرع مع زيادة الشكاوى المتكررة",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.1": {
+      "source": "Fewer complaints alongside no change",
+      "text": "شكاوى أقل مع بقاء الوضع على حاله",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.option.2": {
+      "source": "A complete lack of measurement",
+      "text": "انعدام القياس تمامًا",
+      "action": "translate"
+    },
+    "exam.C1.listening-9.audio.translation": {
+      "source": "The dashboard shows complaints closing faster. However, the proportion of users contacting us again for similar issues has actually risen.",
+      "text": "تُظهر لوحة المتابعة أن الشكاوى تُغلق بوتيرة أسرع. إلا أن نسبة المستخدمين الذين تواصلوا معنا ثانيةً بشأن مشكلات مشابهة قد ارتفعت بالفعل.",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.question": {
+      "source": "Which sampling limitation is described?",
+      "text": "ما القيد المتعلّق بالعينة؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.explanation": {
+      "source": "The selection mechanism weakens representativeness.",
+      "text": "تُضعف آلية الاختيار قدرة العينة على تمثيل المستخدمين عمومًا.",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.0": {
+      "source": "All users responded equally",
+      "text": "استجاب جميع المستخدمين بالقدر نفسه",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.1": {
+      "source": "The survey was randomly allocated",
+      "text": "وُزّع الاستبيان عشوائيًا",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.option.2": {
+      "source": "Unsubscribed users were scarcely reached",
+      "text": "لم يصل الاستبيان إلا إلى عدد قليل جدًا من غير المشتركين",
+      "action": "translate"
+    },
+    "exam.C1.listening-10.audio.translation": {
+      "source": "The satisfaction survey was open to anyone with the link. Readers of the newsletter responded frequently, but unsubscribed users were scarcely reached.",
+      "text": "كان استبيان الرضا متاحًا لكل من يملك الرابط. وكثرت الردود من قرّاء النشرة، لكن الاستبيان لم يصل إلا إلى عدد قليل جدًا من غير المشتركين.",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.question": {
+      "source": "When would cooperation become effective?",
+      "text": "متى يصبح التعاون نافذًا؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.explanation": {
+      "source": "Mulai berlaku setelah sets the condition.",
+      "text": "تحدد Mulai berlaku setelah شرط بدء السريان.",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.0": {
+      "source": "Only after completion of every task",
+      "text": "فقط بعد إنهاء جميع المهام",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.1": {
+      "source": "After the responsibility division is approved",
+      "text": "بعد اعتماد توزيع المسؤوليات",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.option.2": {
+      "source": "As soon as the proposal is mentioned",
+      "text": "بمجرّد طرح المقترح",
+      "action": "translate"
+    },
+    "exam.C1.listening-11.audio.translation": {
+      "source": "We welcome the collaboration and can accept the proposed scope in principle. The collaboration begins once the division of responsibilities is approved.",
+      "text": "نرحّب بالتعاون ويمكننا قبول النطاق المقترح من حيث المبدأ. ويبدأ التعاون بعد اعتماد توزيع المسؤوليات.",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.question": {
+      "source": "What judgment does the report claim about student speech?",
+      "text": "ما الحكم الذي يطلقه التقرير على أسلوب التلاميذ في الحديث؟",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.explanation": {
+      "source": "The reported judgment equates difference with lower quality.",
+      "text": "يعتبر الحكم المذكور أن اختلاف الأسلوب دليل على تدنّي جودته.",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.0": {
+      "source": "Students cannot use multiple registers",
+      "text": "لا يستطيع التلاميذ استخدام أساليب لغوية مختلفة",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.1": {
+      "source": "Conversational forms are lower quality because they differ from school writing",
+      "text": "اللغة المستخدمة في المحادثة أقل جودة لأنها تختلف عن أسلوب الكتابة المدرسية",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.option.2": {
+      "source": "Conversational forms are always formal",
+      "text": "أساليب المحادثة رسمية دائمًا",
+      "action": "translate"
+    },
+    "exam.C1.listening-12.audio.translation": {
+      "source": "The report describes students’ conversational variety as lower quality because it differs from the language of school assignments.",
+      "text": "يصف التقرير أسلوب التلاميذ في المحادثة بأنه أقل جودة لأنه يختلف عن لغة الواجبات المدرسية.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.question": {
+      "source": "Kendati demikian means…",
+      "text": "ما معنى «Kendati demikian»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.explanation": {
+      "source": "It signals a concession and pivot.",
+      "text": "تُستخدم للإقرار بنقطة ثم الانتقال إلى وجهة نظر مغايرة.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.0": {
+      "source": "Even so",
+      "text": "مع ذلك",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.1": {
+      "source": "Consequently",
+      "text": "وبناءً على ذلك",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-13.option.2": {
+      "source": "For instance",
+      "text": "على سبيل المثال",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.question": {
+      "source": "Keberatan means…",
+      "text": "ما معنى «Keberatan»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.explanation": {
+      "source": "Keberatan expresses a concern or objection.",
+      "text": "تعبّر Keberatan عن تحفّظ أو اعتراض.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.0": {
+      "source": "Objection",
+      "text": "اعتراض",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.1": {
+      "source": "Agreement",
+      "text": "موافقة",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-14.option.2": {
+      "source": "Exemption",
+      "text": "إعفاء",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.question": {
+      "source": "Pengaduan ulang means…",
+      "text": "ما معنى «Pengaduan ulang»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.explanation": {
+      "source": "Ulang marks repetition.",
+      "text": "تدل Ulang على التكرار.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.0": {
+      "source": "Repeat complaint",
+      "text": "شكوى متكرّرة",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.1": {
+      "source": "New policy",
+      "text": "سياسة جديدة",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-15.option.2": {
+      "source": "First observation",
+      "text": "ملاحظة أولى",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.question": {
+      "source": "Tingkat respons means…",
+      "text": "ما معنى «Tingkat respons»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.explanation": {
+      "source": "Tingkat indicates a rate or level.",
+      "text": "تدل Tingkat على معدّل أو مستوى.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.0": {
+      "source": "Response quality guarantee",
+      "text": "ضمان جودة الردود",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.1": {
+      "source": "Response rate",
+      "text": "معدّل الاستجابة",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-16.option.2": {
+      "source": "Response length",
+      "text": "طول الردّ",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.question": {
+      "source": "Pada prinsipnya means…",
+      "text": "ما معنى «Pada prinsipnya»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.explanation": {
+      "source": "The phrase qualifies assent.",
+      "text": "تضع العبارة قيدًا على نطاق الموافقة.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.0": {
+      "source": "In principle",
+      "text": "من حيث المبدأ",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.1": {
+      "source": "Without conditions",
+      "text": "دون شروط",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-17.option.2": {
+      "source": "Retrospectively",
+      "text": "بأثر رجعي",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.question": {
+      "source": "“Serta-merta” means…",
+      "text": "ما معنى «Serta-merta»؟",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.explanation": {
+      "source": "Tidak serta-merta denies an automatic result.",
+      "text": "تنفي Tidak serta-merta أن تكون النتيجة تلقائية.",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.0": {
+      "source": "Immediately or automatically",
+      "text": "فورًا أو تلقائيًا",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.1": {
+      "source": "Exceptionally",
+      "text": "على نحو استثنائي",
+      "action": "translate"
+    },
+    "exam.C1.vocabulary-18.option.2": {
+      "source": "Gradually",
+      "text": "تدريجيًا",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.question": {
+      "source": "Which construction acknowledges one claim while pivoting to a critique?",
+      "text": "أي تركيب يقرّ بأحد الادعاءات ثم ينتقل إلى نقده؟",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.explanation": {
+      "source": "Kendati demikian marks concession.",
+      "text": "تُستخدم Kendati demikian للإقرار بنقطة قبل إبداء تحفّظ.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-19.option.0": {
+      "source": "Kendati demikian, indikator tersebut belum memadai.",
+      "text": "Kendati demikian, indikator tersebut belum memadai.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-19.option.1": {
+      "source": "Oleh karena itu, semua indikator pasti tepat.",
+      "text": "Oleh karena itu, semua indikator pasti tepat.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-19.option.2": {
+      "source": "Misalnya, tidak ada masalah.",
+      "text": "Misalnya, tidak ada masalah.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-20.question": {
+      "source": "Choose the limitation on an assertion.",
+      "text": "اختر العبارة التي تقيّد نطاق الادعاء.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-20.explanation": {
+      "source": "Belum tentu restricts generalization.",
+      "text": "تضع Belum tentu قيدًا على التعميم.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-20.option.0": {
+      "source": "Temuan itu pasti berlaku di mana pun.",
+      "text": "Temuan itu pasti berlaku di mana pun.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-20.option.1": {
+      "source": "Temuan itu tidak mungkin dievaluasi.",
+      "text": "Temuan itu tidak mungkin dievaluasi.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-20.option.2": {
+      "source": "Temuan itu belum tentu berlaku di semua wilayah.",
+      "text": "Temuan itu belum tentu berlaku di semua wilayah.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-21.question": {
+      "source": "Complete: Persetujuan berlaku ___ syarat tertulis dipenuhi.",
+      "text": "أكمل الجملة: Persetujuan berlaku ___ syarat tertulis dipenuhi.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-21.explanation": {
+      "source": "Setelah specifies the effective condition.",
+      "text": "تُحدد Setelah الشرط الذي يبدأ السريان بعد استيفائه.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-21.option.0": {
+      "source": "alih-alih",
+      "text": "alih-alih",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-21.option.1": {
+      "source": "setelah",
+      "text": "setelah",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-21.option.2": {
+      "source": "sebaliknya",
+      "text": "sebaliknya",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-22.question": {
+      "source": "Choose an expression of indirect evidence.",
+      "text": "اختر تعبيرًا يدلّ على قرينة غير مباشرة.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-22.explanation": {
+      "source": "Bukan kepastian distinguishes an indicator from proof.",
+      "text": "تُستخدم Bukan kepastian للتمييز بين المؤشر والدليل القاطع.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-22.option.0": {
+      "source": "Indikator ini membuktikan segala sesuatu.",
+      "text": "Indikator ini membuktikan segala sesuatu.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-22.option.1": {
+      "source": "Indikator ini tanpa makna apa pun.",
+      "text": "Indikator ini tanpa makna apa pun.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-22.option.2": {
+      "source": "Indikator ini memberi petunjuk, bukan kepastian.",
+      "text": "Indikator ini memberi petunjuk, bukan kepastian.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-23.question": {
+      "source": "Complete: Bukan sekadar biaya, ___ juga akses dipertimbangkan.",
+      "text": "أكمل الجملة: Bukan sekadar biaya, ___ juga akses dipertimbangkan.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-23.explanation": {
+      "source": "Melainkan redirects or expands the contrast.",
+      "text": "تُستخدم Melainkan لتحويل وجه المقابلة أو توسيع نطاقها.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-23.option.0": {
+      "source": "sehingga",
+      "text": "sehingga",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-23.option.1": {
+      "source": "melainkan",
+      "text": "melainkan",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-23.option.2": {
+      "source": "sejak",
+      "text": "sejak",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-24.question": {
+      "source": "Choose a formal alternative to a sweeping claim.",
+      "text": "اختر بديلًا رسميًا لادعاء تعميمي.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-24.explanation": {
+      "source": "The first option qualifies scope and context.",
+      "text": "يضع الخيار الأول حدودًا لنطاق الاستنتاج ويحدّد سياقه.",
+      "action": "translate"
+    },
+    "exam.C1.grammar-24.option.0": {
+      "source": "Sebagian temuan perlu dibaca dalam konteks sampelnya.",
+      "text": "Sebagian temuan perlu dibaca dalam konteks sampelnya.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-24.option.1": {
+      "source": "Semua temuan benar tanpa syarat.",
+      "text": "Semua temuan benar tanpa syarat.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C1.grammar-24.option.2": {
+      "source": "Temuan itu pasti menyesatkan.",
+      "text": "Temuan itu pasti menyesatkan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.writing": {
+      "source": "Write 300–400 words analyzing two plausible interpretations of a text or policy. Preserve exceptions and qualifications, then argue for the stronger reading.",
+      "text": "اكتب من 300 إلى 400 كلمة تحلّل فيها تأويلين محتملين لنص أو لسياسة. حافظ على الاستثناءات والقيود الواردة في النص، ثم قدّم حججًا ترجّح القراءة الأقوى.",
+      "action": "translate"
+    },
+    "exam.C2.speaking": {
+      "source": "Give a four-minute nuanced analysis of a dispute. Identify implicit premises, explain two readings and propose a principled compromise without erasing disagreement.",
+      "text": "قدّم في أربع دقائق تحليلًا لنزاع يراعي دقائقه. حدّد الافتراضات الضمنية، واشرح قراءتين محتملتين، واقترح حلًا وسطًا يستند إلى مبادئ واضحة ويقرّ باستمرار الخلاف.",
+      "action": "translate"
+    },
+    "exam.C2.sample": {
+      "source": "Preserve scope, modality and implicit premises; use evidence to justify interpretation, distinguish literal and pragmatic meaning, and acknowledge limitations.",
+      "text": "حافظ على نطاق العبارات وما تدل عليه من إمكان أو وجوب، وعلى مقدماتها الضمنية. استند إلى الأدلة لتبرير التأويل، وميّز المعنى الحرفي من المعنى التداولي، وبيّن حدود تحليلك.",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.question": {
+      "source": "What does the window frame represent?",
+      "text": "إلى ماذا يرمز إطار النافذة؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.explanation": {
+      "source": "The frame symbolizes selection and limits.",
+      "text": "يرمز الإطار إلى الانتقاء والحدود التي تضبط ما يظهر.",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.0": {
+      "source": "Proof that no archive can be useful",
+      "text": "دليل على أن أي أرشيف عديم الجدوى",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.1": {
+      "source": "Boundaries shaping what becomes visible",
+      "text": "حدود تحدّد ما يمكن رؤيته",
+      "action": "translate"
+    },
+    "exam.C2.reading-1.option.2": {
+      "source": "The literal archive building",
+      "text": "مبنى الأرشيف بمعناه الحرفي",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.question": {
+      "source": "Which interpretation is most defensible?",
+      "text": "أي تأويل يمكن الدفاع عنه بصورة أقوى؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.explanation": {
+      "source": "The metaphor preserves benefit while narrowing the critique.",
+      "text": "تُبقي الاستعارة على الفائدة وتضيّق نطاق النقد.",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.0": {
+      "source": "Access can improve while representational limits remain",
+      "text": "قد يتحسّن الوصول مع بقاء حدود التمثيل قائمة",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.1": {
+      "source": "Transparency has no benefit",
+      "text": "الشفافية لا تفيد في شيء",
+      "action": "translate"
+    },
+    "exam.C2.reading-2.option.2": {
+      "source": "All missing records were deliberately hidden",
+      "text": "أُخفيت جميع السجلات المفقودة عمدًا",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.question": {
+      "source": "What relationship is rejected?",
+      "text": "أي علاقة يرفضها النص؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.explanation": {
+      "source": "Tidak identik rejects equivalence, not all connection.",
+      "text": "تنفي Tidak identik التكافؤ مع الإبقاء على إمكان وجود صلة.",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.0": {
+      "source": "Equivalence between technical transparency and representativeness",
+      "text": "التكافؤ بين الشفافية التقنية والقدرة على تمثيل المجموعة بأكملها",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.1": {
+      "source": "Any relationship between access and archives",
+      "text": "أي علاقة بين إتاحة الوصول والأرشيف",
+      "action": "translate"
+    },
+    "exam.C2.reading-3.option.2": {
+      "source": "The value of metaphor in essays",
+      "text": "قيمة الاستعارة في المقالات",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.question": {
+      "source": "What is the ordinary condition for sharing with researchers?",
+      "text": "ما الشرط المعتاد لمشاركة الملفات مع الباحثين؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.explanation": {
+      "source": "Apabila introduces the standard condition.",
+      "text": "تُستخدم Apabila لبيان الشرط المعمول به عادةً.",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.0": {
+      "source": "Personal identities must be anonymized",
+      "text": "يجب إخفاء ما يكشف هويات الأشخاص",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.1": {
+      "source": "Anyone may receive the files",
+      "text": "يمكن لأي شخص الحصول على الملفات",
+      "action": "translate"
+    },
+    "exam.C2.reading-4.option.2": {
+      "source": "Anonymization is always optional",
+      "text": "إخفاء الهوية اختياري دائمًا",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.question": {
+      "source": "How narrowly is the exception defined?",
+      "text": "هل يقتصر الاستثناء على غرض محدّد؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.explanation": {
+      "source": "Semata-mata restricts the purpose.",
+      "text": "تقصر Semata-mata الاستثناء على غرض واحد.",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.0": {
+      "source": "All later research",
+      "text": "كل الأبحاث اللاحقة",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.1": {
+      "source": "Any convenient administrative purpose",
+      "text": "أي غرض إداري مناسب",
+      "action": "translate"
+    },
+    "exam.C2.reading-5.option.2": {
+      "source": "Only internal system recovery",
+      "text": "استعادة النظام الداخلي فقط",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.question": {
+      "source": "What is the risk of imprecise paraphrase?",
+      "text": "ما خطر إعادة الصياغة غير الدقيقة؟",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.explanation": {
+      "source": "The text warns of changing the scope of permission.",
+      "text": "يحذّر النص من تغيير نطاق الإذن.",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.0": {
+      "source": "Expanding a limited exception into broader authority",
+      "text": "تحويل استثناء محدود إلى صلاحية أوسع",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.1": {
+      "source": "Making the text shorter",
+      "text": "اختصار النص",
+      "action": "translate"
+    },
+    "exam.C2.reading-6.option.2": {
+      "source": "Replacing Indonesian with English",
+      "text": "استبدال اللغة الإندونيسية بالإنجليزية",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.question": {
+      "source": "What is the force of the roof-painting metaphor?",
+      "text": "ما مغزى استعارة إصلاح السقف بالطلاء؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.explanation": {
+      "source": "Melainkan narrows the criticism toward relevance.",
+      "text": "تُستخدم Melainkan لتحديد وجه النقد، وهو مدى ارتباط الإجراء بالمشكلة.",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.0": {
+      "source": "It recommends repainting the building",
+      "text": "توصي بإعادة طلاء المبنى",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.1": {
+      "source": "It questions whether the remedy targets the real problem",
+      "text": "تشكّك في أن المعالجة تستهدف المشكلة الحقيقية",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.option.2": {
+      "source": "It criticizes all team effort",
+      "text": "تنتقد جميع جهود الفريق",
+      "action": "translate"
+    },
+    "exam.C2.listening-7.audio.translation": {
+      "source": "The chair likened the extra meeting to fixing a leaking roof by painting the wall. She was not belittling the team’s work but questioning what the remedy targets.",
+      "text": "شبّهت رئيسة الجلسة عقد اجتماع إضافي بمحاولة إصلاح سقف يسرّب الماء عن طريق طلاء الجدار. كان مقصدها التساؤل عمّا تستهدفه المعالجة، دون الانتقاص من عمل الفريق.",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.question": {
+      "source": "Which observation supports an interpretation of the bowl?",
+      "text": "أي ملاحظة تدعم تأويل دلالة الوعاء؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.explanation": {
+      "source": "Repeated emptiness and the contrasting event support interpretation.",
+      "text": "يدعم التأويل بقاء الوعاء فارغًا مرارًا، حتى عندما يقع حدث يُتوقّع أن يغيّر ذلك.",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.0": {
+      "source": "Nara gives it away to visitors",
+      "text": "تهديه نارا إلى الزوّار",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.1": {
+      "source": "It remains empty even when guests bring food",
+      "text": "يظل فارغًا حتى عندما يحضر الضيوف طعامًا",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.option.2": {
+      "source": "It is full every night",
+      "text": "يمتلئ كل ليلة",
+      "action": "translate"
+    },
+    "exam.C2.listening-8.audio.translation": {
+      "source": "In this short story Nara leaves an empty bowl on the table each evening. It is never filled, even when a guest brings food.",
+      "text": "في هذه القصة القصيرة تترك نارا كل مساء وعاءً فارغًا على الطاولة. ولا يُملأ أبدًا، حتى حين يحضر أحد الضيوف طعامًا.",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.question": {
+      "source": "What limits the exception in the policy?",
+      "text": "ما القيد الذي يضبط الاستثناء في السياسة؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.explanation": {
+      "source": "Semata-mata narrows purpose.",
+      "text": "تضيّق Semata-mata نطاق الغرض المسموح به.",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.0": {
+      "source": "All copies made by anyone",
+      "text": "كل النسخ التي يعدّها أي شخص",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.1": {
+      "source": "Any archival use",
+      "text": "أي استخدام أرشيفي",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.option.2": {
+      "source": "Copies made solely for recovery from damage",
+      "text": "النسخ المعدّة حصرًا للاستعادة بعد وقوع تلف",
+      "action": "translate"
+    },
+    "exam.C2.listening-9.audio.translation": {
+      "source": "The archive policy says documents may be copied after written permission is obtained, except copies made solely for recovery from damage.",
+      "text": "تنص سياسة الأرشيف على جواز نسخ المستندات بعد الحصول على إذن كتابي، وتستثني النسخ التي تُعدّ لغرض الاستعادة بعد وقوع تلف فحسب.",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.question": {
+      "source": "What premise is carried by the question about stopping neglect?",
+      "text": "ما الافتراض الذي يتضمّنه السؤال عن وقف التجاهل؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.explanation": {
+      "source": "Berhenti presupposes a prior activity.",
+      "text": "تفترض Berhenti أن الفعل كان قائمًا من قبل.",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.0": {
+      "source": "That the question is a neutral request for a date",
+      "text": "أن السؤال يطلب تحديد موعد بصورة محايدة",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.1": {
+      "source": "That the committee has been neglecting input",
+      "text": "أن اللجنة كانت تتجاهل آراء السكان",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.option.2": {
+      "source": "That neglect has been disproved",
+      "text": "أن وقوع التجاهل قد نُفي بالدليل",
+      "action": "translate"
+    },
+    "exam.C2.listening-10.audio.translation": {
+      "source": "In a question session someone asks when the committee will stop ignoring residents’ input. The question carries an assumption not presented as a separate claim.",
+      "text": "في جلسة للأسئلة، يسأل أحدهم متى ستكفّ اللجنة عن تجاهل آراء السكان. يتضمّن السؤال افتراضًا لم يُقدَّم بوصفه ادعاءً مستقلًا.",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.question": {
+      "source": "What can “perhaps another time” imply here?",
+      "text": "بماذا قد توحي عبارة «ربما في وقت آخر» هنا؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.explanation": {
+      "source": "Context produces an indirect refusal.",
+      "text": "يجعل السياق من العبارة رفضًا غير مباشر.",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.0": {
+      "source": "A request to change the venue immediately",
+      "text": "طلب تغيير المكان فورًا",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.1": {
+      "source": "A polite refusal rather than a definite commitment",
+      "text": "اعتذار مهذّب عن قبول الدعوة دون التزام محدّد",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.option.2": {
+      "source": "A confirmed appointment",
+      "text": "موعد مؤكّد",
+      "action": "translate"
+    },
+    "exam.C2.listening-11.audio.translation": {
+      "source": "In an invitation the host says to come anytime. The guest replies “perhaps another time,” then redirects the conversation to family.",
+      "text": "دعا المضيف ضيفه إلى زيارته في أي وقت. فردّ الضيف «ربما في وقت آخر»، ثم حوّل الحديث إلى العائلة.",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.question": {
+      "source": "What is the actual conflict?",
+      "text": "ما موضع الخلاف الفعلي؟",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.explanation": {
+      "source": "One side emphasizes access; the other staffing constraints.",
+      "text": "يركّز أحد الطرفين على إتاحة المرفق، ويركّز الآخر على محدودية توافر الموظفين.",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.0": {
+      "source": "Access hours versus available supporting staff",
+      "text": "ساعات إتاحة المرفق مقابل ساعات توافر موظفي الدعم",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.1": {
+      "source": "Agreement to close forever",
+      "text": "اتفاق على الإغلاق الدائم",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.option.2": {
+      "source": "Disagreement about the building color",
+      "text": "خلاف بشأن لون المبنى",
+      "action": "translate"
+    },
+    "exam.C2.listening-12.audio.translation": {
+      "source": "One group wants a facility open all day for access, while managers want time limits because support staff are available only at certain hours.",
+      "text": "ترغب مجموعة في إتاحة المرفق طوال اليوم، بينما يرغب المديرون في تحديد أوقات استخدامه لأن موظفي الدعم لا يتوافرون إلا في ساعات معيّنة.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.question": {
+      "source": "Pangkal persoalan means…",
+      "text": "ما معنى «Pangkal persoalan»؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.explanation": {
+      "source": "Pangkal refers to the underlying origin.",
+      "text": "تشير Pangkal إلى الأصل الذي نشأ منه الأمر.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.0": {
+      "source": "A temporary exception",
+      "text": "استثناء مؤقّت",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.1": {
+      "source": "Root of the problem",
+      "text": "جذر المشكلة",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-13.option.2": {
+      "source": "A cosmetic result",
+      "text": "نتيجة شكلية",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.question": {
+      "source": "Pembacaan in literary discussion means…",
+      "text": "ما معنى «Pembacaan» في النقاش الأدبي؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.explanation": {
+      "source": "The term describes an interpretation.",
+      "text": "يصف المصطلح قراءة تأويلية.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.0": {
+      "source": "An inventory total",
+      "text": "إجمالي الجرد",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.1": {
+      "source": "Interpretive reading",
+      "text": "قراءة تأويلية",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-14.option.2": {
+      "source": "The physical book cover",
+      "text": "غلاف الكتاب المادي",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.question": {
+      "source": "Cakupan means…",
+      "text": "ما معنى «Cakupan»؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.explanation": {
+      "source": "Cakupan defines the extent of something.",
+      "text": "تحدّد Cakupan مدى ما يشمله الشيء.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.0": {
+      "source": "Scope",
+      "text": "النطاق",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.1": {
+      "source": "Approval",
+      "text": "الموافقة",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-15.option.2": {
+      "source": "An irrelevant detail",
+      "text": "تفصيل غير ذي صلة",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.question": {
+      "source": "Anggapan tersembunyi means…",
+      "text": "ما معنى «Anggapan tersembunyi»؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.explanation": {
+      "source": "It refers to an unstated premise.",
+      "text": "تشير العبارة إلى مقدّمة لم يُصرّح بها.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.0": {
+      "source": "Implicit assumption",
+      "text": "افتراض ضمني",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.1": {
+      "source": "Explicit numerical result",
+      "text": "نتيجة رقمية مصرّح بها",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-16.option.2": {
+      "source": "Proven conclusion",
+      "text": "استنتاج مُثبت",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.question": {
+      "source": "Penolakan halus refers to…",
+      "text": "إلى ماذا تشير «Penolakan halus»؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.explanation": {
+      "source": "Halus describes its indirect or gentle delivery.",
+      "text": "تصف Halus صيغة الرفض غير المباشرة أو اللطيفة.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.0": {
+      "source": "A literal guarantee",
+      "text": "ضمان حرفي",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.1": {
+      "source": "Tactful refusal",
+      "text": "رفض لبق",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-17.option.2": {
+      "source": "Formal approval",
+      "text": "موافقة رسمية",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.question": {
+      "source": "Semata-mata means…",
+      "text": "ما معنى «Semata-mata»؟",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.explanation": {
+      "source": "It strictly limits the relevant purpose.",
+      "text": "تقصر العبارة الإذن أو الفعل على الغرض المحدّد حصرًا.",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.0": {
+      "source": "Usually",
+      "text": "عادةً",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.1": {
+      "source": "Incidentally",
+      "text": "عرضًا",
+      "action": "translate"
+    },
+    "exam.C2.vocabulary-18.option.2": {
+      "source": "Solely",
+      "text": "حصرًا",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.question": {
+      "source": "Which reformulation preserves a restricted exception?",
+      "text": "أي إعادة صياغة تحافظ على نطاق الاستثناء المحدود؟",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.explanation": {
+      "source": "Hanya preserves the restrictive scope.",
+      "text": "تحافظ Hanya على معنى الحصر.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-19.option.0": {
+      "source": "Pemulihan sistem tidak pernah dibolehkan.",
+      "text": "Pemulihan sistem tidak pernah dibolehkan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-19.option.1": {
+      "source": "Pengecualian berlaku hanya untuk pemulihan sistem.",
+      "text": "Pengecualian berlaku hanya untuk pemulihan sistem.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-19.option.2": {
+      "source": "Pengecualian berlaku untuk semua tujuan.",
+      "text": "Pengecualian berlaku untuk semua tujuan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-20.question": {
+      "source": "Complete: Ia tidak menolak tujuannya, ___ cara mencapainya.",
+      "text": "أكمل الجملة: Ia tidak menolak tujuannya, ___ cara mencapainya.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-20.explanation": {
+      "source": "Melainkan redirects the criticism.",
+      "text": "تُستخدم Melainkan لتحويل النقد إلى وجهة أخرى.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-20.option.0": {
+      "source": "karena menjamin",
+      "text": "karena menjamin",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-20.option.1": {
+      "source": "sehingga menyetujui",
+      "text": "sehingga menyetujui",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-20.option.2": {
+      "source": "melainkan mempertanyakan",
+      "text": "melainkan mempertanyakan",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-21.question": {
+      "source": "Which sentence separates a question’s presupposition from proof?",
+      "text": "أي جملة تميّز بين ما يفترضه السؤال مسبقًا وما ثبت بالدليل؟",
+      "action": "translate"
+    },
+    "exam.C2.grammar-21.explanation": {
+      "source": "An assumption is not automatically evidence.",
+      "text": "الافتراض وحده لا يشكّل دليلًا بالضرورة.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-21.option.0": {
+      "source": "Pertanyaan itu membuktikan pengabaian.",
+      "text": "Pertanyaan itu membuktikan pengabaian.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-21.option.1": {
+      "source": "Pertanyaan itu tidak membawa anggapan apa pun.",
+      "text": "Pertanyaan itu tidak membawa anggapan apa pun.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-21.option.2": {
+      "source": "Pertanyaan itu mengandaikan pengabaian; hal itu belum terbukti.",
+      "text": "Pertanyaan itu mengandaikan pengabaian; hal itu belum terbukti.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-22.question": {
+      "source": "Choose the best qualified interpretive claim.",
+      "text": "اختر أفضل تأويل يبيّن حدود الاستنتاج.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-22.explanation": {
+      "source": "Dapat dibaca and the evidence preserve interpretive openness.",
+      "text": "تُبقي صيغة Dapat dibaca والقرينة المذكورة المجال مفتوحًا لأكثر من قراءة.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-22.option.0": {
+      "source": "Motif itu pasti hanya berarti satu hal.",
+      "text": "Motif itu pasti hanya berarti satu hal.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-22.option.1": {
+      "source": "Motif itu tidak mungkin bermakna.",
+      "text": "Motif itu tidak mungkin bermakna.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-22.option.2": {
+      "source": "Motif itu dapat dibaca sebagai lambang kehilangan, mengingat kemunculannya berulang.",
+      "text": "Motif itu dapat dibaca sebagai lambang kehilangan, mengingat kemunculannya berulang.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-23.question": {
+      "source": "Which phrase signals indirect disagreement without overstating it?",
+      "text": "أي عبارة تشير إلى اختلاف في الرأي بأسلوب غير مباشر ومن دون مبالغة؟",
+      "action": "translate"
+    },
+    "exam.C2.grammar-23.explanation": {
+      "source": "Barangkali introduces a tactful qualified suggestion.",
+      "text": "تُستخدم Barangkali لتقديم اقتراح لبق ومتحفّظ.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-23.option.0": {
+      "source": "Saya memahami tujuannya; barangkali penerapannya perlu ditinjau.",
+      "text": "Saya memahami tujuannya; barangkali penerapannya perlu ditinjau.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-23.option.1": {
+      "source": "Tujuannya pasti salah total.",
+      "text": "Tujuannya pasti salah total.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-23.option.2": {
+      "source": "Saya setuju tanpa keberatan apa pun.",
+      "text": "Saya setuju tanpa keberatan apa pun.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-24.question": {
+      "source": "Choose the logical distinction.",
+      "text": "اختر العبارة التي تميّز بين الفكرتين تمييزًا منطقيًا.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-24.explanation": {
+      "source": "Tidak dengan sendirinya denies automatic entailment.",
+      "text": "تنفي Tidak dengan sendirinya أن يكون أحد الأمرين نتيجة لازمة للآخر تلقائيًا.",
+      "action": "translate"
+    },
+    "exam.C2.grammar-24.option.0": {
+      "source": "Keterbukaan selalu sama dengan keterwakilan.",
+      "text": "Keterbukaan selalu sama dengan keterwakilan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-24.option.1": {
+      "source": "Keterbukaan menghapus semua masalah.",
+      "text": "Keterbukaan menghapus semua masalah.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
+    },
+    "exam.C2.grammar-24.option.2": {
+      "source": "Keterbukaan memperluas akses, tetapi tidak dengan sendirinya menjamin keterwakilan.",
+      "text": "Keterbukaan memperluas akses, tetapi tidak dengan sendirinya menjamin keterwakilan.",
+      "action": "keep",
+      "reason": "Preserve the Indonesian exam option or numeric notation."
     }
   }
 }

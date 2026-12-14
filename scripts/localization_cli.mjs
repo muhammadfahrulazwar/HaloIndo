@@ -1,6 +1,6 @@
 import {mkdirSync, readFileSync, writeFileSync, existsSync, renameSync} from 'node:fs';
 import {resolve} from 'node:path';
-import {auditPack, compileContent, contentCatalog, coverageFor, fingerprint, targetLocales} from './localization_catalog.mjs';
+import {auditPack, compileContent, compileRuntimePack, contentCatalog, coverageFor, fingerprint, targetLocales} from './localization_catalog.mjs';
 const [command, arg, output] = process.argv.slice(2);
 const read = path => JSON.parse(readFileSync(path,'utf8'));
 const save = (path,data) => writeFileSync(path,JSON.stringify(data,null,2)+'\n');
@@ -97,5 +97,22 @@ switch(command){
     save(output,compiled);
     break;
   }
-  default: throw Error('Commands: export, template, audit, coverage, batches, merge, compile');
+  case 'runtime': {
+    // Check all source packs before creating any release assets.
+    const packs=targetLocales.map(locale=>{
+      const pack=read(byLocale(locale));
+      if(pack.locale!==locale) throw Error('Locale mismatch: '+locale);
+      return compileRuntimePack(pack);
+    });
+    const dir=resolve(arg||'localization/runtime');
+    mkdirSync(dir,{recursive:true});
+    for(const pack of packs){
+      const file=resolve(dir,pack.locale+'.json');
+      writeFileSync(file+'.tmp',JSON.stringify(pack)+'\n');
+      renameSync(file+'.tmp',file);
+    }
+    console.log(packs.length+' runtime content packs compiled');
+    break;
+  }
+  default: throw Error('Commands: export, template, audit, coverage, batches, merge, compile, runtime');
 }

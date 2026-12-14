@@ -1,4 +1,4 @@
-import {examFor,examLevels} from './exam-bank.js?v=1.0.0';
+import {examFor,examLevels} from './exam-bank.js?v=1.1.0';
 export const EXAM_KEY='haloindo.exams.v1';
 export const emptyExams=()=>({version:1,active:{},history:{}});
 const validNumber=n=>Number.isSafeInteger(n)&&n>=0;

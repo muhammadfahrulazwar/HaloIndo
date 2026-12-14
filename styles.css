@@ -164,8 +164,8 @@ summary.unit-summary::-webkit-details-marker{display:none}
 .option:has(input:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
 .option.correct{background:var(--green-soft);border-color:var(--green);color:var(--ink)}
 .option.wrong{background:var(--danger-soft);border-color:var(--red-dark);color:var(--ink)}
-.option.correct::after{content:"✓";margin-left:auto;color:var(--green);font-weight:800}
-.option.wrong::after{content:"×";margin-left:auto;color:var(--red-dark);font-weight:800}
+.option.correct::after{content:"✓";margin-inline-start:auto;color:var(--green);font-weight:800}
+.option.wrong::after{content:"×";margin-inline-start:auto;color:var(--red-dark);font-weight:800}
 .result{padding:16px 18px;border-radius:13px;margin-top:17px;background:var(--green-soft);color:var(--green);font-weight:750}
 .result.fail{background:var(--danger-soft);color:var(--red-dark)}
 .status{font-size:13px;color:var(--muted);min-height:19px;margin-top:6px}
@@ -190,7 +190,7 @@ summary.unit-summary::-webkit-details-marker{display:none}
 .exam-metrics{margin-top:0}
 .exam-metrics .stat:first-child{padding-left:0}
 .exam-timer{position:sticky;top:12px;z-index:3;display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--white);padding:13px 18px;border-color:var(--red);box-shadow:0 4px 18px #28251b14}
-.exam-timer>div:last-child{text-align:right}
+.exam-timer>div:last-child{text-align:end}
 .exam-timer strong{font-family:var(--sans);font-size:28px;font-weight:750;letter-spacing:-.04em;color:var(--red-dark);font-variant-numeric:tabular-nums}
 .exam-question{margin:19px 0 0;padding-top:0}
 .exam-passage{margin-top:16px;background:var(--surface);padding:16px;border-radius:13px;line-height:1.8;white-space:pre-line;overflow-wrap:anywhere}
@@ -261,7 +261,7 @@ summary.unit-summary::-webkit-details-marker{display:none}
 .culture-words>div:last-child{border:0;padding-bottom:0}
 .culture-words dt,.culture-words strong{font-weight:740}
 .culture-words dd{margin:3px 0 0;color:var(--muted)}
-.source-list{line-height:1.65;padding-left:21px;overflow-wrap:anywhere}
+.source-list{line-height:1.65;padding-inline-start:21px;overflow-wrap:anywhere}
 .source-list li+li{margin-top:9px}
 .culture-explanation{padding:10px;background:var(--surface);border-radius:10px}
 .more-best{margin-bottom:14px}
@@ -442,7 +442,7 @@ main{max-width:1280px;padding:36px 42px 64px}
 .course-header{align-items:center;padding:25px 0 10px;border-bottom:1px solid var(--line)}
 .course-header h1{font-size:clamp(33px,4vw,45px);margin-bottom:8px}
 .course-header .eyebrow{color:var(--red-dark)}
-.course-count{background:var(--green-soft);border-color:transparent;padding:14px 17px;text-align:left}
+.course-count{background:var(--green-soft);border-color:transparent;padding:14px 17px;text-align:start}
 .course-count strong{color:var(--green);font-size:29px}
 .course-count .bar{background:var(--line)}
 .levels{background:var(--white);border:1px solid var(--line);padding:5px;box-shadow:0 2px 9px #172d2306}
@@ -1451,3 +1451,18 @@ main[data-view="more"]{max-width:1120px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 .signature-cover .art-info{min-height:44px;padding:8px 11px}
+
+
+/* Keep the course layout and reading order consistent in Arabic. */
+[dir="rtl"] .side{border-right:0;border-inline-end:1px solid var(--line)}
+[dir="rtl"] .level-card::before{left:auto;right:0}
+[dir="rtl"] .practice-task{border-left:0;border-inline-start:3px solid var(--green);border-radius:12px 0 0 12px}
+[dir="rtl"] .more-fact{border-left:0;border-inline-start:4px solid #a7693c}
+[dir="rtl"][data-theme="night"] .more-fact{border-inline-start-color:#c29361}
+[dir="rtl"] .exam-passage{border-left:0;border-inline-end:3px solid var(--green)}
+[dir="rtl"] .culture-copy p:first-child::first-letter{float:none;font:inherit;margin:0}
+[dir="rtl"] .today-row .today-arrow,[dir="rtl"] .more-arrow,[dir="rtl"] .discover-arrow{transform:scaleX(-1)}
+[dir="rtl"] .option>span{min-width:0;overflow-wrap:anywhere}
+[dir="rtl"] [lang="id"][dir="ltr"]{unicode-bidi:isolate;text-align:start}
+@media(min-width:721px){[dir="rtl"] nav a[aria-current="page"]::before{left:auto;right:0}}
+@media(max-width:720px){[dir="rtl"] .side{border-inline-end:0}}

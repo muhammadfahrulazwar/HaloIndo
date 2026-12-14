@@ -31910,7 +31910,7 @@
     },
     "exam.C1.reading-5.question": {
       "source": "What is not implied by the agreement?",
-      "text": "Qu'implique-t-il pas ?",
+      "text": "Qu’est-ce que l’accord n’implique pas ?",
       "action": "translate"
     },
     "exam.C1.reading-5.explanation": {
@@ -35718,7 +35718,7 @@
     },
     "lesson.c1-05-01.dialogue.3": {
       "source": "Exactly. Explain whether residents can refuse and what happens after the deadline, because those details let readers evaluate both frames.",
-      "text": "Exactement. Précisez si les habitants peuvent refuser et ce qui se passe après la date limite. Ces détails leur permettront d’évaluer les deux cadrages.",
+      "text": "Exactement. Précisez si les habitants peuvent refuser et ce qui se passe après la date limite. Ces détails permettront au lectorat d’évaluer les deux cadrages.",
       "action": "translate"
     },
     "lesson.c1-05-01.notes.0.title": {
@@ -37325,7 +37325,7 @@
     },
     "lesson.c1-07-03.dialogue.3": {
       "source": "I will call it a shift in whose voice the narration approaches, then check whether similar evaluative markers appear when the viewpoint changes.",
-      "text": "Je dirai que le récit se rapproche de la voix d’un autre point de vue, puis je vérifierai si des marques évaluatives semblables apparaissent lorsque ce point de vue change.",
+      "text": "Je dirai que le récit change de voix de référence et se rapproche de celle du personnage. Je vérifierai ensuite si des marques évaluatives semblables apparaissent lorsque le point de vue change.",
       "action": "translate"
     },
     "lesson.c1-07-03.notes.0.title": {
@@ -46023,7 +46023,7 @@
     },
     "lesson.c2-07-03.dialogue.0": {
       "source": "A study of three voluntary libraries finds flexible timetables associated with more regular attendance. The managers chose to join the research.",
-      "text": "Une étude menée dans trois bibliothèques volontaires associe des horaires souples à une fréquentation plus régulière. Les responsables ont choisi de participer à l’étude.",
+      "text": "Une étude menée dans trois bibliothèques qui ont participé volontairement associe des horaires souples à une fréquentation plus régulière. Les responsables ont choisi de participer à l’étude.",
       "action": "translate"
     },
     "lesson.c2-07-03.dialogue.1": {
@@ -47614,6 +47614,649 @@
     "lesson.c2-09-04.task": {
       "source": "Write a negotiation record for a fictional resource conflict. Include shared principles, one unresolved value disagreement, a reversible trial, evaluation criteria and a review date.",
       "text": "Rédigez le compte rendu d’une négociation sur un conflit fictif autour de ressources. Incluez les principes communs, un désaccord de valeurs non résolu, une expérimentation réversible, des critères d’évaluation et une date de réexamen.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.title": {
+      "source": "Review: interpretation and translation",
+      "text": "Révision : interprétation et traduction",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.subtitle": {
+      "source": "Integrate ambiguity, formal patterns and contextual meaning into an annotated translation.",
+      "text": "Intégrez l’ambiguïté, les structures formelles et le sens contextuel dans une traduction annotée.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.dialogue.0": {
+      "source": "In an invented prose passage a character says the home still keeps her voice, although nobody uses her name anymore. The sentence combines personification with a referent that is not completely certain.",
+      "text": "Dans un passage en prose fictif, un personnage dit que le foyer garde encore sa voix, bien que personne ne prononce plus son nom. La phrase allie une personnification à un référent qui n’est pas entièrement certain.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.dialogue.1": {
+      "source": "I can read voice as the memory of someone’s presence, or as traces of expressions surviving in residents’ habits. Both readings need evidence from elsewhere in the text.",
+      "text": "On peut voir dans cette voix le souvenir d’une présence ou la trace d’expressions qui subsistent dans les habitudes des habitants. Il faut chercher dans le reste du texte des indices pour les deux lectures.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.dialogue.2": {
+      "source": "The translation should not decide that the character died or was literally recorded, because neither fact is stated in the excerpt.",
+      "text": "La traduction ne doit pas décider que le personnage est mort ou que sa voix a littéralement été enregistrée, puisque l’extrait n’établit aucun de ces faits.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.dialogue.3": {
+      "source": "I will translate the image first, then annotate the two possible meanings and the limits of what readers can know.",
+      "text": "Je traduirai d’abord l’image, puis j’annoterai les deux sens possibles et les limites de ce que le lectorat peut savoir.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.notes.0.title": {
+      "source": "Integrative reading",
+      "text": "Lecture intégrée",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.notes.0.body": {
+      "source": "Separate literal event, figurative image and competing interpretations. Do not invent a factual explanation for an open image.",
+      "text": "Distinguez l’événement littéral, l’image figurée et les interprétations concurrentes. N’inventez pas d’explication factuelle à une image qui reste ouverte.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.notes.1.title": {
+      "source": "Annotated translation",
+      "text": "Traduction annotée",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.notes.1.body": {
+      "source": "Translate the image and document ambiguity outside the translation where necessary, preserving narrative effect.",
+      "text": "Traduisez l’image et documentez au besoin l’ambiguïté en dehors de la traduction pour préserver l’effet narratif.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.words.0": {
+      "source": "Excerpt",
+      "text": "Extrait",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.words.1": {
+      "source": "Trace of expression",
+      "text": "Trace d’expression",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.words.2": {
+      "source": "Interpretation / meaning-making",
+      "text": "Interprétation / construction du sens",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.words.3": {
+      "source": "Literary image",
+      "text": "Image littéraire",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.words.4": {
+      "source": "Translation",
+      "text": "Traduction",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.0.question": {
+      "source": "What are plausible readings of suara?",
+      "text": "Quelles lectures de suara sont plausibles ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.0.option.0": {
+      "source": "A confirmed audio recording only.",
+      "text": "Uniquement un enregistrement audio confirmé.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.0.option.1": {
+      "source": "A proved physical speaker in the room.",
+      "text": "La présence avérée d’une personne qui parle dans la pièce.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.0.option.2": {
+      "source": "Memory of presence or expressions retained in habits.",
+      "text": "Le souvenir d’une présence ou des expressions conservées dans les habitudes.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.1.question": {
+      "source": "What cannot be established from the excerpt?",
+      "text": "Qu’est-ce que l’extrait ne permet pas d’établir ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.1.option.0": {
+      "source": "Whether the person has died.",
+      "text": "Si la personne est morte.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.1.option.1": {
+      "source": "That the home is personified.",
+      "text": "Que le foyer est personnifié.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.1.option.2": {
+      "source": "That nobody uses the name anymore.",
+      "text": "Que plus personne ne prononce ce nom.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.2.question": {
+      "source": "Which strategy preserves the image?",
+      "text": "Quelle stratégie préserve l’image ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.2.option.0": {
+      "source": "Replace it with a statement of death.",
+      "text": "Remplacer l’image par une annonce de décès.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.2.option.1": {
+      "source": "Translate it, then annotate alternative readings.",
+      "text": "La traduire, puis annoter les autres lectures.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.2.option.2": {
+      "source": "Resolve every ambiguity in the text itself.",
+      "text": "Résoudre toutes les ambiguïtés dans le texte même.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.3.question": {
+      "source": "What should support the readings?",
+      "text": "Sur quels éléments les lectures doivent-elles s’appuyer ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.3.option.0": {
+      "source": "A fabricated account of the author’s life.",
+      "text": "Un récit inventé sur la vie de l’auteur.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.3.option.1": {
+      "source": "A dictionary entry alone.",
+      "text": "Une seule entrée de dictionnaire.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.quiz.3.option.2": {
+      "source": "Other textual details.",
+      "text": "D’autres détails textuels.",
+      "action": "translate"
+    },
+    "lesson.c2-10-01.task": {
+      "source": "Produce a 200-word comparative close reading and an English translation of an original short passage. Mark ambiguity, figurative effect, two defensible readings and facts the text leaves unresolved.",
+      "text": "Rédigez une lecture attentive comparée de 200 mots et une traduction anglaise d’un court passage original. Indiquez l’ambiguïté, l’effet figuratif, deux lectures défendables et les faits que le texte laisse en suspens.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.title": {
+      "source": "Review: multi-register mediation",
+      "text": "Révision : médiation entre plusieurs registres",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.subtitle": {
+      "source": "Mediate a conditional position across a formal record and a conversational exchange.",
+      "text": "Transposez une prise de position conditionnelle entre un compte rendu officiel et un échange informel.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.dialogue.0": {
+      "source": "The official statement says the institution supports expansion in principle, provided implementation arrangements can ensure participant consent.",
+      "text": "La déclaration officielle indique que l’institution est favorable en principe à l’élargissement, pourvu que les modalités d’application garantissent le consentement des participants.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.dialogue.1": {
+      "source": "For a conversation with volunteers, we can say the aim of expansion is supported, but implementation still needs to be agreed with participants.",
+      "text": "Dans un échange avec les bénévoles, on peut dire que l’objectif d’élargissement est soutenu, mais qu’il faut encore convenir avec les participants de la manière de le mettre en œuvre.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.dialogue.2": {
+      "source": "Do not treat approval in principle as final authorization. Address and style can adapt to relationships, but the decision status must remain the same.",
+      "text": "Une approbation de principe ne vaut pas autorisation définitive. On peut adapter les formules d’adresse et le style à la relation, mais le statut de la décision doit rester identique.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.dialogue.3": {
+      "source": "I will conclude mediation with a list of agreed points and open questions, so both groups have equivalent understandings.",
+      "text": "Je conclurai la médiation par la liste des points convenus et des questions ouvertes pour que les deux groupes comprennent les décisions de la même façon.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.notes.0.title": {
+      "source": "Decision status",
+      "text": "Statut de la décision",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.notes.0.body": {
+      "source": "Pada prinsipnya and sepanjang signal qualified support. A conversational paraphrase must preserve the condition.",
+      "text": "Pada prinsipnya et sepanjang marquent un soutien assorti de conditions. Une paraphrase informelle doit conserver la condition.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.notes.1.title": {
+      "source": "Mediation across registers",
+      "text": "Médiation entre registres",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.notes.1.body": {
+      "source": "Simplify style, not commitment. End with a mutual check of agreed and pending items.",
+      "text": "Simplifiez le style sans modifier l’engagement. Terminez en vérifiant ensemble les points convenus et les questions en suspens.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.words.0": {
+      "source": "Approval in principle",
+      "text": "Approbation de principe",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.words.1": {
+      "source": "Provided that",
+      "text": "Pourvu que",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.words.2": {
+      "source": "Decision status",
+      "text": "Statut de la décision",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.words.3": {
+      "source": "Mutual understanding",
+      "text": "Compréhension mutuelle",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.words.4": {
+      "source": "Implementation arrangements",
+      "text": "Modalités de mise en œuvre",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.0.question": {
+      "source": "What is approved?",
+      "text": "Qu’est-ce qui est approuvé ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.0.option.0": {
+      "source": "Expansion in principle, subject to consent arrangements.",
+      "text": "L’élargissement en principe, sous réserve des conditions de recueil du consentement.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.0.option.1": {
+      "source": "Every implementation detail.",
+      "text": "Chaque détail de la mise en œuvre.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.0.option.2": {
+      "source": "Expansion without participant consent.",
+      "text": "L’élargissement sans le consentement des participants.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.1.question": {
+      "source": "What can adapt across registers?",
+      "text": "Qu’est-ce qui peut varier d’un registre à l’autre ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.1.option.0": {
+      "source": "Whether authorization is final.",
+      "text": "Le caractère définitif de l’autorisation.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.1.option.1": {
+      "source": "Address, wording and level of formality.",
+      "text": "La formule d’adresse, les mots choisis et le degré de formalité.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.1.option.2": {
+      "source": "The documented condition.",
+      "text": "La condition consignée.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.2.question": {
+      "source": "Why separate agreed and pending items?",
+      "text": "Pourquoi distinguer les points convenus de ceux qui restent en suspens ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.2.option.0": {
+      "source": "To omit all reservations.",
+      "text": "Pour omettre toutes les réserves.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.2.option.1": {
+      "source": "To make the record longer without purpose.",
+      "text": "Pour allonger le compte rendu sans raison.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.2.option.2": {
+      "source": "To prevent a conditional position from becoming unconditional.",
+      "text": "Pour éviter de transformer une prise de position conditionnelle en position inconditionnelle.",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.3.question": {
+      "source": "Which informal paraphrase fits?",
+      "text": "Quelle paraphrase informelle convient ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-02.quiz.3.option.0": {
+      "source": "Tujuannya didukung, caranya masih harus disepakati.",
+      "text": "Tujuannya didukung, caranya masih harus disepakati.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c2-10-02.quiz.3.option.1": {
+      "source": "Semuanya sudah diizinkan tanpa syarat.",
+      "text": "Semuanya sudah diizinkan tanpa syarat.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c2-10-02.quiz.3.option.2": {
+      "source": "Seluruh usulan ditolak tanpa pembahasan.",
+      "text": "Seluruh usulan ditolak tanpa pembahasan.",
+      "action": "keep",
+      "reason": "Expression indonésienne à identifier dans la réponse."
+    },
+    "lesson.c2-10-02.task": {
+      "source": "Create a formal minute, an informal update and a bilingual mediation note from a conditional decision. Verify that commitments, remaining questions and the next step have not changed between registers.",
+      "text": "À partir d’une décision conditionnelle, rédigez un procès-verbal, une mise à jour informelle et une note de médiation bilingue. Vérifiez que les engagements, les questions ouvertes et la prochaine étape sont les mêmes dans chaque registre.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.title": {
+      "source": "Review: evidence-based academic synthesis",
+      "text": "Révision : synthèse universitaire fondée sur les données",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.subtitle": {
+      "source": "Produce a written conclusion that distinguishes support, uncertainty and transfer.",
+      "text": "Rédigez une conclusion qui distingue les résultats étayés, l’incertitude et les possibilités de transposition.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.dialogue.0": {
+      "source": "Three fictional studies evaluate a learning-space policy: one measures visits, another interviews users, and a third observes program continuity over holidays.",
+      "text": "Trois études fictives évaluent une politique relative aux espaces d’apprentissage : l’une mesure la fréquentation, une autre interroge les usagers, et la troisième observe la continuité du programme pendant les vacances.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.dialogue.1": {
+      "source": "Visits increased, interviews recorded difficulties for some users, and program continuity cannot yet be judged because observation was too brief.",
+      "text": "La fréquentation a augmenté ; des entretiens ont relevé des difficultés pour certains usagers et la continuité du programme reste impossible à apprécier, car la période d’observation était trop courte.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.dialogue.2": {
+      "source": "A conclusion declaring complete success would collapse three different questions into an absolute judgment. Each must be assessed against the available evidence.",
+      "text": "Conclure à une réussite totale fondrait trois questions distinctes en un jugement absolu. Chacune doit être examinée au regard des éléments disponibles.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.dialogue.3": {
+      "source": "My closing paragraph will state the benefits supported by data, reported barriers, duration limits, and testing required before broader implementation.",
+      "text": "Dans mon dernier paragraphe, je préciserai les bénéfices étayés par les données, les obstacles signalés, les limites liées à la durée et les essais nécessaires avant une mise en œuvre plus large.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.notes.0.title": {
+      "source": "Evidence matrix",
+      "text": "Grille des éléments probants",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.notes.0.body": {
+      "source": "Match each claim to its own evidence and definition. One favourable metric cannot answer a different unresolved question.",
+      "text": "Associez chaque affirmation aux éléments probants et à la définition qui lui correspondent. Un indicateur favorable ne règle pas une autre question en suspens.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.notes.1.title": {
+      "source": "Transfer and revision",
+      "text": "Transposition et révision",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.notes.1.body": {
+      "source": "Sebelum … lebih luas establishes a quality gate rather than presenting generalization as justified.",
+      "text": "Sebelum … lebih luas fixe une condition de validation avant d’étendre la mise en œuvre, sans tenir la généralisation pour justifiée.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.words.0": {
+      "source": "Absolute judgment",
+      "text": "Jugement absolu",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.words.1": {
+      "source": "Observation period",
+      "text": "Période d’observation",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.words.2": {
+      "source": "Reported barriers",
+      "text": "Obstacles signalés",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.words.3": {
+      "source": "Available evidence",
+      "text": "Éléments probants disponibles",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.words.4": {
+      "source": "Broader implementation",
+      "text": "Mise en œuvre plus large",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.0.question": {
+      "source": "What is established?",
+      "text": "Qu’est-ce qui est établi ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.0.option.0": {
+      "source": "Every dimension of performance improved.",
+      "text": "Toutes les dimensions de la performance se sont améliorées.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.0.option.1": {
+      "source": "Visits increased and some difficulties were reported.",
+      "text": "La fréquentation a augmenté et certaines difficultés ont été signalées.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.0.option.2": {
+      "source": "Long-term continuity was proven.",
+      "text": "La continuité à long terme est démontrée.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.1.question": {
+      "source": "Why is full success not warranted?",
+      "text": "Pourquoi ne peut-on pas conclure à une réussite totale ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.1.option.0": {
+      "source": "The studies must be thrown away entirely.",
+      "text": "Il faut écarter entièrement les études.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.1.option.1": {
+      "source": "A policy can never have any benefits.",
+      "text": "Une politique ne peut jamais présenter d’avantage.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.1.option.2": {
+      "source": "Different criteria have different and incomplete evidence.",
+      "text": "Les critères reposent sur des éléments différents et incomplets.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.2.question": {
+      "source": "Which factor limits continuity assessment?",
+      "text": "Qu’est-ce qui limite l’évaluation de la continuité ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.2.option.0": {
+      "source": "A short observation period.",
+      "text": "Une courte période d’observation.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.2.option.1": {
+      "source": "The presence of interviews.",
+      "text": "La présence d’entretiens.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.2.option.2": {
+      "source": "The spelling of the policy name.",
+      "text": "L’orthographe de l’intitulé de la politique.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.3.question": {
+      "source": "Which conclusion preserves scope?",
+      "text": "Quelle conclusion respecte la portée des résultats ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.3.option.0": {
+      "source": "Declare all users benefit equally.",
+      "text": "Affirmer que tous les usagers en tirent un bénéfice égal.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.3.option.1": {
+      "source": "Name supported benefits, barriers and unresolved continuity.",
+      "text": "Nommer les bénéfices étayés, les obstacles et la question de la continuité qui reste ouverte.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.quiz.3.option.2": {
+      "source": "Claim broader implementation has already succeeded.",
+      "text": "Affirmer qu’une mise en œuvre plus large a déjà réussi.",
+      "action": "translate"
+    },
+    "lesson.c2-10-03.task": {
+      "source": "Write a 300-word academic synthesis with a thesis, individually attributed findings, unresolved tension, limitation and concrete research proposal. Use explicit scope and modality markers.",
+      "text": "Rédigez une synthèse universitaire de 300 mots avec une thèse, des résultats attribués séparément, une tension non résolue, une limite et une proposition de recherche concrète. Marquez explicitement la portée et le degré de certitude.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.title": {
+      "source": "Review: capstone oral defence",
+      "text": "Révision : soutenance finale",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.subtitle": {
+      "source": "Defend a precise decision, answer a challenge and adjust it after new information.",
+      "text": "Défendez une décision précise, répondez à une objection et ajustez-la au vu de nouvelles informations.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.dialogue.0": {
+      "source": "I propose testing extra hours for one period, not authorizing a permanent change. Preliminary findings show user interest but have not estimated support needs.",
+      "text": "Je propose d’essayer des horaires élargis pendant une période donnée sans autoriser de changement permanent. Les premiers résultats montrent un intérêt des usagers sans estimer les besoins d’assistance.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.dialogue.1": {
+      "source": "If the trial shows more users but support channels become overwhelmed, would you still consider expansion a success and continue without changes?",
+      "text": "Si l’essai attire davantage d’usagers, mais que les canaux d’assistance sont saturés, considérerez-vous toujours l’élargissement comme une réussite et poursuivrez-vous sans rien changer ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.dialogue.2": {
+      "source": "No. Access indicators must be read alongside support capacity. I will retain the expansion goal but revise the design if agreed capacity limits are exceeded.",
+      "text": "Non. Il faut lire les indicateurs d’accès en parallèle de la capacité d’assistance. Je conserverai l’objectif d’élargissement, mais j’adapterai le dispositif si les limites convenues sont dépassées.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.dialogue.3": {
+      "source": "To close, I record approval only for the trial, the evaluation criteria, data still needed, and the commitment to review the decision with affected parties.",
+      "text": "Pour conclure, je consignerai que seul l’essai est approuvé, quels critères serviront à l’évaluer, quelles données restent nécessaires et que la décision sera réexaminée avec les personnes concernées.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.notes.0.title": {
+      "source": "Oral defence",
+      "text": "Soutenance orale",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.notes.0.body": {
+      "source": "Acknowledge the challenge, identify how it tests the criteria, and revise the proposal without treating revision as surrender.",
+      "text": "Reconnaissez l’objection, indiquez comment elle met les critères à l’épreuve et révisez la proposition sans considérer cette révision comme une capitulation.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.notes.1.title": {
+      "source": "Integrated precision",
+      "text": "Précision d’ensemble",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.notes.1.body": {
+      "source": "Hanya untuk limits authorization; jika states a revision condition; pihak terdampak identifies whose experience must inform review.",
+      "text": "Hanya untuk limite l’autorisation. Jika indique une condition de révision. Pihak terdampak précise quelles expériences doivent éclairer le réexamen.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.words.0": {
+      "source": "Limited pilot",
+      "text": "Expérimentation limitée",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.words.1": {
+      "source": "Support capacity",
+      "text": "Capacité d’assistance",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.words.2": {
+      "source": "Evaluation criterion",
+      "text": "Critère d’évaluation",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.words.3": {
+      "source": "Exceeded",
+      "text": "Dépassé",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.words.4": {
+      "source": "Affected parties",
+      "text": "Parties concernées",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.0.question": {
+      "source": "What is requested?",
+      "text": "Que demande-t-on ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.0.option.0": {
+      "source": "Permanent expansion immediately.",
+      "text": "Un élargissement permanent et immédiat.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.0.option.1": {
+      "source": "Cancellation of any attempt to improve access.",
+      "text": "L’abandon de toute tentative d’améliorer l’accès.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.0.option.2": {
+      "source": "Approval for a limited trial.",
+      "text": "L’approbation d’un essai limité.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.1.question": {
+      "source": "What does the challenge test?",
+      "text": "Qu’est-ce que l’objection met à l’épreuve ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.1.option.0": {
+      "source": "Whether access gains outweigh or conceal capacity constraints.",
+      "text": "La question de savoir si les gains d’accès compensent ou masquent les contraintes de capacité.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.1.option.1": {
+      "source": "Whether the speaker likes the questioner.",
+      "text": "La sympathie de l’orateur pour la personne qui a posé la question.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.1.option.2": {
+      "source": "The spelling of a user survey.",
+      "text": "L’orthographe du questionnaire destiné aux usagers.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.2.question": {
+      "source": "What would trigger revision?",
+      "text": "Qu’est-ce qui déclencherait une révision ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.2.option.0": {
+      "source": "Any increase in visits itself.",
+      "text": "Toute augmentation de la fréquentation en elle-même.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.2.option.1": {
+      "source": "The agreed support capacity limit being exceeded.",
+      "text": "Le dépassement de la limite convenue de capacité d’assistance.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.2.option.2": {
+      "source": "The existence of a trial period.",
+      "text": "L’existence d’une période d’essai.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.3.question": {
+      "source": "What is the precise closing commitment?",
+      "text": "Quel engagement final est précis ?",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.3.option.0": {
+      "source": "Unconditional success regardless of findings.",
+      "text": "Une réussite inconditionnelle quels que soient les résultats.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.3.option.1": {
+      "source": "Approval of every permanent decision.",
+      "text": "L’approbation de toutes les décisions permanentes.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.quiz.3.option.2": {
+      "source": "Trial approval and review using agreed criteria.",
+      "text": "L’approbation de l’essai, suivie d’un réexamen selon les critères convenus.",
+      "action": "translate"
+    },
+    "lesson.c2-10-04.task": {
+      "source": "Deliver a five-minute capstone presentation in Indonesian using two sources and one limitation. Answer a substantive objection, revise one condition if warranted, and summarize the agreed and unresolved decisions. Self-assess precision, cohesion, register, pronunciation and response to challenge.",
+      "text": "Faites une présentation finale de cinq minutes en indonésien en utilisant deux sources et en indiquant une limite. Répondez à une objection de fond, révisez une condition si c’est justifié et résumez les décisions prises et en suspens. Évaluez votre précision, votre cohésion, votre registre, votre prononciation et votre réponse à l’objection.",
       "action": "translate"
     }
   }

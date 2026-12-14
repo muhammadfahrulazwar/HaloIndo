@@ -216,11 +216,13 @@ export const culturalQuiz=[
 export const articleById=id=>articles.find(x=>x.id===id);
 export const categoryById=id=>categories.find(x=>x.id===id);
 export const articlesFor=id=>articles.filter(x=>x.category===id);
-export function searchArticles(term){
-  const words=String(term).trim().toLowerCase().split(/\s+/).filter(Boolean);
-  return articles.filter(x=>words.every(w=>[x.title,x.summary,categoryById(x.category).title,...x.paragraphs,...x.words.flat()].join(' ').toLowerCase().includes(w)));
+export function searchArticles(term,items=articles,topics=categories){
+  const normalize=text=>text.normalize('NFC').toLowerCase();
+  const words=normalize(String(term)).trim().split(/\s+/).filter(Boolean);
+  const titles=new Map(topics.map(topic=>[topic.id,topic.title]));
+  return items.filter(x=>words.every(w=>normalize([x.title,x.summary,titles.get(x.category),...x.paragraphs,...x.words.flat()].join(' ')).includes(w)));
 }
-export function dailyArticle(date=new Date()){
+export function dailyArticle(date=new Date(),items=articles){
   const day=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000);
-  return articles[((day%articles.length)+articles.length)%articles.length];
+  return items[((day%items.length)+items.length)%items.length];
 }

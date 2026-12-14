@@ -5,6 +5,7 @@ from playwright.sync_api import sync_playwright
 from audio_upgrade_support import serve_upgrade, cache_snapshot, save_lesson, download_unit
 
 ROOT=Path(__file__).resolve().parents[1]
+VERSION=json.loads((ROOT/'package.json').read_text())['version']
 LEGACY=Path(sys.argv[1]).resolve()
 directory=LEGACY
 server,base=serve_upgrade(lambda:directory)
@@ -56,9 +57,9 @@ try:
         assert all(before[k] for k in KEYS)
         directory=ROOT
         page.reload()
-        page.wait_for_function("document.querySelector('script[type=module]').src.includes('v=1.0.0')")
+        page.wait_for_function("version => document.querySelector('script[type=module]').src.includes('v='+version)",arg=VERSION)
         page.locator('#level-exam').wait_for()
-        page.wait_for_function("async()=> (await caches.keys()).includes('haloindo-v1.0.0') && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller")
+        page.wait_for_function("async version => (await caches.keys()).includes('haloindo-v'+version) && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller",arg=VERSION)
         assert state(page)==before
         assert cache_snapshot(page)==audio_before
         assert page.locator('html').get_attribute('data-theme')=='night'
@@ -116,7 +117,7 @@ try:
         assert page.locator('.more-hero-photo img').get_attribute('src').endswith('archipelago-atelier.webp')
         manifest=page.evaluate("async()=>await (await fetch('manifest.webmanifest')).json()")
         assert [i['sizes'] for i in manifest['icons']]==['192x192','512x512','512x512']
-        assert manifest['name']=='HaloIndo — Learn Indonesian' and manifest['short_name']=='HaloIndo'
+        assert manifest['name']=='HaloIndo' and manifest['short_name']=='HaloIndo'
         assert manifest['icons'][-1]['purpose']=='maskable'
         # Reuse previously downloaded audio and logo with the network disabled.
         context.set_offline(True)
