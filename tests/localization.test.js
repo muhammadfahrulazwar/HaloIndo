@@ -31,9 +31,9 @@ test('All nine requested locales exist; incomplete translations cannot be select
   assert.deepEqual(locales.filter(l=>l.available).map(l=>l.id),['en']);
   for(const locale of targetLocales)assert.equal(resolveLocale(locale),'en');
 });
-test('Every locale covers the complete A1 and A2 curricula and roadmap, with actual missing counts',()=>{
-  const required=contentCatalog.filter(r=>r.key.startsWith('level.')||r.key.startsWith('lesson.a1-')||r.key.startsWith('lesson.a2-'));
-  assert.equal(required.length,2594);
+test('Every locale covers the complete A1, A2 and B1 curricula and roadmap, with actual missing counts',()=>{
+  const required=contentCatalog.filter(r=>r.key.startsWith('level.')||r.key.startsWith('lesson.a1-')||r.key.startsWith('lesson.a2-')||r.key.startsWith('lesson.b1-'));
+  assert.equal(required.length,4179);
   for(const locale of targetLocales){
     const pack=packFor(locale),audit=auditPack(pack),coverage=coverageFor(pack);
     assert.equal(pack.locale,locale);
@@ -46,6 +46,8 @@ test('Every locale covers the complete A1 and A2 curricula and roadmap, with act
     assert.equal(coverage.levels[0].unitsComplete,10);
     assert.equal(coverage.levels[1].lessonsComplete,40);
     assert.equal(coverage.levels[1].unitsComplete,10);
+    assert.equal(coverage.levels[2].lessonsComplete,48);
+    assert.equal(coverage.levels[2].unitsComplete,12);
     // Original first-lesson Indonesian answer options must remain verbatim.
     for(const [key,e] of Object.entries(pack.entries)){
       if(/^lesson\.a1-01-01\.quiz\.[01]\.option\./.test(key)){
