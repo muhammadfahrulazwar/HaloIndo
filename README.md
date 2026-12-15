@@ -17,7 +17,7 @@ From your first *halo* to confident everyday conversations.
 [![Curriculum](https://img.shields.io/badge/Course-A1%E2%80%93C2-B42D36)](#learning-path)
 [![PWA](https://img.shields.io/badge/Web-Offline--first-526970)](#getting-started)
 
-<img src="assets/journal/scene1.webp" alt="Original illustration from the HaloIndo learning journal" width="720">
+<img src="assets/journal/ride.webp" alt="HaloIndo travel journal artwork with a scooter" width="720">
 
 [Learning path](#learning-path) · [Features](#features) · [Languages](#languages) · [Developers](#getting-started) · [Credits](#credits) · [Licensing](#licensing)
 
@@ -55,9 +55,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 | Personalization | Choose an explanation language and Classic or Night theme. |
 
 <div align="center">
-  <img src="assets/journal/scene2.webp" alt="Illustration from the HaloIndo course journal" width="32%">
-  <img src="assets/journal/scene3.webp" alt="Another HaloIndo journal illustration" width="32%">
-  <img src="assets/journal/ride.webp" alt="HaloIndo travel journal artwork" width="32%">
+  <img src="assets/journal/scene2.webp" alt="Illustration from the HaloIndo course journal" width="33%"><img src="assets/journal/scene3.webp" alt="Another HaloIndo journal illustration" width="33%"><img src="assets/journal/scene1.webp" alt="Indonesian fruit market illustration" width="33%">
 </div>
 
 <p align="center"><sub>Original in-app journal artwork, presented here as an illustration gallery rather than screenshots.</sub></p>
