@@ -57,7 +57,9 @@ try:
         key="JSON.parse(localStorage.getItem('katanusa.progress.v1'))"
         a.reload()
         expect(a.locator('.lesson-heading')).to_contain_text('Completed')
-        assert a.evaluate(key)=={'version':1,'completed':{'bipa1-01-01':100},'cards':{'Halo':True}}
+        day=a.evaluate("()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000}")
+        activity={"day":day,"ids":["bipa1-01-01"],"streak":1}
+        assert a.evaluate(key)=={**activity,'version':1,'completed':{'bipa1-01-01':100},'cards':{'Halo':True}}
         # A subsequent score must keep the best score and must not restore a removed word.
         word.click()
         expect(word).to_have_attribute('aria-pressed','false')
@@ -68,7 +70,7 @@ try:
         expect(a.locator('#quiz-result')).to_contain_text('67%')
         z.reload()
         expect(z.locator('.lesson-heading')).to_contain_text('Completed')
-        assert z.evaluate(key)=={'version':1,'completed':{'bipa1-01-01':100},'cards':{}}
+        assert z.evaluate(key)=={**activity,'version':1,'completed':{'bipa1-01-01':100},'cards':{}}
         print('PASS two open mobile tabs preserve best quiz score and saved/removed vocabulary')
         browser.close()
 finally:server.shutdown()
