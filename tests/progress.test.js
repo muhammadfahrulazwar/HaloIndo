@@ -6,7 +6,7 @@ const mockStorage=()=>{
   const db=new Map();
   return {getItem:key=>db.get(key)??null,setItem:(key,value)=>db.set(key,value)};
 };
-const lesson='a1-01-01';
+const lesson='bipa1-01-01';
 
 test('concurrent updates serialize on the established progress key',async()=>{
   const storage=mockStorage();
@@ -46,5 +46,5 @@ test('reads and updates the pre-existing v1 progress record without migration',a
   storage.setItem('katanusa.progress.v1','{"version":1,"completed":{"a2-01-01":88},"cards":{"Lama":true}}');
   assert.equal(STORAGE_KEY,'katanusa.progress.v1');
   await updateProgress(storage,current=>recordResult(current,lesson,100));
-  assert.deepEqual(loadProgress(storage),{version:1,completed:{'a2-01-01':88,[lesson]:100},cards:{Lama:true}});
+  assert.deepEqual(loadProgress(storage),{version:1,completed:{'bipa2-01-01':88,[lesson]:100},cards:{Lama:true}});
 });

@@ -14,7 +14,7 @@ From your first *halo* to confident everyday conversations.
 
 [![Code license: MIT](https://img.shields.io/badge/Code-MIT-2f7958)](LICENSE)
 [![Original content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-99651b)](NOTICE.md)
-[![Curriculum](https://img.shields.io/badge/Course-A1%E2%80%93C2-B42D36)](#learning-path)
+[![Curriculum](https://img.shields.io/badge/Course-BIPA%201%E2%80%937-B42D36)](#learning-path)
 [![PWA](https://img.shields.io/badge/Web-Offline--first-526970)](#getting-started)
 
 <img src="assets/journal/ride.webp" alt="HaloIndo travel journal artwork with a scooter" width="720">
@@ -37,7 +37,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 | 6 levels | 64 units | 256 lessons | 10 explanation languages |
 | :---: | :---: | :---: | :---: |
-| A1–C2 | Structured topics | Progressive practice | Indonesian as the target language |
+| BIPA 1–7 | Structured topics | Progressive practice | Indonesian as the target language |
 
 </div>
 
@@ -45,7 +45,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 | Feature | What you can do |
 | --- | --- |
-| Structured course | Work through vocabulary, grammar, dialogues and quizzes from A1 to C2. |
+| Structured course | Work through vocabulary, grammar, dialogues and quizzes from BIPA 1 to BIPA 7. |
 | Listening and pronunciation | Listen to prerecorded synthetic Indonesian voices Nina and Omar; choose a voice and playback speed. |
 | Practice and review | Revisit saved flashcards, take quick quizzes and practice with the daily word. |
 | Assessments | Explore level-based exams and guided speaking/writing self-review. |
@@ -64,15 +64,16 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 | Level | Focus | Units | Lessons |
 | :--- | :--- | ---: | ---: |
-| A1 · Beginner | Greetings, numbers, daily necessities | 10 | 40 |
-| A2 · Elementary | Everyday communication and familiar situations | 10 | 40 |
-| B1 · Intermediate | Experiences, opinions and independent communication | 12 | 48 |
-| B2 · Upper intermediate | Complex topics and professional communication | 12 | 48 |
-| C1 · Advanced | Academic, professional and nuanced expression | 10 | 40 |
-| C2 · Proficient | Interpretation, translation and extended argumentation | 10 | 40 |
+| BIPA 1 · Basic 1 (Pemula) | Greetings, numbers, daily necessities | 10 | 40 |
+| BIPA 2 · Basic 2 (Dasar) | Everyday communication and familiar situations | 10 | 40 |
+| BIPA 3 · Intermediate 1 (Pra-Madya) | Experiences, opinions and independent communication | 12 | 48 |
+| BIPA 4 · Intermediate 2 (Madya) | Complex topics and professional communication | 12 | 48 |
+| BIPA 5 · Advanced 1 (Pra-Mahir) | Academic, professional and nuanced expression | 10 | 40 |
+| BIPA 6 · Advanced 2 (Mahir) | Interpretation, translation and extended argumentation | 10 | 40 |
+| BIPA 7 · Mastery (Paripurna) | Diplomacy, proposals, reports, journalism, literature & scholarship | 10 | 40 |
 | **Total** | | **64** | **256** |
 
-HaloIndo uses A1–C2 level labels as a curriculum design framework. These labels do not establish official CEFR alignment or equivalence to BIPA levels 1–7. Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
+HaloIndo structures its seven-level course around the BIPA 1–7 framework (SKL BIPA, Permendikbud No. 27/2017). Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
 
 ## Languages
 

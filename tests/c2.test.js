@@ -10,20 +10,20 @@ import {calculateScore} from '../src/progress.js';
 import {c2Catalog} from '../scripts/audio_catalog_c2.mjs';
 
 test('C2 adds 40 complete original lessons across ten established units', () => {
-  const c2 = levels.find(level => level.id === 'C2');
+  const c2 = levels.find(level => level.id === 'BIPA6');
   assert.equal(c2.units.length, 10);
   assert.equal(c2Lessons.length, 40);
-  const earlier = lessons.filter(lesson => /^(a1|a2|b1|b2|c1)-/.test(lesson.id));
+  const earlier = lessons.filter(lesson => /^bipa[1-5]-/.test(lesson.id));
   assert.equal(earlier.length, 216);
   const legacyDialogue = new Set(earlier.flatMap(lesson => lesson.dialogue.map(line => line[1])));
   for (const field of ['id', 'title', 'task']) {
     assert.equal(new Set(c2Lessons.map(lesson => lesson[field])).size, 40);
   }
   for (let unit = 1; unit <= 10; unit++) {
-    const group = lessonsForUnit('C2', unit - 1);
+    const group = lessonsForUnit('BIPA6', unit - 1);
     assert.equal(group.length, 4);
     for (const [slot, lesson] of group.entries()) {
-      const id = 'c2-' + String(unit).padStart(2, '0') + '-0' + (slot + 1);
+      const id = 'bipa6-' + String(unit).padStart(2, '0') + '-0' + (slot + 1);
       assert.equal(lesson.id, id);
       assert.equal(lessonById(id), lesson);
       assert.ok(lesson.title && lesson.subtitle && lesson.task.length >= 80, id);
@@ -66,7 +66,7 @@ test('C2 audio gate verifies exact coverage, all SHA-256 hashes and release coun
   const reportPath = 'docs/C2_AUDIO_BUILD.json';
   const newTexts = Object.keys(c2AudioManifest.clips);
   if (!required && newTexts.length === 0 && !existsSync(reportPath)) {
-    assert.equal(isUnitAudioReady(lessonsForUnit('C2', 0)), false);
+    assert.equal(isUnitAudioReady(lessonsForUnit('BIPA6', 0)), false);
     return;
   }
   assert.ok(newTexts.length > 0, 'Complete prerecorded C2 manifest is required');
@@ -113,7 +113,7 @@ test('C2 audio gate verifies exact coverage, all SHA-256 hashes and release coun
   assert.equal(report.total_physical_bytes, baseline.total_physical_bytes + report.new_bytes);
   assert.equal(report.pilot.length, 20);
   for (const {text, voice, ...clip} of report.pilot) assert.deepEqual(clip, expected[text][voice]);
-  for (let unit = 0; unit < 10; unit++) assert.ok(isUnitAudioReady(lessonsForUnit('C2', unit)));
+  for (let unit = 0; unit < 10; unit++) assert.ok(isUnitAudioReady(lessonsForUnit('BIPA6', unit)));
 });
 
 test('Production v0.7.0 A1–C1 lesson modules and audio manifests remain byte-identical',()=>{

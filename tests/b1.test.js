@@ -10,17 +10,17 @@ import {parseProgress, recordResult, calculateScore, toggleCard} from '../src/pr
 import {b1Catalog} from '../scripts/audio_catalog_b1.mjs';
 
 test('B1 covers all twelve planned units in order with original, complete lessons', () => {
-  const b1 = levels.find(({id}) => id === 'B1');
+  const b1 = levels.find(({id}) => id === 'BIPA3');
   assert.equal(b1.units.length, 12);
   assert.equal(b1Lessons.length, 48);
   assert.equal(new Set(b1Lessons.map(lesson => lesson.title)).size, 48);
   assert.equal(new Set(b1Lessons.map(lesson => lesson.task)).size, 48);
   const legacyDialogue = new Set(lessons.slice(0, 80).flatMap(lesson => lesson.dialogue.map(([, id]) => id)));
   for (let unit = 0; unit < b1.units.length; unit++) {
-    const group = lessonsForUnit('B1', unit);
+    const group = lessonsForUnit('BIPA3', unit);
     assert.equal(group.length, 4);
     for (const [slot, lesson] of group.entries()) {
-      const id = 'b1-' + String(unit + 1).padStart(2, '0') + '-0' + (slot + 1);
+      const id = 'bipa3-' + String(unit + 1).padStart(2, '0') + '-0' + (slot + 1);
       assert.equal(lesson.id, id);
       assert.equal(lessonById(id), lesson);
       assert.ok(lesson.title && lesson.subtitle && lesson.task.length >= 70, id);
@@ -47,15 +47,15 @@ test('B1 covers all twelve planned units in order with original, complete lesson
 });
 
 test('A1 and A2 curriculum, progress and saved vocabulary remain available with B1', () => {
-  const original = {version: 1, completed: {'a1-01-01': 100, 'a2-01-01': 75}, cards: {Halo: true, Biasanya: true}};
-  const updated = toggleCard(recordResult(parseProgress(JSON.stringify(original)), 'b1-01-01', 100), 'Awalnya');
+  const original = {version: 1, completed: {'bipa1-01-01': 100, 'bipa2-01-01': 75}, cards: {Halo: true, Biasanya: true}};
+  const updated = toggleCard(recordResult(parseProgress(JSON.stringify(original)), 'bipa3-01-01', 100), 'Awalnya');
   assert.deepEqual(parseProgress(JSON.stringify(updated)), {
     ...original,
-    completed: {...original.completed, 'b1-01-01': 100},
+    completed: {...original.completed, 'bipa3-01-01': 100},
     cards: {...original.cards, Awalnya: true},
   });
   assert.deepEqual(vocabularyCards(updated.cards).map(card => card.id), ['Halo', 'Biasanya', 'Awalnya']);
-  for (const prior of ['a1', 'a2']) {
+  for (const prior of ['bipa1', 'bipa2']) {
     assert.equal(lessons.filter(({id}) => id.startsWith(prior + '-')).length, 40);
   }
 });
@@ -78,7 +78,7 @@ test('B1 audio gate verifies exact coverage, two voices, every hash and all phys
   const reportPath = 'docs/B1_AUDIO_BUILD.json';
   const hasAudio = Object.keys(b1AudioManifest.clips).length > 0;
   if (!required && !hasAudio && !existsSync(reportPath)) {
-    assert.equal(isUnitAudioReady(lessonsForUnit('B1', 0)), false);
+    assert.equal(isUnitAudioReady(lessonsForUnit('BIPA3', 0)), false);
     return;
   }
   assert.ok(hasAudio, 'Complete prerecorded B1 manifest is required');
@@ -132,7 +132,7 @@ test('B1 audio gate verifies exact coverage, two voices, every hash and all phys
   assert.deepEqual(new Set(report.pilot.map(clip => clip.text)), new Set(b1Catalog.pilot));
   for (const {text, voice, ...clip} of report.pilot) assert.deepEqual(clip, expectedNew[text][voice]);
   for (let i = 0; i < 12; i++) {
-    const group = lessonsForUnit('B1', i);
+    const group = lessonsForUnit('BIPA3', i);
     assert.ok(isUnitAudioReady(group), 'B1 unit ' + (i + 1));
     const clips = unitClips(group);
     assert.equal(new Set(clips.map(clip => clip.path)).size, clips.length);

@@ -1,0 +1,214 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "attribution": "ArboTTS by ARBO-TEAM; see docs/A1_AUDIO.md",
+  "synthesis": {
+    "length_scale": 1.12,
+    "volume": 0.8
+  },
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Sebelum kita membahas rincian biaya, mari kita sepakati terlebih dahulu tolok ukur keberhasilan kerja sama ini bagi kedua belah pihak.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/eea20a6fd20953f5b1830edd.mp3",
+      "bytes": 54927,
+      "duration": 9.117,
+      "sha256": "16701ca48ed7d311c28ae2cd80ca20513616f94f44a65f1096d4541f45d9481d"
+    },
+    {
+      "text": "Sebelum kita membahas rincian biaya, mari kita sepakati terlebih dahulu tolok ukur keberhasilan kerja sama ini bagi kedua belah pihak.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/eea20a6fd20953f5b1830edd.mp3",
+      "bytes": 54927,
+      "duration": 9.117,
+      "sha256": "189c6a8975981b37c538fe56f11bb347098f4199c6f017bc14e36f5992007d8b"
+    },
+    {
+      "text": "Hadirin yang terhormat, dalam lima tahun terakhir biaya logistik antar-pulau memang menurun, namun ketimpangan waktu tempuh masih menjadi kendala utama.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/6f1585ddc34add3f7bf3c6bc.mp3",
+      "bytes": 59786,
+      "duration": 9.927,
+      "sha256": "8dfeff83ada917f772b32f35ad29db0556f555bf3befa505b17f97e855edde7f"
+    },
+    {
+      "text": "Hadirin yang terhormat, dalam lima tahun terakhir biaya logistik antar-pulau memang menurun, namun ketimpangan waktu tempuh masih menjadi kendala utama.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/6f1585ddc34add3f7bf3c6bc.mp3",
+      "bytes": 66369,
+      "duration": 11.024,
+      "sha256": "ab2531fb62547dfd9d577bce8ba9b22057d99f5c93ad184eebb0974109545bfa"
+    },
+    {
+      "text": "Surat lamaran kerja yang kuat sebaiknya tidak mengulang seluruh daftar riwayat hidup, melainkan menautkan capaian konkret dengan kebutuhan lembaga.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/c79c336e4d77908f6daf2f7a.mp3",
+      "bytes": 53987,
+      "duration": 8.96,
+      "sha256": "ea71e825bdd4a721000b43c5ae7adf0ef62f5754a87cdf4bdfcd15331e1c1779"
+    },
+    {
+      "text": "Surat lamaran kerja yang kuat sebaiknya tidak mengulang seluruh daftar riwayat hidup, melainkan menautkan capaian konkret dengan kebutuhan lembaga.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/c79c336e4d77908f6daf2f7a.mp3",
+      "bytes": 60099,
+      "duration": 9.979,
+      "sha256": "acbf9e53f8ced2ce7f4d2249d20ea0f5fb26515a3c4fab82bef95f7fbc18e645"
+    },
+    {
+      "text": "Bagian latar belakang proposal ini masih terlalu deskriptif; pembaca perlu segera melihat kesenjangan nyata antara kondisi saat ini dan target yang diharapkan.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/60a78afb8e490b120917c707.mp3",
+      "bytes": 61197,
+      "duration": 10.162,
+      "sha256": "380ac131b0e946913bc5757f61f18948c33064801d17c797c4d3922d2960b936"
+    },
+    {
+      "text": "Bagian latar belakang proposal ini masih terlalu deskriptif; pembaca perlu segera melihat kesenjangan nyata antara kondisi saat ini dan target yang diharapkan.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/60a78afb8e490b120917c707.mp3",
+      "bytes": 65428,
+      "duration": 10.867,
+      "sha256": "8837e2556bc7cca2cd42d4312ce66ec4590cdd47531a4f91be47da08ff232485"
+    },
+    {
+      "text": "Pimpinan lembaga jarang sempat membaca laporan delapan puluh halaman secara berurutan; ringkasan eksekutif harus langsung menjawab temuan utama dan implikasinya.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/6c4a8f628748ee57de338063.mp3",
+      "bytes": 62607,
+      "duration": 10.397,
+      "sha256": "abd446091ef2962bb996a5f60eb80e6326c44707902dc36a100dbae24e4f6f9f"
+    },
+    {
+      "text": "Pimpinan lembaga jarang sempat membaca laporan delapan puluh halaman secara berurutan; ringkasan eksekutif harus langsung menjawab temuan utama dan implikasinya.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/6c4a8f628748ee57de338063.mp3",
+      "bytes": 69190,
+      "duration": 11.494,
+      "sha256": "f45ff959a5984f55d0145f999b1349b756dc5a17189ad0be074dbab9ca071083"
+    },
+    {
+      "text": "Perhatikan dua tajuk berita yang meliput kebijakan tarif listrik yang sama: satu memakai kata penyesuaian, sedangkan yang lain memilih kata lonjakan.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/9bc1b13eaa3db8a90332b7ee.mp3",
+      "bytes": 57121,
+      "duration": 9.482,
+      "sha256": "a1eb94f304be52f61fd297f62389dd458144264261f7cf45c561ee180ca55716"
+    },
+    {
+      "text": "Perhatikan dua tajuk berita yang meliput kebijakan tarif listrik yang sama: satu memakai kata penyesuaian, sedangkan yang lain memilih kata lonjakan.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/9bc1b13eaa3db8a90332b7ee.mp3",
+      "bytes": 59472,
+      "duration": 9.874,
+      "sha256": "53c3631bd2711862899d0ba0f9815d0a689e1da2855e003f4a614b15cb16205e"
+    },
+    {
+      "text": "Dalam novel ini, pengarang memilih sudut pandang orang pertama yang terbatas sehingga pembaca hanya mengetahui peristiwa melalui ingatan tokoh utama.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/893caf9fd62565c1d8a681ab.mp3",
+      "bytes": 60099,
+      "duration": 9.979,
+      "sha256": "6ec229332819b9b1c09e285b9048e4395adbe812310e563295048fdf286855ff"
+    },
+    {
+      "text": "Dalam novel ini, pengarang memilih sudut pandang orang pertama yang terbatas sehingga pembaca hanya mengetahui peristiwa melalui ingatan tokoh utama.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/893caf9fd62565c1d8a681ab.mp3",
+      "bytes": 67623,
+      "duration": 11.233,
+      "sha256": "90a983419d9dab74b7557711613804f46a9c83011265fe0d059291ec2f67dbd4"
+    },
+    {
+      "text": "Daya pikat lirik lagu Indonesia sering terletak pada kesederhanaan citra alam—seperti senja, hujan, atau dermaga—yang menyimpan rasa kehilangan secara halus.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/4f6a6e8dc63c5103da680ff9.mp3",
+      "bytes": 62921,
+      "duration": 10.449,
+      "sha256": "6e211f8538ed04b2d3ed12d6c2b0bb5d64ba8df3e0004b5cfe9f100e95a86ccd"
+    },
+    {
+      "text": "Daya pikat lirik lagu Indonesia sering terletak pada kesederhanaan citra alam—seperti senja, hujan, atau dermaga—yang menyimpan rasa kehilangan secara halus.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/4f6a6e8dc63c5103da680ff9.mp3",
+      "bytes": 66526,
+      "duration": 11.05,
+      "sha256": "25b5ab8c79792db2aabbddc0c8aa13ea5ed5e09eb5b43ba57b1a7920f7f53c5d"
+    },
+    {
+      "text": "Berbeda dari artikel opini pribadi, tajuk rencana mewakili sikap resmi redaksi terhadap persoalan publik yang dinilai mendesak.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/e4ae3c99a973cdf1bbf5d249.mp3",
+      "bytes": 52263,
+      "duration": 8.673,
+      "sha256": "f25067c34b8af68b3bf7ae9876d7685ab493e68302f6afa7a68c8a7dffc092e9"
+    },
+    {
+      "text": "Berbeda dari artikel opini pribadi, tajuk rencana mewakili sikap resmi redaksi terhadap persoalan publik yang dinilai mendesak.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/e4ae3c99a973cdf1bbf5d249.mp3",
+      "bytes": 51949,
+      "duration": 8.62,
+      "sha256": "5f6814fd2794cf78da532d5e8f6be34366ba0277b98d62099b21cd5f615bf46e"
+    },
+    {
+      "text": "Abstrak artikel ilmiah bukan kata pengantar yang berpanjang-panjang; dalam satu paragraf padat, pembaca harus langsung menangkap masalah, metode, hasil, dan kebaruan riset.",
+      "voice": "nina",
+      "path": "assets/audio/bipa7/nina/7956d5e7bac4689c287f846e.mp3",
+      "bytes": 71228,
+      "duration": 11.833,
+      "sha256": "25d8193677146b2556dfe4b25e7f45a8af513ad94d84766e3dad85e990ee892d"
+    },
+    {
+      "text": "Abstrak artikel ilmiah bukan kata pengantar yang berpanjang-panjang; dalam satu paragraf padat, pembaca harus langsung menangkap masalah, metode, hasil, dan kebaruan riset.",
+      "voice": "omar",
+      "path": "assets/audio/bipa7/omar/7956d5e7bac4689c287f846e.mp3",
+      "bytes": 75616,
+      "duration": 12.565,
+      "sha256": "019860eae8ddc6cb5d90d428f3d80b59b5c860539674b9c0c5180a62deeb08ab"
+    }
+  ],
+  "units": 1,
+  "lessons": 40,
+  "vocabulary_entries": 200,
+  "dialogue_lines": 160,
+  "quiz_questions": 160,
+  "practice_tasks": 40,
+  "references": 360,
+  "unique_texts": 360,
+  "new_texts": 342,
+  "reused_texts": 18,
+  "new_clips": 684,
+  "reused_clips": 36,
+  "total_bipa7_clips": 720,
+  "new_bytes": 20696902,
+  "new_duration_seconds": 3423.639,
+  "bipa7_bytes_including_reuse": 20958192,
+  "bipa7_duration_seconds": 3465.83,
+  "total_physical_clips": 5476,
+  "total_physical_bytes": 118763772,
+  "coverage_percent": 100,
+  "native_speaker_review": "pending",
+  "source_commit": "a645d374b403887bf4669e73dd0fab01ff4ad3da",
+  "actions_run": null,
+  "checks": [
+    "A1/A2/B1/B2/C1/C2 model provenance",
+    "reused clip size and SHA-256",
+    "20-clip pilot",
+    "new MP3 decode, format, bitrate, duration, size, RMS, peak, clipping and SHA-256",
+    "exact coverage and unique physical BIPA7 recordings"
+  ]
+}

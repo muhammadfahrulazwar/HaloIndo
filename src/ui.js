@@ -1,4 +1,4 @@
-import {messages} from './ui-messages.js?v=1.1.2';
+import {messages} from './ui-messages.js?v=1.2.0';
 
 let locale = 'en';
 export const setUiLocale = id => { locale = id; };
@@ -27,7 +27,7 @@ export function updateShell(document, selected) {
   setText('.skip', t('Skip to content'));
   setText('.loading-state', t('Loading HaloIndo…'));
   setText('.language-shortcut span', selected.native);
-  setText('.side-foot small', t('A1–C2 · 64 units'));
+  setText('.side-foot small', t('BIPA 1–7 · 74 units'));
   document.querySelector('.brand').setAttribute('aria-label', t('HaloIndo home'));
   document.querySelector('.language-shortcut').setAttribute('aria-label', t('Explanation language: {language}', {language:selected.native}));
   document.querySelector('#nav').setAttribute('aria-label', t('Main navigation'));

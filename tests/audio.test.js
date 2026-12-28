@@ -53,7 +53,7 @@ test('Manifest is either source-only or completely populated with verified file 
   assert.equal(found.size,832);
   assert.equal(readdirSync('assets/audio/a1',{recursive:true}).filter(p=>p.endsWith('.mp3')).length,832);
   for(let i=1;i<=10;i++){
-    const group=lessons.filter(l=>l.id.startsWith('a1-'+String(i).padStart(2,'0')));
+    const group=lessons.filter(l=>l.id.startsWith('bipa1-'+String(i).padStart(2,'0')));
     assert.ok(unitClips(group).length>0);
   }
   const report=JSON.parse(readFileSync('docs/A1_AUDIO_BUILD.json','utf8'));

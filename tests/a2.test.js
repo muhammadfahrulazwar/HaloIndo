@@ -11,16 +11,16 @@ import {audioKey,voices} from '../scripts/audio_catalog.mjs';
 import {calculateScore,parseProgress,recordResult,isComplete} from '../src/progress.js';
 
 test('A2: 40 complete and original lessons, 10 units, meaningful practice and valid keys',()=>{
-  const a2=lessons.filter(l=>l.id.startsWith('a2-'));
+  const a2=lessons.filter(l=>l.id.startsWith('bipa2-'));
   assert.equal(a2.length,40);
   assert.equal(a2.reduce((n,l)=>n+l.words.length,0),298);
   assert.equal(a2.reduce((n,l)=>n+l.dialogue.length,0),160);
   assert.equal(a2.reduce((n,l)=>n+l.quiz.length,0),160);
   for(let i=0;i<10;i++){
-    const group=lessonsForUnit('A2',i);
+    const group=lessonsForUnit('BIPA2',i);
     assert.equal(group.length,4);
     for(const [j,l] of group.entries()){
-      assert.equal(l.id,`a2-${String(i+1).padStart(2,'0')}-${String(j+1).padStart(2,'0')}`);
+      assert.equal(l.id,`bipa2-${String(i+1).padStart(2,'0')}-${String(j+1).padStart(2,'0')}`);
       assert.equal(l.dialogue.length,4);
       assert.deepEqual(l.dialogue.map(d=>d[0]),['A','B','A','B']);
       assert.equal(l.notes.length,2);
@@ -35,13 +35,13 @@ test('A2: 40 complete and original lessons, 10 units, meaningful practice and va
   }
 });
 test('Legacy A1 progress is retained and new A2 results are saved independently',()=>{
-  const before=parseProgress(JSON.stringify({version:1,completed:{'a1-01-01':100},cards:{Halo:true}}));
-  let after=recordResult(before,'a2-01-01',75);
-  assert.equal(after.completed['a1-01-01'],100);
+  const before=parseProgress(JSON.stringify({version:1,completed:{'bipa1-01-01':100},cards:{Halo:true}}));
+  let after=recordResult(before,'bipa2-01-01',75);
+  assert.equal(after.completed['bipa1-01-01'],100);
   assert.equal(after.cards.Halo,true);
-  assert.ok(isComplete(after,'a2-01-01'));
-  after=recordResult(after,'a2-01-01',50);
-  assert.equal(after.completed['a2-01-01'],75);
+  assert.ok(isComplete(after,'bipa2-01-01'));
+  after=recordResult(after,'bipa2-01-01',50);
+  assert.equal(after.completed['bipa2-01-01'],75);
 });
 test('A2 catalog includes all vocabulary/dialogue, shares exact A1 texts and has 20 pilot clips',()=>{
   assert.equal(a2References.length,458);
@@ -61,8 +61,8 @@ test('A1 assets and manifest are preserved byte for byte from v0.3.0',()=>{
 test('A2 complete manifest has verified paths, hashes and exact coverage; source-only mode is explicit',()=>{
   if(!Object.keys(a2AudioManifest.clips).length){
     assert.notEqual(process.env.REQUIRE_A2_AUDIO,'1');
-    assert.ok(!isUnitAudioReady(lessonsForUnit('A2',0)));
-    assert.ok(isUnitAudioReady(lessonsForUnit('A1',0)));
+    assert.ok(!isUnitAudioReady(lessonsForUnit('BIPA2',0)));
+    assert.ok(isUnitAudioReady(lessonsForUnit('BIPA1',0)));
     return;
   }
   assert.equal(Object.keys(a2AudioManifest.clips).length,429);
@@ -84,7 +84,7 @@ test('A2 complete manifest has verified paths, hashes and exact coverage; source
   assert.equal(files.size,858);
   assert.equal(readdirSync('assets/audio/a2',{recursive:true}).filter(p=>p.endsWith('.mp3')).length,858);
   for(let i=0;i<10;i++){
-    const group=lessonsForUnit('A2',i);
+    const group=lessonsForUnit('BIPA2',i);
     assert.ok(isUnitAudioReady(group));
     assert.ok(unitClips(group).length>0);
     assert.ok(unitClips(group).every(c=>c.path.startsWith('assets/audio/a1/')||c.path.startsWith('assets/audio/a2/')));

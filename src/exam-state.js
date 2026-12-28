@@ -1,5 +1,6 @@
-import {examFor,examLevels} from './exam-bank.js?v=1.1.2';
+import {examFor,examLevels} from './exam-bank.js?v=1.2.0';
 export const EXAM_KEY='haloindo.exams.v1';
+const LEGACY_EXAM_LEVEL={A1:'BIPA1',A2:'BIPA2',B1:'BIPA3',B2:'BIPA4',C1:'BIPA5',C2:'BIPA6'};
 export const emptyExams=()=>({version:1,active:{},history:{}});
 const validNumber=n=>Number.isSafeInteger(n)&&n>=0;
 const sanitizeAnswers=(answers,exam)=>exam.questions.map((q,i)=>Number.isInteger(answers?.[i])&&answers[i]>=0&&answers[i]<q.options.length?answers[i]:null);
@@ -15,12 +16,15 @@ export function parseExams(raw){
  const state=emptyExams();
  try{
   const x=JSON.parse(raw);if(x?.version!==1)return state;
+  const legacyFor=Object.fromEntries(Object.entries(LEGACY_EXAM_LEVEL).map(([oldL,newL])=>[newL,oldL]));
   for(const level of examLevels){
-   const exam=examFor(level),a=x.active?.[level];
+   const exam=examFor(level),oldLevel=legacyFor[level];
+   const a=x.active?.[level]||(oldLevel?x.active?.[oldLevel]:undefined);
    if(validId(a?.id)&&validNumber(a.started)&&validNumber(a.deadline)&&a.deadline===a.started+exam.minutes*60000)
     state.active[level]={id:a.id,started:a.started,deadline:a.deadline,answers:sanitizeAnswers(a.answers,exam)};
    const used=new Set();
-   state.history[level]=(Array.isArray(x.history?.[level])?x.history[level]:[]).filter(a=>validId(a?.id)&&validNumber(a.started)&&validNumber(a.finished)&&a.finished>=a.started&&!used.has(a.id)&&used.add(a.id)).slice(0,20).map(a=>({id:a.id,started:a.started,finished:a.finished,expired:a.expired===true,answers:sanitizeAnswers(a.answers,exam),writing:typeof a.writing==='string'?a.writing.slice(0,6000):'',writingChecks:selfCheck(a.writingChecks),speakingChecks:selfCheck(a.speakingChecks)}));
+   const rawHistory=[...(Array.isArray(x.history?.[level])?x.history[level]:[]),...(oldLevel&&Array.isArray(x.history?.[oldLevel])?x.history[oldLevel]:[])];
+   state.history[level]=rawHistory.filter(a=>validId(a?.id)&&validNumber(a.started)&&validNumber(a.finished)&&a.finished>=a.started&&!used.has(a.id)&&used.add(a.id)).slice(0,20).map(a=>({id:a.id,started:a.started,finished:a.finished,expired:a.expired===true,answers:sanitizeAnswers(a.answers,exam),writing:typeof a.writing==='string'?a.writing.slice(0,6000):'',writingChecks:selfCheck(a.writingChecks),speakingChecks:selfCheck(a.speakingChecks)}));
   }
  }catch{}
  return state;

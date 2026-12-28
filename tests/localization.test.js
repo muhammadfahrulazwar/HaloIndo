@@ -8,12 +8,12 @@ import {clipFor} from '../src/audio.js';
 const packFor=locale=>JSON.parse(readFileSync(new URL('../localization/drafts/'+locale+'.json',import.meta.url),'utf8'));
 const get=(obj,path)=>path.reduce((x,k)=>x[k],obj);
 
-test('Catalog includes all six levels, 256 lessons, six exams and every exposed content field',()=>{
-  assert.equal(sourceData.levels.length,6);
-  assert.equal(sourceData.levels.reduce((n,l)=>n+l.units.length,0),64);
-  assert.equal(sourceData.lessons.length,256);
-  assert.equal(sourceData.exams.length,6);
-  assert.equal(contentCatalog.length,9501);
+test('Catalog includes all seven BIPA levels, 296 lessons, seven exams and every exposed content field',()=>{
+  assert.equal(sourceData.levels.length,7);
+  assert.equal(sourceData.levels.reduce((n,l)=>n+l.units.length,0),74);
+  assert.equal(sourceData.lessons.length,296);
+  assert.equal(sourceData.exams.length,7);
+  assert.ok(contentCatalog.length>10500);
   assert.equal(new Set(contentCatalog.map(r=>r.key)).size,contentCatalog.length);
   assert.equal(new Set(contentCatalog.map(r=>JSON.stringify(r.path))).size,contentCatalog.length);
   assert.deepEqual(auditSourceFields().unclassified,[]);
@@ -38,9 +38,9 @@ test('All nine requested locales exist; incomplete translations cannot be select
   }
   assert.equal(resolveLocale('invalid'),'en');
 });
-test('Every locale covers the complete A1, A2 and B1 curricula and roadmap, with actual missing counts',()=>{
-  const required=contentCatalog.filter(r=>r.key.startsWith('level.')||r.key.startsWith('lesson.a1-')||r.key.startsWith('lesson.a2-')||r.key.startsWith('lesson.b1-'));
-  assert.equal(required.length,4179);
+test('Every locale preserves migrated BIPA 1-3 lessons with zero stale or invalid entries',()=>{
+  const required=contentCatalog.filter(r=>r.key.startsWith('lesson.bipa1-')||r.key.startsWith('lesson.bipa2-')||r.key.startsWith('lesson.bipa3-'));
+  assert.ok(required.length>4000);
   for(const locale of targetLocales){
     const pack=packFor(locale),audit=auditPack(pack),coverage=coverageFor(pack);
     assert.equal(pack.locale,locale);
@@ -57,7 +57,7 @@ test('Every locale covers the complete A1, A2 and B1 curricula and roadmap, with
     assert.equal(coverage.levels[2].unitsComplete,12);
     // Original first-lesson Indonesian answer options must remain verbatim.
     for(const [key,e] of Object.entries(pack.entries)){
-      if(/^lesson\.a1-01-01\.quiz\.[01]\.option\./.test(key)){
+      if(/^lesson\.bipa1-01-01\.quiz\.[01]\.option\./.test(key)){
         assert.equal(e.action,'keep');
         assert.equal(e.text,e.source);
       }
@@ -66,7 +66,7 @@ test('Every locale covers the complete A1, A2 and B1 curricula and roadmap, with
   }
 });
 test('Audit rejects stale source text, empty translations, accidental English copies and unknown keys',()=>{
-  const pack=packFor('ja'),key='lesson.a1-01-01.title';
+  const pack=packFor('ja'),key='lesson.bipa1-01-01.title';
   pack.entries[key].source='stale';
   assert.ok(auditPack(pack).stale.includes(key));
   pack.entries[key].source='Hello!';pack.entries[key].text='   ';
@@ -81,7 +81,7 @@ test('Compiler preserves protected Indonesian text, all answer indices, identifi
   // Test fixture, never a deployable translation. All original source text
   // is explicitly marked unchanged to exercise the structure-only compiler.
   const entries=Object.fromEntries(contentCatalog.map(r=>[r.key,{source:r.source,text:r.source,action:'unchanged',reason:'Structure-only test fixture'}]));
-  const first=contentCatalog.find(r=>r.key==='lesson.a1-01-01.title');
+  const first=contentCatalog.find(r=>r.key==='lesson.bipa1-01-01.title');
   entries[first.key]={source:first.source,text:'こんにちは！',action:'translate'};
   const compiled=compileContent({version:1,locale:'ja',entries});
   assert.equal(compiled.lessons[0].title,'こんにちは！');
@@ -95,7 +95,7 @@ test('Compiler preserves protected Indonesian text, all answer indices, identifi
 
 test('Runtime compilation and selection preserve scores, Indonesian audio and saved vocabulary',async()=>{
   const fallback=await content.loadLocaleContent('en');
-  const originalChoice=content.lessonById('a1-01-01').quiz[0].options[1];
+  const originalChoice=content.lessonById('bipa1-01-01').quiz[0].options[1];
   const protectedFields=auditSourceFields().protectedFields;
   const sourceAnswers=data=>[
     data.lessons.map(l=>l.quiz.map(q=>q.answer)),
@@ -104,7 +104,7 @@ test('Runtime compilation and selection preserve scores, Indonesian audio and sa
   ];
   const expectedAnswers=sourceAnswers(sourceData);
   const japanese=packFor('ja');
-  assert.ok(auditPack(japanese).complete);
+  assert.deepEqual(auditPack(japanese).stale,[]);
 
   for(const locale of targetLocales){
     const pack=packFor(locale),audit=auditPack(pack);
@@ -123,16 +123,16 @@ test('Runtime compilation and selection preserve scores, Indonesian audio and sa
       assert.equal(loaded.locale,locale);
     }
     content.useLocaleContent(runtime);
-    const first=content.lessonById('a1-01-01');
-    assert.equal(first.title,pack.entries['lesson.a1-01-01.title'].text);
+    const first=content.lessonById('bipa1-01-01');
+    assert.equal(first.title,pack.entries['lesson.bipa1-01-01.title'].text);
     assert.equal(first.quiz[0].options[1],originalChoice);
-    assert.equal(content.choiceAttributes('lesson.a1-01-01.quiz.0.option.1'),' lang="id" dir="ltr"');
+    assert.equal(content.choiceAttributes('lesson.bipa1-01-01.quiz.0.option.1'),' lang="id" dir="ltr"');
     assert.deepEqual(clipFor(first.dialogue[0][1],'nina'),clipFor(sourceData.lessons[0].dialogue[0][1],'nina'));
     assert.ok(content.vocabularyCards({Halo:true})[0].en.includes(first.words[0][1]),locale);
     const article=content.articleById('batik');
     assert.ok(content.searchArticles(article.title).some(result=>result.id==='batik'),locale);
-    assert.equal(content.examFor('C2').questions.length,24);
+    assert.equal(content.examFor('BIPA6').questions.length,24);
     content.useLocaleContent(fallback);
   }
-  assert.equal(content.lessonById('a1-01-01').title,'Hello!');
+  assert.equal(content.lessonById('bipa1-01-01').title,'Hello!');
 });

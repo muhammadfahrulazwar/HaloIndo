@@ -31,7 +31,7 @@ test('UI translation interpolates localized messages, escapes HTML and preserves
   try{
     setUiLocale('de');
     assert.equal(getUiLocale(),'de');
-    assert.equal(t('All six levels'),'Alle sechs Stufen');
+    assert.equal(t('All seven levels'),'Alle sechs Stufen');
     assert.equal(t('Answer review'),'Antworten überprüfen');
     assert.equal(t('App content'),'App-Inhalte');
     assert.equal(t('Appearance'),'Anzeige');
