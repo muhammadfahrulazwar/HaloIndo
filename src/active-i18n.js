@@ -1,4 +1,4 @@
-import {getUiLocale} from './ui.js?v=1.2.0';
+import {getUiLocale} from './ui.js?v=1.2.1';
 
 const dict = {
   en: {

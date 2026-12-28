@@ -48,5 +48,5 @@ test('SKL BIPA grammar and Wawasan Keindonesiaan guides cover all 80 units uniqu
 
 test('service worker precaches src/bipa-skl.js for offline use', () => {
   const sw = fs.readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
-  assert.ok(sw.includes('./src/bipa-skl.js?v=1.2.0'), 'sw.js must precache ./src/bipa-skl.js?v=1.2.0');
+  assert.ok(sw.includes('./src/bipa-skl.js?v=1.2.1'), 'sw.js must precache ./src/bipa-skl.js?v=1.2.1');
 });

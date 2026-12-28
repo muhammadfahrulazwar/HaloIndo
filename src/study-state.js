@@ -1,6 +1,6 @@
 // Independently stored reader preferences and the last unfinished lesson.
 // No change to the existing progress, exam, saved-word, or audio schemas.
-import {migrateLessonId} from './progress.js?v=1.2.0';
+import {migrateLessonId} from './progress.js?v=1.2.1';
 
 export const READER_KEY='haloindo.reader.v1';
 export const STUDY_STEPS=['dialogue','notes','vocabulary','check'];

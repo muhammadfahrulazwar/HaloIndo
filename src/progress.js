@@ -24,7 +24,13 @@ export function parseProgress(raw){
       }
     }
     const cards=Object.fromEntries(Object.entries(x.cards).filter(([name,value])=>name.length<=300&&value===true&&name!=='__proto__'&&name!=='constructor'&&name!=='prototype'));
-    return {version:1,completed,cards};
+    const state={version:1,completed,cards};
+    if([1,2,3,5].includes(x.goal))state.goal=x.goal;
+    if(Number.isInteger(x.day)&&Number.isSafeInteger(x.streak)&&x.streak>0&&Array.isArray(x.ids)){
+      const ids=[...new Set(x.ids.filter(id=>typeof id==="string"&&completed[id]>=70))];
+      if(ids.length)Object.assign(state,{day:x.day,ids,streak:x.streak});
+    }
+    return state;
   } catch{return emptyProgress();}
 }
 export function loadProgress(storage){try{return parseProgress(storage.getItem(STORAGE_KEY));}catch{return emptyProgress();}}
@@ -53,4 +59,19 @@ export async function updateProgress(storage,change,{locks,fallback=emptyProgres
   };
   if(!locks?.request)return write();
   return locks.request(STORAGE_KEY,write);
+}
+
+// Calendar days in the learner's timezone, independent of DST.
+function dayNumber(date){
+  return Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000;
+}
+export function dailyStats(state,date=new Date()){
+  const day=dayNumber(date), gap=day-state.day;
+  return {day,ids:gap===0?state.ids:[],streak:gap===0||gap===1?state.streak:0};
+}
+export function studyResult(state,id,score,date=new Date()){
+  const next=recordResult(state,id,score);
+  if(score<70)return next;
+  const {day,ids,streak}=dailyStats(state,date);
+  return {...next,day,ids:[...new Set([...ids,id])],streak:streak+Number(state.day!==day)};
 }

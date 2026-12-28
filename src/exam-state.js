@@ -1,4 +1,4 @@
-import {examFor,examLevels} from './exam-bank.js?v=1.2.0';
+import {examFor,examLevels} from './exam-bank.js?v=1.2.1';
 export const EXAM_KEY='haloindo.exams.v1';
 const LEGACY_EXAM_LEVEL={A1:'BIPA1',A2:'BIPA2',B1:'BIPA3',B2:'BIPA4',C1:'BIPA5',C2:'BIPA6'};
 export const emptyExams=()=>({version:1,active:{},history:{}});

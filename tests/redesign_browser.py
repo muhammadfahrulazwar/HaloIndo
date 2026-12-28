@@ -104,6 +104,15 @@ try:
         assert page.locator('.j-place img').first.get_attribute('src').endswith('scene1.webp')
         route(page,'#progress')
         assert page.locator('.level-breakdown-list>a').count()==7
+        for width in (320, 360, 384, 390):
+            page.set_viewport_size({"width":width,"height":844})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            assert page.locator(".level-breakdown-list>a>strong").evaluate_all("""labels =>
+                labels.length === 7 && labels.every(label => {
+                    const range = document.createRange();
+                    range.selectNodeContents(label);
+                    return range.getClientRects().length === 1 && label.scrollWidth <= label.clientWidth;
+                })"""), width
         route(page,'#cards')
         page.locator('[data-flip]').click()
         assert page.locator('.card-face [lang=en]').count()==1

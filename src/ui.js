@@ -1,4 +1,4 @@
-import {messages} from './ui-messages.js?v=1.2.0';
+import {messages} from './ui-messages.js?v=1.2.1';
 
 let locale = 'en';
 export const setUiLocale = id => { locale = id; };

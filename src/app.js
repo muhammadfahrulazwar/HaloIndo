@@ -1,20 +1,20 @@
-import {label, glyph, unitIcon, illustration, refreshChrome, welcome, practiceLinks, audioControls} from './journal.js?v=1.2.0';
-import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.2.0';
+import {label, glyph, unitIcon, illustration, refreshChrome, welcome, practiceLinks, audioControls} from './journal.js?v=1.2.1';
+import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.2.1';
 import {levels,lessons,lessonById,totalUnits,targetLessons,lessonsForUnit,vocabularyCards,
-  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.2.0';
-import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.2.0';
-import {STORAGE_KEY,loadProgress,updateProgress,isComplete,recordResult,calculateScore,setCard,migrateLevelId,migrateLessonId} from './progress.js?v=1.2.0';
-import {renderMore,displayCultureResult} from './more.js?v=1.2.0';
-import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.2.0';
-import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.2.0';
-import {examOverview,renderExam,remainingTime} from './exams.js?v=1.2.0';
-import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.2.0';
-import {locales,resolveLocale} from './locales.js?v=1.2.0';
-import {bipaLevelProfile,bipaUnitGuide} from './bipa-skl.js?v=1.2.0';
-import {at} from './active-i18n.js?v=1.2.0';
-import {loadSrs,saveSrs,reviewCard,previewIntervals,cumulativeDeck,dueCards,srsStats} from './srs.js?v=1.2.0';
-import {renderActivePracticePanel} from './active-practice.js?v=1.2.0';
-import {ShadowingRecorder,renderShadowingWidget} from './shadowing.js?v=1.2.0';
+  articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.2.1';
+import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.2.1';
+import {STORAGE_KEY,loadProgress,updateProgress,isComplete,dailyStats,studyResult,calculateScore,setCard,migrateLevelId,migrateLessonId} from './progress.js?v=1.2.1';
+import {renderMore,displayCultureResult} from './more.js?v=1.2.1';
+import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.2.1';
+import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.2.1';
+import {examOverview,renderExam,remainingTime} from './exams.js?v=1.2.1';
+import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.2.1';
+import {locales,resolveLocale} from './locales.js?v=1.2.1';
+import {bipaLevelProfile,bipaUnitGuide} from './bipa-skl.js?v=1.2.1';
+import {at} from './active-i18n.js?v=1.2.1';
+import {loadSrs,saveSrs,reviewCard,previewIntervals,cumulativeDeck,dueCards,srsStats} from './srs.js?v=1.2.1';
+import {renderActivePracticePanel} from './active-practice.js?v=1.2.1';
+import {ShadowingRecorder,renderShadowingWidget} from './shadowing.js?v=1.2.1';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let reader=loadReader(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
@@ -122,12 +122,12 @@ async function refreshOfflineStatus(){
     if(!('serviceWorker' in navigator)||!('caches' in window)){
       status.textContent=t("Offline app storage is unavailable in this browser.");return;
     }
-    const shell='haloindo-v1.2.0';
+    const shell='haloindo-v1.2.1';
     const ready=navigator.serviceWorker.controller&&await caches.has(shell);
     const cache=ready?await caches.open(shell):null;
     const translations=locales.filter(l=>l.available&&l.id!=='en').map(l=>localeContentURL(l.id));
-    const assets=['./index.html','./src/app.js?v=1.2.0','./src/content.js?v=1.2.0',
-      './src/ui.js?v=1.2.0','./src/ui-messages.js?v=1.2.0',...translations];
+    const assets=['./index.html','./src/app.js?v=1.2.1','./src/content.js?v=1.2.1',
+      './src/ui.js?v=1.2.1','./src/ui-messages.js?v=1.2.1',...translations];
     const complete=cache&&(await Promise.all(assets.map(url=>cache.match(url)))).every(Boolean);
     if(status.isConnected)status.textContent=complete?t("App content is available offline."):t("App content is not ready offline yet. Connect, reload the app, then check again.");
   }catch{if(status.isConnected)status.textContent=t("Could not check offline storage.");}
@@ -310,8 +310,10 @@ function home(){
   <a href="#course/${level.id}"><span class="welcome-flag" aria-hidden="true"></span> Bahasa Indonesia <b>${levelLabel(level.id)}</b></a>
  </div>
  ${welcome()}
+ ${dayCard(true)}
  <div class="j-dashboard">
   <div class="j-content">
+   <div class="study-cover">
    <section class="j-feature study-card ${next.id==='bipa1-01-01'?'first':''}">
     ${next.id==="bipa1-01-01"?'<img src="assets/journal/scene0.webp" alt="" fetchpriority="high">':unitIcon(level.id,unit)}
     <div class="j-copy">
@@ -320,12 +322,26 @@ function home(){
       <a class="primary" href="${lessonLink(next)}">${glyph('play')}${start}</a>
     </div>
    </section>
+   <details class="word-preview">
+    <summary>${bookIcon}<strong>${h("Words")} · ${next.words.length}</strong><span lang="id" dir="ltr">${esc(next.words.slice(0,3).map(([word])=>word).join(' · '))}</span></summary>
+    <dl>${next.words.map(([word,meaning])=>`<div><dt lang="id" dir="ltr">${esc(word)}</dt><dd>${esc(meaning)}</dd></div>`).join('')}</dl>
+    <a href="${lessonLink(next)}/vocabulary">${h("Vocabulary")}${arrowIcon}</a>
+   </details>
+   </div>
+   <div class="home-library">
+    ${srsShortcut}
+    <details class="quiet-disclosure path-section">
+     <summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 80 units")}</small></span></span></summary>
+     ${levelCards(level.id)}
+    </details>
+    <a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a>
+   </div>
    ${practiceLinks(next.id)}
    ${storyLinks()}
   </div>
   <div class="j-right">${unitPanel(next)}${dailyWord(next)}</div>
  </div></div>
- <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 80 units")}</small></span></span></summary>${levelCards(level.id)}</details>${srsShortcut}<a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a></section>`
+`
 }
 function sklPanel(levelId){
   const p=bipaLevelProfile(levelId);if(!p)return '';
@@ -335,10 +351,52 @@ function unitSklSummary(levelId,unitIndex){
   const g=bipaUnitGuide(levelId,unitIndex);if(!g)return '';
   return `<div class="note"><h3>Tata Bahasa SKL · ${esc(g.sklGrammar.title)}</h3><p>${esc(g.sklGrammar.explanation)}</p></div><div class="note"><h3>Wawasan Keindonesiaan · ${esc(g.wawasan.title)}</h3><p>${esc(g.wawasan.explanation)}</p></div>`;
 }
-function course(levelId,unitNo){const l=levels.find(x=>x.id===levelId)||levels[0];const groups=l.units.map((unit,i)=>({unit,lessons:lessonsForUnit(l.id,i)}));const available=groups.filter(g=>g.lessons.length).length;const activeUnit=Number(unitNo)||Math.max(1,groups.findIndex(g=>g.lessons.some(ls=>!isComplete(progress,ls.id)))+1);return `<div class="header course-header" data-level="${l.id}"><div><div class="eyebrow">${h("Course")}</div><h1>${levelLabel(l.id)} · ${esc(l.name)}</h1><p class="muted">${esc(l.goal)}</p></div><div class="course-count"><strong>${completed(lessonsInLevel(l.id))}/${lessonsInLevel(l.id).length}</strong><span class="small muted">${h("Lessons completed")}</span>${progressBar(lessonsInLevel(l.id))}</div></div><div class="levels" aria-label="${h("Course levels")}">${levels.map(x=>`<a href="#course/${x.id}" class="${x.id===l.id?'selected':''}" ${x.id===l.id?'aria-current="page"':''}>${levelLabel(x.id)}</a>`).join('')}</div>${sklPanel(l.id)}<div class="section-head"><h2>${h("Units")}</h2><span class="small muted">${h('{count} of {total} available',{count:available,total:l.units.length})}</span></div><div class="unit-list">${groups.map((g,i)=>{const ready=g.lessons.length>0;const passed=g.lessons.filter(ls=>isComplete(progress,ls.id)).length;const summary=`<div class="unit-title">${unitIcon(l.id,i)}<span class="unit-num">${String(i+1).padStart(2,'0')}</span><div><h3>${esc(g.unit)}</h3><p class="small muted">${ready?h('{done} / {total} completed',{done:passed,total:g.lessons.length}):t("Not released yet")}</p></div></div><span class="pill ${ready?'':'planned'}">${ready?(passed===g.lessons.length?t("Complete"):t("Available")):t("Planned")}</span>`;return ready?`<details class="unit ready ${activeUnit===i+1?'current-unit':''}" ${activeUnit===i+1?'open':''}><summary class="unit-summary">${summary}</summary><div class="lesson-list">${unitSklSummary(l.id,i)}${g.lessons.map((ls,j)=>`<a class="lesson-row" href="${lessonLink(ls)}"><div><strong>${j+1}. ${esc(ls.title)}</strong><p class="small muted">${esc(ls.subtitle)}</p></div><span class="lesson-check" aria-label="${isComplete(progress,ls.id)?h("Completed"):h("Open lesson")}">${isComplete(progress,ls.id)?'✓':'→'}</span></a>`).join('')}</div></details>`:`<section class="unit"><div class="unit-summary">${summary}</div></section>`}).join('')}</div>`}
-function lesson(l){if(activePracticeState.lessonId!==l.id)resetActivePractice(l.id);const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${levelLabel(level.id)}</a> / <a href="#course/${level.id}/${unitNo}">${esc(unit)}</a> / ${h('Lesson {number}',{number:Number(lessonNo)})}</div><div class="lesson-heading reader-heading"><div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p></div>${isComplete(progress,l.id)?`<span class="pill">${h("✓ Completed")}</span>`:''}</div>
+function course(levelId,unitNo){
+ const level=levels.find(item=>item.id===levelId)||levels[0];
+ const group=lessonsInLevel(level.id);
+ const units=level.units.map((title,index)=>({title,lessons:lessonsForUnit(level.id,index)}));
+ const available=units.filter(unit=>unit.lessons.length).length;
+ const requested=Number(unitNo);
+ const firstUnfinished=units.findIndex(unit=>unit.lessons.some(item=>!isComplete(progress,item.id)));
+ const activeUnit=Number.isInteger(requested)&&requested>0&&requested<=units.length?requested-1:Math.max(firstUnfinished,0);
+ const levelLinks=levels.map(item=>`<a href="#course/${item.id}" ${item.id===level.id?'class="selected" aria-current="page"':''}>${levelLabel(item.id)}</a>`).join('');
+ return `<header class="header course-header" data-level="${level.id}">
+  <div><h1>${levelLabel(level.id)} · ${esc(level.name)}</h1><p class="muted">${esc(level.goal)}</p></div>
+  <div class="course-count"><strong>${completed(group)}/${group.length}</strong><span class="small muted">${h("Lessons completed")}</span>${progressBar(group)}</div>
+ </header>
+ <div class="levels course-levels" role="navigation" aria-label="${h("Course levels")}">${levelLinks}</div>
+ <div class="section-head"><h2>${h("Units")}</h2><span class="small muted">${h('{count} of {total} available',{count:available,total:units.length})}</span></div>
+ <div class="unit-list course-units">${units.map((unit,index)=>{
+  const ready=unit.lessons.length>0;
+  const passed=completed(unit.lessons);
+  const active=index===activeUnit;
+  const summary=`<div class="unit-title">${unitIcon(level.id,index)}<span class="unit-num">${String(index+1).padStart(2,'0')}</span>
+   <div><h3>${esc(unit.title)}</h3>${ready?`<span class="unit-track" aria-hidden="true">${unit.lessons.map(item=>`<i class="${isComplete(progress,item.id)?'passed':''}"></i>`).join('')}</span>`:''}<p class="small muted">${ready?h('{done} / {total} completed',{done:passed,total:unit.lessons.length}):h("Not released yet")}</p></div>
+  </div>${ready&&passed===unit.lessons.length?`<span class="pill">${h("Complete")}</span>`:''}`;
+  if(!ready)return `<section class="unit"><div class="unit-summary">${summary}</div></section>`;
+  const next=unit.lessons.find(item=>!isComplete(progress,item.id));
+  const links=unit.lessons.map((item,i)=>{
+   const done=isComplete(progress,item.id);
+   return `<a class="lesson-row${next===item?' is-next':''}${done?' is-complete':''}" href="${lessonLink(item)}" ${active&&next===item?'aria-current="step"':''}>
+    <div><strong>${i+1}. ${esc(item.title)}</strong><p class="small muted">${esc(item.subtitle)}</p></div>
+    <span class="lesson-check" ${done?`role="img" aria-label="${h("Completed")}"`:'aria-hidden="true"'}>${done?glyph('check'):glyph(next===item?'play':'next')}</span>
+   </a>`;
+  }).join('');
+  return `<details class="unit ready${active?' current-unit':''}" ${active?'open':''}>
+   <summary class="unit-summary">${summary}</summary>
+   <div class="lesson-list">${links}</div>
+   <details class="unit-notes"><summary>${h("Language notes")} · SKL</summary>${unitSklSummary(level.id,index)}</details>
+  </details>`;
+ }).join('')}</div>
+ <a class="today-row exam-shortcut course-exam" href="#exam/${level.id}"><span><strong>${h("Practice exam")}</strong><small>${h("Test your understanding of this level")}</small></span>${arrowIcon}</a>
+ ${sklPanel(level.id)}`;
+}
+function lesson(l){if(activePracticeState.lessonId!==l.id)resetActivePractice(l.id);const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${levelLabel(level.id)}</a> / <a href="#course/${level.id}/${unitNo}">${esc(unit)}</a> / ${h('Lesson {number}',{number:Number(lessonNo)})}</div><header class="lesson-heading reader-heading">
+ <div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p>
+ ${isComplete(progress,l.id)?`<span class="pill">${h("✓ Completed")}</span>`:''}</div>
  ${l.id==="bipa1-01-01"?'<img class="j-lesson-art" src="assets/journal/scene0.webp" alt="">':""}
- <div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span>${i+1}</span><span>${h(studyLabels[step])}</span></button>`).join('')}</div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div>${audioControls()}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="${h('Speaker {speaker}',{speaker})}">${speaker}</div><div class="line"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div>${renderShadowingWidget(shadowRecorder)}<p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}${unitSklSummary(level.id,Number(unitNo)-1)}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}${renderActivePracticePanel(l,activePracticeState)}<section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section><p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
+ </header>
+ <div class="reader-guide"><div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" role="group" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span class="reader-step-number" aria-hidden="true">${i+1}</span><span>${h(studyLabels[step])}<small class="step-size"> · ${({dialogue:l.dialogue,notes:l.notes,vocabulary:l.words,check:l.quiz})[step].length}</small></span></button>`).join('')}</div></div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div>${audioControls()}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="line"><span class="voice-tag">${h('Speaker {speaker}',{speaker})}</span><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div>${renderShadowingWidget(shadowRecorder)}<p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}${unitSklSummary(level.id,Number(unitNo)-1)}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section><section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}${renderActivePracticePanel(l,activePracticeState)}<p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
 function cards(mode,unitLesson){
  const current=unitLesson||nextLesson();
  const {level,unit,group}=unitOf(current);
@@ -373,6 +431,61 @@ function cards(mode,unitLesson){
  const subtitle=mode==='unit'?esc(level.units[unit]):mode==='srs'?esc(at('dueCount',{due:stats.due,mastered:stats.mastered})):mode==='cumulative'?`${esc(at('cumulativeDeck'))} · ${saved.length}`:h('{count} saved words · Flashcard practice',{count:saved.length});
  const srsRatings=cardFlipped?`<div class="srs-ratings" role="group" aria-label="${esc(at('ratePrompt'))}"><p class="small muted">${esc(at('ratePrompt'))}</p><div class="srs-rating-grid">${previewIntervals(srsState,c.id).map(p=>{const lbl=p.grade===1?at('again'):p.grade===2?at('hard'):p.grade===3?at('good'):at('easy');const iv=p.unit==='min'?at('inMin',{n:p.n}):at('inDays',{n:p.n});return `<button type="button" class="srs-btn grade-${p.grade}" data-srs-grade="${p.grade}" data-srs-word="${esc(c.id)}"><strong>${esc(lbl)}</strong><small>${esc(iv)}</small></button>`;}).join('')}</div></div>`:'';
  return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1><p class="muted">${subtitle}</p></div></div>${choose}<section class="panel vocabulary-workspace"><div class="section-head"><h2>${h("Review cards")}</h2><span class="srs-badge">${esc(at('dueCount',{due:stats.due,mastered:stats.mastered}))}</span><span class="small muted">${cardIndex+1} / ${saved.length}</span></div><div class="card-face"><div><span class="card-language">${cardFlipped?h(locales.find(entry=>entry.id===getUiLocale()).native):'Bahasa Indonesia'}</span><strong lang="${cardFlipped?getUiLocale():'id'}" dir="auto">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?h("Meaning"):t("Think of the meaning")}</p></div></div><div class="flashcard-actions"><button class="primary" data-flip>${cardFlipped?t("Show Indonesian"):t("Reveal meaning")}</button><div class="flashcard-controls"><button class="secondary" data-card-prev>${h("Previous")}</button>${audio(c.id)}<button class="secondary" data-card-next>${h("Next")}</button></div><button class="small-btn card-btn flashcard-remove" data-card="${esc(c.id)}" aria-pressed="${Boolean(progress.cards[c.id])}">${mode==='saved'?h('Remove'):(progress.cards[c.id]?h('✓ Saved'):h('+ Save'))}</button></div>${srsRatings}${audioSettings()}</section>`;}
+function journeyLabels(){
+ const labels={
+  en:'Daily goal|Day streak|Learning journey|Certificate|Print / PDF|Name|10 XP per new lesson passed. Pass distinct lessons each day to meet your goal.',
+  'zh-Hans':'每日目标|连续天数|学习之旅|证书|打印 / PDF|姓名|首次通过每课可获10 XP。每天通过不同的课程来完成目标。',
+  es:'Meta diaria|Días seguidos|Ruta de aprendizaje|Certificado|Imprimir / PDF|Nombre|10 XP por cada nueva lección aprobada. Supera lecciones distintas cada día.',
+  de:'Tagesziel|Tage in Folge|Lernreise|Zertifikat|Drucken / PDF|Name|10 XP pro erstmals bestandener Lektion. Bestehe täglich verschiedene Lektionen.',
+  ja:'毎日の目標|連続日数|学習の旅|修了証|印刷 / PDF|名前|各レッスンの初回合格で10 XP。毎日異なるレッスンに合格して目標を達成しましょう。',
+  ko:'일일 목표|연속 일수|학습 여정|수료증|인쇄 / PDF|이름|각 수업 첫 통과 시 10 XP. 매일 서로 다른 수업을 통과하세요.',
+  fr:'Objectif quotidien|Jours de suite|Parcours|Certificat|Imprimer / PDF|Nom|10 XP par nouvelle leçon réussie. Réussissez des leçons distinctes chaque jour.',
+  nl:'Dagdoel|Dagen op rij|Leerroute|Certificaat|Afdrukken / PDF|Naam|10 XP per nieuwe behaalde les. Rond elke dag verschillende lessen af.',
+  ar:'الهدف اليومي|أيام متتالية|رحلة التعلم|الشهادة|طباعة / PDF|الاسم|١٠ نقاط لكل درس تجتازه لأول مرة. اجتز دروسًا مختلفة كل يوم.',
+  ru:'Цель на день|Дней подряд|Путь обучения|Сертификат|Печать / PDF|Имя|10 XP за каждый новый пройденный урок. Проходите разные уроки каждый день.'
+ };
+ return (labels[moreState.language]||labels.en).split('|');
+}
+function dayCard(compact=false){
+ const [goal,streak,,,,,tip]=journeyLabels();
+ const stats=dailyStats(progress),target=progress.goal||1;
+ const ring=Math.min(100,100*stats.ids.length/target);
+ const metrics=`<span class="target-ring" style="--fill:${ring}%"><b>${stats.ids.length}/${target}</b></span>
+ <strong>${goal} ${ring===100?'✓':''}</strong>
+ <span class="run" title="${streak}">🔥 ${stats.streak}${compact?'':' '+streak}</span>
+ <span class="xp">★ ${completed()*10} XP</span>`;
+ if(compact)return `<a href="#progress" class="day-strip">${metrics}</a>`;
+ return `<section class="day-panel"><div class="day-strip">${metrics}</div>
+ <label>${goal} · ${h("Lessons completed")} <select data-goal>${[1,2,3,5].map(n=>`<option ${n===target?'selected':''}>${n}</option>`).join('')}</select></label>
+ <p class="small muted">${tip}</p>
+ <div class="medals">${[1,10,50,100,lessons.length].map(n=>`<span class="${completed()>=n?'earned':''}">${completed()>=n?'🏅':'☆'} ${n*10} XP</span>`).join('')}</div></section>`;
+}
+// Seven miniature landscapes, from volcanic peaks to an island sunset.
+function landscape(id){
+ const paths=[
+ 'M2 35 19 17 25 22 38 7 61 35Z M29 18 38 15 46 18',
+ 'M1 31 Q8 25 15 31T29 31T43 31T59 31 M9 26H51L45 30H16Z M29 4V23H12Z M33 9V23H46Z',
+ 'M6 35H58M11 30H53M16 25H48M21 20H43M26 16Q26 9 32 9Q38 9 38 16Z M32 9V3',
+ 'M5 34H59M13 34V20H51V34M4 20Q21 20 32 5Q43 20 60 20ZM27 34V25H37V34',
+ 'M2 34Q12 16 31 23T61 18M6 38Q17 24 32 29T61 25M20 20V7M12 14Q14 6 20 7Q26 6 29 14',
+ 'M8 35H56M14 35V13L23 5V35M41 35V5L50 13V35M8 19H23M41 19H56M8 25H23M41 25H56',
+ 'M2 30Q34 20 62 30M20 26A12 12 0 0 1 44 26M32 8V2M13 11L17 15M51 11L47 15M18 34H46M25 38H39'
+ ];
+ return `<svg class="vista" aria-hidden="true" viewBox="0 0 64 42" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"><circle cx="32" cy="22" r="20" fill="currentColor" opacity=".12" stroke="none"/><path d="${paths[Number(id.slice(-1))-1]}"/></svg>`;
+}
+function certificates(){
+ const [, , ,cert,print,name]=journeyLabels();
+ return availableLevels().map(l=>{
+  const group=lessonsInLevel(l.id);
+  if(!group.length||completed(group)!==group.length)return '';
+  return `<details class="award"><summary>🏆 ${cert} · ${levelLabel(l.id)}</summary>
+  <article lang="id" dir="ltr">${landscape(l.id)}<h2>HaloIndo</h2><p>Sertifikat Penyelesaian</p>
+  <input maxlength="70" aria-label="${name}" placeholder="${name}"><strong class="printed"></strong>
+  <p>Telah menyelesaikan seluruh ${group.length} pelajaran</p><h2>${levelLabel(l.id)} · ${esc(l.name)}</h2>
+  <small>Catatan belajar mandiri HaloIndo · Bukan sertifikat resmi BIPA</small></article>
+  <button class="primary" data-print>${print}</button></details>`;
+ }).join('');
+}
 function progressPage(){
   const sections=availableLevels().map(level=>{
     const group=lessonsInLevel(level.id);
@@ -381,7 +494,12 @@ function progressPage(){
       return `<details class="unit ready" ${i===0?"open":""}><summary class="unit-summary"><div class="unit-title"><div><h3>${esc(u)}</h3><p class="small muted">${h('{done} / {total} completed',{done:completed(unit),total:unit.length})}</p></div></div></summary><div class="lesson-list">${unit.map(l=>`<a class="lesson-row" href="${lessonLink(l)}"><div><strong>${esc(l.title)}</strong><p class="small muted">${progress.completed[l.id]===undefined?t("Not attempted"):h('Best score: {score}%',{score:progress.completed[l.id]})}</p></div><span class="lesson-check">${isComplete(progress,l.id)?'✓':'→'}</span></a>`).join('')}</div></details>`;
     }).join('')}</div></details>`;
   }).join('');
-  return `<div class="header"><div><div class="eyebrow">${h("Your learning")}</div><h1>${h("Progress")}</h1><p class="muted">${h("Progress is saved on this device.")}</p></div></div><div class="panel progress-summary"><div class="progress-hero-tag"><span class="welcome-flag" aria-hidden="true"></span> Bahasa Indonesia</div><div class="section-head"><h2>${h("Course completion")}</h2><strong class="progress-percent">${percentage(completed(),lessons.length)}%</strong></div>${progressBar()}<div class="stats"><div class="stat"><strong>${completed()}/${lessons.length}</strong><span>${h("Lessons completed")}</span></div><div class="stat"><strong>${Object.keys(progress.cards).length}</strong><span>${h("Saved words")}</span></div><div class="stat"><strong>${availableLevels().length}</strong><span>${h("Course levels")}</span></div></div></div><section class="level-breakdown mar-top"><div class="section-head"><h2>${h("Progress by level")}</h2></div><div class="level-breakdown-list">${availableLevels().map(l=>{const g=lessonsInLevel(l.id);return `<a href="#course/${l.id}"><strong>${levelLabel(l.id)}</strong><div><h3>${esc(l.name)}</h3>${progressBar(g)}</div><span>${completed(g)}/${g.length}</span></a>`}).join('')}</div></section><a class="today-row exam-shortcut" href="#exam"><span><strong>${h("Exam history & practice")}</strong><small>${h("All seven levels")}</small></span>${arrowIcon}</a><section class="progress-details mar-top"><h2>${h("Lesson details")}</h2>${sections}</section><section class="panel mar-top"><p id="status" role="status" class="status"></p><button class="secondary" id="export">${h("Export progress")}</button></section>`;
+  return `<div class="header"><div><div class="eyebrow">${h("Your learning")}</div><h1>${h("Progress")}</h1><p class="muted">${h("Progress is saved on this device.")}</p></div></div>${dayCard()}${certificates()}<div class="panel progress-summary"><div class="progress-hero-tag"><span class="welcome-flag" aria-hidden="true"></span> Bahasa Indonesia</div><div class="section-head"><h2>${h("Course completion")}</h2><strong class="progress-percent">${percentage(completed(),lessons.length)}%</strong></div>${progressBar()}<div class="stats"><div class="stat"><strong>${completed()}/${lessons.length}</strong><span>${h("Lessons completed")}</span></div><div class="stat"><strong>${Object.keys(progress.cards).length}</strong><span>${h("Saved words")}</span></div><div class="stat"><strong>${availableLevels().length}</strong><span>${h("Course levels")}</span></div></div></div><section class="level-breakdown mar-top">
+ <h2>${journeyLabels()[2]}</h2>
+ <div class="trail">${availableLevels().map(l=>{
+  const group=lessonsInLevel(l.id),done=completed(group);
+  return `<a href="#course/${l.id}" aria-label="${levelLabel(l.id)} · ${done}/${group.length}" ${unitOf(nextLesson()).level.id===l.id?'aria-current="step"':''}><b>${done===group.length?'✓':l.id.slice(-1)}</b></a>`;
+ }).join('')}</div><div class="section-head"><h2>${h("Progress by level")}</h2></div><div class="level-breakdown-list" aria-label="${journeyLabels()[2]}">${availableLevels().map(l=>{const g=lessonsInLevel(l.id);return `<a href="#course/${l.id}">${landscape(l.id)}<strong>${levelLabel(l.id)}</strong><h3>${esc(l.name)}</h3>${progressBar(g)}<span>${completed(g)===g.length?"🏅 ":""}${completed(g)}/${g.length}</span></a>`}).join('')}</div></section><a class="today-row exam-shortcut" href="#exam"><span><strong>${h("Exam history & practice")}</strong><small>${h("All seven levels")}</small></span>${arrowIcon}</a><section class="progress-details mar-top"><h2>${h("Lesson details")}</h2>${sections}</section><section class="panel mar-top"><p id="status" role="status" class="status"></p><button class="secondary" id="export">${h("Export progress")}</button></section>`;
 }
 function syncReader({focus=false}={}){
  if(main.dataset.view!=='lesson')return;
@@ -396,7 +514,7 @@ function syncReader({focus=false}={}){
  main.querySelector('#reader-step-label').textContent=guided?t('Step {number} of {total}',{number:index+1,total:STUDY_STEPS.length}):t("All lesson sections");
  const audioPanel=main.querySelector('.reader-audio');if(!guided&&audioPanel)audioPanel.open=true;
  main.querySelector('#reader-footer').innerHTML=guided?`<div class="reader-footer-inner">${index?`<button type="button" class="secondary" data-reader-prev>${h("Back")}</button>`:`<a class="secondary" href="#home">${h("Pause")}</a>`}${nextStep(step)?`<button type="button" class="primary" data-reader-next>${h(studyContinue[nextStep(step)])} ${arrowIcon}</button>`:`<a href="#home" class="reader-pause">${h("Pause lesson")}</a>`}</div>`:'';
- if(focus){const panel=step==='check'&&task?task:document.getElementById('lesson-'+step);if(panel){panel.focus({preventScroll:true});panel.scrollIntoView({behavior:'instant',block:'start'});}}
+ if(focus){const panel=document.getElementById('lesson-'+step);if(panel){panel.focus({preventScroll:true});panel.scrollIntoView({behavior:'instant',block:'start'});}}
 }
 function selectReaderStep(step){if(!STUDY_STEPS.includes(step))return;stopPlayback();reader={...reader,step};persistReader();syncReader({focus:true});}
 function currentRoute(){
@@ -416,11 +534,11 @@ function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopP
  expireAttempts();
  if(expiredId){location.replace('#exam/'+id+'/result/'+expiredId);return;}
 if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');reader=enterLesson(reader,l.id);
-  if(['dialogue','check'].includes(unitNo)){
+  if(STUDY_STEPS.includes(unitNo)){
     reader={...reader,step:unitNo,mode:'guided'};
     history.replaceState(null,'',lessonLink(l));
   }
-  persistReader();main.innerHTML=lesson(l);syncReader();refreshDownloadStatus();if(scroll)window.scrollTo(0,0);return}else view='course';}if(view==='course'){const level=levels.find(l=>l.id===id)||(id?levels[0]:levels.find(l=>l.id===nextLesson().id.split('-')[0].toUpperCase())||levels[0]);main.innerHTML=course(level.id,unitNo)+`<a class='today-row exam-shortcut' href='#exam/${esc(level.id)}'><span><strong>${h("Practice exam")}</strong><small>${h("Test your understanding of this level")}</small></span>${arrowIcon}</a>`;}else if(view==='cards'){
+  persistReader();main.innerHTML=lesson(l);syncReader();refreshDownloadStatus();if(scroll)window.scrollTo(0,0);return}else view='course';}if(view==='course'){const level=levels.find(l=>l.id===id)||(id?levels[0]:levels.find(l=>l.id===nextLesson().id.split('-')[0].toUpperCase())||levels[0]);main.innerHTML=course(level.id,unitNo);}else if(view==='cards'){
   if(scroll){cardIndex=0;cardFlipped=false;}
   const cardMode=id==='unit'?'unit':id==='srs'?'srs':id==='cumulative'?'cumulative':'saved';
   main.innerHTML=cards(cardMode,id==='unit'?lessonById(unitNo):null);
@@ -446,7 +564,16 @@ async function speak(word,speaker,b){
   u.onerror=()=>{audioPlayer.onActive(null);setAudioStatus(t("Device speech could not be played."));};
   speechSynthesis.speak(u);setAudioStatus(t("Playing device-generated Indonesian speech."));
 }
-main.addEventListener('change',e=>{
+main.addEventListener('change',async e=>{
+  if(e.target.matches('[data-goal]')){
+    const goal=Number(e.target.value);
+    await persist(current=>({...current,goal}));
+    if(e.target.isConnected){
+      e.target.closest('.day-panel').outerHTML=dayCard();
+      main.querySelector('[data-goal]').focus({preventScroll:true});
+    }
+    return;
+  }
   if(/^q\d+$/.test(e.target.name)&&e.target.closest('#quiz')){
     reader={...reader,answers:{...reader.answers,[Number(e.target.name.slice(1))]:Number(e.target.value)}};persistReader();return;
   }
@@ -488,6 +615,14 @@ main.addEventListener('keydown',e=>{
   }
 });
 main.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.hasAttribute('data-print')){
+    const award=b.closest('.award');
+    award.querySelector('.printed').textContent=award.querySelector('input').value;
+    award.classList.add('printing');
+    window.print();
+    award.classList.remove('printing');
+    return;
+  }
   if(b.dataset.apTab){
     const l=lessonById(activePracticeState.lessonId);
     if(l){resetActivePractice(l.id,b.dataset.apTab,activePracticeState.index);rerenderActiveStudio(l);}
@@ -651,7 +786,7 @@ main.addEventListener('submit',async e=>{
     const best=main.querySelector('.more-best');if(best)best.textContent=t('Best score: {score}%',{score:moreState.bestQuiz});
     return;
   }
-  if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);await persist(current=>recordResult(current,l.id,score));if(!e.target.isConnected)return;if(score>=70){reader={...reader,answers:{}};persistReader();}e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${score}% · ${score>=70?t("Lesson completed!"):t("Keep practicing. Try again.")}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?t("Next lesson →"):t("View progress")}</a></div>`:''}`;});
+  if(e.target.id!=='quiz')return;e.preventDefault();const l=lessonById(location.hash.split('/')[1]);if(!l)return;const form=new FormData(e.target);const answers=l.quiz.map((_,i)=>Number(form.get('q'+i)));const score=calculateScore(l.quiz,answers);let earned=false;await persist(current=>{earned=score>=70&&!isComplete(current,l.id);return studyResult(current,l.id,score)});if(!e.target.isConnected)return;if(score>=70){reader={...reader,answers:{}};persistReader();}e.target.querySelectorAll('fieldset').forEach((f,i)=>{f.querySelectorAll('.option').forEach((op,j)=>{op.classList.remove('correct','wrong');if(j===l.quiz[i].answer)op.classList.add('correct');else if(j===answers[i])op.classList.add('wrong')})});const next=lessons[lessons.indexOf(l)+1];const output=document.getElementById('quiz-result');output.innerHTML=`<div class="result ${score<70?'fail':''}">${earned?'<b class="gain">★ +10 XP</b> ':""}${score}% · ${score>=70?t("Lesson completed!"):t("Keep practicing. Try again.")}</div>${score>=70?`<div class="actions"><a class="primary" href="${next?lessonLink(next):'#progress'}">${next?t("Next lesson →"):t("View progress")}</a></div>`:''}`;});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();});
 async function start(){
   const requested=moreState.language;

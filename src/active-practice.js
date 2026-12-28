@@ -2,7 +2,7 @@
 // 1. Sentence Builder (word-bank scramble from authentic lesson dialogues)
 // 2. Dictation & Typing Drill (native ArboTTS audio + word-level diff feedback)
 // 3. Affix & BIPA Grammar Cloze (auto-targets meN-/di-/ber-/ter-/ke-..-an/-kan/-i & key connectors)
-import {at} from './active-i18n.js?v=1.2.0';
+import {at} from './active-i18n.js?v=1.2.1';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 

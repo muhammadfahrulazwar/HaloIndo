@@ -1,6 +1,6 @@
 // Privacy-first local browser voice recorder for speaking shadowing.
 // Audio stays strictly in memory on the user's device; zero uploads or external calls.
-import {at} from './active-i18n.js?v=1.2.0';
+import {at} from './active-i18n.js?v=1.2.1';
 
 export class ShadowingRecorder {
   constructor() {

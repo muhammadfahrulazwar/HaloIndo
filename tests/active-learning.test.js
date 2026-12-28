@@ -176,6 +176,6 @@ test('ShadowingRecorder degrades gracefully outside browsers and study-state acc
 test('Service worker precaches all active-learning modules', () => {
   const sw = fs.readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   for (const mod of ['active-i18n.js', 'srs.js', 'active-practice.js', 'shadowing.js']) {
-    assert.ok(sw.includes(`./src/${mod}?v=1.2.0`), `sw.js missing precache entry for ${mod}`);
+    assert.ok(sw.includes(`./src/${mod}?v=1.2.1`), `sw.js missing precache entry for ${mod}`);
   }
 });

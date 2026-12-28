@@ -1,11 +1,11 @@
-import {bipaSupplementLessons,bipaSupplementUnits} from './bipa-supplements.js?v=1.2.0';
-import {bipa7Lessons} from './bipa7.js?v=1.2.0';
-import {c2Lessons} from './c2.js?v=1.2.0';
-import {c1Lessons} from './c1.js?v=1.2.0';
-import {b2Lessons} from './b2.js?v=1.2.0';
-import {b1Lessons} from './b1.js?v=1.2.0';
-import {a2Lessons} from './a2.js?v=1.2.0';
-import {a1More} from './a1-more.js?v=1.2.0';
+import {bipaSupplementLessons,bipaSupplementUnits} from './bipa-supplements.js?v=1.2.1';
+import {bipa7Lessons} from './bipa7.js?v=1.2.1';
+import {c2Lessons} from './c2.js?v=1.2.1';
+import {c1Lessons} from './c1.js?v=1.2.1';
+import {b2Lessons} from './b2.js?v=1.2.1';
+import {b1Lessons} from './b1.js?v=1.2.1';
+import {a2Lessons} from './a2.js?v=1.2.1';
+import {a1More} from './a1-more.js?v=1.2.1';
 
 // HaloIndo BIPA 1–7 curriculum aligned with SKL BIPA (Permendikbud No. 27/2017).
 export const levels = [

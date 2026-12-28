@@ -1,6 +1,6 @@
-import {t,h,getUiLocale} from './ui.js?v=1.2.0';
-import {examFor,examLevels,skillLabels,writingRubric,speakingRubric,choiceAttributes} from './content.js?v=1.2.0';
-import {examScore,bestExam} from './exam-state.js?v=1.2.0';
+import {t,h,getUiLocale} from './ui.js?v=1.2.1';
+import {examFor,examLevels,skillLabels,writingRubric,speakingRubric,choiceAttributes} from './content.js?v=1.2.1';
+import {examScore,bestExam} from './exam-state.js?v=1.2.1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const labels={BIPA1:'Basic 1 · Pemula',BIPA2:'Basic 2 · Dasar',BIPA3:'Intermediate 1 · Pra-Madya',BIPA4:'Intermediate 2 · Madya',BIPA5:'Advanced 1 · Pra-Mahir',BIPA6:'Advanced 2 · Mahir',BIPA7:'Mastery · Paripurna'};
 const levelName=level=>String(level).replace(/^BIPA(\d)$/,'BIPA $1');

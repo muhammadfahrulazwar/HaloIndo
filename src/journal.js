@@ -1,4 +1,4 @@
-import { getUiLocale, h } from './ui.js?v=1.2.0';
+import { getUiLocale, h } from './ui.js?v=1.2.1';
 
 const labels = {
  en: ['Quick practice','Flashcards','Listening','Quick quiz','View all','Word of the day','Play all','Hide English','Show English','All words','Saved only'],
