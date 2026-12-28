@@ -7,10 +7,10 @@
 **Learn Indonesian. Discover Indonesia.**
 
 A free, independent, offline-first Indonesian language course.<br>
-From your first *halo* to confident everyday conversations.
+320 lessons across 80 units · BIPA 1–7 · v1.2.1
 
 [![Open HaloIndo](https://img.shields.io/badge/Open-HaloIndo-B42D36?style=for-the-badge)](https://haloindo.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-24292f?style=for-the-badge&logo=github)](https://github.com/muhammadfahrulazwar/HaloIndo)
+[![Try a lesson](https://img.shields.io/badge/Try_a_lesson-Website-146055?style=for-the-badge)](https://muhammadfahrulazwar.github.io/HaloIndo/#steps)
 
 [![Code license: MIT](https://img.shields.io/badge/Code-MIT-2f7958)](LICENSE)
 [![Original content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-99651b)](NOTICE.md)
@@ -33,13 +33,19 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 > **Tentang HaloIndo:** Proyek independen untuk membantu penutur asing mempelajari bahasa dan budaya Indonesia, dari tingkat pemula hingga mahir, secara gratis dan fleksibel.
 
-<div align="center">
+## Inside HaloIndo
 
-| 7 levels | 80 units | 320 lessons | 10 explanation languages |
-| :---: | :---: | :---: | :---: |
-| BIPA 1–7 | Structured topics | Progressive practice | Indonesian as the target language |
+<p align="center">
+  <a href="https://haloindo.vercel.app/"><img src="docs/screens/home.png" width="31%" alt="Home with the daily goal and first lesson"></a>
+  <a href="https://haloindo.vercel.app/#lesson/bipa1-01-01"><img src="docs/screens/dialogue.png" width="31%" alt="Listen to a greeting and follow the translation"></a>
+  <a href="https://haloindo.vercel.app/#progress"><img src="docs/screens/journey.png" width="31%" alt="Color-coded progress map for BIPA 1 through 7"></a>
+</p>
 
-</div>
+[Start with greetings](https://haloindo.vercel.app/#lesson/bipa1-01-01) · [Try a level exam](https://haloindo.vercel.app/#exam) · [View your progress](https://haloindo.vercel.app/#progress)
+
+Choose a daily goal of **1, 2, 3 or 5 lessons**. Score at least 70% on a lesson quiz to pass. Each distinct lesson passed counts once per local day, including reviews. Pass a lesson on consecutive days to build a streak.
+
+Your first pass earns **10 XP** per lesson. Previously completed lessons count toward XP, too. Open **Progress** to see milestone badges and print a personal completion certificate after passing every lesson in a level. This is a self-study record, not an official BIPA credential.
 
 ## Features
 
@@ -64,14 +70,14 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 | Level | Focus | Units | Lessons |
 | :--- | :--- | ---: | ---: |
-| BIPA 1 · Basic 1 (Pemula) | Greetings, numbers, daily necessities | 10 | 40 |
-| BIPA 2 · Basic 2 (Dasar) | Everyday communication and familiar situations | 10 | 40 |
-| BIPA 3 · Intermediate 1 (Pra-Madya) | Experiences, opinions and independent communication | 12 | 48 |
-| BIPA 4 · Intermediate 2 (Madya) | Complex topics and professional communication | 12 | 48 |
-| BIPA 5 · Advanced 1 (Pra-Mahir) | Academic, professional and nuanced expression | 10 | 40 |
-| BIPA 6 · Advanced 2 (Mahir) | Interpretation, translation and extended argumentation | 10 | 40 |
-| BIPA 7 · Mastery (Paripurna) | Diplomacy, proposals, reports, journalism, literature & scholarship | 10 | 40 |
-| **Total** | | **74** | **296** |
+| [BIPA 1](https://haloindo.vercel.app/#course/BIPA1) · Basic 1 (Pemula) | Greetings, numbers, daily necessities | 11 | 44 |
+| [BIPA 2](https://haloindo.vercel.app/#course/BIPA2) · Basic 2 (Dasar) | Everyday communication and familiar situations | 11 | 44 |
+| [BIPA 3](https://haloindo.vercel.app/#course/BIPA3) · Intermediate 1 (Pra-Madya) | Experiences, opinions and independent communication | 13 | 52 |
+| [BIPA 4](https://haloindo.vercel.app/#course/BIPA4) · Intermediate 2 (Madya) | Complex topics and professional communication | 13 | 52 |
+| [BIPA 5](https://haloindo.vercel.app/#course/BIPA5) · Advanced 1 (Pra-Mahir) | Academic, professional and nuanced expression | 11 | 44 |
+| [BIPA 6](https://haloindo.vercel.app/#course/BIPA6) · Advanced 2 (Mahir) | Interpretation, translation and extended argumentation | 11 | 44 |
+| [BIPA 7](https://haloindo.vercel.app/#course/BIPA7) · Mastery (Paripurna) | Diplomacy, proposals, reports, journalism, literature & scholarship | 10 | 40 |
+| **Total** | | **80** | **320** |
 
 HaloIndo structures its seven-level course around the Indonesian **BIPA 1–7** framework (**SKL BIPA, Permendikbud No. 27 Tahun 2017** and *Sahabatku Indonesia*), including per-level SKL competency profiles, tiered grammar progression, and per-unit **Wawasan Keindonesiaan** cultural notes across all 80 units. Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
 
@@ -110,6 +116,7 @@ Open **http://localhost:8000**. The project uses native JavaScript modules, HTML
 
 ```bash
 npm test
+node scripts/localization_cli.mjs audit --strict
 python3 tests/static_smoke.py
 ```
 
