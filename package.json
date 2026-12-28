@@ -2,6 +2,7 @@
   "name": "haloindo",
   "version": "1.2.1",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.js",
