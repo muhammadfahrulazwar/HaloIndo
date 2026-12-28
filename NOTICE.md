@@ -4,13 +4,13 @@ Copyright © 2026 Muhammad Fahrul Azwar for original materials he owns.
 
 | Material | Terms |
 | --- | --- |
-| Original source code and software documentation | [MIT](LICENSE) |
+| Original source code and software documentation | [Apache-2.0](LICENSE) |
 | Original lessons, educational text, exercises, assessments, answer keys and translations owned by the maintainer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Original HaloIndo logo, app icons, branding and original artwork owned by the maintainer | All rights reserved |
 | Third-party code, assets, fonts and photographs | Respective upstream licenses |
 | Synthetic audio | Separate rights review; no blanket reuse license granted |
 
-The root MIT license covers original software and software documentation, not every repository asset. In mixed JS/JSON files, original software and original educational content follow their respective terms. Existing upstream terms take precedence for third-party materials. Rights are reserved only to the extent held by the owner; nothing here restricts uses already permitted by law or upstream licenses.
+The root Apache License 2.0 covers original software and software documentation, not every repository asset. In mixed JS/JSON files, original software and original educational content follow their respective terms. Existing upstream terms take precedence for third-party materials. Earlier releases distributed under the MIT license retain their original license grants; this change does not revoke those grants. Rights are reserved only to the extent held by the owner; nothing here restricts uses already permitted by law or upstream licenses.
 
 When reusing CC BY 4.0 material, credit Muhammad Fahrul Azwar / HaloIndo, link to the source and license, and indicate changes. External references and facts are not claimed as exclusive property. Modified distributions should use distinct branding and must not imply official endorsement. Seek permission for use of protected original artwork or branding.
 

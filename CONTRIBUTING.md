@@ -16,6 +16,6 @@ python3 tests/static_smoke.py
 
 For audio changes, follow the [audio build documentation](docs/A1_AUDIO.md). For UI changes, test mobile and desktop, light and night themes, and keyboard navigation where relevant.
 
-By submitting a contribution, you confirm that you have the right to submit it under the applicable terms described in [NOTICE.md](NOTICE.md): MIT for original code and CC BY 4.0 for original educational content. Separate third-party notices must be retained. Branding changes and exceptions require maintainer approval.
+By submitting a contribution, you confirm that you have the right to submit it under the applicable terms described in [NOTICE.md](NOTICE.md): Apache-2.0 for original code and CC BY 4.0 for original educational content. Separate third-party notices must be retained. Branding changes and exceptions require maintainer approval.
 
 Maintainer: [Muhammad Fahrul Azwar](https://github.com/muhammadfahrulazwar).

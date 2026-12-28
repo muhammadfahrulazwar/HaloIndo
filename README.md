@@ -12,7 +12,7 @@ A free, independent, offline-first Indonesian language course.<br>
 [![Open HaloIndo](https://img.shields.io/badge/Open-HaloIndo-B42D36?style=for-the-badge)](https://haloindo.vercel.app/)
 [![Try a lesson](https://img.shields.io/badge/Try_a_lesson-Website-146055?style=for-the-badge)](https://muhammadfahrulazwar.github.io/HaloIndo/#steps)
 
-[![Code license: MIT](https://img.shields.io/badge/Code-MIT-2f7958)](LICENSE)
+[![Code license: Apache 2.0](https://img.shields.io/badge/Code-Apache%202.0-2f7958)](LICENSE)
 [![Original content: CC BY 4.0](https://img.shields.io/badge/Content-CC%20BY%204.0-99651b)](NOTICE.md)
 [![Curriculum](https://img.shields.io/badge/Course-BIPA%201%E2%80%937-B42D36)](#learning-path)
 [![PWA](https://img.shields.io/badge/Web-Offline--first-526970)](#getting-started)
@@ -182,12 +182,12 @@ External projects are acknowledged for their resources, not represented as HaloI
 
 | Material | License / terms |
 | --- | --- |
-| Original source code and software documentation | [MIT License](LICENSE) |
+| Original source code and software documentation | [Apache License 2.0](LICENSE) |
 | Original educational content owned by the maintainer | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Original logo, branding and owner-held artwork | All rights reserved |
 | Third-party resources and audio | Separate terms; see [NOTICE.md](NOTICE.md) |
 
-The MIT license does not automatically grant rights to the HaloIndo logo, brand identity, original protected artwork or third-party resources. All upstream notices and applicable attribution requirements remain in effect.
+The Apache License 2.0 does not automatically grant rights to the HaloIndo logo, brand identity, original protected artwork or third-party resources. All upstream notices and applicable attribution requirements remain in effect.
 
 ---
 
