@@ -239,3 +239,24 @@ h1{font-size:9.45vw}
 .dialogue{font-size:.95rem}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+/* BIPA palette shared with the course map */
+#choices{display:grid;grid-template-columns:repeat(7,1fr);max-width:770px}
+#choices button{padding:11px 0;white-space:nowrap;font-size:1rem;color:var(--tone);background:var(--white);border-color:currentColor}
+#choices button:nth-child(1){--tone:#047857}
+#choices button:nth-child(2){--tone:#0369a1}
+#choices button:nth-child(3){--tone:#7032b7}
+#choices button:nth-child(4){--tone:#b44308}
+#choices button:nth-child(5){--tone:#b21c55}
+#choices button:nth-child(6){--tone:#4145b4}
+#choices button:nth-child(7){--tone:#916000}
+#choices button:is([aria-pressed=true],:hover),.level-details .btn{background:var(--tone);color:white;border-color:var(--tone)}
+.level-details h3,.level-details span{color:var(--tone)}
+.journey{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:6%;max-width:980px}
+.journey p{color:var(--muted);margin:20px 0;font-size:1.12rem;line-height:1.6}
+.journey img{width:min(100%,292px);height:auto;border:6px solid var(--ink);border-radius:30px;box-shadow:0 14px 36px #38251220;justify-self:center}
+@media(max-width:760px){
+ #choices{grid-template-columns:repeat(4,1fr)}
+ #choices button{font-size:.9rem}
+ .journey{grid-template-columns:1fr;gap:30px}
+}

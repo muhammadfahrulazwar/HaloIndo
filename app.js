@@ -5,13 +5,17 @@ const copy = {
   'Open app':'Buka aplikasi','Learn Indonesian,':'Belajar bahasa','one word':'Indonesia','at a time.':'tiap hari.',
   'Build confidence in everyday conversations with bite-sized lessons, audio practice, and stories from across Indonesia.':'Belajar mengobrol sehari-hari lewat pelajaran singkat, latihan menyimak, dan cerita dari berbagai daerah di Indonesia.',
   'Start learning':'Mulai belajar','Try a lesson':'Coba latihan','100% free':'100% gratis','No sign-up required':'Tanpa daftar','Good morning!':'Sapaan di pagi hari',
-  '256 lessons':'256 pelajaran','From A1 to C2':'Dari A1 hingga C2','Real conversations':'Percakapan','Everyday situations':'Situasi sehari-hari',
+  'Make learning a daily habit':'Belajar sedikit setiap hari',
+  'Set a goal of 1, 2, 3 or 5 lessons a day. Pass a quiz with 70% or more to keep your streak going.':'Pilih target 1, 2, 3, atau 5 pelajaran per hari. Lulus kuis dengan nilai minimal 70% setiap hari untuk menjaga rentetan belajarmu.',
+  'Earn 10 XP the first time you pass each lesson. Follow your progress across seven levels and collect milestone badges.':'Dapatkan 10 XP saat pertama kali lulus setiap pelajaran. Pantau progres di tujuh tingkat dan kumpulkan lencana pencapaian.',
+  'View my progress':'Lihat progres saya',
+  '320 lessons':'320 pelajaran','80 units · BIPA 1–7':'80 unit · BIPA 1–7','Real conversations':'Percakapan','Everyday situations':'Situasi sehari-hari',
   'Audio practice':'Latihan audio','Listen and repeat':'Simak dan tirukan','10 languages':'10 bahasa','Learn in your language':'Pilihan bahasa pengantar',
   'Your first conversation':'Percakapan pertamamu','Meet someone on a morning walk. What do you say?':'Kamu bertemu tetangga saat jalan pagi. Bagaimana kamu menyapanya?',
   'Listen to the dialogue':'Dengarkan dialog','Review the phrases':'Pelajari ungkapan','Take a quick quiz':'Coba kuis singkat',
   'Course levels':'Tingkatan belajar','Where will you start?':'Mau mulai dari mana?','Common questions':'Pertanyaan umum',
   'Ready to say halo?':'Siap menyapa?','Made in Indonesia':'Dibuat di Indonesia','Audio credits':'Kredit audio',
-  'A1 · Morning greetings':'A1 · Sapaan pagi','Listen':'Dengarkan','Flip card':'Balik kartu','Previous':'Sebelumnya','Next':'Lanjut',
+  'BIPA 1 · Morning greetings':'BIPA 1 · Sapaan pagi','Listen':'Dengarkan','Flip card':'Balik kartu','Previous':'Sebelumnya','Next':'Lanjut',
   'Correct!':'Benar!','Not quite. Try again.':'Belum tepat. Coba lagi.','Finish':'Selesai','Try again':'Ulangi kuis',
   'You did it!':'Berhasil!', 'lessons':'pelajaran','units':'unit','Start':'Mulai','Audio unavailable. Please try again.':'Audio tidak tersedia. Coba lagi.'
 };
@@ -27,19 +31,20 @@ const quiz = [
   ['What does “Apa kabar?” mean?','Apa yang ditanyakan lewat “Apa kabar?”',['Where are you?','What is your name?','How are you?'],2,['Lokasi seseorang','Nama seseorang','Keadaan seseorang']]
 ];
 const levels = [
-  ['A1','Beginner','Pemula','Greet a neighbor, order a meal and ask for directions.','Sapa tetangga, pesan makanan, dan tanyakan arah.',10],
-  ['A2','Elementary','Dasar','Make plans with friends, shop at a market and talk about your weekend.','Buat janji dengan teman, belanja di pasar, dan ceritakan akhir pekanmu.',10],
-  ['B1','Intermediate','Menengah','Tell a story, give advice and explain why you disagree.','Ceritakan pengalaman, beri saran, dan sampaikan alasanmu berbeda pendapat.',12],
-  ['B2','Upper intermediate','Menengah atas','Negotiate a plan at work, write a formal letter and discuss social issues.','Rundingkan rencana kerja, tulis surat resmi, dan diskusikan isu sosial.',12],
-  ['C1','Advanced','Mahir','Evaluate research, build a persuasive argument and analyze literature.','Kaji hasil penelitian, susun argumen yang meyakinkan, dan analisis karya sastra.',10],
-  ['C2','Proficient','Sangat mahir','Interpret figurative language, translate across contexts and defend a position in a debate.','Tafsirkan bahasa kiasan, terjemahkan teks sesuai konteks, dan pertahankan pendapat dalam debat.',10]
+  ['BIPA 1','Basic 1','Pemula','Greet a neighbor, order a meal and ask for directions.','Sapa tetangga, pesan makanan, dan tanyakan arah.',11],
+  ['BIPA 2','Basic 2','Dasar','Make plans with friends, shop at a market and talk about your weekend.','Buat janji dengan teman, belanja di pasar, dan ceritakan akhir pekanmu.',11],
+  ['BIPA 3','Intermediate 1','Pra-Madya','Tell a story, give advice and explain why you disagree.','Ceritakan pengalaman, beri saran, dan sampaikan alasanmu berbeda pendapat.',13],
+  ['BIPA 4','Intermediate 2','Madya','Negotiate a plan at work, write a formal letter and discuss social issues.','Rundingkan rencana kerja, tulis surat resmi, dan diskusikan isu sosial.',13],
+  ['BIPA 5','Advanced 1','Pra-Mahir','Evaluate research, build a persuasive argument and analyze literature.','Kaji hasil penelitian, susun argumen yang meyakinkan, dan analisis karya sastra.',11],
+  ['BIPA 6','Advanced 2','Mahir','Interpret figurative language, translate across contexts and defend a position in a debate.','Tafsirkan bahasa kiasan, terjemahkan teks sesuai konteks, dan pertahankan pendapat dalam debat.',11],
+  ['BIPA 7','Mastery','Paripurna','Draft proposals, interpret literature and write reports for different audiences.','Susun proposal, tafsirkan karya sastra, dan tulis laporan untuk beragam pembaca.',10]
 ];
 const faq = [
- ['Is HaloIndo free?','Yes. You can open all six levels without paying or creating an account. Your progress and saved cards stay in the browser you use.','Apakah HaloIndo gratis?','Ya. Kamu bisa membuka keenam tingkatan tanpa membayar atau membuat akun. Progres dan kartu belajarmu tersimpan di peramban yang kamu gunakan.'],
- ['Can I start with no Indonesian?','Yes. Start at A1 with greetings and introductions. You can listen to each line again or slow down the audio in the app.','Bisa mulai dari nol?','Bisa. Mulailah di A1 dengan sapaan dan perkenalan. Di aplikasi, kamu bisa mengulang setiap kalimat atau memperlambat audio.'],
+ ['Is HaloIndo free?','Yes. You can open all seven levels without paying or creating an account. Your progress and saved cards stay in the browser you use.','Apakah HaloIndo gratis?','Ya. Kamu bisa membuka ketujuh tingkatan tanpa membayar atau membuat akun. Progres dan kartu belajarmu tersimpan di peramban yang kamu gunakan.'],
+ ['Can I start with no Indonesian?','Yes. Start at BIPA 1 with greetings and introductions. You can listen to each line again or slow down the audio in the app.','Bisa mulai dari nol?','Bisa. Mulailah di BIPA 1 dengan sapaan dan perkenalan. Di aplikasi, kamu bisa mengulang setiap kalimat atau memperlambat audio.'],
  ['Which languages can I learn in?','The app offers explanations in English, Simplified Chinese, Spanish, German, Japanese, Korean, French, Dutch, Arabic and Russian. Choose your language in the app’s language settings.','Bahasa pengantar apa saja yang tersedia?','Aplikasi menyediakan penjelasan dalam bahasa Inggris, Mandarin sederhana, Spanyol, Jerman, Jepang, Korea, Prancis, Belanda, Arab, dan Rusia. Pilih bahasa lewat pengaturan bahasa di aplikasi.'],
  ['Can I study offline?','Open the app online first. Download the audio for the units you want before going offline. Use the same browser and device to access your downloads.','Bisakah belajar tanpa internet?','Buka aplikasi dengan koneksi internet terlebih dahulu. Unduh audio per unit sebelum belajar luring. Gunakan peramban dan perangkat yang sama untuk membuka hasil unduhan.'],
- ['Do I get a certificate?','The A1–C2 levels help you choose lessons and track progress. HaloIndo does not issue official CEFR or BIPA certificates.','Apakah saya mendapat sertifikat?','Tingkatan A1–C2 membantu kamu memilih materi dan memantau progres. HaloIndo tidak menerbitkan sertifikat resmi CEFR atau BIPA.']
+ ['Do I get a certificate?','Pass every lesson in a level, then open Progress to print or save a HaloIndo completion certificate as a PDF. It is a personal study record, not an official BIPA qualification.','Apakah saya mendapat sertifikat?','Setelah lulus semua pelajaran dalam satu tingkat, buka halaman progres untuk mencetak atau menyimpan sertifikat penyelesaian HaloIndo sebagai PDF. Sertifikat ini merupakan catatan belajar mandiri, bukan sertifikat resmi BIPA.']
 ];
 let id=false, mode='listen', card=0, flipped=false, question=0, choice=-1, level=0;
 const t = s=>id ? copy[s]||s : s;
@@ -81,9 +86,9 @@ function renderDemo(focus){
     content=`<p>${question+1} / ${quiz.length}</p><h3>${q[+id]}</h3>`+(id&&q[4]||q[2]).map((a,i)=>`<button class="option ${i===choice?(correct?'right':'wrong'):''}" data-answer="${i}" ${correct?'disabled':''}>${a}</button>`).join('')+
     `<div class="quiz-foot"><b role="status">${choice<0?'':t(correct?'Correct!':'Not quite. Try again.')}</b>${correct?`<button class="next" data-do="advance">${t(question===2?'Finish':'Next')}</button>`:''}</div>`;
   }else{
-    content=`<h3>${t('You did it!')} 3 / 3</h3><p>${id?'Sekarang kamu bisa menyapa, menanyakan kabar, dan membalas ucapan terima kasih.':'You can now greet someone, ask how they are and respond to a thank you.'}</p><br><a class="btn compact" href="https://haloindo.vercel.app/#course/A1">${t('Start learning')}</a><button class="next" data-mode="quiz">${t('Try again')}</button>`;
+    content=`<h3>${t('You did it!')} 3 / 3</h3><p>${id?'Sekarang kamu bisa menyapa, menanyakan kabar, dan membalas ucapan terima kasih.':'You can now greet someone, ask how they are and respond to a thank you.'}</p><br><a class="btn compact" href="https://haloindo.vercel.app/#course/BIPA1">${t('Start learning')}</a><button class="next" data-mode="quiz">${t('Try again')}</button>`;
   }
-  demo.innerHTML=(mode!=='quiz'?`<h3>${t('A1 · Morning greetings')}</h3>`:'')+content;
+  demo.innerHTML=(mode!=='quiz'?`<h3>${t('BIPA 1 · Morning greetings')}</h3>`:'')+content;
   if(focus)(demo.querySelector(focus)||demo).focus({preventScroll:true});
 }
 function setMode(newMode){
@@ -93,7 +98,8 @@ function setMode(newMode){
 function showLevel(){
   list('#choices button').forEach((b,i)=>b.setAttribute('aria-pressed',level===i));
   const row=levels[level];
-  $('.level-details').innerHTML=`<h3>${row[0]} · ${row[1+Number(id)]}</h3><p>${row[3+Number(id)]}</p><span>${row[5]} ${t('units')} · ${row[5]*4} ${t('lessons')}</span><a class="btn compact" href="https://haloindo.vercel.app/#course/${row[0]}">${t('Start')} ${row[0]}</a>`;
+  $('#levels').style.setProperty('--tone',getComputedStyle(list('#choices button')[level]).getPropertyValue('--tone'));
+  $('.level-details').innerHTML=`<h3>${row[0]} · ${row[1+Number(id)]}</h3><p>${row[3+Number(id)]}</p><span>${row[5]} ${t('units')} · ${row[5]*4} ${t('lessons')}</span><a class="btn compact" href="https://haloindo.vercel.app/#course/BIPA${level+1}">${t('Start')} ${row[0]}</a>`;
 }
 $('#choices').innerHTML=levels.map(([name],i)=>`<button data-level="${i}">${name}</button>`).join('');
 function translate(){
