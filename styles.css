@@ -1466,3 +1466,49 @@ main[data-view="more"]{max-width:1120px}
 [dir="rtl"] [lang="id"][dir="ltr"]{unicode-bidi:isolate;text-align:start}
 @media(min-width:721px){[dir="rtl"] nav a[aria-current="page"]::before{left:auto;right:0}}
 @media(max-width:720px){[dir="rtl"] .side{border-inline-end:0}}
+
+/* Active Learning Studio, SM-2 SRS, Cumulative Review & Speaking Shadowing */
+.active-practice{display:flex;flex-direction:column;gap:14px}
+.ap-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.ap-tabs button{min-height:42px;padding:8px 14px;font-size:14px}
+.ap-body{display:flex;flex-direction:column;gap:12px}
+.ap-prompt-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ap-prompt-card strong{display:block;font-size:17px;line-height:1.5;color:var(--ink)}
+.ap-answer-tray{min-height:54px;padding:10px 12px;border:2px dashed var(--line);border-radius:12px;background:var(--white);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ap-bank{display:flex;flex-wrap:wrap;gap:8px}
+.ap-chip{min-height:40px;padding:7px 13px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;transition:background .15s ease,border-color .15s ease,opacity .15s ease}
+.ap-chip:hover:not(:disabled){border-color:var(--green);background:var(--green-soft)}
+.ap-chip.picked{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.ap-chip:disabled{opacity:.38;cursor:default}
+.ap-input{width:100%;min-height:48px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink);font:inherit;font-size:16px}
+.ap-input:focus{outline:2px solid var(--focus);outline-offset:1px;border-color:var(--green)}
+.ap-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ap-actions button{min-height:44px;padding:8px 14px}
+.ap-feedback{border-radius:12px;padding:13px 15px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:6px}
+.ap-feedback.ok{background:var(--green-soft);border-color:var(--green)}
+.ap-feedback.almost{background:var(--red-soft);border-color:var(--gold)}
+.ap-feedback.miss{background:var(--danger-soft);border-color:var(--red)}
+.ap-diff{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.ap-tok{padding:3px 8px;border-radius:7px;font-weight:700;font-size:14px}
+.ap-tok.ok{background:var(--green-soft);color:var(--green)}
+.ap-tok.moved{background:var(--white);border:1px solid var(--gold);color:var(--gold)}
+.ap-tok.missing{background:var(--danger-soft);color:var(--red-dark);text-decoration:underline wavy}
+.shadowing-box{margin-top:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:10px}
+.shadowing-box h3{margin:0 0 2px;font-size:16px}
+.shadowing-box button.recording{background:var(--red);color:#fff;border-color:var(--red)}
+.srs-badge{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:700}
+.srs-ratings{display:flex;flex-direction:column;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+.srs-rating-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.srs-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:8px 6px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.srs-btn:hover{border-color:var(--green);background:var(--surface)}
+.srs-btn strong{font-size:14px}
+.srs-btn small{font-size:11px;color:var(--muted)}
+.srs-btn.grade-1{border-color:var(--red);background:var(--danger-soft);color:var(--red-dark)}
+.srs-btn.grade-2{border-color:var(--gold)}
+.srs-btn.grade-3{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.srs-btn.grade-4{border-color:var(--green)}
+.today-icon.srs-icon{background:var(--green-soft);color:var(--green)}
+#main [data-active-studio][hidden]{display:none!important}
+@media(max-width:600px){
+ .srs-rating-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

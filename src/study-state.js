@@ -7,7 +7,7 @@ export function parseReader(raw){
  try{
   const v=JSON.parse(raw);
   if(v?.version!==1)return defaultReader();
-  const lesson=typeof v.lesson==='string'&&/^[abc][12]-\d{2}-\d{2}$/.test(v.lesson)?v.lesson:null;
+  const lesson=typeof v.lesson==='string'&&/^(?:[abc][12]|bipa[1-7])-\d{2}-\d{2}$/.test(v.lesson)?v.lesson:null;
   const answers=v.answers&&typeof v.answers==='object'&&!Array.isArray(v.answers)?Object.fromEntries(Object.entries(v.answers).filter(([k,n])=>/^\d{1,2}$/.test(k)&&Number.isInteger(n)&&n>=0&&n<20)):{};
   return {version:1,mode:v.mode==='full'?'full':'guided',lesson,step:lesson&&STUDY_STEPS.includes(v.step)?v.step:'dialogue',answers:lesson?answers:{}};
  }catch{return defaultReader();}

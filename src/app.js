@@ -11,10 +11,30 @@ import {examOverview,renderExam,remainingTime} from './exams.js?v=1.2.0';
 import {loadReader,saveReader,enterLesson,validAnswer,STUDY_STEPS} from './study-state.js?v=1.2.0';
 import {locales,resolveLocale} from './locales.js?v=1.2.0';
 import {bipaLevelProfile,bipaUnitGuide} from './bipa-skl.js?v=1.2.0';
+import {at} from './active-i18n.js?v=1.2.0';
+import {loadSrs,saveSrs,reviewCard,previewIntervals,cumulativeDeck,dueCards,srsStats} from './srs.js?v=1.2.0';
+import {renderActivePracticePanel} from './active-practice.js?v=1.2.0';
+import {ShadowingRecorder,renderShadowingWidget} from './shadowing.js?v=1.2.0';
 const main=document.getElementById('main');const storage={getItem:k=>window.localStorage.getItem(k),setItem:(k,v)=>window.localStorage.setItem(k,v)};let progress=loadProgress(storage);let reader=loadReader(storage);let cardIndex=0,cardFlipped=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const articleIds=articles.map(a=>a.id);
 let moreState=loadMore(storage,articleIds);
+let srsState=loadSrs(storage);
+let activePracticeState={lessonId:null,tab:'builder',index:0,picked:[],typed:'',checked:false,revealed:false};
+const shadowRecorder=new ShadowingRecorder();
+function persistSrs(){return saveSrs(storage,srsState);}
+function resetActivePractice(lessonId,tab='builder',index=0){
+  activePracticeState={lessonId,tab,index,picked:[],typed:'',checked:false,revealed:false};
+}
+function rerenderActiveStudio(l){
+  const existing=main.querySelector('#active-practice-studio');
+  if(!existing||!l)return;
+  const wrap=document.createElement('div');
+  wrap.innerHTML=renderActivePracticePanel(l,activePracticeState);
+  const nextNode=wrap.firstElementChild;
+  if(existing.hidden)nextNode.hidden=true;
+  existing.replaceWith(nextNode);
+}
 let examState=loadExams(storage),examTimer=null;
 function persistExams(){
  const saved=saveExams(storage,examState),status=main.querySelector('#exam-persist-status');
@@ -143,6 +163,7 @@ const audioSettings=(levelId,unitNo)=>`<div class="audio-settings"><div class="a
 function stopPlayback(){
   clearDialogue();
   audioPlayer.stop();
+  shadowRecorder.stopPlayback();
   if('speechSynthesis' in window)window.speechSynthesis.cancel();
 }
 function refreshDownloadStatus(){
@@ -281,6 +302,8 @@ function home(){
  const lessonNo=Number(next.id.split('-')[2]);
  const done=completed();
  const hasResume=reader.lesson===next.id&&!isComplete(progress,next.id);
+ const srsInfo=srsStats(cumulativeDeck(lessons,progress),srsState);
+ const srsShortcut=srsInfo.due>0?`<a class="today-row srs-shortcut" href="#cards/srs"><span class="today-icon srs-icon" aria-hidden="true">↻</span><span><strong>${esc(at('dueHomeTitle'))}</strong><small>${esc(at('dueHomeSub',{count:srsInfo.due}))}</small></span>${arrowIcon}</a>`:'';
  const start=done===lessons.length?t('Review lessons'):hasResume?t('Resume lesson'):done?t('Continue learning'):t('Start lesson');
  return `<div class="j-home">
  <div class="j-top">
@@ -302,7 +325,7 @@ function home(){
   </div>
   <div class="j-right">${unitPanel(next)}${dailyWord(next)}</div>
  </div></div>
- <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 80 units")}</small></span></span></summary>${levelCards(level.id)}</details><a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a></section>`
+ <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 80 units")}</small></span></span></summary>${levelCards(level.id)}</details>${srsShortcut}<a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a></section>`
 }
 function sklPanel(levelId){
   const p=bipaLevelProfile(levelId);if(!p)return '';
@@ -313,21 +336,43 @@ function unitSklSummary(levelId,unitIndex){
   return `<div class="note"><h3>Tata Bahasa SKL · ${esc(g.sklGrammar.title)}</h3><p>${esc(g.sklGrammar.explanation)}</p></div><div class="note"><h3>Wawasan Keindonesiaan · ${esc(g.wawasan.title)}</h3><p>${esc(g.wawasan.explanation)}</p></div>`;
 }
 function course(levelId,unitNo){const l=levels.find(x=>x.id===levelId)||levels[0];const groups=l.units.map((unit,i)=>({unit,lessons:lessonsForUnit(l.id,i)}));const available=groups.filter(g=>g.lessons.length).length;const activeUnit=Number(unitNo)||Math.max(1,groups.findIndex(g=>g.lessons.some(ls=>!isComplete(progress,ls.id)))+1);return `<div class="header course-header" data-level="${l.id}"><div><div class="eyebrow">${h("Course")}</div><h1>${levelLabel(l.id)} · ${esc(l.name)}</h1><p class="muted">${esc(l.goal)}</p></div><div class="course-count"><strong>${completed(lessonsInLevel(l.id))}/${lessonsInLevel(l.id).length}</strong><span class="small muted">${h("Lessons completed")}</span>${progressBar(lessonsInLevel(l.id))}</div></div><div class="levels" aria-label="${h("Course levels")}">${levels.map(x=>`<a href="#course/${x.id}" class="${x.id===l.id?'selected':''}" ${x.id===l.id?'aria-current="page"':''}>${levelLabel(x.id)}</a>`).join('')}</div>${sklPanel(l.id)}<div class="section-head"><h2>${h("Units")}</h2><span class="small muted">${h('{count} of {total} available',{count:available,total:l.units.length})}</span></div><div class="unit-list">${groups.map((g,i)=>{const ready=g.lessons.length>0;const passed=g.lessons.filter(ls=>isComplete(progress,ls.id)).length;const summary=`<div class="unit-title">${unitIcon(l.id,i)}<span class="unit-num">${String(i+1).padStart(2,'0')}</span><div><h3>${esc(g.unit)}</h3><p class="small muted">${ready?h('{done} / {total} completed',{done:passed,total:g.lessons.length}):t("Not released yet")}</p></div></div><span class="pill ${ready?'':'planned'}">${ready?(passed===g.lessons.length?t("Complete"):t("Available")):t("Planned")}</span>`;return ready?`<details class="unit ready ${activeUnit===i+1?'current-unit':''}" ${activeUnit===i+1?'open':''}><summary class="unit-summary">${summary}</summary><div class="lesson-list">${unitSklSummary(l.id,i)}${g.lessons.map((ls,j)=>`<a class="lesson-row" href="${lessonLink(ls)}"><div><strong>${j+1}. ${esc(ls.title)}</strong><p class="small muted">${esc(ls.subtitle)}</p></div><span class="lesson-check" aria-label="${isComplete(progress,ls.id)?h("Completed"):h("Open lesson")}">${isComplete(progress,ls.id)?'✓':'→'}</span></a>`).join('')}</div></details>`:`<section class="unit"><div class="unit-summary">${summary}</div></section>`}).join('')}</div>`}
-function lesson(l){const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${levelLabel(level.id)}</a> / <a href="#course/${level.id}/${unitNo}">${esc(unit)}</a> / ${h('Lesson {number}',{number:Number(lessonNo)})}</div><div class="lesson-heading reader-heading"><div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p></div>${isComplete(progress,l.id)?`<span class="pill">${h("✓ Completed")}</span>`:''}</div>
+function lesson(l){if(activePracticeState.lessonId!==l.id)resetActivePractice(l.id);const [levelKey,unitNo,lessonNo]=l.id.split("-");const level=levels.find(x=>x.id===levelKey.toUpperCase());const unit=level.units[Number(unitNo)-1];return `<div class="breadcrumbs"><a href="#course/${level.id}">${levelLabel(level.id)}</a> / <a href="#course/${level.id}/${unitNo}">${esc(unit)}</a> / ${h('Lesson {number}',{number:Number(lessonNo)})}</div><div class="lesson-heading reader-heading"><div><h1 class="lesson-title" data-lesson-id="${esc(l.id)}">${esc(l.title)}</h1><p class="lesson-sub">${esc(l.subtitle)}</p></div>${isComplete(progress,l.id)?`<span class="pill">${h("✓ Completed")}</span>`:''}</div>
  ${l.id==="bipa1-01-01"?'<img class="j-lesson-art" src="assets/journal/scene0.webp" alt="">':""}
- <div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span>${i+1}</span><span>${h(studyLabels[step])}</span></button>`).join('')}</div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div>${audioControls()}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="${h('Speaker {speaker}',{speaker})}">${speaker}</div><div class="line"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div><p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}${unitSklSummary(level.id,Number(unitNo)-1)}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}<section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section><p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
-function cards(unitLesson){
+ <div class="reader-tools"><span id="reader-step-label" aria-live="polite"></span><button type="button" class="reader-mode" data-reader-mode aria-pressed="false">${h("Full lesson")}</button></div><div class="reader-steps lesson-jumps" aria-label="${h("Lesson sections")}">${STUDY_STEPS.map((step,i)=>`<button class="jump-button" type="button" data-jump="lesson-${step}" aria-label="${h(studySection[step])}"><span>${i+1}</span><span>${h(studyLabels[step])}</span></button>`).join('')}</div><section class="panel lesson-panel" id="lesson-dialogue" tabindex="-1"><div class="section-head"><h2>${h("Dialogue")}</h2><span class="small muted">${h("Read & listen")}</span></div>${audioControls()}<div class="dialogue">${l.dialogue.map(([speaker,id,en])=>`<div class="utterance"><div class="avatar" aria-label="${h('Speaker {speaker}',{speaker})}">${speaker}</div><div class="line"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id,speaker)}</div>`).join('')}</div>${renderShadowingWidget(shadowRecorder)}<p id="status" role="status" class="status"></p><details class="reader-audio"><summary>${h("Audio settings & offline download")}</summary>${audioSettings(level.id,unitNo).replace(/<p class="small muted" id="audio-status"[^>]*>.*?<\/p>/,'')}</details></section><section class="panel mar-top lesson-panel" id="lesson-notes" tabindex="-1"><div class="section-head"><h2>${h("Language notes")}</h2></div>${l.notes.map(([title,note])=>`<div class="note"><h3>${esc(title)}</h3><p>${esc(note)}</p></div>`).join('')}${unitSklSummary(level.id,Number(unitNo)-1)}</section><section class="panel mar-top lesson-panel" id="lesson-vocabulary" tabindex="-1"><h2>${h("Vocabulary")}</h2><div class="words">${l.words.map(([id,en])=>`<div class="word-row"><div class="word-copy"><strong lang="id" dir="ltr">${esc(id)}</strong><p>${esc(en)}</p></div>${audio(id)}<button class="small-btn card-btn" data-card="${esc(id)}" aria-pressed="${Boolean(progress.cards[id])}">${progress.cards[id]?t("✓ Saved"):t("+ Save")}</button></div>`).join('')}</div></section>${l.task?`<section class="panel mar-top reader-task" data-practice-task tabindex="-1"><h2>${h("Speak or write")}</h2><p class="muted">${h("Practice independently. This task is not automatically scored.")}</p><p class="practice-task">${esc(l.task)}</p></section>`:''}${renderActivePracticePanel(l,activePracticeState)}<section class="panel mar-top lesson-panel" id="lesson-check" tabindex="-1"><h2>${h("Check your understanding")}</h2><p class="small muted">${h("Answer all questions. A score of 70% or higher completes the lesson.")}</p><form id="quiz" class="quiz">${l.quiz.map((q,i)=>`<fieldset class="question"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" ${validAnswer(reader,l.quiz,i)===j?'checked':''} required><span${choiceAttributes('lesson.'+l.id+'.quiz.'+i+'.option.'+j)}>${esc(o)}</span></label>`).join('')}</fieldset>`).join('')}<div><button class="primary" type="submit">${h("Check answers")}</button></div></form><div id="quiz-result" aria-live="polite"></div></section><p class="small muted reader-audio-status" id="audio-status" role="status"></p><div class="reader-footer" id="reader-footer"></div>`}
+function cards(mode,unitLesson){
  const current=unitLesson||nextLesson();
  const {level,unit,group}=unitOf(current);
  const allUrl='#cards/unit/'+current.id;
+ const cum=cumulativeDeck(lessons,progress);
+ const stats=srsStats(cum,srsState);
+ const srsQueue=dueCards(cum,srsState);
  const choose=`<div class="j-decks">
-  <a class="${unitLesson?'primary':'secondary'}" href="${allUrl}">${levelLabel(level.id)} · ${h('Unit')} ${unit+1}</a>
-  <a class="${unitLesson?'secondary':'primary'}" href="#cards">${h('Saved words')} · <span data-saved-count aria-live="polite">${Object.keys(progress.cards).length}</span></a>
+  <a class="${mode==='srs'?'primary':'secondary'}" href="#cards/srs">${esc(at('srsDeck'))} · ${stats.due}</a>
+  <a class="${mode==='cumulative'?'primary':'secondary'}" href="#cards/cumulative">${esc(at('cumulativeDeck'))} · ${cum.length}</a>
+  <a class="${mode==='unit'?'primary':'secondary'}" href="${allUrl}">${levelLabel(level.id)} · ${h('Unit')} ${unit+1}</a>
+  <a class="${mode==='saved'?'primary':'secondary'}" href="#cards">${h('Saved words')} · <span data-saved-count aria-live="polite">${Object.keys(progress.cards).length}</span></a>
  </div>`;
- const saved=unitLesson
+ const saved=mode==='unit'
   ?group.flatMap(item=>item.words.map(([id,en])=>({id,en})))
-  :vocabularyCards(progress.cards);
- if(!saved.length)return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div>${choose}<div class="panel empty"><div class="empty-icon" aria-hidden="true">Aa</div><h2>${h("No saved words yet")}</h2><p>${h("Save words from any lesson to practice them here.")}</p><a class="primary" href="#course/BIPA1">${h("Open first unit")}</a></div>`;cardIndex=((cardIndex%saved.length)+saved.length)%saved.length;let c=saved[cardIndex];return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1><p class="muted">${unitLesson?esc(level.units[unit]):h('{count} saved words · Flashcard practice',{count:saved.length})}</p></div></div>${choose}<section class="panel vocabulary-workspace"><div class="section-head"><h2>${h("Review cards")}</h2><span class="small muted">${cardIndex+1} / ${saved.length}</span></div><div class="card-face"><div><span class="card-language">${cardFlipped?h(locales.find(entry=>entry.id===getUiLocale()).native):'Bahasa Indonesia'}</span><strong lang="${cardFlipped?getUiLocale():'id'}" dir="auto">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?h("Meaning"):t("Think of the meaning")}</p></div></div><div class="flashcard-actions"><button class="primary" data-flip>${cardFlipped?t("Show Indonesian"):t("Reveal meaning")}</button><div class="flashcard-controls"><button class="secondary" data-card-prev>${h("Previous")}</button>${audio(c.id)}<button class="secondary" data-card-next>${h("Next")}</button></div><button class="small-btn card-btn flashcard-remove" data-card="${esc(c.id)}" aria-pressed="${Boolean(progress.cards[c.id])}">${unitLesson?(progress.cards[c.id]?h('✓ Saved'):h('+ Save')):h('Remove')}</button></div>${audioSettings()}</section>`}
+  :mode==='srs'
+   ?srsQueue
+   :mode==='cumulative'
+    ?cum
+    :vocabularyCards(progress.cards);
+ if(!saved.length){
+  if(mode==='srs'&&cum.length){
+   return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div>${choose}<div class="panel empty"><div class="empty-icon" aria-hidden="true">✓</div><h2>${esc(at('allCaughtUp'))}</h2><p>${esc(at('dueCount',{due:stats.due,mastered:stats.mastered}))}</p><a class="primary" href="#cards/cumulative">${esc(at('cumulativeDeck'))}</a></div>`;
+  }
+  if(mode==='srs'||mode==='cumulative'){
+   return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div>${choose}<div class="panel empty"><div class="empty-icon" aria-hidden="true">Aa</div><h2>${esc(at(mode==='srs'?'srsDeck':'cumulativeDeck'))}</h2><p>${esc(at('emptyCumulative'))}</p><a class="primary" href="#course/BIPA1">${h("Open first unit")}</a></div>`;
+  }
+  return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1></div></div>${choose}<div class="panel empty"><div class="empty-icon" aria-hidden="true">Aa</div><h2>${h("No saved words yet")}</h2><p>${h("Save words from any lesson to practice them here.")}</p><a class="primary" href="#course/BIPA1">${h("Open first unit")}</a></div>`;
+ }
+ cardIndex=((cardIndex%saved.length)+saved.length)%saved.length;
+ let c=saved[cardIndex];
+ const subtitle=mode==='unit'?esc(level.units[unit]):mode==='srs'?esc(at('dueCount',{due:stats.due,mastered:stats.mastered})):mode==='cumulative'?`${esc(at('cumulativeDeck'))} · ${saved.length}`:h('{count} saved words · Flashcard practice',{count:saved.length});
+ const srsRatings=cardFlipped?`<div class="srs-ratings" role="group" aria-label="${esc(at('ratePrompt'))}"><p class="small muted">${esc(at('ratePrompt'))}</p><div class="srs-rating-grid">${previewIntervals(srsState,c.id).map(p=>{const lbl=p.grade===1?at('again'):p.grade===2?at('hard'):p.grade===3?at('good'):at('easy');const iv=p.unit==='min'?at('inMin',{n:p.n}):at('inDays',{n:p.n});return `<button type="button" class="srs-btn grade-${p.grade}" data-srs-grade="${p.grade}" data-srs-word="${esc(c.id)}"><strong>${esc(lbl)}</strong><small>${esc(iv)}</small></button>`;}).join('')}</div></div>`:'';
+ return `<div class="header"><div><div class="eyebrow">${h("Practice")}</div><h1>${h("Your vocabulary")}</h1><p class="muted">${subtitle}</p></div></div>${choose}<section class="panel vocabulary-workspace"><div class="section-head"><h2>${h("Review cards")}</h2><span class="srs-badge">${esc(at('dueCount',{due:stats.due,mastered:stats.mastered}))}</span><span class="small muted">${cardIndex+1} / ${saved.length}</span></div><div class="card-face"><div><span class="card-language">${cardFlipped?h(locales.find(entry=>entry.id===getUiLocale()).native):'Bahasa Indonesia'}</span><strong lang="${cardFlipped?getUiLocale():'id'}" dir="auto">${esc(cardFlipped?c.en:c.id)}</strong><p class="muted">${cardFlipped?h("Meaning"):t("Think of the meaning")}</p></div></div><div class="flashcard-actions"><button class="primary" data-flip>${cardFlipped?t("Show Indonesian"):t("Reveal meaning")}</button><div class="flashcard-controls"><button class="secondary" data-card-prev>${h("Previous")}</button>${audio(c.id)}<button class="secondary" data-card-next>${h("Next")}</button></div><button class="small-btn card-btn flashcard-remove" data-card="${esc(c.id)}" aria-pressed="${Boolean(progress.cards[c.id])}">${mode==='saved'?h('Remove'):(progress.cards[c.id]?h('✓ Saved'):h('+ Save'))}</button></div>${srsRatings}${audioSettings()}</section>`;}
 function progressPage(){
   const sections=availableLevels().map(level=>{
     const group=lessonsInLevel(level.id);
@@ -345,6 +390,7 @@ function syncReader({focus=false}={}){
  main.dataset.readerMode=reader.mode;
  for(const part of STUDY_STEPS){const panel=document.getElementById('lesson-'+part);if(panel)panel.hidden=guided&&part!==step;}
  const task=main.querySelector('[data-practice-task]');if(task)task.hidden=guided&&step!=='check';
+ const studio=main.querySelector('[data-active-studio]');if(studio)studio.hidden=guided&&step!=='check';
  main.querySelectorAll('[data-jump]').forEach(b=>{const current=b.dataset.jump==='lesson-'+step;b.toggleAttribute('data-current',guided&&current);if(guided&&current)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  const toggle=main.querySelector('[data-reader-mode]');toggle.textContent=guided?t("Full lesson"):t("Step by step");toggle.setAttribute('aria-pressed',String(!guided));
  main.querySelector('#reader-step-label').textContent=guided?t('Step {number} of {total}',{number:index+1,total:STUDY_STEPS.length}):t("All lesson sections");
@@ -353,7 +399,7 @@ function syncReader({focus=false}={}){
  if(focus){const panel=step==='check'&&task?task:document.getElementById('lesson-'+step);if(panel){panel.focus({preventScroll:true});panel.scrollIntoView({behavior:'instant',block:'start'});}}
 }
 function selectReaderStep(step){if(!STUDY_STEPS.includes(step))return;stopPlayback();reader={...reader,step};persistReader();syncReader({focus:true});}
-function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');main.dataset.view=view||'home';delete main.dataset.readerMode;
+function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');if(view!=='lesson'||id!==activePracticeState.lessonId)shadowRecorder.dispose();main.dataset.view=view||'home';delete main.dataset.readerMode;
  const expiredId=view==='exam'&&unitNo==='take'&&examState.active[id]?.deadline<=Date.now()?examState.active[id].id:null;
  expireAttempts();
  if(expiredId){location.replace('#exam/'+id+'/result/'+expiredId);return;}
@@ -364,7 +410,8 @@ if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');reader=enterLess
   }
   persistReader();main.innerHTML=lesson(l);syncReader();refreshDownloadStatus();if(scroll)window.scrollTo(0,0);return}else view='course';}if(view==='course'){const level=levels.find(l=>l.id===id)||(id?levels[0]:levels.find(l=>l.id===nextLesson().id.split('-')[0].toUpperCase())||levels[0]);main.innerHTML=course(level.id,unitNo)+`<a class='today-row exam-shortcut' href='#exam/${esc(level.id)}'><span><strong>${h("Practice exam")}</strong><small>${h("Test your understanding of this level")}</small></span>${arrowIcon}</a>`;}else if(view==='cards'){
   if(scroll){cardIndex=0;cardFlipped=false;}
-  main.innerHTML=cards(id==='unit'?lessonById(unitNo):null);
+  const cardMode=id==='unit'?'unit':id==='srs'?'srs':id==='cumulative'?'cumulative':'saved';
+  main.innerHTML=cards(cardMode,id==='unit'?lessonById(unitNo):null);
  }else if(view==='progress')main.innerHTML=progressPage();else if(view==='exam'){
   main.innerHTML=renderExam(location.hash.slice(1).split('/').slice(1),examState);
   view='home';if(main.querySelector('#level-exam')){tickExam(id);examTimer=setInterval(()=>tickExam(id),500);}else refreshExamDownloads();
@@ -416,7 +463,109 @@ main.addEventListener('change',e=>{
   if(e.target.id==='audio-voice'){voiceChoice=e.target.value;stopPlayback();setAudioStatus(t("Voice selected."));try{localStorage.setItem('haloindo.audio.voice',voiceChoice);}catch{}}
   if(e.target.id==='audio-rate'){playRate=Number(e.target.value);audioPlayer.setRate(playRate);try{localStorage.setItem('haloindo.audio.rate',String(playRate));}catch{}}
 });
+main.addEventListener('input',e=>{
+  if(e.target.id==='ap-dictation-input'||e.target.id==='ap-cloze-input'){
+    activePracticeState.typed=e.target.value;
+  }
+});
+main.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&(e.target.id==='ap-dictation-input'||e.target.id==='ap-cloze-input')){
+    e.preventDefault();
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){activePracticeState.checked=true;rerenderActiveStudio(l);}
+  }
+});
 main.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.apTab){
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){resetActivePractice(l.id,b.dataset.apTab,activePracticeState.index);rerenderActiveStudio(l);}
+    return;
+  }
+  if(b.dataset.apPick!==undefined){
+    const l=lessonById(activePracticeState.lessonId);
+    const bankIdx=Number(b.dataset.apPick);
+    if(l&&!activePracticeState.picked.includes(bankIdx)){
+      activePracticeState.picked=[...activePracticeState.picked,bankIdx];
+      activePracticeState.checked=false;
+      rerenderActiveStudio(l);
+    }
+    return;
+  }
+  if(b.dataset.apUnpick!==undefined){
+    const l=lessonById(activePracticeState.lessonId);
+    const pos=Number(b.dataset.apUnpick);
+    if(l){
+      activePracticeState.picked=activePracticeState.picked.filter((_,i)=>i!==pos);
+      activePracticeState.checked=false;
+      rerenderActiveStudio(l);
+    }
+    return;
+  }
+  if(b.hasAttribute('data-ap-check')){
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){activePracticeState.checked=true;rerenderActiveStudio(l);}
+    return;
+  }
+  if(b.hasAttribute('data-ap-reset')){
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){resetActivePractice(l.id,activePracticeState.tab,activePracticeState.index);rerenderActiveStudio(l);}
+    return;
+  }
+  if(b.hasAttribute('data-ap-reveal')){
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){activePracticeState.revealed=true;rerenderActiveStudio(l);}
+    return;
+  }
+  if(b.hasAttribute('data-ap-next')){
+    const l=lessonById(activePracticeState.lessonId);
+    if(l){resetActivePractice(l.id,activePracticeState.tab,(activePracticeState.index+1)%l.dialogue.length);rerenderActiveStudio(l);}
+    return;
+  }
+  if(b.dataset.apSlow){
+    stopPlayback();
+    const voice=voiceFor(voiceChoice,b.dataset.speaker);
+    if(clipFor(b.dataset.apSlow,voice))audioPlayer.play(b.dataset.apSlow,voice,0.75,b);
+    else speak(b.dataset.apSlow,b.dataset.speaker,b);
+    return;
+  }
+  if(b.dataset.srsGrade){
+    srsState=reviewCard(srsState,b.dataset.srsWord,Number(b.dataset.srsGrade));
+    persistSrs();
+    cardFlipped=false;
+    if(!location.hash.startsWith('#cards/srs'))cardIndex+=1;
+    render();
+    return;
+  }
+  if(b.hasAttribute('data-shadow-toggle')){
+    const status=main.querySelector('#shadow-status');
+    const playBtn=main.querySelector('[data-shadow-play]');
+    if(shadowRecorder.recording){
+      await shadowRecorder.stop();
+      b.textContent=at('recordBtn');
+      b.classList.remove('primary','recording');
+      b.classList.add('secondary');
+      if(playBtn)playBtn.disabled=!shadowRecorder.blobUrl;
+      if(status)status.textContent=shadowRecorder.blobUrl?at('recordedMsg'):'';
+    }else{
+      stopPlayback();
+      try{
+        await shadowRecorder.start();
+        b.textContent=at('stopBtn');
+        b.classList.remove('secondary');
+        b.classList.add('primary','recording');
+        if(playBtn)playBtn.disabled=true;
+        if(status)status.textContent=at('recordingMsg');
+      }catch{
+        if(status)status.textContent=at('micDeniedMsg');
+      }
+    }
+    return;
+  }
+  if(b.hasAttribute('data-shadow-play')){
+    stopPlayback();
+    shadowRecorder.play();
+    return;
+  }
   if(b.hasAttribute('data-dialogue-play')){toggleDialogue(b);return;}
   if(b.hasAttribute('data-translation')){
     const hidden=b.getAttribute('aria-pressed')!=='true';
@@ -462,7 +611,7 @@ main.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b
   try{await persist(current=>setCard(current,word,wantsSaved));}
   finally{b.disabled=false;}
   if(!b.isConnected)return;
-  if(main.dataset.view==='cards'&&!location.hash.startsWith('#cards/unit/')){
+  if(main.dataset.view==='cards'&&location.hash==='#cards'){
     cardFlipped=false;
     render();
   }else{
