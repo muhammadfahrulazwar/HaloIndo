@@ -55,9 +55,10 @@ try:
         page.goto(base + "#course/B1")
         directory = ROOT
         page.reload()
-        page.get_by_text("12 of 12 available", exact=True).wait_for()
-        assert page.locator(".unit.ready").count() == 12
-        assert page.locator(".lesson-row").count() == 48
+        page.wait_for_url("**/#course/BIPA3")
+        page.get_by_text("13 of 13 available", exact=True).wait_for()
+        assert page.locator(".unit.ready").count() == 13
+        assert page.locator(".lesson-row").count() == 52
         page.wait_for_function("""async version => {
             const keys = await caches.keys();
             return keys.includes('haloindo-v' + version) && !keys.includes('haloindo-v0.4.1') &&
@@ -67,34 +68,34 @@ try:
         old.get_by_text("0 of 12 available", exact=True).wait_for()
         assert page.evaluate("localStorage.getItem('katanusa.progress.v1')") == progress_before
         assert cache_snapshot(page) == before
-        print(f"PASS v0.4.1 → v{VERSION}: B1 0/12 → 12/12, 48 lessons, old tab open, "
-              f"A1/A2 progress and flashcards plus {len(before)} cached clips preserved byte-for-byte")
+        print(f"PASS v0.4.1 → v{VERSION}: B1 0/12 → BIPA 3 13/13, 52 lessons, old tab open, "
+              f"BIPA1/BIPA2 progress and flashcards plus {len(before)} cached clips preserved byte-for-byte")
 
-        for unit in range(1, 13):
+        for unit in range(1, 14):
             for slot in range(1, 5):
-                route = f"b1-{unit:02}-{slot:02}"
+                route = f"bipa3-{unit:02}-{slot:02}"
                 page.goto(base + "#lesson/" + route)
                 page.locator(f'[data-lesson-id="{route}"]').wait_for()
                 page.get_by_role("heading", name="Speak or write", exact=True).wait_for()
-                assert page.locator(".utterance").count() >= 5
-                assert page.locator(".word-row").count() == 5
+                assert page.locator(".utterance").count() >= (4 if unit == 13 else 5)
+                assert page.locator(".word-row").count() == (6 if unit == 13 else 5)
                 assert page.locator(".question").count() == 4
-                assert page.locator("[data-download-level]").get_attribute("data-download-level") == "B1"
+                assert page.locator("[data-download-level]").get_attribute("data-download-level") == "BIPA3"
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), route
-        print("PASS all 48 B1 lesson routes, practice, quizzes and no overflow at 360 px")
+        print("PASS all 52 BIPA3 lesson routes, practice, quizzes and no overflow at 360 px")
 
-        save_lesson(page, "b1-01-01", "Awalnya")
+        save_lesson(page, "bipa3-01-01", "Awalnya")
         page.get_by_role("link", name="Next lesson →").click()
-        page.locator('[data-lesson-id="b1-01-02"]').wait_for()
+        page.locator('[data-lesson-id="bipa3-01-02"]').wait_for()
         page.goto(base + "#progress")
-        for heading in ["A1 · Beginner course", "A2 · Elementary course", "B1 · Intermediate course"]:
+        for heading in ["BIPA 1 · Basic 1 · Pemula course", "BIPA 2 · Basic 2 · Dasar course", "BIPA 3 · Intermediate 1 · Pra-Madya course"]:
             page.get_by_role("heading", name=heading).wait_for()
         assert page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1')).completed") == {
-            "a1-01-01": 100, "a2-01-01": 100, "b1-01-01": 100,
+            "bipa1-01-01": 100, "bipa2-01-01": 100, "bipa3-01-01": 100,
         }
 
-        page.goto(base + "#lesson/b1-01-01")
-        page.locator('[data-lesson-id="b1-01-01"]').wait_for()
+        page.goto(base + "#lesson/bipa3-01-01")
+        page.locator('[data-lesson-id="bipa3-01-01"]').wait_for()
         if FULL:
             dialogue = page.locator(".utterance .audio-btn")
             play(page, dialogue.first, "Nina")
@@ -106,22 +107,22 @@ try:
             expected_b1 = page.evaluate("""async version => {
                 const {unitClips} = await import('./src/audio.js?v=' + version);
                 const {lessonsForUnit} = await import('./src/curriculum.js?v=' + version);
-                return unitClips(lessonsForUnit('B1', 0)).map(clip => '/' + clip.path);
+                return unitClips(lessonsForUnit('BIPA3', 0)).map(clip => '/' + clip.path);
             }""", VERSION)
             after = cache_snapshot(page)
             expected_paths = {path for path, _, _ in before}.union(expected_b1)
             assert {path for path, _, _ in after} == expected_paths
         else:
             assert page.locator("[data-download-unit]").is_disabled()
-            print("Source-only B1: offline audio is not advertised as available")
+            print("Source-only BIPA3: offline audio is not advertised as available")
 
         ctx.set_offline(True)
         page.reload()
-        page.locator('[data-lesson-id="b1-01-01"]').wait_for()
+        page.locator('[data-lesson-id="bipa3-01-01"]').wait_for()
         if FULL:
             play(page, page.locator(".utterance .audio-btn").nth(2), "Omar", 0.75)
         # Both old levels are still playable offline after the shell upgrade.
-        for route in ("a1-01-01", "a2-01-01"):
+        for route in ("bipa1-01-01", "bipa2-01-01"):
             page.goto(base + "#lesson/" + route)
             page.get_by_text("Unit audio available offline.", exact=True).wait_for()
             play(page, page.locator(".utterance .audio-btn").first, "Omar" if FULL else "Nina", 0.75 if FULL else 1)
@@ -135,7 +136,7 @@ try:
         assert "At first" in page.locator(".card-face").inner_text()
         if FULL:
             play(page, page.locator('[data-speak="Awalnya"]'), "Omar", 0.75)
-            print(f"PASS prerecorded B1 dialogue, vocabulary and flashcards; both voices, slow speed, "
+            print(f"PASS prerecorded BIPA3 dialogue, vocabulary and flashcards; both voices, slow speed, "
                   f"{len(expected_b1)} unit clips and offline playback across all three levels")
         assert not errors, errors
         browser.close()

@@ -170,7 +170,7 @@ test('ShadowingRecorder degrades gracefully outside browsers and study-state acc
   assert.equal(bipaState.step, 'check');
 
   const legacyState = parseReader(JSON.stringify({version: 1, mode: 'full', lesson: 'a1-01-01', step: 'notes', answers: {}}));
-  assert.equal(legacyState.lesson, 'a1-01-01');
+  assert.equal(legacyState.lesson, 'bipa1-01-01');
 });
 
 test('Service worker precaches all active-learning modules', () => {

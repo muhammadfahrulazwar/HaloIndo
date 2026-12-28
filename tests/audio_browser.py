@@ -20,7 +20,7 @@ try:
         ctx.add_init_script("""if ((location.protocol === 'http:' || location.protocol === 'https:') && !localStorage.getItem('haloindo.reader.v1')) localStorage.setItem('haloindo.reader.v1', JSON.stringify({version:1, mode:'full'}));""")
         page=ctx.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
         page.add_init_script("""const NativeAudio=window.Audio;window.Audio=function(...args){const a=new NativeAudio(...args);window.testPlayer=a;return a;};""")
-        page.goto(base+'#lesson/a1-01-01')
+        page.goto(base+'#lesson/bipa1-01-01')
         page.evaluate('navigator.serviceWorker.ready.then(()=>true)')
         page.reload();page.wait_for_function('!!navigator.serviceWorker.controller')
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')

@@ -7,7 +7,7 @@ from audio_upgrade_support import serve_upgrade
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = ['en', 'zh-Hans', 'es', 'de', 'ja', 'ko', 'fr', 'nl', 'ar', 'ru']
-LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+LEVELS = ['BIPA1', 'BIPA2', 'BIPA3', 'BIPA4', 'BIPA5', 'BIPA6', 'BIPA7']
 VERSION = json.loads((ROOT / 'package.json').read_text())['version']
 STORAGE_KEYS = ['katanusa.progress.v1', 'haloindo.exams.v1', 'haloindo.audio.voice', 'haloindo.audio.rate']
 server, base = serve_upgrade(lambda: ROOT)
@@ -39,7 +39,7 @@ try:
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
 
-        route(page, '#lesson/a1-01-01', '.lesson-title')
+        route(page, '#lesson/bipa1-01-01', '.lesson-title')
         page.locator('[data-card="Halo"]').click()
         audio_urls = []
         page.on('response', lambda response: audio_urls.append(response.url)
@@ -52,7 +52,7 @@ try:
         page.locator('#quiz button[type=submit]').click()
         expect(page.locator('#quiz-result')).to_contain_text('100%')
 
-        route(page, '#exam/B1', '[data-exam-start]')
+        route(page, '#exam/BIPA3', '[data-exam-start]')
         page.locator('[data-exam-start]').click()
         page.locator('input[name=exam-0][value="1"]').check()
         route(page, '#more/article/batik', '[data-save-article]')
@@ -76,8 +76,8 @@ try:
                 route(page, '#more/saved', '.more-row[href="#more/article/batik"]')
                 expect(page.locator('.more-row[href="#more/article/batik"] strong')).to_have_text(
                     next(a for a in data['articles'] if a['id'] == 'batik')['title'])
-                route(page, '#exam/B1/take', '#level-exam')
-                question = next(e for e in data['exams'] if e['level'] == 'B1')['questions'][0]
+                route(page, '#exam/BIPA3/take', '#level-exam')
+                question = next(e for e in data['exams'] if e['level'] == 'BIPA3')['questions'][0]
                 expect(page.locator('.exam-question legend').first).to_contain_text(question['question'])
                 expect(page.locator('input[name=exam-0][value="1"]')).to_be_checked()
                 route(page, '#cards', '[data-flip]')
@@ -85,7 +85,7 @@ try:
                 expect(page.locator('.card-face strong')).to_contain_text(data['lessons'][0]['words'][0][1])
 
         select(page, 'ar')
-        route(page, '#lesson/a1-01-01', '.lesson-title')
+        route(page, '#lesson/bipa1-01-01', '.lesson-title')
         expect(page.locator('#quiz .option span').first).to_have_attribute('dir', 'ltr')
         page.reload()
         expect(page.locator('html')).to_have_attribute('lang', 'ar')
@@ -103,6 +103,6 @@ try:
         expect(failure_page.locator('input[name=more-language][value="en"]')).to_be_checked()
         expect(failure_page.locator('html')).to_have_attribute('lang', 'en')
         browser.close()
-    print('PASS 10 interface languages, A1–C2 lessons, exam resume, saved culture and cards, Arabic RTL, offline reload, and failed-load recovery')
+    print('PASS 10 interface languages, BIPA 1–7 lessons, exam resume, saved culture and cards, Arabic RTL, offline reload, and failed-load recovery')
 finally:
     server.shutdown()

@@ -27,7 +27,7 @@ try:
   assert not page.locator('.path-section').evaluate('el=>el.open')
   assert page.locator('.study-card .primary').bounding_box()['y']+page.locator('.study-card .primary').bounding_box()['height'] < page.locator('nav').bounding_box()['y']
   page.locator('.path-section summary').click()
-  assert page.locator('.level-card:visible').count()==6
+  assert page.locator('.level-card:visible').count()==7
   page.locator('.path-section summary').click()
   page.get_by_role('link',name='Start lesson').click()
   visible_step('dialogue')
@@ -41,7 +41,7 @@ try:
   page.locator('[data-card="Halo"]').click()
   page.locator('[data-reader-next]').click()
   visible_step('check')
-  answers=page.evaluate("""async version=>(await import('./src/curriculum.js?v='+version)).lessonById('a1-01-01').quiz.map(q=>q.answer)""",VERSION)
+  answers=page.evaluate("""async version=>(await import('./src/curriculum.js?v='+version)).lessonById('bipa1-01-01').quiz.map(q=>q.answer)""",VERSION)
   page.locator(f'input[name=q0][value="{answers[0]}"]').check()
   route('#home')
   page.get_by_role('link',name='Resume lesson').click()
@@ -68,21 +68,21 @@ try:
   assert page.locator('.card-face [lang="en"]').count()==1
   route('#home')
   page.locator('.exam-shortcut').click()
-  expect(page.locator('.exam-card:visible')).to_have_count(6)
+  expect(page.locator('.exam-card:visible')).to_have_count(7)
   route('#progress')
   assert not page.locator('.progress-detail').first.evaluate('el=>el.open')
   page.locator('.progress-detail > summary').first.click()
   assert '100%' in page.locator('.lesson-list').first.inner_text()
   page.wait_for_function('!!navigator.serviceWorker.controller')
   context.set_offline(True)
-  route('#lesson/a1-01-02')
+  route('#lesson/bipa1-01-02')
   page.reload()
   visible_step('dialogue')
   context.set_offline(False)
   print('PASS guided steps, real audio, pause/resume + quiz draft, scoring, full-reader preference, flashcards, level exams, progress and offline')
   # Fresh guide screenshots, distinct from legacy full-reader regression screenshots.
   shots=ROOT/'redesign-screenshots';shots.mkdir(exist_ok=True)
-  routes=[('today','#home'),('course','#course/A1'),('dialogue','#lesson/a1-01-02'),('review','#cards'),('progress','#progress'),('exam','#exam/A1'),('more','#more'),('explore','#more/explore')]
+  routes=[('today','#home'),('course','#course/BIPA1'),('dialogue','#lesson/bipa1-01-02'),('review','#cards'),('progress','#progress'),('exam','#exam/BIPA1'),('more','#more'),('explore','#more/explore')]
   for w,h in [(320,740),(390,844),(768,1024),(1280,900)]:
    page.set_viewport_size({'width':w,'height':h})
    for name,path in routes:

@@ -1,6 +1,10 @@
 // Keep the existing storage key so the BIPA 1–7 upgrade preserves saved progress.
 export const STORAGE_KEY='katanusa.progress.v1';
 const LEGACY_PREFIX={a1:'bipa1',a2:'bipa2',b1:'bipa3',b2:'bipa4',c1:'bipa5',c2:'bipa6'};
+export function migrateLevelId(id){
+  const key=id?.toLowerCase();
+  return Object.hasOwn(LEGACY_PREFIX,key)?LEGACY_PREFIX[key].toUpperCase():id;
+}
 export function migrateLessonId(id){
   if(typeof id!=='string')return null;
   if(/^bipa[1-7]-\d{2}-\d{2}$/.test(id))return id;

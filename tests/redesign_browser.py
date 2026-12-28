@@ -58,6 +58,7 @@ try:
         directory=ROOT
         page.reload()
         page.wait_for_function("version => document.querySelector('script[type=module]').src.includes('v='+version)",arg=VERSION)
+        page.wait_for_url('**/#exam/BIPA3/take')
         page.locator('#level-exam').wait_for()
         page.wait_for_function("async version => (await caches.keys()).includes('haloindo-v'+version) && !(await caches.keys()).includes('haloindo-v0.10.0') && !!navigator.serviceWorker.controller",arg=VERSION)
         assert state(page)==before
@@ -65,18 +66,18 @@ try:
         assert page.locator('html').get_attribute('data-theme')=='night'
         assert page.locator('html').get_attribute('data-reading-size')=='large'
         assert page.locator('input[name=exam-0]').first.is_checked()
-        route(page,'#exam/A1')
+        route(page,'#exam/BIPA1')
         page.get_by_text('100% · Passed').wait_for()
         route(page,'#more/saved')
         page.get_by_role('link',name='Batik: stories in cloth',exact=False).wait_for()
-        route(page,'#lesson/a1-01-01')
+        route(page,'#lesson/bipa1-01-01')
         expect(page.locator('[data-card="Halo"]')).to_have_attribute('aria-pressed','true')
         page.get_by_role('button',name='Notes',exact=True).click()
         page.wait_for_function("document.activeElement.id==='lesson-notes'")
         page.get_by_role('button',name='Vocabulary',exact=True).click()
         page.wait_for_function("document.activeElement.id==='lesson-vocabulary'")
         # All major pages remain available at narrow mobile and desktop widths.
-        routes=['#home','#course/A1','#course/C2','#lesson/a1-01-01','#lesson/c2-01-01','#cards','#progress','#exam/A1','#exam/B1/take','#more','#more/explore','#more/category/history','#more/article/batik','#more/quiz','#more/slang','#more/language','#more/audio','#more/appearance','#more/offline','#more/settings','#more/sources','#more/about']
+        routes=['#home','#course/BIPA1','#course/BIPA6','#lesson/bipa1-01-01','#lesson/bipa6-01-01','#cards','#progress','#exam/BIPA1','#exam/BIPA3/take','#more','#more/explore','#more/category/history','#more/article/batik','#more/quiz','#more/slang','#more/language','#more/audio','#more/appearance','#more/offline','#more/settings','#more/sources','#more/about']
         for width,height in [(320,740),(390,844),(768,1024),(1280,900)]:
             page.set_viewport_size({'width':width,'height':height})
             for path in routes:
@@ -95,14 +96,14 @@ try:
         for path in routes:route(page,path)
         route(page,'#home')
         assert page.locator('.path-stage').count()==3
-        assert page.locator('.level-card').count()==6
+        assert page.locator('.level-card').count()==7
         assert page.locator('.study-card .primary').count()==1
         assert page.locator('.study-card .primary').bounding_box()['y']+page.locator('.study-card .primary').bounding_box()['height']<page.locator('nav').bounding_box()['y']
         assert page.locator('nav a[href="#cards"]').get_attribute('href')=='#cards'
         assert page.locator('.j-link').get_attribute('href')=='#more/explore'
         assert page.locator('.j-place img').first.get_attribute('src').endswith('scene1.webp')
         route(page,'#progress')
-        assert page.locator('.level-breakdown-list>a').count()==6
+        assert page.locator('.level-breakdown-list>a').count()==7
         route(page,'#cards')
         page.locator('[data-flip]').click()
         assert page.locator('.card-face [lang=en]').count()==1
@@ -124,9 +125,9 @@ try:
         route(page,'#home')
         page.reload()
         page.wait_for_function("document.querySelector('.j-place img')?.complete && document.querySelector('.j-place img')?.naturalWidth>0 && document.fonts.check('400 16px Halo Sans')")
-        route(page,'#lesson/a1-01-01')
+        route(page,'#lesson/bipa1-01-01')
         page.reload()
-        page.locator('[data-lesson-id="a1-01-01"]').wait_for()
+        page.locator('[data-lesson-id="bipa1-01-01"]').wait_for()
         page.locator('[data-speak]').first.click()
         page.wait_for_function("document.querySelector('#audio-status').textContent.includes('Playing') || document.querySelector('#audio-status').textContent==='Finished.'")
         assert page.locator('.brand-mark').evaluate('el=>el.complete && el.naturalWidth===192')
@@ -138,7 +139,7 @@ try:
         shots=ROOT/'redesign-screenshots';shots.mkdir(exist_ok=True)
         for w,h in [(390,844),(1280,900)]:
             page.set_viewport_size({'width':w,'height':h})
-            for name,path in [('overview','#home'),('course','#course/A1'),('lesson','#lesson/a1-01-01'),('vocabulary','#cards'),('progress','#progress'),('exam','#exam/A1'),('more','#more'),('explore','#more/explore')]:
+            for name,path in [('overview','#home'),('course','#course/BIPA1'),('lesson','#lesson/bipa1-01-01'),('vocabulary','#cards'),('progress','#progress'),('exam','#exam/BIPA1'),('more','#more'),('explore','#more/explore')]:
                 route(page,path)
                 page.screenshot(path=str(shots/f'{w}-{name}.png'),full_page=False)
             route(page,'#home')

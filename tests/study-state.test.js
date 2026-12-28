@@ -11,10 +11,11 @@ test('Reader independently persists the latest lesson, step, mode and valid answ
  const draft={...enterLesson(defaultReader(),'a1-01-01'),step:'check',answers:{0:1,1:2,2:-1,bad:2},mode:'guided'};
  assert.ok(saveReader(storage,draft));
  const saved=loadReader(storage);
+ assert.equal(saved.lesson,'bipa1-01-01');
  assert.deepEqual(saved.answers,{0:1,1:2});
  assert.equal(saved.step,'check');
- assert.equal(enterLesson(saved,'a1-01-01'),saved);
- assert.deepEqual(enterLesson(saved,'a1-01-02'),{...defaultReader(),lesson:'a1-01-02'});
+ assert.equal(enterLesson(saved,'bipa1-01-01'),saved);
+ assert.deepEqual(enterLesson(saved,'bipa1-01-02'),{...defaultReader(),lesson:'bipa1-01-02'});
  assert.deepEqual(finishLesson(saved),defaultReader());
  assert.equal(validAnswer(saved,[{options:['a','b']},{options:['a']}],0),1);
  assert.equal(validAnswer(saved,[{options:['a','b']},{options:['a']}],1),null);

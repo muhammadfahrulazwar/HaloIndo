@@ -3,7 +3,7 @@ import {t,h,setUiLocale, getUiLocale, updateShell} from './ui.js?v=1.2.0';
 import {levels,lessons,lessonById,totalUnits,targetLessons,lessonsForUnit,vocabularyCards,
   articles,articleById,culturalQuiz,examFor,loadLocaleContent,useLocaleContent,localeContentURL,choiceAttributes} from './content.js?v=1.2.0';
 import {audioManifest,AudioPlayer,clipFor,voiceFor,unitClips,isUnitAudioReady,downloadClips,cachedClips} from './audio.js?v=1.2.0';
-import {STORAGE_KEY,loadProgress,updateProgress,isComplete,recordResult,calculateScore,setCard} from './progress.js?v=1.2.0';
+import {STORAGE_KEY,loadProgress,updateProgress,isComplete,recordResult,calculateScore,setCard,migrateLevelId,migrateLessonId} from './progress.js?v=1.2.0';
 import {renderMore,displayCultureResult} from './more.js?v=1.2.0';
 import {loadMore,saveMore,toggleArticle,scoreCulture} from './more-state.js?v=1.2.0';
 import {loadExams,saveExams,startExam,answerExam,finishExam,expireExams,updateSelfReview} from './exam-state.js?v=1.2.0';
@@ -399,7 +399,19 @@ function syncReader({focus=false}={}){
  if(focus){const panel=step==='check'&&task?task:document.getElementById('lesson-'+step);if(panel){panel.focus({preventScroll:true});panel.scrollIntoView({behavior:'instant',block:'start'});}}
 }
 function selectReaderStep(step){if(!STUDY_STEPS.includes(step))return;stopPlayback();reader={...reader,step};persistReader();syncReader({focus:true});}
-function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopPlayback();downloadAbort?.abort();let [view,id,unitNo]=location.hash.slice(1).split('/');if(view!=='lesson'||id!==activePracticeState.lessonId)shadowRecorder.dispose();main.dataset.view=view||'home';delete main.dataset.readerMode;
+function currentRoute(){
+ const hash=location.hash.slice(1);
+ const parts=hash.split('/');
+ const [view,id,detail]=parts;
+ if(view==='lesson'&&id)parts[1]=migrateLessonId(id)??id;
+ else if((view==='course'||view==='exam')&&id)parts[1]=migrateLevelId(id);
+ else if(view==='cards'&&id==='unit'&&detail)parts[2]=migrateLessonId(detail)??detail;
+ else if(view==='more'&&id==='offline'&&detail)parts[2]=migrateLevelId(detail);
+ const canonical=parts.join('/');
+ if(canonical!==hash)history.replaceState(history.state,'','#'+canonical);
+ return parts;
+}
+function render({scroll=false}={}){clearInterval(examTimer);examTimer=null;stopPlayback();downloadAbort?.abort();let [view,id,unitNo,...remaining]=currentRoute();if(view!=='lesson'||id!==activePracticeState.lessonId)shadowRecorder.dispose();main.dataset.view=view||'home';delete main.dataset.readerMode;
  const expiredId=view==='exam'&&unitNo==='take'&&examState.active[id]?.deadline<=Date.now()?examState.active[id].id:null;
  expireAttempts();
  if(expiredId){location.replace('#exam/'+id+'/result/'+expiredId);return;}
@@ -413,10 +425,10 @@ if(view==='lesson'){let l=lessonById(id);if(l){setNav('course');reader=enterLess
   const cardMode=id==='unit'?'unit':id==='srs'?'srs':id==='cumulative'?'cumulative':'saved';
   main.innerHTML=cards(cardMode,id==='unit'?lessonById(unitNo):null);
  }else if(view==='progress')main.innerHTML=progressPage();else if(view==='exam'){
-  main.innerHTML=renderExam(location.hash.slice(1).split('/').slice(1),examState);
+  main.innerHTML=renderExam([id,unitNo,...remaining],examState);
   view='home';if(main.querySelector('#level-exam')){tickExam(id);examTimer=setInterval(()=>tickExam(id),500);}else refreshExamDownloads();
 }else if(view==='more'){
-  const parts=location.hash.slice(1).split('/').slice(1);
+  const parts=[id,unitNo,...remaining];
   main.innerHTML=renderMore(parts,moreState,{levels:availableLevels(),audioSettings,});
   if(parts[0]==='offline'){refreshDownloadStatus();refreshOfflineStatus();}
 }else{view='home';main.innerHTML=home()}setNav(view);if(scroll)window.scrollTo(0,0);}

@@ -19,10 +19,11 @@ try:
         errors = []
         page.on('pageerror',lambda err: errors.append(str(err)))
         page.goto(base)
-        page.get_by_role('heading',name='Learn Indonesian. Discover Indonesia.').wait_for()
+        heading='Selamat datang!' if LEGACY==ROOT else 'Learn Indonesian. Discover Indonesia.'
+        page.get_by_role('heading',name=heading).wait_for()
         page.evaluate('navigator.serviceWorker.ready.then(()=>true)')
         page.wait_for_function('!!navigator.serviceWorker.controller')
-        save_lesson(page,'a1-01-01','Halo')
+        save_lesson(page,'bipa1-01-01' if LEGACY==ROOT else 'a1-01-01','Halo')
         page.locator('#audio-voice').select_option('omar')
         page.locator('#audio-rate').select_option('0.75')
         download_unit(page)
@@ -91,7 +92,7 @@ try:
         assert page.locator('#audio-rate').input_value()=='0.75'
         page.locator('#audio-voice').select_option('nina')
         page.locator('#audio-rate').select_option('1.25')
-        page.goto(base+'#lesson/a1-01-01')
+        page.goto(base+'#lesson/bipa1-01-01')
         assert page.locator('#audio-voice').input_value()=='nina'
         assert page.locator('#audio-rate').input_value()=='1.25'
         page.goto(base+'#more/language')
@@ -106,10 +107,12 @@ try:
         page.goto(base+'#more/offline')
         page.get_by_text('App content is available offline.',exact=True).wait_for()
         page.get_by_role('button',name='✓ Unit audio downloaded').wait_for()
-        page.locator('#offline-level').select_option('C2')
-        page.wait_for_url('**/#more/offline/C2/1')
+        page.locator('#offline-level').select_option('BIPA6')
+        page.wait_for_url('**/#more/offline/BIPA6/1')
+        page.goto(base+'#more/offline/C2/1')
+        page.wait_for_url('**/#more/offline/BIPA6/1')
         page.locator('#offline-unit').select_option('2')
-        page.wait_for_url('**/#more/offline/C2/2')
+        page.wait_for_url('**/#more/offline/BIPA6/2')
         page.locator('#download-status').get_by_text('clips saved',exact=False).wait_for()
         assert 'MB total' in page.locator('#download-status').inner_text()
         download_unit(page)

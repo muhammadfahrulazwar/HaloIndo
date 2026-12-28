@@ -58,15 +58,15 @@ try:
         old=ctx.new_page();old.goto(base+"#course/A2")
         old.get_by_text("0 of 10 available",exact=True).wait_for()
         current[0]=ROOT
-        page.goto(base+"#course/A2")
+        page.goto(base+"#course/BIPA2")
         page.reload()
         try:
-            page.get_by_text("10 of 10 available",exact=True).wait_for(timeout=10000)
+            page.get_by_text("11 of 11 available",exact=True).wait_for(timeout=10000)
         except Exception:
             print("Upgrade diagnostics:",page.url,page.locator("script[type=module]").get_attribute("src"),page.locator("main").inner_text()[:400],errors,flush=True)
             raise
-        assert page.locator(".unit.ready").count()==10
-        assert page.locator(".lesson-row").count()==40
+        assert page.locator(".unit.ready").count()==11
+        assert page.locator(".lesson-row").count()==44
         page.wait_for_function("""async version=>{
             const controller=navigator.serviceWorker.controller;
             if(controller?.state!=='activated')return false;
@@ -85,17 +85,20 @@ try:
         assert before==after
         # The updated course and preserved progress must work without network.
         assert page.evaluate("""async version=>{
-            const cache=await caches.open('haloindo-v'+version);
-            return (await (await cache.match('./index.html')).text()).includes('src/app.js?v='+version);
+            const index=new URL('index.html',navigator.serviceWorker.controller.scriptURL);
+            const response=await caches.match(index.href,{cacheName:'haloindo-v'+version});
+            return Boolean(response && (await response.text()).includes('src/app.js?v='+version));
         }""", VERSION)
         ctx.set_offline(True);page.reload()
-        page.get_by_text("10 of 10 available",exact=True).wait_for()
+        page.get_by_text("11 of 11 available",exact=True).wait_for()
         page.goto(base+"#lesson/a2-01-01")
+        page.wait_for_url("**/#lesson/bipa2-01-01")
         page.get_by_role("heading",name="A busy weekday").wait_for()
-        page.goto(base+"#lesson/a1-01-01")
+        page.goto(base+"#lesson/bipa1-01-01")
+        expect(page.locator(".lesson-heading")).to_contain_text("Completed")
         page.locator('[data-download-unit]').wait_for()
         page.wait_for_function("document.body.innerText.includes('Unit audio available offline.')")
         assert not errors,errors
-        print(f"PASS real v0.3.0 → v{VERSION} mobile upgrade with legacy tab open; A2 10/10 units, 40 lessons, progress, flashcards and {len(before)} downloaded A1 clips preserved offline")
+        print(f"PASS real v0.3.0 → v{VERSION} mobile upgrade with legacy tab open; BIPA2 11/11 units, 44 lessons, progress, flashcards and {len(before)} downloaded BIPA1 clips preserved offline")
         browser.close()
 finally:server.shutdown()

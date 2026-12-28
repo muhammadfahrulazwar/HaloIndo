@@ -49,9 +49,9 @@ try:
         page.goto(base + "#course/C2")
         directory = ROOT
         page.reload()
-        page.get_by_text("10 of 10 available", exact=True).wait_for()
-        assert page.locator(".unit.ready").count() == 10
-        assert page.locator(".lesson-row").count() == 40
+        page.get_by_text("11 of 11 available", exact=True).wait_for()
+        assert page.locator(".unit.ready").count() == 11
+        assert page.locator(".lesson-row").count() == 44
         page.wait_for_function("""async version => {
             const keys = await caches.keys();
             return keys.includes('haloindo-v' + version) && !keys.includes('haloindo-v0.7.0') &&
@@ -60,23 +60,24 @@ try:
         old_tab.get_by_text("0 of 10 available", exact=True).wait_for()
         assert page.evaluate("localStorage.getItem('katanusa.progress.v1')") == old_state
         assert cache_snapshot(page) == before
-        print(f"PASS v0.7.0 → v{VERSION}, C2 0/10 → 10/10 with old tab open and {len(before)} A1–C1 cached clips preserved")
+        print(f"PASS v0.7.0 → v{VERSION}, C2 0/10 → BIPA 6 11/11 with old tab open and {len(before)} cached clips preserved")
 
-        for unit in range(1, 11):
+        for unit in range(1, 12):
             for slot in range(1, 5):
-                route = f"c2-{unit:02}-{slot:02}"
+                route = f"bipa6-{unit:02}-{slot:02}"
                 page.goto(base + "#lesson/" + route)
                 page.locator(f'[data-lesson-id="{route}"]').wait_for()
                 page.get_by_role("heading", name="Speak or write", exact=True).wait_for()
                 assert page.locator(".utterance").count() == 4
-                assert page.locator(".word-row").count() == 5
+                assert page.locator(".word-row").count() == (6 if unit == 11 else 5)
                 assert page.locator(".question").count() == 4
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), route
-        print("PASS all 40 C2 routes at 360 px")
+        print("PASS all 44 BIPA6 routes at 360 px")
 
-        save_lesson(page, "c2-01-01", "Pangkal persoalan")
+        migrated_cards = [f"bipa{level}-01-01" for level in range(1, 6)]
+        save_lesson(page, "bipa6-01-01", "Pangkal persoalan")
         state = page.evaluate("JSON.parse(localStorage.getItem('katanusa.progress.v1'))")
-        assert state["completed"] == {route: 100 for route in (*legacy_cards, "c2-01-01")}
+        assert state["completed"] == {route: 100 for route in (*migrated_cards, "bipa6-01-01")}
         assert state["cards"] == {word: True for word in (*legacy_cards.values(), "Pangkal persoalan")}
         dialogue = page.locator(".utterance .audio-btn")
         play(page, dialogue.first, "Nina")
@@ -88,14 +89,14 @@ try:
         expected = page.evaluate("""async version => {
             const {unitClips} = await import('./src/audio.js?v=' + version);
             const {lessonsForUnit} = await import('./src/curriculum.js?v=' + version);
-            return unitClips(lessonsForUnit('C2', 0)).map(clip => '/' + clip.path);
+            return unitClips(lessonsForUnit('BIPA6', 0)).map(clip => '/' + clip.path);
         }""", VERSION)
         assert {path for path, _, _ in cache_snapshot(page)} == {path for path, _, _ in before}.union(expected)
 
         context.set_offline(True)
         page.reload()
         play(page, dialogue.nth(2), "Omar", 0.75)
-        page.goto(base + "#lesson/c1-01-01")
+        page.goto(base + "#lesson/bipa5-01-01")
         play(page, dialogue.first, "Omar", 0.75)
         page.goto(base + "#cards")
         page.get_by_role("heading", name="Your vocabulary").wait_for()
@@ -108,7 +109,7 @@ try:
         assert "Root of the problem" in page.locator(".card-face").inner_text()
         play(page, card_audio, "Omar", 0.75)
         assert not errors, errors
-        print(f"PASS C2 Nina/Omar playback, 75% speed, {len(expected)} unit clips, offline reload, saved vocabulary and retained C1 playback")
+        print(f"PASS BIPA6 Nina/Omar playback, 75% speed, {len(expected)} unit clips, offline reload, saved vocabulary and retained BIPA5 playback")
         browser.close()
 finally:
     server.shutdown()
