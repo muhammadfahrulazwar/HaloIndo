@@ -35,7 +35,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 <div align="center">
 
-| 6 levels | 64 units | 256 lessons | 10 explanation languages |
+| 7 levels | 74 units | 296 lessons | 10 explanation languages |
 | :---: | :---: | :---: | :---: |
 | BIPA 1–7 | Structured topics | Progressive practice | Indonesian as the target language |
 
@@ -71,9 +71,9 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 | BIPA 5 · Advanced 1 (Pra-Mahir) | Academic, professional and nuanced expression | 10 | 40 |
 | BIPA 6 · Advanced 2 (Mahir) | Interpretation, translation and extended argumentation | 10 | 40 |
 | BIPA 7 · Mastery (Paripurna) | Diplomacy, proposals, reports, journalism, literature & scholarship | 10 | 40 |
-| **Total** | | **64** | **256** |
+| **Total** | | **74** | **296** |
 
-HaloIndo structures its seven-level course around the BIPA 1–7 framework (SKL BIPA, Permendikbud No. 27/2017). Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
+HaloIndo structures its seven-level course around the Indonesian **BIPA 1–7** framework (**SKL BIPA, Permendikbud No. 27 Tahun 2017** and *Sahabatku Indonesia*), including per-level SKL competency profiles, tiered grammar progression, and per-unit **Wawasan Keindonesiaan** cultural notes across all 74 units. Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
 
 ## Languages
 
@@ -113,10 +113,10 @@ npm test
 python3 tests/static_smoke.py
 ```
 
-To enforce prerecorded audio coverage across all six levels:
+To enforce prerecorded audio coverage across all seven BIPA levels:
 
 ```bash
-REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 REQUIRE_C1_AUDIO=1 REQUIRE_C2_AUDIO=1 npm test
+REQUIRE_AUDIO=1 REQUIRE_A2_AUDIO=1 REQUIRE_B1_AUDIO=1 REQUIRE_B2_AUDIO=1 REQUIRE_C1_AUDIO=1 REQUIRE_C2_AUDIO=1 REQUIRE_BIPA7_AUDIO=1 npm test
 ```
 
 ## Architecture
