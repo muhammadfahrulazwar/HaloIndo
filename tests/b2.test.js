@@ -11,10 +11,10 @@ import {b2Catalog} from '../scripts/audio_catalog_b2.mjs';
 
 test('B2 adds 48 complete original lessons across twelve established units', () => {
   const b2 = levels.find(level => level.id === 'BIPA4');
-  assert.equal(b2.units.length, 12);
+  assert.equal(b2.units.length, 13);
   assert.equal(b2Lessons.length, 48);
   const earlier = lessons.filter(lesson => /^bipa[1-3]-/.test(lesson.id));
-  assert.equal(earlier.length, 128);
+  assert.equal(earlier.length, 140);
   const legacyDialogue = new Set(earlier.flatMap(lesson => lesson.dialogue.map(line => line[1])));
   for (const field of ['id', 'title', 'task']) {
     assert.equal(new Set(b2Lessons.map(lesson => lesson[field])).size, 48);

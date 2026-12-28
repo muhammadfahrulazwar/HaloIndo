@@ -1,3 +1,4 @@
+import {bipaSupplementLessons,bipaSupplementUnits} from './bipa-supplements.js?v=1.2.0';
 import {bipa7Lessons} from './bipa7.js?v=1.2.0';
 import {c2Lessons} from './c2.js?v=1.2.0';
 import {c1Lessons} from './c1.js?v=1.2.0';
@@ -8,12 +9,12 @@ import {a1More} from './a1-more.js?v=1.2.0';
 
 // HaloIndo BIPA 1–7 curriculum aligned with SKL BIPA (Permendikbud No. 27/2017).
 export const levels = [
-  { id: 'BIPA1', name: 'Basic 1 · Pemula', goal: 'Introduce yourself, use polite greetings, and navigate concrete everyday encounters.', units: ['Greetings and introductions', 'Numbers and prices', 'Family and people', 'Time and daily activities', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'BIPA 1 review'] },
-  { id: 'BIPA2', name: 'Basic 2 · Dasar', goal: 'Handle familiar routines, immediate needs, and simple narratives about personal experiences.', units: ['Daily life', 'Health and wellbeing', 'Transport', 'At the market', 'Making plans', 'Friends and invitations', 'Past experiences', 'School and work', 'Everyday services', 'BIPA 2 review'] },
-  { id: 'BIPA3', name: 'Intermediate 1 · Pra-Madya', goal: 'Communicate independently about experiences, opinions, travel, and Indonesian cultural traditions.', units: ['Stories and memories', 'Hobbies and interests', 'Travel problems', 'Workplace conversations', 'Study and learning', 'News and information', 'Culture and traditions', 'Giving advice', 'Digital life', 'Community', 'Agreeing and disagreeing', 'BIPA 3 review'] },
-  { id: 'BIPA4', name: 'Intermediate 2 · Madya', goal: 'Discuss complex social and workplace subjects and adapt Indonesian register to context.', units: ['Professional communication', 'Education and careers', 'Public services', 'Media literacy', 'Social issues', 'Environment', 'Business communication', 'Persuasion and negotiation', 'Formal writing', 'Presentations', 'Language and identity', 'BIPA 4 review'] },
-  { id: 'BIPA5', name: 'Advanced 1 · Pra-Mahir', goal: 'Express nuanced ideas fluently across academic, institutional, and formal Indonesian settings.', units: ['Academic reading', 'Argumentation', 'Professional reports', 'Research and evidence', 'Rhetoric and nuance', 'Formal correspondence', 'Literary analysis', 'Public discourse', 'Regional variation and register', 'BIPA 5 review'] },
-  { id: 'BIPA6', name: 'Advanced 2 · Mahir', goal: 'Interpret literary, specialist, and cultural texts with precision and stylistic control.', units: ['Advanced idiom', 'Literature and interpretation', 'Specialist texts', 'Critical discourse', 'Translation and register', 'Cultural nuance', 'Extended academic writing', 'Extended presentations', 'Synthesis and debate', 'BIPA 6 review'] },
+  { id: 'BIPA1', name: 'Basic 1 · Pemula', goal: 'Introduce yourself, use polite greetings, and navigate concrete everyday encounters.', units: ['Greetings and introductions', 'Numbers and prices', 'Family and people', 'Time and daily activities', 'Food and drinks', 'Places and directions', 'Shopping', 'Home and objects', 'Simple travel', 'BIPA 1 review', bipaSupplementUnits.BIPA1] },
+  { id: 'BIPA2', name: 'Basic 2 · Dasar', goal: 'Handle familiar routines, immediate needs, and simple narratives about personal experiences.', units: ['Daily life', 'Health and wellbeing', 'Transport', 'At the market', 'Making plans', 'Friends and invitations', 'Past experiences', 'School and work', 'Everyday services', 'BIPA 2 review', bipaSupplementUnits.BIPA2] },
+  { id: 'BIPA3', name: 'Intermediate 1 · Pra-Madya', goal: 'Communicate independently about experiences, opinions, travel, and Indonesian cultural traditions.', units: ['Stories and memories', 'Hobbies and interests', 'Travel problems', 'Workplace conversations', 'Study and learning', 'News and information', 'Culture and traditions', 'Giving advice', 'Digital life', 'Community', 'Agreeing and disagreeing', 'BIPA 3 review', bipaSupplementUnits.BIPA3] },
+  { id: 'BIPA4', name: 'Intermediate 2 · Madya', goal: 'Discuss complex social and workplace subjects and adapt Indonesian register to context.', units: ['Professional communication', 'Education and careers', 'Public services', 'Media literacy', 'Social issues', 'Environment', 'Business communication', 'Persuasion and negotiation', 'Formal writing', 'Presentations', 'Language and identity', 'BIPA 4 review', bipaSupplementUnits.BIPA4] },
+  { id: 'BIPA5', name: 'Advanced 1 · Pra-Mahir', goal: 'Express nuanced ideas fluently across academic, institutional, and formal Indonesian settings.', units: ['Academic reading', 'Argumentation', 'Professional reports', 'Research and evidence', 'Rhetoric and nuance', 'Formal correspondence', 'Literary analysis', 'Public discourse', 'Regional variation and register', 'BIPA 5 review', bipaSupplementUnits.BIPA5] },
+  { id: 'BIPA6', name: 'Advanced 2 · Mahir', goal: 'Interpret literary, specialist, and cultural texts with precision and stylistic control.', units: ['Advanced idiom', 'Literature and interpretation', 'Specialist texts', 'Critical discourse', 'Translation and register', 'Cultural nuance', 'Extended academic writing', 'Extended presentations', 'Synthesis and debate', 'BIPA 6 review', bipaSupplementUnits.BIPA6] },
   { id: 'BIPA7', name: 'Mastery · Paripurna', goal: 'Communicate with near-native precision in diplomacy, scholarship, journalism, and literary criticism.', units: ['High-level negotiation', 'Executive & academic presentations', 'Career & executive applications', 'Strategic proposals', 'Analytical & institutional reports', 'Current affairs & policy analysis', 'Indonesian novels & literary criticism', 'Indonesian music, lyrics & poetics', 'Editorials & opinion journalism', 'Scholarly writing & BIPA 7 synthesis'] },
 ];
 
@@ -26,14 +27,22 @@ const firstLessons = [
 
 const remapPrefix=(items,from,to)=>items.map(l=>({...l,id:l.id.replace(new RegExp(`^${from}-`),`${to}-`)}));
 
+const supFor=prefix=>bipaSupplementLessons.filter(l=>l.id.startsWith(prefix+'-'));
+
 export const lessons=[
   ...firstLessons,
   ...remapPrefix(a1More,'a1','bipa1'),
+  ...supFor('bipa1'),
   ...remapPrefix(a2Lessons,'a2','bipa2'),
+  ...supFor('bipa2'),
   ...remapPrefix(b1Lessons,'b1','bipa3'),
+  ...supFor('bipa3'),
   ...remapPrefix(b2Lessons,'b2','bipa4'),
+  ...supFor('bipa4'),
   ...remapPrefix(c1Lessons,'c1','bipa5'),
+  ...supFor('bipa5'),
   ...remapPrefix(c2Lessons,'c2','bipa6'),
+  ...supFor('bipa6'),
   ...bipa7Lessons,
 ];
 export const lessonsForUnit=(level,index,items=lessons)=>items.filter(l=>l.id.startsWith(`${level.toLowerCase()}-${String(index+1).padStart(2,'0')}-`));

@@ -20,7 +20,7 @@ test('SKL BIPA level profiles cover all 7 levels with 4 skills, tiered grammar, 
   assert.equal(Object.keys(bipaLevelProfiles).length, 7);
 });
 
-test('SKL BIPA grammar and Wawasan Keindonesiaan guides cover all 74 units uniquely', () => {
+test('SKL BIPA grammar and Wawasan Keindonesiaan guides cover all 80 units uniquely', () => {
   let totalUnits = 0;
   const grammarTitles = new Set();
   const wawasanTitles = new Set();
@@ -42,8 +42,8 @@ test('SKL BIPA grammar and Wawasan Keindonesiaan guides cover all 74 units uniqu
     });
   }
 
-  assert.equal(totalUnits, 74);
-  assert.equal(Object.keys(bipaUnitGuides).length, 74);
+  assert.equal(totalUnits, 80);
+  assert.equal(Object.keys(bipaUnitGuides).length, 80);
 });
 
 test('service worker precaches src/bipa-skl.js for offline use', () => {

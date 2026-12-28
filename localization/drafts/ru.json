@@ -55308,6 +55308,4043 @@
       "source": "Semestinya expresses normative institutional obligation.",
       "action": "translate",
       "text": "Семестинья выражает нормативное институциональное обязательство."
+    },
+    "level.BIPA1.unit.11": {
+      "source": "Pronunciation, address terms & etiquette",
+      "text": "Произношение, формы обращения и этикет",
+      "action": "translate"
+    },
+    "level.BIPA2.unit.11": {
+      "source": "Tropical seasons, weather & regional cuisine",
+      "text": "Тропические сезоны, погода и региональная кухня",
+      "action": "translate"
+    },
+    "level.BIPA3.unit.13": {
+      "source": "Archipelago tourism, festivals & passive voice",
+      "text": "Туризм по архипелагу, фестивали и страдательный залог",
+      "action": "translate"
+    },
+    "level.BIPA4.unit.13": {
+      "source": "Indonesian arts, heritage & public services",
+      "text": "Искусство Индонезии, наследие и государственные услуги",
+      "action": "translate"
+    },
+    "level.BIPA5.unit.11": {
+      "source": "Indonesian history, diversity & civic discourse",
+      "text": "История Индонезии, многообразие и гражданский дискурс",
+      "action": "translate"
+    },
+    "level.BIPA6.unit.11": {
+      "source": "Proverbs, classic literature & cultural diplomacy",
+      "text": "Пословицы, классическая литература и культурная дипломатия",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.title": {
+      "source": "Indonesian sounds: e pepet, e taling & ng/ny",
+      "text": "Звуки индонезийского языка: e pepet, e taling и ng/ny",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.subtitle": {
+      "source": "Hear and pronounce key Indonesian vowel and consonant contrasts clearly.",
+      "text": "Научитесь чётко слышать и произносить ключевые контрасты гласных и согласных индонезийского языка.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.dialogue.0": {
+      "source": "Good morning, Ma’am. How do you pronounce the words sepeda and sate?",
+      "text": "Доброе утро, Ibu. Как произносятся слова sepeda и sate?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.dialogue.1": {
+      "source": "The letter e in sepeda is pronounced softly (schwa), while in sate it is pronounced clearly like é.",
+      "text": "Буква e в слове sepeda произносится мягко (шва), а в слове sate — чётко, как é.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.dialogue.2": {
+      "source": "Then how do ng and ny sound in the words bunga and nyanyi?",
+      "text": "А как звучат ng и ny в словах bunga и nyanyi?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.dialogue.3": {
+      "source": "Both are pronounced as a single smooth sound, not separated one by one.",
+      "text": "Оба сочетания произносятся как единый плавный звук, не разделяясь по отдельности.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.notes.0.title": {
+      "source": "Two pronunciations of the letter e",
+      "text": "Два варианта произношения буквы e",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.notes.0.body": {
+      "source": "Indonesian uses e pepet (schwa, as in sepeda and kelas) and e taling (clear é, as in sate and meja). Listening to native models helps you distinguish minimal pairs such as tahu vs tau or teras.",
+      "text": "В индонезийском языке есть e pepet (звук шва, как в sepeda и kelas) и e taling (чёткий звук é, как в sate и meja). Прослушивание носителей помогает различать минимальные пары, такие как tahu и tau или teras.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.notes.1.title": {
+      "source": "Digraphs ng, ny, and c",
+      "text": "Диграфы ng, ny и буква c",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.notes.1.body": {
+      "source": "The pairs ng (bunga, siang) and ny (nyanyi, banyak) represent single nasal consonants, and c (cuaca, baca) is always pronounced like English ch in chair.",
+      "text": "Сочетания ng (bunga, siang) и ny (nyanyi, banyak) передают единые носовые согласные, а буква c (cuaca, baca) всегда произносится как мягкое «ч» (как английское ch в слове chair).",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.0": {
+      "source": "Pronunciation",
+      "text": "Произношение",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.1": {
+      "source": "Bicycle",
+      "text": "Велосипед",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.2": {
+      "source": "Flower",
+      "text": "Цветок",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.3": {
+      "source": "To sing",
+      "text": "Петь",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.4": {
+      "source": "Clear",
+      "text": "Чёткий / ясный",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.words.5": {
+      "source": "Soft / gentle",
+      "text": "Мягкий / нежный",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.0.question": {
+      "source": "How is the first e in sepeda pronounced?",
+      "text": "Как произносится первая буква e в слове sepeda?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.0.option.0": {
+      "source": "As a soft schwa (e pepet).",
+      "text": "Как мягкий звук шва (e pepet).",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.0.option.1": {
+      "source": "As a long English ee.",
+      "text": "Как долгий английский звук ee.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.0.option.2": {
+      "source": "It is silent.",
+      "text": "Она не произносится.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.1.question": {
+      "source": "How should ng in bunga be pronounced?",
+      "text": "Как следует произносить ng в слове bunga?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.1.option.0": {
+      "source": "As two separate stops n then g.",
+      "text": "Как два отдельных звука: n, затем g.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.1.option.1": {
+      "source": "As a single smooth nasal sound.",
+      "text": "Как единый плавный носовой звук.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.1.option.2": {
+      "source": "Like English j.",
+      "text": "Как английский звук j.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.2.question": {
+      "source": "Which word contains the clear e taling sound?",
+      "text": "В каком слове есть чёткий звук e taling?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.2.option.0": {
+      "source": "Kelas",
+      "text": "Kelas",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-01.quiz.2.option.1": {
+      "source": "Enam",
+      "text": "Enam",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-01.quiz.2.option.2": {
+      "source": "Sate",
+      "text": "Sate",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-01.quiz.3.question": {
+      "source": "What does lafal mean?",
+      "text": "Что означает слово lafal?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.3.option.0": {
+      "source": "Pronunciation",
+      "text": "Произношение",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.3.option.1": {
+      "source": "Address term",
+      "text": "Форма обращения",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.quiz.3.option.2": {
+      "source": "Polite farewell",
+      "text": "Вежливое прощание",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-01.task": {
+      "source": "Practice reading aloud five pairs of Indonesian words contrasting e pepet (sepeda, kelas, enam) and e taling (sate, meja, sore), plus ng/ny words (bunga, nyanyi, siang).",
+      "text": "Потренируйтесь читать вслух пять пар индонезийских слов, противопоставляя e pepet (sepeda, kelas, enam) и e taling (sate, meja, sore), а также слова с ng/ny (bunga, nyanyi, siang).",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.title": {
+      "source": "Polite address terms: Bapak, Ibu, Kak, Mas, Mbak",
+      "text": "Вежливые обращения: Bapak, Ibu, Kak, Mas, Mbak",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.subtitle": {
+      "source": "Choose the right Indonesian form of address for age, setting, and region.",
+      "text": "Выбирайте правильную индонезийскую форму обращения в зависимости от возраста, обстановки и региона.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.dialogue.0": {
+      "source": "Excuse me, Sir. Is the BIPA classroom on the second floor?",
+      "text": "Извините, Bapak. Аудитория BIPA находится на втором этаже?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.dialogue.1": {
+      "source": "That’s right, Miss. Just go straight, then turn right near the library.",
+      "text": "Да, верно, девушка. Идите прямо, затем поверните направо возле библиотеки.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.dialogue.2": {
+      "source": "Thank you very much, Sir. May I address the library staff as Kak?",
+      "text": "Большое спасибо, Bapak. Можно ли обращаться к сотрудникам библиотеки на Kak?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.dialogue.3": {
+      "source": "Certainly if they are around your age or slightly older, and use Bapak or Ibu for someone more senior.",
+      "text": "Конечно, если они вашего возраста или немного старше, а к более старшим обращайтесь Bapak или Ibu.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.notes.0.title": {
+      "source": "Kinship-based address terms (sapaan)",
+      "text": "Формы обращения на основе родственных терминов (sapaan)",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.notes.0.body": {
+      "source": "In Indonesian, calling an older person kamu can sound abrupt. Using Bapak/Pak (Sir) and Ibu/Bu (Ma’am) shows respect in both formal and everyday situations.",
+      "text": "В индонезийском языке обращение kamu к старшему человеку может прозвучать резко. Использование Bapak/Pak (господин) и Ibu/Bu (госпожа) выражает уважение как в официальной, так и в повседневной обстановке.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.notes.1.title": {
+      "source": "Youth and regional terms",
+      "text": "Молодёжные и региональные обращения",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.notes.1.body": {
+      "source": "Kak/Kakak is widely used across Indonesia for peers and slightly older staff, while Mas (older brother) and Mbak (older sister) are common in Java.",
+      "text": "Kak/Kakak широко используется по всей Индонезии по отношению к ровесникам и немного старшим сотрудникам, тогда как Mas (старший брат) и Mbak (старшая сестра) распространены на Яве.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.0": {
+      "source": "Form of address",
+      "text": "Форма обращения",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.1": {
+      "source": "Sir / Mr. / father",
+      "text": "Господин / отец",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.2": {
+      "source": "Ma’am / Mrs. / mother",
+      "text": "Госпожа / мать",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.3": {
+      "source": "Older sibling / polite peer address",
+      "text": "Старший брат/сестра; вежливое обращение к ровеснику",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.4": {
+      "source": "Of the same age",
+      "text": "Одного возраста / ровесник",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.words.5": {
+      "source": "Second floor",
+      "text": "Второй этаж",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.0.question": {
+      "source": "Which address term is safest for a senior teacher or official?",
+      "text": "Какое обращение наиболее уместно для старшего преподавателя или чиновника?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.0.option.0": {
+      "source": "Kamu",
+      "text": "Kamu",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-02.quiz.0.option.1": {
+      "source": "Bapak or Ibu",
+      "text": "Bapak или Ibu",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.0.option.2": {
+      "source": "Dik",
+      "text": "Dik",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-02.quiz.1.question": {
+      "source": "When is Kak appropriate?",
+      "text": "Когда уместно обращение Kak?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.1.option.0": {
+      "source": "Only for government ministers.",
+      "text": "Только для министров правительства.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.1.option.1": {
+      "source": "Only when writing a legal contract.",
+      "text": "Только при составлении юридического договора.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.1.option.2": {
+      "source": "For a peer or slightly older staff member across Indonesia.",
+      "text": "К ровеснику или немного старшему сотруднику по всей Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.2.question": {
+      "source": "Where is the BIPA classroom in the dialogue?",
+      "text": "Где в диалоге находится аудитория BIPA?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.2.option.0": {
+      "source": "On the second floor near the library.",
+      "text": "На втором этаже возле библиотеки.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.2.option.1": {
+      "source": "On the ground floor by the gate.",
+      "text": "На первом этаже у ворот.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.2.option.2": {
+      "source": "Outside the campus.",
+      "text": "За пределами кампуса.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.3.question": {
+      "source": "What does sapaan mean?",
+      "text": "Что означает слово sapaan?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.3.option.0": {
+      "source": "Classroom schedule",
+      "text": "Расписание занятий",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.3.option.1": {
+      "source": "Form of address",
+      "text": "Форма обращения",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.quiz.3.option.2": {
+      "source": "Library card",
+      "text": "Читательский билет",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-02.task": {
+      "source": "Write four short Indonesian greetings addressing: a senior professor, a café barista around your age, a market vendor in Yogyakarta, and a new classmate.",
+      "text": "Напишите четыре коротких приветствия на индонезийском языке: старшему профессору, бариста в кафе вашего возраста, продавцу на рынке в Джокьякарте и новому однокурснику.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.title": {
+      "source": "Negation made clear: bukan, tidak & belum",
+      "text": "Отрицание без ошибок: bukan, tidak и belum",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.subtitle": {
+      "source": "Negate nouns, verbs, adjectives, and unfinished actions accurately.",
+      "text": "Правильно отрицайте существительные, глаголы, прилагательные и незавершённые действия.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.dialogue.0": {
+      "source": "Excuse me, have you eaten lunch today?",
+      "text": "Извините, вы уже обедали сегодня?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.dialogue.1": {
+      "source": "Not yet, I am still waiting for a friend at the canteen.",
+      "text": "Ещё нет, я всё ещё жду друга в столовой.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.dialogue.2": {
+      "source": "Is that dish on the table fried rice?",
+      "text": "Это блюдо на столе — жареный рис?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.dialogue.3": {
+      "source": "No, that is yellow rice, and it is not spicy.",
+      "text": "Нет, это жёлтый рис, и он не острый.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.notes.0.title": {
+      "source": "Bukan vs. tidak",
+      "text": "Bukan и tidak",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.notes.0.body": {
+      "source": "Use bukan to negate nouns and pronouns (Bukan nasi goreng, bukan saya). Use tidak to negate verbs and adjectives (tidak pedas, tidak pergi).",
+      "text": "Используйте bukan для отрицания существительных и местоимений (Bukan nasi goreng, bukan saya). Используйте tidak для отрицания глаголов и прилагательных (tidak pedas, tidak pergi).",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.notes.1.title": {
+      "source": "Belum for “not yet”",
+      "text": "Belum в значении «ещё нет»",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.notes.1.body": {
+      "source": "When someone asks Sudah makan?, answer Belum (not yet) rather than Tidak, because belum leaves open that the action will happen later.",
+      "text": "Когда кто-то спрашивает Sudah makan?, отвечайте Belum («ещё нет»), а не Tidak, потому что belum оставляет возможность, что действие произойдёт позже.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.0": {
+      "source": "Not (for nouns)",
+      "text": "Не (для существительных)",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.1": {
+      "source": "Not (for verbs and adjectives)",
+      "text": "Не (для глаголов и прилагательных)",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.2": {
+      "source": "Not yet",
+      "text": "Ещё нет",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.3": {
+      "source": "Already",
+      "text": "Уже",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.4": {
+      "source": "Turmeric yellow rice",
+      "text": "Жёлтый рис с куркумой",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.words.5": {
+      "source": "Spicy",
+      "text": "Острый",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.quiz.0.question": {
+      "source": "Which negation correctly completes: Itu ___ buku saya?",
+      "text": "Какое отрицание правильно дополняет предложение: Itu ___ buku saya?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.quiz.0.option.0": {
+      "source": "Tidak",
+      "text": "Tidak",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.0.option.1": {
+      "source": "Belum",
+      "text": "Belum",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.0.option.2": {
+      "source": "Bukan",
+      "text": "Bukan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.1.question": {
+      "source": "How do you politely answer “Sudah makan?” if you have not eaten yet?",
+      "text": "Как вежливо ответить на вопрос «Sudah makan?», если вы ещё не ели?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.quiz.1.option.0": {
+      "source": "Belum.",
+      "text": "Belum.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.1.option.1": {
+      "source": "Bukan.",
+      "text": "Bukan.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.1.option.2": {
+      "source": "Jangan.",
+      "text": "Jangan.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.2.question": {
+      "source": "Which negation fits an adjective like pedas?",
+      "text": "Какое отрицание подходит к прилагательному вроде pedas?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.quiz.2.option.0": {
+      "source": "Bukan pedas",
+      "text": "Bukan pedas",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.2.option.1": {
+      "source": "Tidak pedas",
+      "text": "Tidak pedas",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.2.option.2": {
+      "source": "Belum pedas",
+      "text": "Belum pedas",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.3.question": {
+      "source": "What dish is on the table in the dialogue?",
+      "text": "Какое блюдо стоит на столе в диалоге?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-03.quiz.3.option.0": {
+      "source": "Nasi goreng",
+      "text": "Nasi goreng",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.3.option.1": {
+      "source": "Sate ayam",
+      "text": "Sate ayam",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.quiz.3.option.2": {
+      "source": "Nasi kuning",
+      "text": "Nasi kuning",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-03.task": {
+      "source": "Write six simple Indonesian sentences: two with bukan (nouns), two with tidak (verbs/adjectives), and two with belum (unfinished daily routines).",
+      "text": "Напишите шесть простых предложений на индонезийском языке: два с bukan (существительные), два с tidak (глаголы/прилагательные) и два с belum (незавершённые повседневные дела).",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.title": {
+      "source": "Polite leave-taking, right hand & everyday etiquette",
+      "text": "Вежливое прощание, правило правой руки и повседневный этикет",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.subtitle": {
+      "source": "Use permisi, pamit, and culturally appropriate gestures in Indonesian visits.",
+      "text": "Используйте permisi, pamit и уместные культурные жесты во время визитов в Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.dialogue.0": {
+      "source": "Mrs. Sari, it is getting late afternoon. I will take my leave to go home now.",
+      "text": "Ibu Sari, уже ближе к вечеру. Я пойду домой, позвольте попрощаться.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.dialogue.1": {
+      "source": "Alright, thank you for stopping by. Be careful on the road.",
+      "text": "Хорошо, спасибо, что зашли. Будьте осторожны в дороге.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.dialogue.2": {
+      "source": "Excuse me, this is a small gift for your family.",
+      "text": "Извините, это небольшой подарок для вашей семьи.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.dialogue.3": {
+      "source": "Oh, thank you very much! Let me walk you to the front gate.",
+      "text": "О, большое спасибо! Позвольте проводить вас до входных ворот.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.notes.0.title": {
+      "source": "Taking leave with pamit",
+      "text": "Прощание со словом pamit",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.notes.0.body": {
+      "source": "Leaving quietly without saying goodbye can feel impolite in Indonesia. Saying Saya pamit dulu signals warmth and respect toward your host.",
+      "text": "Уйти молча, не попрощавшись, в Индонезии может показаться невежливым. Фраза Saya pamit dulu выражает теплоту и уважение к хозяину дома.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.notes.1.title": {
+      "source": "Right-hand etiquette and oleh-oleh",
+      "text": "Этикет правой руки и oleh-oleh",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.notes.1.body": {
+      "source": "Always give and receive items—such as gifts (oleh-oleh) or money—with your right hand (or both hands). Bringing a small snack from a trip is a cherished custom.",
+      "text": "Всегда передавайте и принимайте вещи — например, подарки (oleh-oleh) или деньги — правой рукой (или обеими руками). Привозить небольшое угощение из поездки — любимая традиция.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.0": {
+      "source": "To take one’s leave / say goodbye",
+      "text": "Попрощаться / откланяться",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.1": {
+      "source": "To stop by / drop in",
+      "text": "Зайти ненадолго / заглянуть в гости",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.2": {
+      "source": "Be careful on the road / safe travels",
+      "text": "Будьте осторожны в дороге / счастливого пути",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.3": {
+      "source": "Souvenir / gift brought from a trip",
+      "text": "Сувенир / гостинец из поездки",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.4": {
+      "source": "Right hand",
+      "text": "Правая рука",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.words.5": {
+      "source": "Front gate",
+      "text": "Входные ворота",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.0.question": {
+      "source": "What does “Saya pamit pulang dulu” express?",
+      "text": "Что выражает фраза «Saya pamit pulang dulu»?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.0.option.0": {
+      "source": "A polite announcement that you are heading home.",
+      "text": "Вежливое сообщение о том, что вы собираетесь домой.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.0.option.1": {
+      "source": "A request to stay overnight.",
+      "text": "Просьбу остаться на ночь.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.0.option.2": {
+      "source": "An apology for arriving late.",
+      "text": "Извинение за опоздание.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.1.question": {
+      "source": "How should you hand over oleh-oleh in Indonesia?",
+      "text": "Как следует передавать oleh-oleh в Индонезии?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.1.option.0": {
+      "source": "With your left hand only.",
+      "text": "Только левой рукой.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.1.option.1": {
+      "source": "With your right hand or both hands.",
+      "text": "Правой рукой или обеими руками.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.1.option.2": {
+      "source": "By placing it on the floor without speaking.",
+      "text": "Молча положив на пол.",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.2.question": {
+      "source": "What is a natural host reply when a guest leaves?",
+      "text": "Какой ответ хозяина естественен, когда гость уходит?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.2.option.0": {
+      "source": "Selamat pagi.",
+      "text": "Selamat pagi.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-04.quiz.2.option.1": {
+      "source": "Bukan saya.",
+      "text": "Bukan saya.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-04.quiz.2.option.2": {
+      "source": "Hati-hati di jalan, ya.",
+      "text": "Hati-hati di jalan, ya.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa1-11-04.quiz.3.question": {
+      "source": "What does mampir mean?",
+      "text": "Что означает слово mampir?",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.3.option.0": {
+      "source": "To stop by",
+      "text": "Зайти / заглянуть ненадолго",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.3.option.1": {
+      "source": "To cook",
+      "text": "Готовить еду",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.quiz.3.option.2": {
+      "source": "To borrow",
+      "text": "Одолжить",
+      "action": "translate"
+    },
+    "lesson.bipa1-11-04.task": {
+      "source": "Role-play a four-line Indonesian leave-taking dialogue with a host family, using pamit, mampir, oleh-oleh, and hati-hati di jalan.",
+      "text": "Разыграйте по ролям диалог прощания из четырёх реплик с принимающей семьёй на индонезийском языке, используя pamit, mampir, oleh-oleh и hati-hati di jalan.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.title": {
+      "source": "Indonesia’s two tropical seasons: hujan & kemarau",
+      "text": "Два тропических сезона Индонезии: hujan и kemarau",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.subtitle": {
+      "source": "Describe Indonesia’s rainy and dry seasons and plan daily activities around them.",
+      "text": "Описывайте сезон дождей и сухой сезон в Индонезии и планируйте повседневные дела с их учётом.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.dialogue.0": {
+      "source": "In January in Bandung, it usually rains often in the late afternoon.",
+      "text": "В январе в Бандунге обычно часто идёт дождь ближе к вечеру.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.dialogue.1": {
+      "source": "Right, it is currently the rainy season, so I always carry a folding umbrella in my bag.",
+      "text": "Верно, сейчас сезон дождей, поэтому я всегда ношу в сумке складной зонт.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.dialogue.2": {
+      "source": "Around which month does the dry season start here?",
+      "text": "Примерно в каком месяце здесь начинается сухой сезон?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.dialogue.3": {
+      "source": "Usually around May to September, the air is brighter and great for traveling around.",
+      "text": "Обычно примерно с мая по сентябрь, воздух яснее и очень удобно путешествовать.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.notes.0.title": {
+      "source": "Two tropical seasons",
+      "text": "Два тропических сезона",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.notes.0.body": {
+      "source": "Instead of four seasons, Indonesia has musim hujan (rainy season, roughly October–April) and musim kemarau (dry season, roughly May–September).",
+      "text": "Вместо четырёх сезонов в Индонезии есть musim hujan (сезон дождей, примерно с октября по апрель) и musim kemarau (сухой сезон, примерно с мая по сентябрь).",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.notes.1.title": {
+      "source": "Expressing weather naturally",
+      "text": "Естественное описание погоды",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.notes.1.body": {
+      "source": "Indonesian often pairs turun hujan (rain falls) or cuaca cerah/mendung (sunny/overcast weather) without a dummy subject like English “it”.",
+      "text": "В индонезийском языке часто используются выражения turun hujan («идёт дождь») или cuaca cerah/mendung (ясная/пасмурная погода) без формального подлежащего вроде английского «it».",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.0": {
+      "source": "Rainy season",
+      "text": "Сезон дождей",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.1": {
+      "source": "Dry season",
+      "text": "Сухой сезон",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.2": {
+      "source": "Folding umbrella",
+      "text": "Складной зонт",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.3": {
+      "source": "Overcast / cloudy",
+      "text": "Пасмурный / облачный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.4": {
+      "source": "Bright / sunny",
+      "text": "Ясный / солнечный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.words.5": {
+      "source": "Humid",
+      "text": "Влажный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.0.question": {
+      "source": "Which two seasons does Indonesia experience?",
+      "text": "Какие два сезона бывают в Индонезии?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.0.option.0": {
+      "source": "Musim hujan and musim kemarau.",
+      "text": "Musim hujan и musim kemarau.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.0.option.1": {
+      "source": "Musim dingin and musim semi.",
+      "text": "Musim dingin и musim semi.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.0.option.2": {
+      "source": "Only dry weather all year.",
+      "text": "Только сухая погода круглый год.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.1.question": {
+      "source": "Why does Speaker B keep a folding umbrella in their bag?",
+      "text": "Почему собеседник B носит в сумке складной зонт?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.1.option.0": {
+      "source": "Because it is snowing in Bandung.",
+      "text": "Потому что в Бандунге идёт снег.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.1.option.1": {
+      "source": "Because it is the rainy season and afternoon rain is frequent.",
+      "text": "Потому что сейчас сезон дождей и по вечерам часто идут дожди.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.1.option.2": {
+      "source": "Because umbrellas are required inside libraries.",
+      "text": "Потому что зонты обязательны внутри библиотек.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.2.question": {
+      "source": "When does the dry season typically occur in the dialogue?",
+      "text": "Когда согласно диалогу обычно наступает сухой сезон?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.2.option.0": {
+      "source": "Only in December.",
+      "text": "Только в декабре.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.2.option.1": {
+      "source": "Every February.",
+      "text": "Каждый февраль.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.2.option.2": {
+      "source": "Around May to September.",
+      "text": "Примерно с мая по сентябрь.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.3.question": {
+      "source": "What does mendung mean?",
+      "text": "Что означает слово mendung?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.3.option.0": {
+      "source": "Overcast / cloudy",
+      "text": "Пасмурный / облачный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.3.option.1": {
+      "source": "Very cold",
+      "text": "Очень холодный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.quiz.3.option.2": {
+      "source": "Dry wind",
+      "text": "Сухой ветер",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-01.task": {
+      "source": "Write a short 6-sentence Indonesian paragraph comparing musim hujan and musim kemarau in a city in Indonesia, mentioning what you wear and carry in each season.",
+      "text": "Напишите короткий абзац из 6 предложений на индонезийском языке, сравнивая musim hujan и musim kemarau в одном из городов Индонезии; укажите, что вы носите и берёте с собой в каждый сезон.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.title": {
+      "source": "Dressing for tropical heat and sudden downpours",
+      "text": "Одежда для тропической жары и внезапных ливней",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.subtitle": {
+      "source": "Talk about breathable clothing, humidity, and practical weather advice.",
+      "text": "Говорите о дышащей одежде, влажности и давайте практичные советы о погоде.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.dialogue.0": {
+      "source": "Today the weather in Jakarta is hot and quite humid, isn’t it?",
+      "text": "Сегодня в Джакарте жарко и довольно влажно, правда?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.dialogue.1": {
+      "source": "Yes, it is better to wear thin cotton clothes so you do not feel stifled on the train.",
+      "text": "Да, лучше надевать тонкую хлопковую одежду, чтобы не было душно в поезде.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.dialogue.2": {
+      "source": "The clouds in the west are getting dark; it looks like it will rain heavily soon.",
+      "text": "Тучи на западе темнеют; похоже, скоро пойдёт сильный дождь.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.dialogue.3": {
+      "source": "Luckily I am wearing a waterproof jacket and sandals that dry quickly.",
+      "text": "К счастью, на мне водонепроницаемая куртка и сандалии, которые быстро сохнут.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.notes.0.title": {
+      "source": "Gerah vs. panas",
+      "text": "Gerah и panas",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.notes.0.body": {
+      "source": "Panas describes hot temperature or food, while gerah describes the uncomfortable, sticky feeling of tropical heat and humidity.",
+      "text": "Panas описывает высокую температуру воздуха или горячую еду, а gerah — неприятное, липкое ощущение тропической жары и влажности.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.notes.1.title": {
+      "source": "Advice with sebaiknya",
+      "text": "Совет со словом sebaiknya",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.notes.1.body": {
+      "source": "Sebaiknya (it is best / you had better) gives gentle, practical suggestions without sounding bossy.",
+      "text": "Sebaiknya («лучше всего / стоит») позволяет дать мягкий, практичный совет, не звуча приказным тоном.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.0": {
+      "source": "Stifled / uncomfortably warm and humid",
+      "text": "Душно / жарко и влажно",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.1": {
+      "source": "Cotton shirt / clothes",
+      "text": "Хлопковая рубашка / одежда",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.2": {
+      "source": "Heavy rain / downpour",
+      "text": "Сильный дождь / ливень",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.3": {
+      "source": "Waterproof jacket",
+      "text": "Водонепроницаемая куртка",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.4": {
+      "source": "Quick-drying",
+      "text": "Быстросохнущий",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.words.5": {
+      "source": "Preferably / it is better to",
+      "text": "Лучше всего / желательно",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.0.question": {
+      "source": "What does gerah specifically describe?",
+      "text": "Что именно описывает слово gerah?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.0.option.0": {
+      "source": "Feeling freezing cold in the mountains.",
+      "text": "Ощущение сильного холода в горах.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.0.option.1": {
+      "source": "Feeling uncomfortably hot and sticky in humid weather.",
+      "text": "Неприятное ощущение жары и липкой влажности.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.0.option.2": {
+      "source": "Feeling hungry before dinner.",
+      "text": "Чувство голода перед ужином.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.1.question": {
+      "source": "Why does Speaker B recommend thin cotton clothing?",
+      "text": "Почему собеседник B рекомендует тонкую хлопковую одежду?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.1.option.0": {
+      "source": "Because cotton is waterproof.",
+      "text": "Потому что хлопок водонепроницаем.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.1.option.1": {
+      "source": "Because trains are very cold.",
+      "text": "Потому что в поездах очень холодно.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.1.option.2": {
+      "source": "So you do not feel stifled on the train.",
+      "text": "Чтобы не было душно в поезде.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.2.question": {
+      "source": "What sign tells Speaker A that heavy rain is coming?",
+      "text": "Какой признак подсказывает собеседнику A, что приближается сильный дождь?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.2.option.0": {
+      "source": "Dark clouds in the west.",
+      "text": "Тёмные тучи на западе.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.2.option.1": {
+      "source": "Strong snow in the north.",
+      "text": "Сильный снег на севере.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.2.option.2": {
+      "source": "A dry breeze at noon.",
+      "text": "Сухой ветерок в полдень.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.3.question": {
+      "source": "Which word politely introduces practical advice?",
+      "text": "Какое слово вежливо вводит практичный совет?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-02.quiz.3.option.0": {
+      "source": "Bukan",
+      "text": "Bukan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-02.quiz.3.option.1": {
+      "source": "Sebaiknya",
+      "text": "Sebaiknya",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-02.quiz.3.option.2": {
+      "source": "Belum",
+      "text": "Belum",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-02.task": {
+      "source": "Write five Indonesian weather tips using sebaiknya for a newcomer visiting Jakarta or Bali during the transition between dry and rainy seasons.",
+      "text": "Напишите пять советов о погоде на индонезийском языке со словом sebaiknya для человека, впервые приехавшего в Джакарту или на Бали в переходный период между сухим сезоном и сезоном дождей.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.title": {
+      "source": "Tasting regional dishes of Nusantara",
+      "text": "Дегустация региональных блюд Нусантары",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.subtitle": {
+      "source": "Order iconic Indonesian regional foods and describe flavors and ingredients.",
+      "text": "Заказывайте знаменитые региональные блюда Индонезии и описывайте их вкусы и ингредиенты.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.dialogue.0": {
+      "source": "I would like to try regional specialties at this restaurant. What is the most famous dish?",
+      "text": "Я хотел бы попробовать региональные фирменные блюда в этом ресторане. Какое блюдо самое известное?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.dialogue.1": {
+      "source": "If you like savory and richly spiced flavors, try rendang from West Sumatra or soto Betawi.",
+      "text": "Если вы любите насыщенный, пряный вкус, попробуйте rendang из Западной Суматры или soto Betawi.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.dialogue.2": {
+      "source": "What about gudeg from Yogyakarta? Does it taste spicy?",
+      "text": "А как насчёт gudeg из Джокьякарты? Он острый на вкус?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.dialogue.3": {
+      "source": "No, gudeg is made from young jackfruit and tastes sweet, usually served with chili sauce on the side.",
+      "text": "Нет, gudeg готовится из молодого джекфрута и имеет сладкий вкус; обычно его подают с соусом чили отдельно.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.notes.0.title": {
+      "source": "Regional flavor profiles",
+      "text": "Региональные вкусовые профили",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.notes.0.body": {
+      "source": "Indonesian cuisine varies widely by region: Padang/Minangkabau dishes like rendang are rich and spicy, while Central Javanese dishes like gudeg lean sweet and savory.",
+      "text": "Индонезийская кухня сильно различается по регионам: блюда Паданга/Минангкабау, такие как rendang, насыщенные и острые, а блюда Центральной Явы, как gudeg, скорее сладкие и пикантные.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.notes.1.title": {
+      "source": "Ordering politely with terbuat dari & terpisah",
+      "text": "Вежливый заказ с выражениями terbuat dari и terpisah",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.notes.1.body": {
+      "source": "Asking Terbuat dari apa? (What is it made of?) and requesting sambal terpisah (chili sauce on the side) helps learners manage spice levels and dietary needs.",
+      "text": "Вопросы Terbuat dari apa? («Из чего это сделано?») и просьба sambal terpisah («соус чили отдельно») помогают регулировать остроту и учитывать диетические предпочтения.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.0": {
+      "source": "Regional specialty food",
+      "text": "Фирменное региональное блюдо",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.1": {
+      "source": "Savory / umami",
+      "text": "Пикантный / насыщенный вкус (умами)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.2": {
+      "source": "Slow-braised spiced beef from West Sumatra",
+      "text": "Томлёная пряная говядина из Западной Суматры",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.3": {
+      "source": "Sweet young-jackfruit stew from Yogyakarta",
+      "text": "Сладкое рагу из молодого джекфрута из Джокьякарты",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.4": {
+      "source": "Young jackfruit",
+      "text": "Молодой джекфрут",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.words.5": {
+      "source": "Separate / on the side",
+      "text": "Отдельно / сбоку",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.0.question": {
+      "source": "Where does rendang originate?",
+      "text": "Откуда происходит rendang?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.0.option.0": {
+      "source": "Yogyakarta.",
+      "text": "Из Джокьякарты.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.0.option.1": {
+      "source": "Bali.",
+      "text": "С Бали.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.0.option.2": {
+      "source": "West Sumatra.",
+      "text": "Из Западной Суматры.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.1.question": {
+      "source": "What is the main ingredient and flavor of gudeg?",
+      "text": "Какой главный ингредиент и вкус у блюда gudeg?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.1.option.0": {
+      "source": "Young jackfruit with a sweet flavor.",
+      "text": "Молодой джекфрут со сладким вкусом.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.1.option.1": {
+      "source": "Fried fish with a sour broth.",
+      "text": "Жареная рыба с кислым бульоном.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.1.option.2": {
+      "source": "Spicy noodles with peanut sauce.",
+      "text": "Острая лапша с арахисовым соусом.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.2.question": {
+      "source": "Why is sambal terpisah helpful when ordering?",
+      "text": "Почему просьба sambal terpisah полезна при заказе?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.2.option.0": {
+      "source": "It makes the dish cheaper.",
+      "text": "Это делает блюдо дешевле.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.2.option.1": {
+      "source": "It lets you add chili sauce to taste on the side.",
+      "text": "Это позволяет добавлять соус чили по вкусу отдельно.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.2.option.2": {
+      "source": "It means no rice is included.",
+      "text": "Это означает, что рис не входит в заказ.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.3.question": {
+      "source": "What does gurih mean?",
+      "text": "Что означает слово gurih?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.3.option.0": {
+      "source": "Bitter",
+      "text": "Горький",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.3.option.1": {
+      "source": "Frozen",
+      "text": "Замороженный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.quiz.3.option.2": {
+      "source": "Savory / rich",
+      "text": "Пикантный / насыщенный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-03.task": {
+      "source": "Describe three Indonesian regional dishes in 6–8 Indonesian sentences: state where each comes from, its main ingredient (terbuat dari), and its taste (manis, gurih, pedas).",
+      "text": "Опишите три региональных блюда Индонезии в 6–8 предложениях на индонезийском языке: укажите, откуда каждое родом, его главный ингредиент (terbuat dari) и вкус (manis, gurih, pedas).",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.title": {
+      "source": "Comparing places and foods: lebih…daripada & paling",
+      "text": "Сравнение мест и блюд: lebih…daripada и paling",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.subtitle": {
+      "source": "Make natural comparisons and use everyday ber- and meN- verbs.",
+      "text": "Стройте естественные сравнения и используйте повседневные глаголы с приставками ber- и meN-.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.dialogue.0": {
+      "source": "In your opinion, which is tastier: Madura chicken satay or Balinese sate lilit?",
+      "text": "По-вашему, что вкуснее: куриный шашлык по-мадурски или балийский sate lilit?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.dialogue.1": {
+      "source": "Both are delicious, but sate lilit is more fragrant because it uses lemongrass and grated coconut.",
+      "text": "Оба вкусные, но sate lilit более ароматный, потому что в нём используют лемонграсс и тёртый кокос.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.dialogue.2": {
+      "source": "For a refreshing drink in hot weather, young coconut ice is still the one I like most.",
+      "text": "А из освежающих напитков в жаркую погоду мне всё же больше всего нравится лёд с молодым кокосом.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.dialogue.3": {
+      "source": "Agreed! After walking around the market, drinking young coconut ice really feels the most refreshing.",
+      "text": "Согласен! После прогулки по рынку es kelapa muda действительно ощущается самым освежающим.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.notes.0.title": {
+      "source": "Comparative & superlative patterns",
+      "text": "Сравнительная и превосходная степени",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.notes.0.body": {
+      "source": "Use lebih + adjective + daripada for “more … than” (lebih harum daripada), and paling + adjective or ter- for “the most …” (paling menyegarkan).",
+      "text": "Используйте lebih + прилагательное + daripada для значения «более …, чем» (lebih harum daripada), и paling + прилагательное или приставку ter- для «самый …» (paling menyegarkan).",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.notes.1.title": {
+      "source": "Everyday ber- vs. meN- verbs",
+      "text": "Повседневные глаголы с ber- и meN-",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.notes.1.body": {
+      "source": "Berjalan (to walk) uses ber- for intransitive daily activity, while memakai (to use/wear) uses meN- with a direct object (serai dan kelapa).",
+      "text": "Berjalan («идти пешком») использует ber- для непереходного повседневного действия, а memakai («использовать/носить») использует meN- с прямым дополнением (serai dan kelapa).",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.0": {
+      "source": "More … than",
+      "text": "Более …, чем",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.1": {
+      "source": "Most (superlative)",
+      "text": "Самый (превосходная степень)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.2": {
+      "source": "Fragrant",
+      "text": "Ароматный",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.3": {
+      "source": "Lemongrass",
+      "text": "Лемонграсс (лимонное сорго)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.4": {
+      "source": "Young coconut iced drink",
+      "text": "Напиток из молодого кокоса со льдом",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.words.5": {
+      "source": "Refreshing",
+      "text": "Освежающий",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.0.question": {
+      "source": "Why does Speaker B find sate lilit more fragrant?",
+      "text": "Почему собеседник B считает sate lilit более ароматным?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.0.option.0": {
+      "source": "Because it uses lemongrass and grated coconut.",
+      "text": "Потому что в нём используют лемонграсс и тёртый кокос.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.0.option.1": {
+      "source": "Because it is served cold.",
+      "text": "Потому что его подают холодным.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.0.option.2": {
+      "source": "Because it has no spices.",
+      "text": "Потому что в нём нет специй.",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.1.question": {
+      "source": "Which pattern expresses “the most refreshing”?",
+      "text": "Какая конструкция выражает «самый освежающий»?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.1.option.0": {
+      "source": "Lebih menyegarkan daripada",
+      "text": "Lebih menyegarkan daripada",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.quiz.1.option.1": {
+      "source": "Paling menyegarkan",
+      "text": "Paling menyegarkan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.quiz.1.option.2": {
+      "source": "Belum menyegarkan",
+      "text": "Belum menyegarkan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.quiz.2.question": {
+      "source": "What verb prefix appears in berjalan kaki?",
+      "text": "Какая глагольная приставка используется в berjalan kaki?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.2.option.0": {
+      "source": "di- (passive)",
+      "text": "di- (страдательный залог)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.2.option.1": {
+      "source": "ke- (accidental)",
+      "text": "ke- (случайность)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.2.option.2": {
+      "source": "ber- (intransitive activity)",
+      "text": "ber- (непереходное действие)",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.3.question": {
+      "source": "What drink does Speaker A like most in hot weather?",
+      "text": "Какой напиток больше всего нравится собеседнику A в жаркую погоду?",
+      "action": "translate"
+    },
+    "lesson.bipa2-11-04.quiz.3.option.0": {
+      "source": "Es kelapa muda",
+      "text": "Es kelapa muda",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.quiz.3.option.1": {
+      "source": "Kopi panas",
+      "text": "Kopi panas",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.quiz.3.option.2": {
+      "source": "Teh tawar",
+      "text": "Teh tawar",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa2-11-04.task": {
+      "source": "Write six Indonesian comparison sentences comparing two Indonesian cities, two dishes, and two drinks using lebih…daripada, paling, and at least two ber-/meN- verbs.",
+      "text": "Напишите шесть сравнительных предложений на индонезийском языке, сравнивая два города Индонезии, два блюда и два напитка, используя lebih…daripada, paling и не менее двух глаголов с ber-/meN-.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.title": {
+      "source": "Planning an archipelago trip: Yogyakarta to Raja Ampat",
+      "text": "Планирование поездки по архипелагу: от Джокьякарты до Раджа-Ампат",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.subtitle": {
+      "source": "Discuss Indonesian destinations, heritage sites, and eco-tourism ethics.",
+      "text": "Обсуждайте направления Индонезии, объекты наследия и этику экотуризма.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.dialogue.0": {
+      "source": "Next semester break we plan to visit Yogyakarta and Lake Toba before flying to Raja Ampat.",
+      "text": "На следующих каникулах мы планируем посетить Джокьякарту и озеро Тоба, прежде чем лететь на Раджа-Ампат.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.dialogue.1": {
+      "source": "That route is very exciting, but the schedule should not be too packed because inter-island distances in Indonesia are quite far.",
+      "text": "Маршрут очень интересный, но расписание не должно быть слишком плотным, потому что расстояния между островами в Индонезии довольно большие.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.dialogue.2": {
+      "source": "In Raja Ampat, the coral reefs are strictly protected so tourists are asked not to touch the coral while diving.",
+      "text": "На Раджа-Ампат коралловые рифы строго охраняются, поэтому туристов просят не трогать кораллы во время дайвинга.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.dialogue.3": {
+      "source": "That is great; marine tourism truly must be run together with local communities so nature’s preservation stays protected.",
+      "text": "Это здорово; морской туризм действительно должен развиваться совместно с местными сообществами, чтобы природа оставалась под защитой.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.notes.0.title": {
+      "source": "Passive di- for rules and conservation",
+      "text": "Страдательный залог di- для правил и охраны природы",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.notes.0.body": {
+      "source": "Indonesian strongly favors passive di- when the focus is on what is protected or expected: terumbu karangnya dilindungi (the reefs are protected), wisatawan diminta (tourists are asked).",
+      "text": "Индонезийский язык предпочитает страдательный залог di-, когда акцент делается на том, что охраняется или требуется: terumbu karangnya dilindungi (рифы охраняются), wisatawan diminta (туристов просят).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.notes.1.title": {
+      "source": "Archipelago geography awareness",
+      "text": "География архипелага",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.notes.1.body": {
+      "source": "Indonesia spans three time zones (WIB, WITA, WIT) and over 17,000 islands; planning realistic transit days is essential for multi-island travel.",
+      "text": "Индонезия охватывает три часовых пояса (WIB, WITA, WIT) и более 17 000 островов; планирование реалистичных дней на переезды крайне важно для путешествий по нескольким островам.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.0": {
+      "source": "Marine tourism",
+      "text": "Морской туризм",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.1": {
+      "source": "Coral reef",
+      "text": "Коралловый риф",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.2": {
+      "source": "Is/are protected",
+      "text": "Охраняется / защищён",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.3": {
+      "source": "Inter-island",
+      "text": "Межостровной",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.4": {
+      "source": "Environmental preservation",
+      "text": "Сохранение природы",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.words.5": {
+      "source": "Local community",
+      "text": "Местное сообщество",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.0.question": {
+      "source": "Why does Speaker B caution against a packed schedule?",
+      "text": "Почему собеседник B предостерегает от слишком плотного графика?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.0.option.0": {
+      "source": "Because flights only run once a month.",
+      "text": "Потому что рейсы выполняются только раз в месяц.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.0.option.1": {
+      "source": "Because Yogyakarta is closed during holidays.",
+      "text": "Потому что Джокьякарта закрыта во время праздников.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.0.option.2": {
+      "source": "Because inter-island distances across Indonesia are quite far.",
+      "text": "Потому что расстояния между островами в Индонезии довольно большие.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.1.question": {
+      "source": "What conservation rule applies in Raja Ampat?",
+      "text": "Какое правило охраны природы действует на Раджа-Ампат?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.1.option.0": {
+      "source": "Tourists are asked not to touch the coral reefs while diving.",
+      "text": "Туристов просят не трогать коралловые рифы во время дайвинга.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.1.option.1": {
+      "source": "Boats are banned from entering the province.",
+      "text": "Лодки запрещено вводить в провинцию.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.1.option.2": {
+      "source": "Visitors must bring their own coral.",
+      "text": "Посетители должны привозить свои кораллы.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.2.question": {
+      "source": "Why is passive di- used in “terumbu karangnya dilindungi”?",
+      "text": "Почему в фразе «terumbu karangnya dilindungi» используется страдательный залог di-?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.2.option.0": {
+      "source": "It refers only to past actions.",
+      "text": "Он относится только к действиям в прошлом.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.2.option.1": {
+      "source": "It highlights the protected reefs and institutional rule rather than a single actor.",
+      "text": "Он подчёркивает охраняемые рифы и установленное правило, а не конкретного исполнителя.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.2.option.2": {
+      "source": "It makes the sentence informal slang.",
+      "text": "Он делает предложение неформальным сленгом.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.3.question": {
+      "source": "What does wisata bahari mean?",
+      "text": "Что означает выражение wisata bahari?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.3.option.0": {
+      "source": "Mountain climbing",
+      "text": "Восхождение в горы",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.3.option.1": {
+      "source": "City shopping",
+      "text": "Шопинг в городе",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.quiz.3.option.2": {
+      "source": "Marine tourism",
+      "text": "Морской туризм",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-01.task": {
+      "source": "Write a 120-word Indonesian travel plan for two Indonesian islands (such as Yogyakarta and Bali or Danau Toba), using at least three passive di- verbs to explain local rules and attractions.",
+      "text": "Напишите план путешествия по двум островам Индонезии (например, Джокьякарта и Бали или Danau Toba) объёмом 120 слов на индонезийском языке, используя не менее трёх глаголов в страдательном залоге di- для описания правил и достопримечательностей.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.title": {
+      "source": "Indonesian festivals: Lebaran, Nyepi & 17 Agustus",
+      "text": "Индонезийские праздники: Lebaran, Nyepi и 17 Agustus",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.subtitle": {
+      "source": "Understand major national and cultural celebrations across Indonesia.",
+      "text": "Понимайте главные национальные и культурные праздники по всей Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.dialogue.0": {
+      "source": "Why are train stations and bus terminals always packed ahead of Eid al-Fitr?",
+      "text": "Почему вокзалы и автовокзалы всегда переполнены перед праздником Idulfitri?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.dialogue.1": {
+      "source": "Because millions of people observe the mudik homecoming tradition to gather and reconnect with family in their hometown.",
+      "text": "Потому что миллионы людей соблюдают традицию mudik — возвращаются домой, чтобы собраться и пообщаться с семьёй в родном городе.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.dialogue.2": {
+      "source": "Quite different from Nyepi Day in Bali, when the entire island is silent for twenty-four hours, right?",
+      "text": "Совсем не похоже на день Nyepi на Бали, когда весь остров замолкает на двадцать четыре часа, верно?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.dialogue.3": {
+      "source": "Right, whereas on August seventeenth residents celebrate Independence Day with a flag ceremony and lively neighborhood games.",
+      "text": "Да, тогда как семнадцатого августа жители отмечают День независимости церемонией поднятия флага и весёлыми соседскими играми.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.notes.0.title": {
+      "source": "Cultural diversity in national holidays",
+      "text": "Культурное разнообразие национальных праздников",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.notes.0.body": {
+      "source": "Indonesia officially recognizes major religious and national holidays, including Idulfitri (Lebaran), Nyepi (Balinese Day of Silence), Waisak, Natal, Imlek, and Hari Kemerdekaan (17 Agustus).",
+      "text": "Индонезия официально признаёт основные религиозные и национальные праздники, включая Idulfitri (Lebaran), Nyepi (балийский День тишины), Waisak, Natal, Imlek и Hari Kemerdekaan (17 Agustus).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.notes.1.title": {
+      "source": "Contrasting customs with sedangkan",
+      "text": "Противопоставление традиций со словом sedangkan",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.notes.1.body": {
+      "source": "Sedangkan (whereas/while) links two contrasting facts cleanly within one sentence, ideal for comparing traditions across regions.",
+      "text": "Sedangkan («тогда как / в то время как») аккуратно соединяет два контрастных факта в одном предложении — идеально для сравнения традиций разных регионов.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.0": {
+      "source": "Annual homecoming travel before major holidays",
+      "text": "Ежегодная поездка домой перед большими праздниками",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.1": {
+      "source": "Warm social/family gathering and reconnecting",
+      "text": "Тёплое семейное/дружеское общение и поддержание связей",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.2": {
+      "source": "Hometown / ancestral village",
+      "text": "Родной город / родовая деревня",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.3": {
+      "source": "Balinese Hindu Day of Silence",
+      "text": "Балийский индуистский День тишины",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.4": {
+      "source": "Flag-raising ceremony",
+      "text": "Церемония поднятия флага",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.words.5": {
+      "source": "Neighborhood Independence Day games",
+      "text": "Соседские игры ко Дню независимости",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.0.question": {
+      "source": "What is the purpose of mudik before Idulfitri?",
+      "text": "Какова цель традиции mudik перед Idulfitri?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.0.option.0": {
+      "source": "To travel home and reconnect with family in one’s hometown.",
+      "text": "Поехать домой и пообщаться с семьёй в родном городе.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.0.option.1": {
+      "source": "To stay indoors in complete silence for 24 hours.",
+      "text": "Оставаться дома в полной тишине 24 часа.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.0.option.2": {
+      "source": "To attend a university graduation.",
+      "text": "Посетить церемонию вручения дипломов в университете.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.1.question": {
+      "source": "What distinguishes Hari Raya Nyepi in Bali?",
+      "text": "Что отличает праздник Hari Raya Nyepi на Бали?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.1.option.0": {
+      "source": "Neighborhoods hold outdoor fireworks all night.",
+      "text": "В районах всю ночь запускают фейерверки на улице.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.1.option.1": {
+      "source": "The entire island observes twenty-four hours of silence.",
+      "text": "Весь остров соблюдает двадцатичетырёхчасовое молчание.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.1.option.2": {
+      "source": "Intercity trains run at double frequency.",
+      "text": "Междугородние поезда ходят вдвое чаще.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.2.question": {
+      "source": "How do communities typically celebrate 17 Agustus?",
+      "text": "Как обычно отмечают 17 Agustus в общинах?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.2.option.0": {
+      "source": "By closing all public squares for a week.",
+      "text": "Закрывая все общественные площади на неделю.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.2.option.1": {
+      "source": "By fasting from sunrise to sunset.",
+      "text": "Соблюдая пост от рассвета до заката.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.2.option.2": {
+      "source": "With flag ceremonies and lively neighborhood games.",
+      "text": "Церемониями поднятия флага и весёлыми соседскими играми.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.3.question": {
+      "source": "What is the function of sedangkan in the final turn?",
+      "text": "Какую функцию выполняет sedangkan в последней реплике?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.3.option.0": {
+      "source": "To contrast Nyepi with Independence Day celebrations.",
+      "text": "Противопоставляет Nyepi празднованию Дня независимости.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.3.option.1": {
+      "source": "To express a cause-and-effect reason.",
+      "text": "Выражает причинно-следственную связь.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.quiz.3.option.2": {
+      "source": "To ask a polite yes/no question.",
+      "text": "Задаёт вежливый общий вопрос.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-02.task": {
+      "source": "Write an Indonesian comparison paragraph (120 words) contrasting two Indonesian celebrations (such as Lebaran, Nyepi, or 17 Agustus) using sedangkan and berbeda dengan.",
+      "text": "Напишите сравнительный абзац на индонезийском языке (120 слов), противопоставляя два индонезийских праздника (например, Lebaran, Nyepi или 17 Agustus), используя sedangkan и berbeda dengan.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.title": {
+      "source": "Passive voice in action: pasif di- & pasif persona",
+      "text": "Страдательный залог на практике: pasif di- и pasif persona",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.subtitle": {
+      "source": "Switch smoothly between third-person di- passive and first/second-person passive.",
+      "text": "Свободно переключайтесь между страдательным залогом 3-го лица (di-) и 1-го/2-го лица (pasif persona).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.dialogue.0": {
+      "source": "I already booked the train tickets to Yogyakarta last night via the official app.",
+      "text": "Я уже забронировал билеты на поезд в Джокьякарту вчера вечером через официальное приложение.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.dialogue.1": {
+      "source": "Great! The accommodation was also confirmed by the hotel this morning.",
+      "text": "Отлично! Проживание также было подтверждено отелем сегодня утром.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.dialogue.2": {
+      "source": "We will bring the culinary route map that you sent yesterday during the trip.",
+      "text": "Мы возьмём с собой карту гастрономического маршрута, которую вы прислали вчера, на время поездки.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.dialogue.3": {
+      "source": "Do not forget to check the museum visiting schedule again because several museums close on Mondays.",
+      "text": "Не забудьте ещё раз проверить расписание посещения музеев, потому что некоторые музеи закрыты по понедельникам.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.notes.0.title": {
+      "source": "Two Indonesian passive patterns (SKL BIPA 3)",
+      "text": "Две модели страдательного залога в индонезийском языке (SKL BIPA 3)",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.notes.0.body": {
+      "source": "Use di- + verb (+ oleh + 3rd person) for third-person agents: dikonfirmasi oleh pihak hotel. For 1st/2nd person agents (saya, kamu, kami, Anda), drop di- and place the pronoun directly before the bare verb stem: sudah saya pesan, akan kami bawa.",
+      "text": "Для деятеля 3-го лица используйте di- + глагол (+ oleh + 3-е лицо): dikonfirmasi oleh pihak hotel. Для 1-го и 2-го лица (saya, kamu, kami, Anda) опустите di- и поставьте местоимение прямо перед голой основой глагола: sudah saya pesan, akan kami bawa.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.notes.1.title": {
+      "source": "No intervening words in pasif persona",
+      "text": "Никаких слов между местоимением и глаголом в pasif persona",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.notes.1.body": {
+      "source": "Aspect markers like sudah or akan go BEFORE the pronoun in pasif persona (sudah saya pesan, never *saya sudah pesan* in strict passive structure with fronted object).",
+      "text": "Показатели аспекта и времени, такие как sudah или akan, ставятся ПЕРЕД местоимением в pasif persona (sudah saya pesan, никогда не *saya sudah pesan* в строгой пассивной конструкции с вынесенным вперёд объектом).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.0": {
+      "source": "Has been booked by me",
+      "text": "Уже забронировано мной",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.1": {
+      "source": "Confirmed (passive)",
+      "text": "Подтверждено (страд. залог)",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.2": {
+      "source": "Will be brought by us",
+      "text": "Будет взято / принесено нами",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.3": {
+      "source": "Lodging / accommodation",
+      "text": "Жильё / размещение",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.4": {
+      "source": "The hotel management / side",
+      "text": "Администрация отеля / сторона отеля",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.words.5": {
+      "source": "Visiting schedule",
+      "text": "Расписание посещения",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.0.question": {
+      "source": "Which sentence correctly uses first-person passive (pasif persona)?",
+      "text": "В каком предложении правильно использован пассив 1-го лица (pasif persona)?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.0.option.0": {
+      "source": "Tiket itu sudah dipesan saya.",
+      "text": "Tiket itu sudah dipesan saya.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-03.quiz.0.option.1": {
+      "source": "Tiket itu sudah saya pesan.",
+      "text": "Tiket itu sudah saya pesan.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-03.quiz.0.option.2": {
+      "source": "Tiket itu saya sudah dipesan.",
+      "text": "Tiket itu saya sudah dipesan.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-03.quiz.1.question": {
+      "source": "Why does “sudah dikonfirmasi oleh pihak hotel” use di-?",
+      "text": "Почему в «sudah dikonfirmasi oleh pihak hotel» используется di-?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.1.option.0": {
+      "source": "Because it is an imperative command.",
+      "text": "Потому что это повелительное наклонение.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.1.option.1": {
+      "source": "Because it describes an accidental event.",
+      "text": "Потому что описывается случайное событие.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.1.option.2": {
+      "source": "Because the agent (pihak hotel) is third person.",
+      "text": "Потому что деятель (pihak hotel) — третье лицо.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.2.question": {
+      "source": "Why should the travelers recheck the museum schedule?",
+      "text": "Почему путешественникам стоит перепроверить расписание музеев?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.2.option.0": {
+      "source": "Because several museums close on Mondays.",
+      "text": "Потому что некоторые музеи закрыты по понедельникам.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.2.option.1": {
+      "source": "Because museums only open at midnight.",
+      "text": "Потому что музеи открываются только в полночь.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.2.option.2": {
+      "source": "Because tickets are sold only on trains.",
+      "text": "Потому что билеты продаются только в поездах.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.3.question": {
+      "source": "Where does akan sit in “akan kami bawa”?",
+      "text": "Где стоит слово akan в фразе «akan kami bawa»?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.3.option.0": {
+      "source": "Between kami and bawa.",
+      "text": "Между kami и bawa.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.3.option.1": {
+      "source": "Directly before the pronoun kami.",
+      "text": "Непосредственно перед местоимением kami.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.quiz.3.option.2": {
+      "source": "At the end of the verb bawa.",
+      "text": "В конце глагола bawa.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-03.task": {
+      "source": "Rewrite five active Indonesian travel sentences into passive voice: three using third-person di- and two using first/second-person pasif persona (sudah saya…, akan kami…).",
+      "text": "Перепишите пять активных индонезийских предложений о путешествиях в страдательном залоге: три с di- (3-е лицо) и два с pasif persona (1-е/2-е лицо: sudah saya…, akan kami…).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.title": {
+      "source": "Precision with meN-…-kan vs. meN-…-i",
+      "text": "Точность с приставками meN-…-kan и meN-…-i",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.subtitle": {
+      "source": "Distinguish causative/benefactive -kan verbs from locative/repetitive -i verbs.",
+      "text": "Различайте каузативные/бенефактивные глаголы с -kan и локативные/повторительные глаголы с -i.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.dialogue.0": {
+      "source": "The tour guide explained the history of Prambanan Temple while accompanying the group around the complex.",
+      "text": "Экскурсовод объяснял историю храма Prambanan, сопровождая группу по комплексу.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.dialogue.1": {
+      "source": "They also reminded us to always respect the sacred areas still used for prayer.",
+      "text": "Он также напомнил нам всегда уважать священные зоны, которые всё ещё используются для молитвы.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.dialogue.2": {
+      "source": "After the tour ended, the committee distributed pocket guides and escorted us back to the lodging.",
+      "text": "После окончания экскурсии комитет раздал карманные путеводители и проводил нас обратно к месту проживания.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.dialogue.3": {
+      "source": "That experience truly enriched my understanding of the archipelago’s cultural heritage.",
+      "text": "Этот опыт по-настоящему обогатил моё понимание культурного наследия архипелага.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.notes.0.title": {
+      "source": "meN-…-kan (causative / transferring)",
+      "text": "meN-…-kan (каузативное / передаточное значение)",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.notes.0.body": {
+      "source": "Verbs with -kan often move an object or cause a state: menjelaskan (make clear/explain), membagikan (distribute to others), mengingatkan (cause someone to remember).",
+      "text": "Глаголы с -kan часто передают объект или вызывают состояние: menjelaskan (сделать ясным/объяснить), membagikan (раздать другим), mengingatkan (заставить кого-то вспомнить/напомнить).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.notes.1.title": {
+      "source": "meN-…-i (locative / directed at a person or place)",
+      "text": "meN-…-i (локативное значение / направленность на лицо или место)",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.notes.1.body": {
+      "source": "Verbs with -i target a recipient or location directly: menemani rombongan (accompany the group), menghormati area suci (respect the sacred area), mengunjungi candi (visit the temple).",
+      "text": "Глаголы с -i направлены непосредственно на получателя или место: menemani rombongan (сопровождать группу), menghormati area suci (уважать священную зону), mengunjungi candi (посещать храм).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.0": {
+      "source": "To explain / clarify",
+      "text": "Объяснять / разъяснять",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.1": {
+      "source": "To accompany",
+      "text": "Сопровождать",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.2": {
+      "source": "To remind",
+      "text": "Напоминать",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.3": {
+      "source": "To respect",
+      "text": "Уважать",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.4": {
+      "source": "To distribute / hand out",
+      "text": "Раздавать / распределять",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.words.5": {
+      "source": "Cultural heritage",
+      "text": "Культурное наследие",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.0.question": {
+      "source": "What is the core difference between menemani and membagikan?",
+      "text": "В чём основная разница между menemani и membagikan?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.0.option.0": {
+      "source": "Menemani is passive and membagikan is active.",
+      "text": "Menemani — страдательный, а membagikan — действительный.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.0.option.1": {
+      "source": "Both can only be used for food.",
+      "text": "Оба могут использоваться только в отношении еды.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.0.option.2": {
+      "source": "Menemani targets a person directly (-i), while membagikan transfers an item (-kan).",
+      "text": "Menemani направлено прямо на человека (-i), а membagikan передаёт предмет (-kan).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.1.question": {
+      "source": "Why did the guide remind the group about sacred areas?",
+      "text": "Почему гид напомнил группе о священных зонах?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.1.option.0": {
+      "source": "Because some areas are still actively used for prayer.",
+      "text": "Потому что некоторые зоны всё ещё активно используются для молитвы.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.1.option.1": {
+      "source": "Because photography is encouraged inside shrines.",
+      "text": "Потому что внутри святилищ поощряется фотосъёмка.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.1.option.2": {
+      "source": "Because the temple closes at noon.",
+      "text": "Потому что храм закрывается в полдень.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.2.question": {
+      "source": "Which verb in the dialogue means “to enrich”?",
+      "text": "Какой глагол в диалоге означает «обогащать»?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.2.option.0": {
+      "source": "Mengantar",
+      "text": "Mengantar",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-04.quiz.2.option.1": {
+      "source": "Memperkaya",
+      "text": "Memperkaya",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-04.quiz.2.option.2": {
+      "source": "Berkeliling",
+      "text": "Berkeliling",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa3-13-04.quiz.3.question": {
+      "source": "What did the committee distribute after the tour?",
+      "text": "Что комитет раздал после экскурсии?",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.3.option.0": {
+      "source": "Train tickets.",
+      "text": "Билеты на поезд.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.3.option.1": {
+      "source": "Umbrellas.",
+      "text": "Зонты.",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.quiz.3.option.2": {
+      "source": "Pocket guides (buku saku).",
+      "text": "Карманные путеводители (buku saku).",
+      "action": "translate"
+    },
+    "lesson.bipa3-13-04.task": {
+      "source": "Write six Indonesian sentences about a cultural visit, pairing three meN-…-kan verbs (menjelaskan, membagikan, mengingatkan) with three meN-…-i verbs (mengunjungi, menemani, menghormati).",
+      "text": "Напишите шесть индонезийских предложений о культурной экскурсии, используя три глагола meN-…-kan (menjelaskan, membagikan, mengingatkan) и три глагола meN-…-i (mengunjungi, menemani, menghormati).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.title": {
+      "source": "Batik, wayang & gamelan: living intangible heritage",
+      "text": "Batik, wayang и gamelan: живое нематериальное наследие",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.subtitle": {
+      "source": "Discuss the craftsmanship and social philosophy behind Indonesian traditional arts.",
+      "text": "Обсуждайте мастерство и социальную философию традиционных искусств Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.dialogue.0": {
+      "source": "Many people assume batik is merely a fabric pattern, whereas batik is actually a wax-resist dyeing technique using wax and a canting spout.",
+      "text": "Многие думают, что batik — это просто узор на ткани, тогда как на самом деле batik — это техника резервирования воском с использованием воска и трубочки canting.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.dialogue.1": {
+      "source": "Its process also demands great patience; a single piece of fine hand-drawn batik can take months to finish.",
+      "text": "Этот процесс также требует огромного терпения; на создание одного полотна тонкого ручного batik могут уйти месяцы.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.dialogue.2": {
+      "source": "Something similar appears in wayang kulit and gamelan performances, where the puppeteer and musicians must maintain harmony throughout the night.",
+      "text": "Нечто похожее можно увидеть в представлениях wayang kulit и gamelan, где кукловод и музыканты должны сохранять гармонию на протяжении всей ночи.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.dialogue.3": {
+      "source": "It is no surprise that all three are recognized as intangible cultural heritage kept alive by today’s young artisans.",
+      "text": "Неудивительно, что все три вида искусства признаны нематериальным культурным наследием, которое сегодня поддерживают молодые мастера.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.notes.0.title": {
+      "source": "Padahal for correcting misconceptions",
+      "text": "Padahal для исправления заблуждений",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.notes.0.body": {
+      "source": "Padahal (whereas in fact / when actually) is a hallmark of BIPA 4 discourse for countering common assumptions politely and precisely.",
+      "text": "Padahal («тогда как на самом деле / хотя в действительности») — характерная черта речи уровня BIPA 4 для вежливого и точного опровержения распространённых заблуждений.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.notes.1.title": {
+      "source": "UNESCO-recognized Indonesian arts",
+      "text": "Индонезийские искусства, признанные ЮНЕСКО",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.notes.1.body": {
+      "source": "Indonesian batik (2009), wayang puppet theater (2003), angklung (2010), and gamelan (2021) are recognized by UNESCO as Intangible Cultural Heritage (warisan budaya takbenda).",
+      "text": "Индонезийский batik (2009), театр кукол wayang (2003), angklung (2010) и gamelan (2021) признаны ЮНЕСКО нематериальным культурным наследием (warisan budaya takbenda).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.0": {
+      "source": "Hand-drawn wax-resist batik",
+      "text": "Ручной восковой batik",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.1": {
+      "source": "Copper spout tool for applying liquid wax",
+      "text": "Медный носик-трубочка для нанесения жидкого воска",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.2": {
+      "source": "Meticulous patience / perseverance",
+      "text": "Кропотливое терпение / усидчивость",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.3": {
+      "source": "Wayang shadow-puppet master",
+      "text": "Мастер-кукловод театра теней wayang",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.4": {
+      "source": "Intangible heritage",
+      "text": "Нематериальное наследие",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.words.5": {
+      "source": "Harmony / alignment",
+      "text": "Гармония / слаженность",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.0.question": {
+      "source": "What misconception does Speaker A correct with padahal?",
+      "text": "Какое заблуждение исправляет собеседник A с помощью слова padahal?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.0.option.0": {
+      "source": "That batik is only worn in Bali.",
+      "text": "Что batik носят только на Бали.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.0.option.1": {
+      "source": "That batik cannot be made by young artisans.",
+      "text": "Что batik не могут делать молодые мастера.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.0.option.2": {
+      "source": "That batik is merely a printed pattern rather than a wax-resist technique.",
+      "text": "Что batik — это просто набивной узор, а не техника воскового резервирования.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.1.question": {
+      "source": "What tool is used to apply liquid wax (malam) in batik tulis?",
+      "text": "Какой инструмент используется для нанесения жидкого воска (malam) в batik tulis?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.1.option.0": {
+      "source": "Canting",
+      "text": "Canting",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-01.quiz.1.option.1": {
+      "source": "Gamelan",
+      "text": "Gamelan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-01.quiz.1.option.2": {
+      "source": "Wayang",
+      "text": "Wayang",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-01.quiz.2.question": {
+      "source": "Who leads a wayang kulit performance alongside the gamelan musicians?",
+      "text": "Кто ведёт представление wayang kulit вместе с музыкантами gamelan?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.2.option.0": {
+      "source": "The museum curator.",
+      "text": "Куратор музея.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.2.option.1": {
+      "source": "The dalang (puppet master).",
+      "text": "Dalang (мастер-кукловод).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.2.option.2": {
+      "source": "The local mayor.",
+      "text": "Местный мэр.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.3.question": {
+      "source": "What does ketelatenan mean?",
+      "text": "Что означает слово ketelatenan?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.3.option.0": {
+      "source": "Rapid production",
+      "text": "Быстрое производство",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.3.option.1": {
+      "source": "Loud applause",
+      "text": "Громкие аплодисменты",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.quiz.3.option.2": {
+      "source": "Meticulous patience",
+      "text": "Кропотливое терпение",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-01.task": {
+      "source": "Write a 150-word Indonesian cultural feature explaining one Indonesian traditional art (batik, wayang, gamelan, or angklung), using padahal to address one common misconception.",
+      "text": "Напишите культурный очерк объёмом 150 слов на индонезийском языке об одном из традиционных искусств Индонезии (batik, wayang, gamelan или angklung), используя padahal для развенчания одного распространённого заблуждения.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.title": {
+      "source": "Navigating immigration & public bureaucracy in Indonesia",
+      "text": "Иммиграция и государственные учреждения в Индонезии",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.subtitle": {
+      "source": "Handle KITAS extensions, bank accounts, and official counters in formal Indonesian.",
+      "text": "Оформляйте продление KITAS, банковские счета и обращения в официальные окна на формальном индонезийском языке.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.dialogue.0": {
+      "source": "Good afternoon, Sir. I would like to apply for a limited stay permit extension and have already registered for the queue online.",
+      "text": "Добрый день, Bapak. Я хотел бы подать заявление на продление разрешения на временное пребывание и уже записался в электронную очередь онлайн.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.dialogue.1": {
+      "source": "Certainly; please hand over your original passport, the sponsor letter from your university, and a copy of your latest residence certificate for officer verification.",
+      "text": "Конечно; передайте, пожалуйста, оригинал паспорта, спонсорское письмо от вашего университета и копию последней справки о регистрации для проверки сотрудником.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.dialogue.2": {
+      "source": "I have compiled all documents in this folder; roughly how many working days does the biometric capture and issuance process take?",
+      "text": "Я собрал все документы в этой папке; примерно сколько рабочих дней занимает снятие биометрии и выдача разрешения?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.dialogue.3": {
+      "source": "If the dossier is declared complete, the photo capture is done today and the electronic stay permit will be issued within five working days.",
+      "text": "Если пакет документов признают полным, фотографирование проводится сегодня, а электронное разрешение на пребывание будет выдано в течение пяти рабочих дней.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.notes.0.title": {
+      "source": "Public service vocabulary",
+      "text": "Лексика государственных услуг",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.notes.0.body": {
+      "source": "Key Indonesian administrative terms for foreign residents include izin tinggal terbatas (KITAS/ITAS), surat sponsor, surat domisili, berkas (dossier/documents), and hari kerja (working days).",
+      "text": "Ключевые административные термины для иностранных жителей: izin tinggal terbatas (KITAS/ITAS), surat sponsor, surat domisili, berkas (пакет документов) и hari kerja (рабочие дни).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.notes.1.title": {
+      "source": "Polite institutional requests",
+      "text": "Вежливые официальные запросы",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.notes.1.body": {
+      "source": "Using Saya ingin mengajukan… (I wish to apply for…) and kira-kira berapa hari kerja… maintains respectful bureaucratic register at Indonesian public counters.",
+      "text": "Конструкции Saya ingin mengajukan… («Я хотел бы подать заявление на…») и kira-kira berapa hari kerja… помогают поддерживать уважительный деловой стиль в госучреждениях Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.0": {
+      "source": "Limited stay permit (ITAS/KITAS)",
+      "text": "Разрешение на временное пребывание (ITAS/KITAS)",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.1": {
+      "source": "Online queue / appointment",
+      "text": "Онлайн-очередь / запись",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.2": {
+      "source": "Sponsor letter",
+      "text": "Спонсорское письмо",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.3": {
+      "source": "Official documents / dossier",
+      "text": "Официальные документы / досье",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.4": {
+      "source": "Biometric capture",
+      "text": "Снятие биометрических данных",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.words.5": {
+      "source": "Working days",
+      "text": "Рабочие дни",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.0.question": {
+      "source": "Which three documents does the officer request?",
+      "text": "Какие три документа запрашивает сотрудник?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.0.option.0": {
+      "source": "Original passport, university sponsor letter, and latest residence certificate copy.",
+      "text": "Оригинал паспорта, спонсорское письмо от университета и копию последней справки о регистрации.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.0.option.1": {
+      "source": "Driver’s license, plane ticket, and hotel receipt.",
+      "text": "Водительское удостоверение, авиабилет и квитанцию отеля.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.0.option.2": {
+      "source": "Student ID, bank card, and birth certificate.",
+      "text": "Студенческий билет, банковскую карту и свидетельство о рождении.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.1.question": {
+      "source": "How long does electronic stay permit issuance take if the dossier is complete?",
+      "text": "Сколько времени занимает выдача электронного разрешения на пребывание, если документы в порядке?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.1.option.0": {
+      "source": "Within two months.",
+      "text": "В течение двух месяцев.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.1.option.1": {
+      "source": "Within five working days.",
+      "text": "В течение пяти рабочих дней.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.1.option.2": {
+      "source": "Only after leaving the country.",
+      "text": "Только после выезда из страны.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.2.question": {
+      "source": "What does mengajukan mean in bureaucratic Indonesian?",
+      "text": "Что означает глагол mengajukan в деловом индонезийском языке?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.2.option.0": {
+      "source": "To cancel",
+      "text": "Отменить",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.2.option.1": {
+      "source": "To photocopy",
+      "text": "Сделать ксерокопию",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.2.option.2": {
+      "source": "To submit / apply for",
+      "text": "Подать / оформить заявление",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.3.question": {
+      "source": "When is the photo/biometric step completed if files are complete?",
+      "text": "Когда проходит этап фотографирования/биометрии, если документы полные?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.3.option.0": {
+      "source": "On the same day.",
+      "text": "В тот же день.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.3.option.1": {
+      "source": "Next month.",
+      "text": "В следующем месяце.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.quiz.3.option.2": {
+      "source": "By mail only.",
+      "text": "Только по почте.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-02.task": {
+      "source": "Draft a six-turn Indonesian dialogue at an Indonesian immigration office or bank counter: request a service with mengajukan, confirm required berkas, and ask about processing time.",
+      "text": "Составьте диалог из шести реплик на индонезийском языке в иммиграционном офисе или банке: запросите услугу с помощью mengajukan, уточните нужные berkas и спросите о сроках оформления.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.title": {
+      "source": "Accidental passive ter- & adversative ke-…-an",
+      "text": "Случайный страдательный залог ter- и неблагоприятная конструкция ke-…-an",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.subtitle": {
+      "source": "Express unintended outcomes, states, and unexpected experiences naturally.",
+      "text": "Естественно описывайте непреднамеренные результаты, состояния и неожиданные ситуации.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.dialogue.0": {
+      "source": "Sorry I am a bit late; earlier my residence certificate was accidentally left on my boarding-house desk so I had to go back first.",
+      "text": "Извините, я немного опоздал; ранее моя справка о регистрации случайно осталась на столе в съёмном жилье, поэтому мне пришлось вернуться.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.dialogue.1": {
+      "source": "No problem; what matters is that the document was not lost and the queue number is still valid.",
+      "text": "Ничего страшного; главное, что документ не потерялся и номер очереди всё ещё действителен.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.dialogue.2": {
+      "source": "On the way here I also got caught in heavy rain because I forgot to bring a raincoat.",
+      "text": "По дороге сюда я также попал под сильный дождь, потому что забыл взять дождевик.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.dialogue.3": {
+      "source": "Luckily this office waiting room has light air-conditioning, so your clothes can dry quickly before you are called.",
+      "text": "К счастью, в зале ожидания этого офиса работает лёгкий кондиционер, так что ваша одежда быстро высохнет, прежде чем вас вызовут.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.notes.0.title": {
+      "source": "Accidental / stative passive ter- (SKL BIPA 4)",
+      "text": "Случайный / стативный пассив ter- (SKL BIPA 4)",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.notes.0.body": {
+      "source": "Prefix ter- marks an unintentional action or resulting state: tertinggal (accidentally left behind), terkunci (locked), tertulis (written). Compare with intentional ditinggalkan (deliberately left).",
+      "text": "Приставка ter- обозначает непреднамеренное действие или итоговое состояние: tertinggal (случайно забытый), terkunci (запертый), tertulis (написанный). Сравните с намеренным ditinggalkan (намеренно оставленный).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.notes.1.title": {
+      "source": "Adversative circumfix ke-…-an",
+      "text": "Неблагоприятный циркумфикс ke-…-an",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.notes.1.body": {
+      "source": "Ke-…-an expresses being negatively affected by an external event: kehujanan (caught in the rain), kesiangan (overslept), kehabisan (ran out of).",
+      "text": "Ke-…-an выражает неблагоприятное воздействие внешнего события: kehujanan (попасть под дождь), kesiangan (проспать), kehabisan (остаться без чего-то).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.0": {
+      "source": "Accidentally left behind",
+      "text": "Случайно оставленный / забытый",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.1": {
+      "source": "Caught in the rain",
+      "text": "Попавший под дождь",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.2": {
+      "source": "Valid / in effect",
+      "text": "Действительный / в силе",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.3": {
+      "source": "Raincoat",
+      "text": "Дождевик",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.4": {
+      "source": "Overslept / caught by late morning",
+      "text": "Проспал / заспался до позднего утра",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.words.5": {
+      "source": "Ran out of (adversely)",
+      "text": "Закончилось / остался без (нежелательно)",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.0.question": {
+      "source": "Why does Speaker A say tertinggal instead of ditinggalkan?",
+      "text": "Почему собеседник A говорит tertinggal вместо ditinggalkan?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.0.option.0": {
+      "source": "Because it happened in the future.",
+      "text": "Потому что это произошло в будущем.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.0.option.1": {
+      "source": "Because leaving the document behind was accidental, not deliberate.",
+      "text": "Потому что документ был оставлен случайно, а не намеренно.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.0.option.2": {
+      "source": "Because tertinggal is formal slang.",
+      "text": "Потому что tertinggal — это официальный сленг.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.1.question": {
+      "source": "What grammatical meaning does ke-…-an carry in kehujanan?",
+      "text": "Какое грамматическое значение несёт ke-…-an в слове kehujanan?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.1.option.0": {
+      "source": "Enjoying a rainy vacation.",
+      "text": "Наслаждение дождливым отпуском.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.1.option.1": {
+      "source": "Forecasting next week’s weather.",
+      "text": "Прогноз погоды на следующую неделю.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.1.option.2": {
+      "source": "Being adversely affected by rain (caught in the rain).",
+      "text": "Неблагоприятное воздействие дождя (попал под дождь).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.2.question": {
+      "source": "Why is Speaker A’s late arrival still manageable?",
+      "text": "Почему опоздание собеседника A всё ещё поправимо?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.2.option.0": {
+      "source": "The document was not lost and the queue number is still valid.",
+      "text": "Документ не потерялся и номер очереди всё ещё действителен.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.2.option.1": {
+      "source": "The office is closed until tomorrow.",
+      "text": "Офис закрыт до завтра.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.2.option.2": {
+      "source": "Online queues do not expire for a year.",
+      "text": "Онлайн-очереди действуют целый год.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.3.question": {
+      "source": "Which word means “ran out of” in an inconvenient way?",
+      "text": "Какое слово означает «остаться без / закончилось» в неприятном смысле?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-03.quiz.3.option.0": {
+      "source": "Berlaku",
+      "text": "Berlaku",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-03.quiz.3.option.1": {
+      "source": "Kehabisan",
+      "text": "Kehabisan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-03.quiz.3.option.2": {
+      "source": "Tertulis",
+      "text": "Tertulis",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa4-13-03.task": {
+      "source": "Write six Indonesian sentences recounting a hectic errand day: use three ter- verbs (tertinggal, terkunci, tertutup) and three ke-…-an verbs (kehujanan, kesiangan, kehabisan).",
+      "text": "Напишите шесть индонезийских предложений о суетливом дне с делами: используйте три глагола с ter- (tertinggal, terkunci, tertutup) и три с ke-…-an (kehujanan, kesiangan, kehabisan).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.title": {
+      "source": "Benefactive meN-…-kan & community gotong royong",
+      "text": "Бенефактивный глагол meN-…-kan и общинная взаимопомощь gotong royong",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.subtitle": {
+      "source": "Describe helping others and collective neighborhood cooperation in Indonesia.",
+      "text": "Описывайте помощь другим и коллективное сотрудничество соседей в Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.dialogue.0": {
+      "source": "Every Sunday morning residents in our neighborhood hold a community cleanup to clear the drains before the peak of the rainy season.",
+      "text": "Каждое воскресное утро жители нашего района проводят субботник, чтобы прочистить сточные канавы перед пиком сезона дождей.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.dialogue.1": {
+      "source": "Yesterday the neighborhood chief also bought extra tools and prepared warm drinks for all participants.",
+      "text": "Вчера староста района также купил дополнительные инструменты и приготовил тёплые напитки для всех участников.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.dialogue.2": {
+      "source": "A spirit of mutual cooperation like this helps newcomers quickly feel welcomed in the community.",
+      "text": "Такой дух взаимопомощи помогает новичкам быстро почувствовать себя принятыми в общине.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.dialogue.3": {
+      "source": "True, I was also happy to bring homemade snacks for everyone to share during the break.",
+      "text": "Правда, я тоже с радостью принёс домашние угощения, чтобы все могли поделиться ими во время перерыва.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.notes.0.title": {
+      "source": "Benefactive meN-…-kan",
+      "text": "Бенефактивная конструкция meN-…-kan",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.notes.0.body": {
+      "source": "When a verb takes a beneficiary, meN-…-kan means doing something FOR someone else: membelikan peralatan (buy tools for others), membawakan makanan (bring food for others), membuatkan teh (make tea for someone).",
+      "text": "Когда у глагола есть получатель пользы, meN-…-kan означает делать что-то ДЛЯ кого-то: membelikan peralatan (купить инструменты для других), membawakan makanan (принести еду для других), membuatkan teh (заварить чай для кого-то).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.notes.1.title": {
+      "source": "Gotong royong & RT/RW",
+      "text": "Gotong royong и RT/RW",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.notes.1.body": {
+      "source": "Gotong royong (mutual community cooperation) and local neighborhood units (RT/RW) are pillars of Indonesian civic life, visible in kerja bakti cleanups and neighborhood events.",
+      "text": "Gotong royong (взаимное сотрудничество в общине) и местные соседские объединения (RT/RW) — основы гражданской жизни Индонезии, проявляющиеся в субботниках kerja bakti и районных мероприятиях.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.0": {
+      "source": "Mutual community cooperation",
+      "text": "Взаимное общинное сотрудничество",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.1": {
+      "source": "Voluntary community service / cleanup",
+      "text": "Добровольная общественная работа / субботник",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.2": {
+      "source": "Neighborhood unit head (Rukun Tetangga)",
+      "text": "Глава соседского объединения (Rukun Tetangga)",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.3": {
+      "source": "To buy (something) for someone",
+      "text": "Купить (что-либо) для кого-то",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.4": {
+      "source": "To bring (something) for someone",
+      "text": "Принести (что-либо) для кого-то",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.words.5": {
+      "source": "Drainage channel / gutter",
+      "text": "Сточная канава / желоб",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.0.question": {
+      "source": "Why do residents hold kerja bakti before the peak rainy season?",
+      "text": "Почему жители проводят kerja bakti перед пиком сезона дождей?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.0.option.0": {
+      "source": "To build a new shopping mall.",
+      "text": "Чтобы построить новый торговый центр.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.0.option.1": {
+      "source": "To practice for a sports tournament.",
+      "text": "Чтобы потренироваться к спортивному турниру.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.0.option.2": {
+      "source": "To clear neighborhood drains and prevent flooding.",
+      "text": "Чтобы прочистить районные канавы и предотвратить наводнение.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.1.question": {
+      "source": "What does the -kan suffix add in “membelikan peralatan”?",
+      "text": "Какое значение добавляет суффикс -kan в «membelikan peralatan»?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.1.option.0": {
+      "source": "A benefactive meaning—buying tools for the participants.",
+      "text": "Бенефактивное значение — покупка инструментов для участников.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.1.option.1": {
+      "source": "An accidental event.",
+      "text": "Случайное событие.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.1.option.2": {
+      "source": "A past-tense marker.",
+      "text": "Показатель прошедшего времени.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.2.question": {
+      "source": "Who is Pak RT in an Indonesian neighborhood?",
+      "text": "Кто такой Pak RT в индонезийском районе?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.2.option.0": {
+      "source": "A national cabinet minister.",
+      "text": "Министр национального кабинета.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.2.option.1": {
+      "source": "The head of the local neighborhood unit (Rukun Tetangga).",
+      "text": "Глава местного соседского объединения (Rukun Tetangga).",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.2.option.2": {
+      "source": "A university dean.",
+      "text": "Декан университета.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.3.question": {
+      "source": "How does gotong royong affect newcomers?",
+      "text": "Как gotong royong влияет на новичков?",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.3.option.0": {
+      "source": "It exempts them from speaking Indonesian.",
+      "text": "Освобождает их от необходимости говорить по-индонезийски.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.3.option.1": {
+      "source": "It requires paying an entry fee.",
+      "text": "Требует оплаты вступительного взноса.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.quiz.3.option.2": {
+      "source": "It helps them feel welcomed and integrated into the community.",
+      "text": "Помогает им почувствовать себя желанными гостями и частью общины.",
+      "action": "translate"
+    },
+    "lesson.bipa4-13-04.task": {
+      "source": "Write a 150-word Indonesian reflection on a community event or gotong royong experience, using at least four benefactive meN-…-kan verbs (membelikan, membawakan, membuatkan, menyiapkan).",
+      "text": "Напишите размышление объёмом 150 слов на индонезийском языке об общественном мероприятии или опыте gotong royong, используя не менее четырёх бенефактивных глаголов meN-…-kan (membelikan, membawakan, membuatkan, menyiapkan).",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.title": {
+      "source": "Sumpah Pemuda 1928 & the birth of Bahasa Indonesia",
+      "text": "Sumpah Pemuda 1928 и рождение Bahasa Indonesia",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.subtitle": {
+      "source": "Analyze how the 1928 Youth Pledge shaped Indonesian national unity and language policy.",
+      "text": "Анализируйте, как Клятва молодёжи 1928 года сформировала национальное единство и языковую политику Индонезии.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.dialogue.0": {
+      "source": "It is remarkable that long before independence in 1945, youths had already agreed on Indonesian as the language of unity at the Second Youth Congress in 1928.",
+      "text": "Удивительно, что задолго до независимости 1945 года молодёжь уже договорилась считать индонезийский язык языком единства на Втором конгрессе молодёжи в 1928 году.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.dialogue.1": {
+      "source": "The decision to choose Malay as the foundation of an inclusive national language actually defused rivalry among regions with much larger speaker populations.",
+      "text": "Решение выбрать малайский язык основой инклюзивного национального языка фактически снизило соперничество между регионами с гораздо большей численностью носителей.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.dialogue.2": {
+      "source": "Thus, Indonesian developed not as an instrument of domination by one ethnic group, but as a communication bridge across the archipelago.",
+      "text": "Таким образом, индонезийский язык развивался не как инструмент господства одной этнической группы, а как мост общения через весь архипелаг.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.dialogue.3": {
+      "source": "That historical legacy explains why to this day the preservation of regional languages continues side by side with strengthening the national language.",
+      "text": "Это историческое наследие объясняет, почему и по сей день сохранение региональных языков продолжается бок о бок с укреплением государственного языка.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.notes.0.title": {
+      "source": "Bukan…melainkan in formal argument",
+      "text": "Bukan…melainkan в формальной аргументации",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.notes.0.body": {
+      "source": "Bukan sebagai X, melainkan sebagai Y sharpens analytical contrasts in academic and civic Indonesian far more effectively than casual tapi.",
+      "text": "Конструкция Bukan sebagai X, melainkan sebagai Y заостряет аналитические контрасты в академическом и общественном индонезийском языке гораздо точнее, чем разговорное tapi.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.notes.1.title": {
+      "source": "Language policy triad (Trigatra Bangun Bahasa)",
+      "text": "Триада языковой политики (Trigatra Bangun Bahasa)",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.notes.1.body": {
+      "source": "Badan Bahasa promotes Utamakan Bahasa Indonesia, Lestarikan Bahasa Daerah, Kuasai Bahasa Asing—balancing national unity with over 700 regional languages.",
+      "text": "Badan Bahasa продвигает принцип Utamakan Bahasa Indonesia, Lestarikan Bahasa Daerah, Kuasai Bahasa Asing — балансируя национальное единство с более чем 700 региональными языками.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.0": {
+      "source": "The 1928 Youth Pledge",
+      "text": "Клятва молодёжи 1928 года",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.1": {
+      "source": "Language of unity",
+      "text": "Язык единства",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.2": {
+      "source": "Inclusive",
+      "text": "Инклюзивный",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.3": {
+      "source": "To defuse rivalry",
+      "text": "Смягчить / снять соперничество",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.4": {
+      "source": "Side by side / coexisting",
+      "text": "Бок о бок / сосуществуя",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.words.5": {
+      "source": "Regional / heritage language",
+      "text": "Региональный / родной язык",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.0.question": {
+      "source": "Why was Malay chosen as the basis for Bahasa Indonesia in 1928?",
+      "text": "Почему малайский язык был выбран основой Bahasa Indonesia в 1928 году?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.0.option.0": {
+      "source": "Because it served as an inclusive lingua franca that defused rivalry among larger ethnic groups.",
+      "text": "Потому что он служил инклюзивным лингва франка, снижавшим соперничество между более крупными этническими группами.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.0.option.1": {
+      "source": "Because it was the only language spoken in Java.",
+      "text": "Потому что это был единственный язык, на котором говорили на Яве.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.0.option.2": {
+      "source": "Because colonial law banned all other languages.",
+      "text": "Потому что колониальный закон запретил все остальные языки.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.1.question": {
+      "source": "What contrast is framed by bukan…melainkan in turn 3?",
+      "text": "Какое противопоставление создаёт bukan…melainkan в третьей реплике?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.1.option.0": {
+      "source": "Not a spoken language, but a written code only.",
+      "text": "Не устный язык, а только письменный код.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.1.option.1": {
+      "source": "Not an instrument of single-group dominance, but an archipelago-wide bridge.",
+      "text": "Не инструмент господства одной группы, а мост общения через весь архипелаг.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.1.option.2": {
+      "source": "Not a modern policy, but an ancient myth.",
+      "text": "Не современная политика, а древний миф.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.2.question": {
+      "source": "How do regional languages relate to Bahasa Indonesia today according to Speaker B?",
+      "text": "Как сегодня соотносятся региональные языки и Bahasa Indonesia по словам собеседника B?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.2.option.0": {
+      "source": "Regional languages are being replaced by law.",
+      "text": "Региональные языки вытесняются по закону.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.2.option.1": {
+      "source": "Only one regional language is permitted per island.",
+      "text": "На каждом острове разрешён только один региональный язык.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.2.option.2": {
+      "source": "Regional language preservation coexists alongside strengthening the national language.",
+      "text": "Сохранение региональных языков сосуществует с укреплением национального языка.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.3.question": {
+      "source": "What does meredam persaingan mean?",
+      "text": "Что означает выражение meredam persaingan?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.3.option.0": {
+      "source": "To defuse rivalry",
+      "text": "Смягчить / снять соперничество",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.3.option.1": {
+      "source": "To spark conflict",
+      "text": "Разжигать конфликт",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.quiz.3.option.2": {
+      "source": "To measure population",
+      "text": "Измерять численность населения",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-01.task": {
+      "source": "Write a 180-word Indonesian analytical paragraph on why Sumpah Pemuda 1928 succeeded in establishing Bahasa Indonesia, using bukan…melainkan and dengan demikian.",
+      "text": "Напишите аналитический абзац объёмом 180 слов на индонезийском языке о том, почему Sumpah Pemuda 1928 года успешно утвердил Bahasa Indonesia, используя bukan…melainkan и dengan demikian.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.title": {
+      "source": "Bhinneka Tunggal Ika: living pluralism in practice",
+      "text": "Bhinneka Tunggal Ika: живой плюрализм на практике",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.subtitle": {
+      "source": "Discuss Indonesia’s national motto and how plural communities negotiate everyday coexistence.",
+      "text": "Обсуждайте национальный девиз Индонезии и то, как многообразные общины выстраивают повседневное сосуществование.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.dialogue.0": {
+      "source": "The motto Bhinneka Tunggal Ika, rooted in the Kakawin Sutasoma, is not merely a ceremonial slogan, but a principle for managing diversity in public spaces.",
+      "text": "Девиз Bhinneka Tunggal Ika, уходящий корнями в поэму Kakawin Sutasoma, — это не просто торжественный лозунг, а принцип управления разнообразием в общественном пространстве.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.dialogue.1": {
+      "source": "In many cities, we can witness houses of worship of various faiths standing side by side and supporting one another when religious holidays arrive.",
+      "text": "Во многих городах мы видим дома молитвы разных конфессий, стоящие рядом и поддерживающие друг друга во время религиозных праздников.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.dialogue.2": {
+      "source": "Even so, resilient social harmony does not emerge automatically, but requires intergroup dialogue that is continually nurtured.",
+      "text": "Тем не менее устойчивое социальное согласие не возникает автоматически, а требует межгруппового диалога, который постоянно поддерживается.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.dialogue.3": {
+      "source": "Civic education that emphasizes cross-cultural empathy is key so that differences are viewed as shared strength rather than a source of suspicion.",
+      "text": "Гражданское образование, делающее акцент на межкультурной эмпатии, — ключ к тому, чтобы различия воспринимались как общая сила, а не источник подозрений.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.notes.0.title": {
+      "source": "Relative clause expansion (perluasan yang, SKL BIPA 5)",
+      "text": "Расширение придаточных определительных (perluasan yang, SKL BIPA 5)",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.notes.0.body": {
+      "source": "BIPA 5 academic discourse packs precision into noun phrases via nested yang clauses: pendidikan kewargaan yang menekankan empati lintas budaya.",
+      "text": "Академический стиль уровня BIPA 5 уплотняет смысл в именных группах с помощью вложенных придаточных с yang: pendidikan kewargaan yang menekankan empati lintas budaya.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.notes.1.title": {
+      "source": "Historical roots of Bhinneka Tunggal Ika",
+      "text": "Исторические корни Bhinneka Tunggal Ika",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.notes.1.body": {
+      "source": "Coined by Mpu Tantular in the 14th-century Old Javanese poem Kakawin Sutasoma, Bhinneka Tunggal Ika translates as “Unity in Diversity” (different yet one).",
+      "text": "Сформулированный Mpu Tantular в древнеяванской поэме XIV века Kakawin Sutasoma, девиз Bhinneka Tunggal Ika переводится как «Единство в многообразии» (различны, но едины).",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.0": {
+      "source": "Motto / emblem phrase",
+      "text": "Девиз / эмблема",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.1": {
+      "source": "Diversity",
+      "text": "Многообразие",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.2": {
+      "source": "Social harmony",
+      "text": "Социальное согласие / гармония",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.3": {
+      "source": "Civic education",
+      "text": "Гражданское образование",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.4": {
+      "source": "Even so / nevertheless",
+      "text": "Тем не менее / несмотря на это",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.words.5": {
+      "source": "Cross-cultural",
+      "text": "Межкультурный",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.0.question": {
+      "source": "From which classical text does Bhinneka Tunggal Ika originate?",
+      "text": "Из какого классического текста происходит девиз Bhinneka Tunggal Ika?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.0.option.0": {
+      "source": "Nagarakretagama.",
+      "text": "Nagarakretagama.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-02.quiz.0.option.1": {
+      "source": "Kakawin Sutasoma.",
+      "text": "Kakawin Sutasoma.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-02.quiz.0.option.2": {
+      "source": "Babad Tanah Jawi.",
+      "text": "Babad Tanah Jawi.",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-02.quiz.1.question": {
+      "source": "What does Speaker A argue is necessary to sustain social harmony?",
+      "text": "Что, по мнению собеседника A, необходимо для поддержания социального согласия?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.1.option.0": {
+      "source": "Avoiding any public discussion of diversity.",
+      "text": "Избегание любых публичных обсуждений многообразия.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.1.option.1": {
+      "source": "Enforcing identical local customs everywhere.",
+      "text": "Навязывание одинаковых местных обычаев повсюду.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.1.option.2": {
+      "source": "Ongoing intergroup dialogue that is continually nurtured.",
+      "text": "Постоянный межгрупповой диалог, который бережно поддерживается.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.2.question": {
+      "source": "How does meski demikian function in turn 3?",
+      "text": "Какую функцию выполняет meski demikian в третьей реплике?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.2.option.0": {
+      "source": "It introduces a nuanced qualification to the previous optimistic observation.",
+      "text": "Вводит взвешенное уточнение к предыдущему оптимистичному наблюдению.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.2.option.1": {
+      "source": "It gives a chronological date.",
+      "text": "Указывает точную хронологическую дату.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.2.option.2": {
+      "source": "It concludes the conversation abruptly.",
+      "text": "Резко завершает разговор.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.3.question": {
+      "source": "What role does civic education play in the final turn?",
+      "text": "Какую роль играет гражданское образование в последней реплике?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.3.option.0": {
+      "source": "It replaces religious holidays.",
+      "text": "Заменяет религиозные праздники.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.3.option.1": {
+      "source": "It fosters cross-cultural empathy so diversity is seen as shared strength.",
+      "text": "Воспитывает межкультурную эмпатию, чтобы многообразие воспринималось как общая сила.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.quiz.3.option.2": {
+      "source": "It limits local languages in schools.",
+      "text": "Ограничивает использование местных языков в школах.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-02.task": {
+      "source": "Write a 180-word Indonesian opinion essay on managing diversity in a plural city, using at least three expanded yang clauses and the connectors meski demikian and melainkan.",
+      "text": "Напишите эссе-мнение объёмом 180 слов на индонезийском языке об управлении многообразием в плюралистическом городе, используя не менее трёх расширенных придаточных с yang и связки meski demikian и melainkan.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.title": {
+      "source": "Maritime archipelago & equitable regional development",
+      "text": "Морской архипелаг и справедливое региональное развитие",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.subtitle": {
+      "source": "Analyze infrastructure, connectivity, and sustainable development across eastern and western Indonesia.",
+      "text": "Анализируйте инфраструктуру, транспортную связность и устойчивое развитие между восточной и западной Индонезией.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.dialogue.0": {
+      "source": "Building maritime connectivity through the sea toll aims to curb staple-goods price disparities between western and eastern Indonesia.",
+      "text": "Создание морской связности через программу «морского шоссе» (tol laut) направлено на сокращение разрыва в ценах на основные товары между западной и восточной Индонезией.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.dialogue.1": {
+      "source": "However, strengthening ports alone is insufficient if not accompanied by empowering marine-processing industries in the regions of origin.",
+      "text": "Однако одного укрепления портов недостаточно, если оно не сопровождается развитием морской перерабатывающей промышленности в регионах производства.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.dialogue.2": {
+      "source": "True; without value-added return cargo, logistics vessels risk returning empty so operating costs remain high.",
+      "text": "Верно; без обратной загрузки с добавленной стоимостью грузовые суда рискуют возвращаться пустыми, и эксплуатационные расходы остаются высокими.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.dialogue.3": {
+      "source": "Therefore, synergy among regional governments, fishers’ cooperatives, and businesses is a prerequisite for sustainable economic equity.",
+      "text": "Поэтому синергия между региональными властями, кооперативами рыбаков и бизнесом является обязательным условием устойчивого экономического равенства.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.notes.0.title": {
+      "source": "Nominalization: peN-…-an vs. per-…-an (SKL BIPA 5)",
+      "text": "Номинализация: peN-…-an и per-…-an (SKL BIPA 5)",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.notes.0.body": {
+      "source": "Formal Indonesian relies on nominalization to turn processes into policy concepts: pembangunan (development), pemberdayaan (empowerment), pemerataan (equitable distribution), and penguatan (strengthening).",
+      "text": "Официальный индонезийский язык опирается на номинализацию, превращающую процессы в понятия политики: pembangunan (развитие), pemberdayaan (расширение возможностей), pemerataan (равномерное распределение) и penguatan (укрепление).",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.notes.1.title": {
+      "source": "Archipelagic economics",
+      "text": "Экономика архипелага",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.notes.1.body": {
+      "source": "Muatan balik (return cargo) and disparitas harga (price disparity) are core terms in Indonesian maritime logistics and regional policy discussions.",
+      "text": "Muatan balik (обратный груз) и disparitas harga (разрыв в ценах) — ключевые термины в индонезийской морской логистике и региональной политике.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.0": {
+      "source": "Maritime connectivity",
+      "text": "Морская связность",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.1": {
+      "source": "Price disparity",
+      "text": "Разрыв в ценах / диспаритет цен",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.2": {
+      "source": "Empowerment",
+      "text": "Расширение прав и возможностей",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.3": {
+      "source": "Return cargo / backhaul",
+      "text": "Обратный груз / обратная загрузка",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.4": {
+      "source": "Economic equity / equal distribution",
+      "text": "Экономическое равенство / равномерное распределение",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.words.5": {
+      "source": "Fishers’ cooperative",
+      "text": "Кооператив рыбаков",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.0.question": {
+      "source": "What is the primary goal of Indonesia’s sea toll (tol laut) program?",
+      "text": "Какова главная цель индонезийской программы tol laut?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.0.option.0": {
+      "source": "To ban regional fishing cooperatives.",
+      "text": "Запретить региональные рыболовные кооперативы.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.0.option.1": {
+      "source": "To replace all air travel with ferries.",
+      "text": "Заменить все авиаперелёты паромами.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.0.option.2": {
+      "source": "To reduce staple-goods price disparities between western and eastern regions.",
+      "text": "Сократить разрыв в ценах на основные товары между западными и восточными регионами.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.1.question": {
+      "source": "Why is port construction alone considered insufficient?",
+      "text": "Почему строительство одних лишь портов считается недостаточным?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.1.option.0": {
+      "source": "Without local marine-processing industries, ships risk returning empty with high costs.",
+      "text": "Без местной переработки морепродуктов суда рискуют возвращаться пустыми при высоких расходах.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.1.option.1": {
+      "source": "Because eastern Indonesia has no coastline.",
+      "text": "Потому что в восточной Индонезии нет береговой линии.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.1.option.2": {
+      "source": "Because ports cannot handle staple goods.",
+      "text": "Потому что порты не могут обрабатывать основные товары.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.2.question": {
+      "source": "Which noun is formed with peN-…-an nominalization to mean “empowerment”?",
+      "text": "Какое существительное с номинализацией peN-…-an означает «расширение возможностей»?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.2.option.0": {
+      "source": "Pelabuhan",
+      "text": "Pelabuhan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-03.quiz.2.option.1": {
+      "source": "Pemberdayaan",
+      "text": "Pemberdayaan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-03.quiz.2.option.2": {
+      "source": "Perikanan",
+      "text": "Perikanan",
+      "action": "keep",
+      "reason": "Indonesian target-language choice"
+    },
+    "lesson.bipa5-11-03.quiz.3.question": {
+      "source": "What does muatan balik refer to?",
+      "text": "Что означает термин muatan balik?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.3.option.0": {
+      "source": "A tax refund for passengers.",
+      "text": "Налоговый возврат для пассажиров.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.3.option.1": {
+      "source": "An emergency anchor.",
+      "text": "Аварийный якорь.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.quiz.3.option.2": {
+      "source": "Return cargo carried on a ship’s backhaul voyage.",
+      "text": "Обратный груз, перевозимый судном на обратном рейсе.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-03.task": {
+      "source": "Write a 180-word Indonesian policy brief on regional connectivity in Indonesia, incorporating at least five peN-…-an / per-…-an nominalizations (pembangunan, pemberdayaan, pemerataan, penguatan, peningkatan).",
+      "text": "Напишите аналитическую записку объёмом 180 слов на индонезийском языке о региональной связности в Индонезии, включив не менее пяти номинализаций peN-…-an / per-…-an (pembangunan, pemberdayaan, pemerataan, penguatan, peningkatan).",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.title": {
+      "source": "Nominalization & formal cohesion in civic writing",
+      "text": "Номинализация и формальная связность в публицистическом тексте",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.subtitle": {
+      "source": "Transform conversational clauses into crisp, cohesive institutional Indonesian.",
+      "text": "Превращайте разговорные придаточные в чёткие, связные формулировки официального индонезийского языка.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.dialogue.0": {
+      "source": "In public policy texts, overly long and repetitive sentences often obscure the core issue being conveyed.",
+      "text": "В текстах государственной политики слишком длинные и повторяющиеся предложения часто размывают суть проблемы.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.dialogue.1": {
+      "source": "One revision technique is converting verbal clauses into dense noun phrases, such as replacing “citizens are little involved” with “low citizen participation”.",
+      "text": "Один из приёмов редактирования — преобразование глагольных предложений в ёмкие именные группы, например замена «граждане мало вовлечены» на «низкое участие граждан».",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.dialogue.2": {
+      "source": "Beyond semantic density, choosing inter-sentence conjunctions like selain itu, sebaliknya, and oleh karena itu keeps the line of reasoning orderly.",
+      "text": "Помимо смысловой плотности, выбор межфразовых союзов вроде selain itu, sebaliknya и oleh karena itu делает ход рассуждения последовательным.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.dialogue.3": {
+      "source": "With a combination of concise structure and maintained cohesion, readers can evaluate arguments objectively without getting lost in fluff.",
+      "text": "Благодаря сочетанию лаконичной структуры и устойчивой связности читатели могут объективно оценивать аргументы, не теряясь в лишних словах.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.notes.0.title": {
+      "source": "Clause-to-noun-phrase condensation",
+      "text": "Свёртка придаточного в именную группу",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.notes.0.body": {
+      "source": "Turning “warga kurang terlibat” into “rendahnya partisipasi warga” (adjective + -nya + noun phrase) is a key BIPA 5 academic writing move.",
+      "text": "Преобразование «warga kurang terlibat» в «rendahnya partisipasi warga» (прилагательное + -nya + именная группа) — ключевой приём академического письма уровня BIPA 5.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.notes.1.title": {
+      "source": "Inter-sentence cohesion markers",
+      "text": "Маркеры межфразовой связности",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.notes.1.body": {
+      "source": "Distinguish intra-sentence conjunctions (karena, sedangkan) from inter-sentence connectors followed by a comma (Oleh karena itu, Sebaliknya, Selain itu, Dengan demikian,).",
+      "text": "Отличайте внутрифразовые союзы (karena, sedangkan) от межфразовых связок, после которых ставится запятая (Oleh karena itu, Sebaliknya, Selain itu, Dengan demikian,).",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.0": {
+      "source": "Policy text / draft",
+      "text": "Политический текст / проект документа",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.1": {
+      "source": "To obscure / blur",
+      "text": "Размывать / затемнять смысл",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.2": {
+      "source": "Noun phrase",
+      "text": "Именная группа",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.3": {
+      "source": "Line of reasoning",
+      "text": "Ход рассуждения / линия аргументации",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.4": {
+      "source": "Orderly / coherent",
+      "text": "Последовательный / связный",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.words.5": {
+      "source": "Cohesion",
+      "text": "Связность (когезия)",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.0.question": {
+      "source": "How does Speaker B condense “warga kurang terlibat” for formal writing?",
+      "text": "Как собеседник B сжимает «warga kurang terlibat» для официального текста?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.0.option.0": {
+      "source": "Into “rendahnya partisipasi warga”.",
+      "text": "В «rendahnya partisipasi warga».",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.0.option.1": {
+      "source": "Into “warga tidak mau ikut lagi”.",
+      "text": "В «warga tidak mau ikut lagi».",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.0.option.2": {
+      "source": "By deleting the subject completely.",
+      "text": "Полностью удаляя подлежащее.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.1.question": {
+      "source": "Which punctuation follows inter-sentence connectors like “Oleh karena itu”?",
+      "text": "Какой знак препинания ставится после межфразовых связок вроде «Oleh karena itu»?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.1.option.0": {
+      "source": "A question mark.",
+      "text": "Вопросительный знак.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.1.option.1": {
+      "source": "A comma immediately after the connector.",
+      "text": "Запятая сразу после связки.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.1.option.2": {
+      "source": "No punctuation at all.",
+      "text": "Никакой пунктуации.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.2.question": {
+      "source": "What does runtut mean when describing an argument?",
+      "text": "Что означает слово runtut применительно к аргументации?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.2.option.0": {
+      "source": "Emotional and dramatic.",
+      "text": "Эмоциональный и драматичный.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.2.option.1": {
+      "source": "Informal and improvised.",
+      "text": "Неформальный и импровизированный.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.2.option.2": {
+      "source": "Orderly and logically coherent.",
+      "text": "Последовательный и логически связный.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.3.question": {
+      "source": "What problem do repetitive long sentences cause in policy drafts?",
+      "text": "Какую проблему создают длинные повторяющиеся предложения в проектах документов?",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.3.option.0": {
+      "source": "They obscure the core issue being communicated.",
+      "text": "Они размывают суть излагаемой проблемы.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.3.option.1": {
+      "source": "They make the text too short.",
+      "text": "Они делают текст слишком коротким.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.quiz.3.option.2": {
+      "source": "They eliminate nominalizations.",
+      "text": "Они устраняют номинализации.",
+      "action": "translate"
+    },
+    "lesson.bipa5-11-04.task": {
+      "source": "Rewrite four conversational Indonesian sentences into formal policy prose using adjective + -nya nominalization and three inter-sentence connectors (Selain itu, Sebaliknya, Oleh karena itu).",
+      "text": "Перепишите четыре разговорных индонезийских предложения в стиле официального политического текста, используя номинализацию прилагательное + -nya и три межфразовые связки (Selain itu, Sebaliknya, Oleh karena itu).",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.title": {
+      "source": "Indonesian proverbs (peribahasa) in persuasive speech",
+      "text": "Индонезийские пословицы (peribahasa) в убеждающей речи",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.subtitle": {
+      "source": "Interpret and deploy classic Indonesian proverbs naturally in formal and everyday contexts.",
+      "text": "Интерпретируйте и естественно используйте классические индонезийские пословицы в официальных и повседневных ситуациях.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.dialogue.0": {
+      "source": "In the deliberation forum earlier, the proverb “where the earth is trodden, there the sky is upheld” immediately defused tension between the central team and regional delegates.",
+      "text": "На форуме для обсуждения пословица «где ступает земля, там и небо поддерживается» сразу сняла напряжение между центральной командой и региональными делегатами.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.dialogue.1": {
+      "source": "That proverb is very apt because it reminds us to respect local customs and wisdom wherever we work.",
+      "text": "Эта пословица очень уместна, потому что напоминает нам уважать местные обычаи и мудрость, где бы мы ни работали.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.dialogue.2": {
+      "source": "Likewise, the principle “heavy carried together on the shoulder, light carried together in hand” sums up an ethos of solidarity without needing a lengthy explanation.",
+      "text": "Точно так же принцип «тяжёлое несём вместе на плече, лёгкое несём вместе в руке» передаёт дух солидарности без длинных объяснений.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.dialogue.3": {
+      "source": "Mastery of proverbs truly enriches expressive power, provided they are chosen carefully so they feel natural rather than forced.",
+      "text": "Владение пословицами действительно обогащает выразительность речи при условии, что они подобраны тщательно и звучат естественно, а не надуманно.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.notes.0.title": {
+      "source": "Pragmatic role of peribahasa",
+      "text": "Прагматическая роль peribahasa",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.notes.0.body": {
+      "source": "Indonesian proverbs encode shared cultural ethics—adaptability (di mana bumi dipijak…), solidarity (berat sama dipikul…), and humility (seperti ilmu padi: makin berisi makin merunduk).",
+      "text": "Индонезийские пословицы кодируют общую культурную этику — умение адаптироваться (di mana bumi dipijak…), солидарность (berat sama dipikul…) и скромность (seperti ilmu padi: makin berisi makin merunduk).",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.notes.1.title": {
+      "source": "Register calibration",
+      "text": "Калибровка стиля",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.notes.1.body": {
+      "source": "Using one well-placed proverb in a speech or essay signals BIPA 6 cultural fluency, whereas stringing several together sounds artificial.",
+      "text": "Одна уместная пословица в речи или эссе показывает культурное владение языком уровня BIPA 6, а нагромождение нескольких подряд звучит искусственно.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.0": {
+      "source": "Proverb / traditional saying",
+      "text": "Пословица / традиционное изречение",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.1": {
+      "source": "Local wisdom",
+      "text": "Местная мудрость",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.2": {
+      "source": "To defuse tension / break the ice",
+      "text": "Снять напряжение / разрядить обстановку",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.3": {
+      "source": "Ethos of solidarity",
+      "text": "Дух солидарности",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.4": {
+      "source": "Expressive power",
+      "text": "Выразительность / сила выражения",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.words.5": {
+      "source": "Forced / contrived",
+      "text": "Натянутый / надуманный",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.0.question": {
+      "source": "What ethic does “di mana bumi dipijak, di situ langit dijunjung” convey?",
+      "text": "Какую этическую норму передаёт «di mana bumi dipijak, di situ langit dijunjung»?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.0.option.0": {
+      "source": "Respecting the customs and norms of the place where you live or work.",
+      "text": "Уважение к обычаям и нормам того места, где вы живёте или работаете.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.0.option.1": {
+      "source": "Never traveling away from one’s hometown.",
+      "text": "Отказ от путешествий за пределы родного города.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.0.option.2": {
+      "source": "Prioritizing central rules over local traditions.",
+      "text": "Приоритет центральных правил над местными традициями.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.1.question": {
+      "source": "What does “berat sama dipikul, ringan sama dijinjing” symbolize?",
+      "text": "Что символизирует «berat sama dipikul, ringan sama dijinjing»?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.1.option.0": {
+      "source": "Competing individually for rewards.",
+      "text": "Индивидуальную конкуренцию за награды.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.1.option.1": {
+      "source": "Sharing both heavy burdens and light tasks together in solidarity.",
+      "text": "Совместное разделение как тяжёлых бремени, так и лёгких задач в солидарности.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.1.option.2": {
+      "source": "Avoiding difficult work.",
+      "text": "Уклонение от сложной работы.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.2.question": {
+      "source": "What caution does Speaker B give about using proverbs?",
+      "text": "Какое предостережение даёт собеседник B относительно использования пословиц?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.2.option.0": {
+      "source": "Use at least five proverbs in every paragraph.",
+      "text": "Используйте не менее пяти пословиц в каждом абзаце.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.2.option.1": {
+      "source": "Avoid proverbs in formal forums.",
+      "text": "Избегайте пословиц на официальных форумах.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.2.option.2": {
+      "source": "Choose them carefully so they feel natural and not forced.",
+      "text": "Выбирайте их тщательно, чтобы они звучали естественно и не надуманно.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.3.question": {
+      "source": "What does daya ungkap mean?",
+      "text": "Что означает выражение daya ungkap?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.3.option.0": {
+      "source": "Expressive power",
+      "text": "Выразительность / сила выражения",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.3.option.1": {
+      "source": "Legal authority",
+      "text": "Юридические полномочия",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.quiz.3.option.2": {
+      "source": "Physical endurance",
+      "text": "Физическая выносливость",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-01.task": {
+      "source": "Write a 200-word Indonesian speech excerpt for a cross-cultural gathering that weaves in two authentic peribahasa naturally and explains their relevance to modern collaboration.",
+      "text": "Напишите отрывок речи объёмом 200 слов на индонезийском языке для межкультурной встречи, естественно вплетая две подлинные peribahasa и объясняя их актуальность для современного сотрудничества.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.title": {
+      "source": "The art of pantun: sampiran, isi & social warmth",
+      "text": "Искусство pantun: sampiran, isi и социальная теплота",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.subtitle": {
+      "source": "Analyze the four-line structure of pantun and craft original verses for Indonesian occasions.",
+      "text": "Анализируйте четырёхстрочную структуру pantun и создавайте оригинальные стихи для индонезийских мероприятий.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.dialogue.0": {
+      "source": "Why do many speakers in Indonesia like to open or close a formal speech with a stanza of pantun?",
+      "text": "Почему многие выступающие в Индонезии любят начинать или заканчивать официальную речь строфой pantun?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.dialogue.1": {
+      "source": "Because pantun blends precise a-b-a-b rhyme with social warmth so the forum atmosphere feels friendlier and more cultured.",
+      "text": "Потому что pantun сочетает точную перекрёстную рифму a-b-a-b с душевной теплотой, благодаря чему атмосфера форума становится дружелюбнее и культурнее.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.dialogue.2": {
+      "source": "The first two lines serve as the sampiran building images of nature or daily life, while the final two lines deliver the isi or core message.",
+      "text": "Первые две строки служат sampiran, создавая образы природы или повседневной жизни, а последние две передают isi — основную мысль.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.dialogue.3": {
+      "source": "Right, and the beauty of pantun emerges precisely when the sampiran and isi interlock musically without sounding preachy to listeners.",
+      "text": "Да, и красота pantun раскрывается именно тогда, когда sampiran и isi музыкально переплетаются, не звуча назидательно для слушателей.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.notes.0.title": {
+      "source": "Pantun anatomy",
+      "text": "Строение pantun",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.notes.0.body": {
+      "source": "A traditional pantun has four lines of 8–12 syllables with cross-rhyme (a-b-a-b): lines 1–2 are the sampiran (poetic lead-in), and lines 3–4 are the isi (meaning/advice/humor).",
+      "text": "Традиционный pantun состоит из четырёх строк по 8–12 слогов с перекрёстной рифмой (a-b-a-b): строки 1–2 — это sampiran (поэтический зачин), а строки 3–4 — isi (смысл/совет/юмор).",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.notes.1.title": {
+      "source": "Living diplomatic & ceremonial craft",
+      "text": "Живое дипломатическое и церемониальное искусство",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.notes.1.body": {
+      "source": "Recognized by UNESCO (2020), pantun remains vibrant in weddings (balas pantun), university openings, and diplomatic speeches across Indonesia and the Malay world.",
+      "text": "Признанный ЮНЕСКО (2020), pantun остаётся живой традицией на свадьбах (balas pantun), открытиях университетов и в дипломатических речах по всей Индонезии и малайскому миру.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.0": {
+      "source": "A stanza of pantun",
+      "text": "Строфа pantun",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.1": {
+      "source": "Opening two-line poetic lead-in of a pantun",
+      "text": "Первые две строки — поэтический зачин pantun",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.2": {
+      "source": "Concluding two-line core message of a pantun",
+      "text": "Заключительные две строки — основная мысль pantun",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.3": {
+      "source": "Line of verse",
+      "text": "Стихотворная строка",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.4": {
+      "source": "Cross-rhyme (a-b-a-b)",
+      "text": "Перекрёстная рифма (a-b-a-b)",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.words.5": {
+      "source": "To lecture / sound preachy",
+      "text": "Поучать / звучать назидательно",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.0.question": {
+      "source": "What is the function of the first two lines (sampiran) of a pantun?",
+      "text": "Какова функция первых двух строк (sampiran) в pantun?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.0.option.0": {
+      "source": "To state legal citations.",
+      "text": "Приводить юридические ссылки.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.0.option.1": {
+      "source": "To set imagery and musical rhyme leading into the message.",
+      "text": "Создавать образы и музыкальную рифму, подводящую к основной мысли.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.0.option.2": {
+      "source": "To summarize the speaker’s biography.",
+      "text": "Кратко излагать биографию выступающего.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.1.question": {
+      "source": "What rhyme scheme defines a classic four-line pantun?",
+      "text": "Какая схема рифмовки определяет классический четырёхстрочный pantun?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.1.option.0": {
+      "source": "a-a-b-b only.",
+      "text": "Только a-a-b-b.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.1.option.1": {
+      "source": "Unrhymed free verse.",
+      "text": "Нерифмованный верлибр.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.1.option.2": {
+      "source": "a-b-a-b (cross-rhyme).",
+      "text": "a-b-a-b (перекрёстная рифма).",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.2.question": {
+      "source": "Why do Indonesian public speakers use pantun in formal events?",
+      "text": "Почему индонезийские ораторы используют pantun на официальных мероприятиях?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.2.option.0": {
+      "source": "To create social warmth and cultural resonance without sounding preachy.",
+      "text": "Чтобы создать атмосферу теплоты и культурного отклика, не звуча назидательно.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.2.option.1": {
+      "source": "Because prose speeches are prohibited.",
+      "text": "Потому что прозаические речи запрещены.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.2.option.2": {
+      "source": "To shorten the event by skipping introductions.",
+      "text": "Чтобы сократить мероприятие, пропустив вступление.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.3.question": {
+      "source": "What does menggurui mean?",
+      "text": "Что означает глагол menggurui?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.3.option.0": {
+      "source": "To applaud warmly",
+      "text": "Горячо аплодировать",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.3.option.1": {
+      "source": "To sound preachy / patronizing",
+      "text": "Звучать назидательно / поучающе",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.quiz.3.option.2": {
+      "source": "To recite from memory",
+      "text": "Читать наизусть",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-02.task": {
+      "source": "Compose two original Indonesian pantun stanzas (a-b-a-b rhyme, 8–12 syllables per line): one to open a cultural seminar and one to thank hosts at the end of a visit.",
+      "text": "Сочините две оригинальные строфы индонезийского pantun (рифма a-b-a-b, 8–12 слогов в строке): одну для открытия культурного семинара и одну для благодарности хозяевам в конце визита.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.title": {
+      "source": "From Balai Pustaka to contemporary Indonesian literature",
+      "text": "От Balai Pustaka до современной индонезийской литературы",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.subtitle": {
+      "source": "Trace thematic shifts and stylistic voices across eras of Indonesian literary history.",
+      "text": "Прослеживайте тематические сдвиги и стилистические голоса в разные эпохи истории индонезийской литературы.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.dialogue.0": {
+      "source": "If we trace Indonesian literary history, Balai Pustaka-era novels of the 1920s often highlighted the clash between old custom and the aspirations of youth.",
+      "text": "Если проследить историю индонезийской литературы, романы эпохи Balai Pustaka 1920-х годов часто подчёркивали столкновение старых обычаев и стремлений молодёжи.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.dialogue.1": {
+      "source": "Entering the 1945 Generation, Chairil Anwar’s poetry broke through sentimental phrasing with direct, dense diction full of vitality.",
+      "text": "В поколении 1945 года поэзия Chairil Anwar прорвала сентиментальную манеру прямой, плотной лексикой, полной жизненной силы.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.dialogue.2": {
+      "source": "Meanwhile, contemporary writers frequently blend local history, collective memory, and social critique with fluid, layered Indonesian.",
+      "text": "Тем временем современные писатели часто соединяют местную историю, коллективную память и социальную критику с гибким, многослойным индонезийским языком.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.dialogue.3": {
+      "source": "Reading across literary generations like that reveals that Indonesian keeps evolving alongside the anxieties and hopes of each era.",
+      "text": "Чтение произведений разных литературных поколений показывает, что индонезийский язык продолжает развиваться вместе с тревогами и надеждами каждой эпохи.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.notes.0.title": {
+      "source": "Literary generations (angkatan sastra)",
+      "text": "Литературные поколения (angkatan sastra)",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.notes.0.body": {
+      "source": "Key milestones include Balai Pustaka (1920s, e.g., Siti Nurbaya), Pujangga Baru (1930s), Angkatan ’45 (Chairil Anwar, Idrus), and modern/contemporary voices exploring regional memory and global themes.",
+      "text": "Ключевые вехи включают Balai Pustaka (1920-е, например Siti Nurbaya), Pujangga Baru (1930-е), Angkatan ’45 (Chairil Anwar, Idrus) и современные голоса, исследующие региональную память и глобальные темы.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.notes.1.title": {
+      "source": "Stylistic analysis vocabulary",
+      "text": "Лексика стилистического анализа",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.notes.1.body": {
+      "source": "Diksi (diction), lugas (direct/unadorned), mendayu-dayu (melodramatic/sentimental), and berlapis (layered) equip BIPA 6 learners to discuss literary style with precision.",
+      "text": "Слова diksi (подбор слов/лексика), lugas (прямой/неприукрашенный), mendayu-dayu (мелодраматичный/сентиментальный) и berlapis (многослойный) помогают учащимся BIPA 6 точно обсуждать литературный стиль.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.0": {
+      "source": "Indonesian literature",
+      "text": "Индонезийская литература",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.1": {
+      "source": "Clash of custom / tradition",
+      "text": "Столкновение обычаев / традиций",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.2": {
+      "source": "Diction / word choice",
+      "text": "Подбор слов / лексика",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.3": {
+      "source": "Direct / unadorned",
+      "text": "Прямой / неприукрашенный",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.4": {
+      "source": "Collective memory",
+      "text": "Коллективная память",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.words.5": {
+      "source": "Anxieties of an era",
+      "text": "Тревоги эпохи",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.0.question": {
+      "source": "What central conflict characterized many 1920s Balai Pustaka novels?",
+      "text": "Какой центральный конфликт был характерен для многих романов Balai Pustaka 1920-х годов?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.0.option.0": {
+      "source": "Space exploration and robotics.",
+      "text": "Исследование космоса и робототехника.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.0.option.1": {
+      "source": "International maritime trade law.",
+      "text": "Международное морское торговое право.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.0.option.2": {
+      "source": "The clash between traditional custom and youth aspirations.",
+      "text": "Столкновение традиционных обычаев и стремлений молодёжи.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.1.question": {
+      "source": "How did Chairil Anwar’s Angkatan ’45 style differ from earlier sentimental poetry?",
+      "text": "Чем стиль Chairil Anwar из Angkatan ’45 отличался от более ранней сентиментальной поэзии?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.1.option.0": {
+      "source": "He used direct, dense, vital diction rather than melodramatic phrasing.",
+      "text": "Он использовал прямую, плотную, живую лексику вместо мелодраматичных фраз.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.1.option.1": {
+      "source": "He wrote exclusively in rhyme-bound pantun.",
+      "text": "Он писал исключительно в форме рифмованных pantun.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.1.option.2": {
+      "source": "He avoided contemporary themes completely.",
+      "text": "Он полностью избегал современных тем.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.2.question": {
+      "source": "What does diksi mean?",
+      "text": "Что означает слово diksi?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.2.option.0": {
+      "source": "Page numbering",
+      "text": "Нумерация страниц",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.2.option.1": {
+      "source": "Diction / word choice",
+      "text": "Подбор слов / лексика",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.2.option.2": {
+      "source": "Book cover design",
+      "text": "Дизайн обложки книги",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.3.question": {
+      "source": "What insight comes from reading across literary generations?",
+      "text": "Какой вывод следует из чтения произведений разных литературных поколений?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.3.option.0": {
+      "source": "That literary language never changes over time.",
+      "text": "Что литературный язык никогда не меняется со временем.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.3.option.1": {
+      "source": "That contemporary writers ignore local history.",
+      "text": "Что современные писатели игнорируют местную историю.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.quiz.3.option.2": {
+      "source": "That Indonesian continuously evolves with each era’s anxieties and hopes.",
+      "text": "Что индонезийский язык непрерывно развивается вместе с тревогами и надеждами каждой эпохи.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-03.task": {
+      "source": "Write a 200-word Indonesian literary commentary comparing two eras or works of Indonesian literature, analyzing diksi, theme, and social context.",
+      "text": "Напишите литературный комментарий объёмом 200 слов на индонезийском языке, сравнивая две эпохи или два произведения индонезийской литературы с анализом diksi, темы и социального контекста.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.title": {
+      "source": "Stylistic emphasis (yang + -lah) & BIPA cultural diplomacy",
+      "text": "Стилистическое выделение (yang + -lah) и культурная дипломатия BIPA",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.subtitle": {
+      "source": "Use cleft focus structures and articulate Indonesia’s language diplomacy abroad.",
+      "text": "Используйте расщеплённые фокусные конструкции и рассказывайте о языковой дипломатии Индонезии за рубежом.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.dialogue.0": {
+      "source": "Through BIPA programs at universities worldwide, it is the Indonesian language that now serves as a primary gateway for international students to understand Southeast Asian dynamics.",
+      "text": "Благодаря программам BIPA в университетах по всему миру именно индонезийский язык сегодня служит главными вратами для иностранных студентов к пониманию динамики Юго-Восточной Азии.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.dialogue.1": {
+      "source": "Quite a few BIPA alumni also go on to serve as bridges of cultural diplomacy, literary translators, and researchers in archipelago studies.",
+      "text": "Немало выпускников BIPA также становятся мостами культурной дипломатии, литературными переводчиками и исследователями в области архипелаговедения.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.dialogue.2": {
+      "source": "The recognition of Indonesian as an official language of the UNESCO General Conference in late 2023 further underscored that strategic standing.",
+      "text": "Признание индонезийского языка официальным языком Генеральной конференции ЮНЕСКО в конце 2023 года ещё больше укрепило этот стратегический статус.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.dialogue.3": {
+      "source": "Ultimately, it is language mastery that opens a space for equal dialogue among nations, reaching far beyond the mere ability to translate words.",
+      "text": "В конечном счёте именно владение языком открывает пространство для равноправного диалога между народами, выходя далеко за рамки простого умения переводить слова.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.notes.0.title": {
+      "source": "Focus fronting with -lah + yang (SKL BIPA 6)",
+      "text": "Вынесение фокуса с помощью -lah + yang (SKL BIPA 6)",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.notes.0.body": {
+      "source": "Attaching -lah to a fronted subject followed by yang creates high-register rhetorical focus: bahasa Indonesialah yang menjadi pintu masuk… (“it is specifically Indonesian that serves as the gateway…”).",
+      "text": "Присоединение -lah к вынесенному вперёд подлежащему с последующим yang создаёт риторический акцент высокого стиля: bahasa Indonesialah yang menjadi pintu masuk… («именно индонезийский язык становится вратами…»).",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.notes.1.title": {
+      "source": "UNESCO General Conference recognition",
+      "text": "Признание Генеральной конференцией ЮНЕСКО",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.notes.1.body": {
+      "source": "In November 2023, the 42nd UNESCO General Conference designated Bahasa Indonesia as an official language of the General Conference—a milestone in Indonesia’s internasionalisasi bahasa Indonesia.",
+      "text": "В ноябре 2023 года 42-я Генеральная конференция ЮНЕСКО утвердила Bahasa Indonesia в качестве официального языка Генеральной конференции — важная веха в internasionalisasi bahasa Indonesia.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.0": {
+      "source": "Cultural diplomacy",
+      "text": "Культурная дипломатия",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.1": {
+      "source": "Primary gateway",
+      "text": "Главные врата / входная дверь",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.2": {
+      "source": "Archipelago / Indonesian studies",
+      "text": "Архипелаговедение / индонезиеведение",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.3": {
+      "source": "UNESCO General Conference",
+      "text": "Генеральная конференция ЮНЕСКО",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.4": {
+      "source": "To underscore / reaffirm",
+      "text": "Подчеркнуть / подтвердить",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.words.5": {
+      "source": "Equal dialogue",
+      "text": "Равноправный диалог",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.0.question": {
+      "source": "What rhetorical effect does “bahasa Indonesialah yang…” create?",
+      "text": "Какой риторический эффект создаёт конструкция «bahasa Indonesialah yang…»?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.0.option.0": {
+      "source": "It places strong, formal focus on Indonesian as the specific gateway.",
+      "text": "Она делает сильный, торжественный акцент именно на индонезийском языке как на вратах.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.0.option.1": {
+      "source": "It turns the sentence into a casual question.",
+      "text": "Она превращает предложение в разговорный вопрос.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.0.option.2": {
+      "source": "It negates the subject.",
+      "text": "Она отрицает подлежащее.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.1.question": {
+      "source": "What international milestone is cited from late 2023?",
+      "text": "Какая международная веха конца 2023 года упоминается в тексте?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.1.option.0": {
+      "source": "BIPA programs were reduced to three levels.",
+      "text": "Программы BIPA были сокращены до трёх уровней.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.1.option.1": {
+      "source": "Indonesian was recognized as an official language of the UNESCO General Conference.",
+      "text": "Индонезийский язык был признан официальным языком Генеральной конференции ЮНЕСКО.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.1.option.2": {
+      "source": "Indonesian replaced all regional languages in Southeast Asia.",
+      "text": "Индонезийский язык заменил все региональные языки в Юго-Восточной Азии.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.2.question": {
+      "source": "What roles do BIPA alumni often take on according to Speaker B?",
+      "text": "Какие роли часто берут на себя выпускники BIPA по словам собеседника B?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.2.option.0": {
+      "source": "Only tourist guides during summer breaks.",
+      "text": "Только туристических гидов на летних каникулах.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.2.option.1": {
+      "source": "Exclusively software engineers.",
+      "text": "Исключительно инженеров-программистов.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.2.option.2": {
+      "source": "Cultural diplomacy bridges, literary translators, and archipelago-studies researchers.",
+      "text": "Мосты культурной дипломатии, литературных переводчиков и исследователей архипелаговедения.",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.3.question": {
+      "source": "What does mempertegas mean?",
+      "text": "Что означает глагол mempertegas?",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.3.option.0": {
+      "source": "To underscore / reaffirm",
+      "text": "Подчеркнуть / подтвердить",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.3.option.1": {
+      "source": "To postpone",
+      "text": "Отложить",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.quiz.3.option.2": {
+      "source": "To summarize briefly",
+      "text": "Кратко подытожить",
+      "action": "translate"
+    },
+    "lesson.bipa6-11-04.task": {
+      "source": "Write a 200-word Indonesian closing reflection on cultural diplomacy and learning BIPA, using at least two focused -lah + yang cleft sentences.",
+      "text": "Напишите заключительное размышление объёмом 200 слов на индонезийском языке о культурной дипломатии и изучении BIPA, используя не менее двух фокусных предложений с -lah + yang.",
+      "action": "translate"
     }
   }
 }

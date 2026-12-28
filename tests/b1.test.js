@@ -11,12 +11,12 @@ import {b1Catalog} from '../scripts/audio_catalog_b1.mjs';
 
 test('B1 covers all twelve planned units in order with original, complete lessons', () => {
   const b1 = levels.find(({id}) => id === 'BIPA3');
-  assert.equal(b1.units.length, 12);
+  assert.equal(b1.units.length, 13);
   assert.equal(b1Lessons.length, 48);
   assert.equal(new Set(b1Lessons.map(lesson => lesson.title)).size, 48);
   assert.equal(new Set(b1Lessons.map(lesson => lesson.task)).size, 48);
   const legacyDialogue = new Set(lessons.slice(0, 80).flatMap(lesson => lesson.dialogue.map(([, id]) => id)));
-  for (let unit = 0; unit < b1.units.length; unit++) {
+  for (let unit = 0; unit < 12; unit++) {
     const group = lessonsForUnit('BIPA3', unit);
     assert.equal(group.length, 4);
     for (const [slot, lesson] of group.entries()) {
@@ -56,7 +56,7 @@ test('A1 and A2 curriculum, progress and saved vocabulary remain available with 
   });
   assert.deepEqual(vocabularyCards(updated.cards).map(card => card.id), ['Halo', 'Biasanya', 'Awalnya']);
   for (const prior of ['bipa1', 'bipa2']) {
-    assert.equal(lessons.filter(({id}) => id.startsWith(prior + '-')).length, 40);
+    assert.equal(lessons.filter(({id}) => id.startsWith(prior + '-')).length, 44);
   }
 });
 

@@ -1,6 +1,6 @@
 import {lessons} from '../src/curriculum.js';
 import {audioKey,normalize,voices,texts as a1Texts} from './audio_catalog.mjs';
-export const a2References=lessons.filter(l=>l.id.startsWith('bipa2-')).flatMap(l=>[
+export const a2References=lessons.filter(l=>/^bipa2-(0[1-9]|10)-/.test(l.id)).flatMap(l=>[
   ...l.words.map(([text])=>({lesson:l.id,text:normalize(text),kind:'word'})),
   ...l.dialogue.map(([speaker,text])=>({lesson:l.id,text:normalize(text),kind:'dialogue',speaker}))
 ]);

@@ -1,5 +1,5 @@
 // Official Indonesian BIPA curriculum alignment layer.
-// Grounds HaloIndo's 7-level, 74-unit syllabus in SKL BIPA
+// Grounds HaloIndo's 7-level, 80-unit syllabus in SKL BIPA
 // (Permendikbud No. 27 Tahun 2017) grammar progression and
 // Sahabatku Indonesia Wawasan Keindonesiaan cultural insights.
 
@@ -801,6 +801,66 @@ export const bipaUnitGuides = {
   },
 
   // === BIPA 7 (10 units — Sahabatku Indonesia BIPA 7) ===
+  'BIPA1-11': {
+    sklGrammar: {
+      title: 'Pelafalan Baku (e Pepet/Taling, ng/ny), Sapaan & Negasi bukan/tidak/belum',
+      explanation: 'Directly trains SKL BIPA 1 phonological contrasts (sepeda vs sate, bunga, nyanyi), polite kinship address terms (Bapak/Ibu/Kak/Mas/Mbak), and the three-way negation contrast between bukan, tidak, and belum.'
+    },
+    wawasan: {
+      title: 'Tata Krama Sapaan, Pamit, Tangan Kanan & Tradisi Oleh-Oleh',
+      explanation: 'Reflects Sahabatku Indonesia BIPA 1 foundations: addressing elders respectfully, announcing departure with pamit, offering items with the right hand, and sharing oleh-oleh from travels.'
+    }
+  },
+  'BIPA2-11': {
+    sklGrammar: {
+      title: 'Ungkapan Musim Tropis, Perbandingan lebih…daripada/paling & ber-/meN-',
+      explanation: 'Consolidates SKL BIPA 2 weather expressions (turun hujan, gerah), polite advice (sebaiknya), comparative/superlative degrees (lebih harum daripada, paling menyegarkan), and everyday ber- vs meN- verbs.'
+    },
+    wawasan: {
+      title: 'Dua Musim Tropis Indonesia & Ragam Kuliner Nusantara',
+      explanation: 'Aligned with Sahabatku Indonesia BIPA 2 themes: adapting clothing to musim hujan and musim kemarau, and navigating iconic regional flavors from rendang and soto Betawi to gudeg and sate lilit.'
+    }
+  },
+  'BIPA3-13': {
+    sklGrammar: {
+      title: 'Pasif di-, Pasif Persona (sudah saya pesan) & Kontras meN-…-kan vs meN-…-i',
+      explanation: 'Targets core SKL BIPA 3 morphology: distinguishing third-person di- passives from first/second-person pasif persona, and separating causative/transfer -kan verbs from locative/target -i verbs.'
+    },
+    wawasan: {
+      title: 'Pariwisata Nusantara, Mudik Lebaran, Nyepi & 17 Agustus',
+      explanation: 'Aligned with Sahabatku Indonesia BIPA 3 cultural units: responsible marine eco-tourism across Indonesia’s three time zones and understanding major national celebrations from mudik to Nyepi and Independence Day.'
+    }
+  },
+  'BIPA4-13': {
+    sklGrammar: {
+      title: 'Pasif Ketidaksengajaan ter-, Konfiks Adversatif ke-…-an & Benefaktif meN-…-kan',
+      explanation: 'Focuses on SKL BIPA 4 nuanced verb voice: accidental/stative ter- (tertinggal), adversative ke-…-an (kehujanan, kehabisan), benefactive meN-…-kan (membelikan, membawakan), and counter-expectation padahal.'
+    },
+    wawasan: {
+      title: 'Warisan Takbenda (Batik, Wayang, Gamelan), Layanan Imigrasi & Gotong Royong',
+      explanation: 'Aligned with Sahabatku Indonesia BIPA 4 civic and heritage topics: UNESCO-recognized Indonesian arts, practical KITAS/immigration counter interactions, and RT/RW kerja bakti mutual cooperation.'
+    }
+  },
+  'BIPA5-11': {
+    sklGrammar: {
+      title: 'Perluasan Klausa Relatif yang, Nominalisasi peN-…-an/per-…-an & Kohesi Wacana',
+      explanation: 'Trains SKL BIPA 5 academic and civic prose: dense noun phrases via nested yang clauses, policy nominalizations (pembangunan, pemberdayaan, pemerataan), bukan…melainkan contrasts, and inter-sentence connectors.'
+    },
+    wawasan: {
+      title: 'Sumpah Pemuda 1928, Bhinneka Tunggal Ika & Konektivitas Maritim Nusantara',
+      explanation: 'Aligned with Sahabatku Indonesia BIPA 5 historical and socio-economic themes: how Malay became the inclusive bahasa persatuan, living pluralism from Kakawin Sutasoma, and eastern-western sea-toll logistics.'
+    }
+  },
+  'BIPA6-11': {
+    sklGrammar: {
+      title: 'Penonjolan Fokus (-lah + yang), Gaya Bahasa Sastra & Retorika Peribahasa/Pantun',
+      explanation: 'Exercises SKL BIPA 6 stylistic mastery: cleft focus fronting (bahasa Indonesialah yang…), calibrated proverb deployment, pantun a-b-a-b structure, and literary diction analysis across Indonesian eras.'
+    },
+    wawasan: {
+      title: 'Peribahasa, Pantun UNESCO, Sastra Lintas Angkatan & Diplomasi Budaya BIPA',
+      explanation: 'Aligned with Sahabatku Indonesia BIPA 6 literary and diplomatic themes: from Balai Pustaka and Chairil Anwar to contemporary authors and the 2023 UNESCO General Conference recognition of Bahasa Indonesia.'
+    }
+  },
   'BIPA7-1': {
     sklGrammar: {
       title: 'Modalitas Diplomatik & Konstruksi Konsesi Bersyarat (Negosiasi)',

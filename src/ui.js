@@ -27,7 +27,7 @@ export function updateShell(document, selected) {
   setText('.skip', t('Skip to content'));
   setText('.loading-state', t('Loading HaloIndo…'));
   setText('.language-shortcut span', selected.native);
-  setText('.side-foot small', t('BIPA 1–7 · 74 units'));
+  setText('.side-foot small', t('BIPA 1–7 · 80 units'));
   document.querySelector('.brand').setAttribute('aria-label', t('HaloIndo home'));
   document.querySelector('.language-shortcut').setAttribute('aria-label', t('Explanation language: {language}', {language:selected.native}));
   document.querySelector('#nav').setAttribute('aria-label', t('Main navigation'));

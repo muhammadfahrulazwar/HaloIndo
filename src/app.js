@@ -302,7 +302,7 @@ function home(){
   </div>
   <div class="j-right">${unitPanel(next)}${dailyWord(next)}</div>
  </div></div>
- <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 74 units")}</small></span></span></summary>${levelCards(level.id)}</details><a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a></section>`
+ <section class="learn-library"><h2>${h("Learn at your pace")}</h2><details class="quiet-disclosure path-section"><summary><span>${bookIcon}<span><strong>${h("Browse all levels")}</strong><small>${h("BIPA 1–7 · 80 units")}</small></span></span></summary>${levelCards(level.id)}</details><a class="today-row exam-shortcut" href="#exam"><span class="today-icon exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 3 3 5-5M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>${h("Level exams")}</strong><small>${h("BIPA 1–7 practice assessments")}</small></span>${arrowIcon}</a></section>`
 }
 function sklPanel(levelId){
   const p=bipaLevelProfile(levelId);if(!p)return '';

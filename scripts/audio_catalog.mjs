@@ -3,7 +3,7 @@ import {lessons} from '../src/curriculum.js';
 export const voices = {nina:{name:'Nina',gender:'female',release:'v2.6.0'},omar:{name:'Omar',gender:'male',release:'v2.7.0'}};
 export const normalize=text=>text.normalize('NFC').trim().replace(/\s+/gu,' ');
 export const audioKey=text=>createHash('sha256').update(normalize(text)).digest('hex').slice(0,24);
-export const references=lessons.filter(l=>l.id.startsWith('bipa1-')).flatMap(l=>[
+export const references=lessons.filter(l=>/^bipa1-(0[1-9]|10)-/.test(l.id)).flatMap(l=>[
   ...l.words.map(([text])=>({lesson:l.id,text:normalize(text),kind:'word'})),
   ...l.dialogue.map(([speaker,text])=>({lesson:l.id,text:normalize(text),kind:'dialogue',speaker}))
 ]);

@@ -10,8 +10,8 @@ const get=(obj,path)=>path.reduce((x,k)=>x[k],obj);
 
 test('Catalog includes all seven BIPA levels, 296 lessons, seven exams and every exposed content field',()=>{
   assert.equal(sourceData.levels.length,7);
-  assert.equal(sourceData.levels.reduce((n,l)=>n+l.units.length,0),74);
-  assert.equal(sourceData.lessons.length,296);
+  assert.equal(sourceData.levels.reduce((n,l)=>n+l.units.length,0),80);
+  assert.equal(sourceData.lessons.length,320);
   assert.equal(sourceData.exams.length,7);
   assert.ok(contentCatalog.length>10500);
   assert.equal(new Set(contentCatalog.map(r=>r.key)).size,contentCatalog.length);
@@ -49,12 +49,12 @@ test('Every locale preserves migrated BIPA 1-3 lessons with zero stale or invali
     assert.deepEqual(audit.invalid,[]);assert.deepEqual(audit.stale,[]);assert.deepEqual(audit.unknown,[]);
     const present=new Set(audit.valid);
     assert.ok(required.every(r=>present.has(r.key)),locale);
-    assert.equal(coverage.levels[0].lessonsComplete,40);
-    assert.equal(coverage.levels[0].unitsComplete,10);
-    assert.equal(coverage.levels[1].lessonsComplete,40);
-    assert.equal(coverage.levels[1].unitsComplete,10);
-    assert.equal(coverage.levels[2].lessonsComplete,48);
-    assert.equal(coverage.levels[2].unitsComplete,12);
+    assert.equal(coverage.levels[0].lessonsComplete,44);
+    assert.equal(coverage.levels[0].unitsComplete,11);
+    assert.equal(coverage.levels[1].lessonsComplete,44);
+    assert.equal(coverage.levels[1].unitsComplete,11);
+    assert.equal(coverage.levels[2].lessonsComplete,52);
+    assert.equal(coverage.levels[2].unitsComplete,13);
     // Original first-lesson Indonesian answer options must remain verbatim.
     for(const [key,e] of Object.entries(pack.entries)){
       if(/^lesson\.bipa1-01-01\.quiz\.[01]\.option\./.test(key)){

@@ -1,0 +1,214 @@
+{
+  "engine": "ArboTTS (Nina/Omar FP32) via Piper",
+  "piper_version": "1.5.0",
+  "sources": {
+    "nina": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.6.0/arbotts_v2_nina_fp32.onnx",
+      "sha256": "dabb56d8e9b337061362d606d279e07298b363c7522ad21a12aff99b2b30bee1",
+      "config_sha256": "3f28b90e42f8bfde45b00f189708c9b08d51f9b921330e185908945d38ff54ad"
+    },
+    "omar": {
+      "model": "https://github.com/ARBO-TEAM/arboTTS/releases/download/v2.7.0/arbotts_v2_omar_fp32.onnx",
+      "sha256": "b95cdac834254e9772a48a8c033dfc903b6e6c187bacd981480e8901c9dd69c6",
+      "config_sha256": "ac997e219c0b8d31d3802265663f6af4d44145a0f7a9541a8b490f4e905acda6"
+    }
+  },
+  "attribution": "ArboTTS by ARBO-TEAM; see docs/A1_AUDIO.md",
+  "synthesis": {
+    "length_scale": 1.12,
+    "volume": 0.8
+  },
+  "format": "MP3 48 kbps mono 22050 Hz",
+  "pilot": [
+    {
+      "text": "Selamat pagi, Bu. Bagaimana cara membaca kata sepeda dan sate?",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/0305c407d6a2f66a1d6fb769.mp3",
+      "bytes": 28126,
+      "duration": 4.65,
+      "sha256": "f1e186538ce1fe7bfacf6bdf114e0880d5b55a8e235e1ad44f83d8b277db6896"
+    },
+    {
+      "text": "Selamat pagi, Bu. Bagaimana cara membaca kata sepeda dan sate?",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/0305c407d6a2f66a1d6fb769.mp3",
+      "bytes": 26715,
+      "duration": 4.415,
+      "sha256": "4018eee1b2c491f2ebe5825a2893e760f75bc5a464a3be4fa15a1504254cdccc"
+    },
+    {
+      "text": "Huruf e pada sepeda dibaca lemah, sedangkan pada sate dibaca jelas seperti é.",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/b1db52c635c1ddf755a78ce8.mp3",
+      "bytes": 38313,
+      "duration": 6.348,
+      "sha256": "36eb360c63132125fe47f1281821e3818399ea75ac6b69d54673968f646a0618"
+    },
+    {
+      "text": "Huruf e pada sepeda dibaca lemah, sedangkan pada sate dibaca jelas seperti é.",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/b1db52c635c1ddf755a78ce8.mp3",
+      "bytes": 35022,
+      "duration": 5.799,
+      "sha256": "137ab7e21fc5cf92ad292239987edc6cb1eb37cda5d22150fddc76019dbd8fd0"
+    },
+    {
+      "text": "Lalu bagaimana bunyi ng dan ny pada kata bunga dan nyanyi?",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/eef367c8c237297cbbf12d6a.mp3",
+      "bytes": 22483,
+      "duration": 3.709,
+      "sha256": "5b5e3a8eff46c95a431bb9b71d25f855c58ed366eb8919349cada3c1694c12ad"
+    },
+    {
+      "text": "Lalu bagaimana bunyi ng dan ny pada kata bunga dan nyanyi?",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/eef367c8c237297cbbf12d6a.mp3",
+      "bytes": 24521,
+      "duration": 4.049,
+      "sha256": "396fb17f0ee8b2109db1e3913b0e2e0b98bc3622bcaf72fbbf8b7b8d2a0a02fd"
+    },
+    {
+      "text": "Keduanya dibaca sebagai satu bunyi lembut, bukan dipisah satu per satu.",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/08c42725d8fe5773633ba59c.mp3",
+      "bytes": 30320,
+      "duration": 5.016,
+      "sha256": "f1babf1e95d71f20d04360dcbfa44ce39aa18fbd0c5649f0be8ec0329ef0babd"
+    },
+    {
+      "text": "Keduanya dibaca sebagai satu bunyi lembut, bukan dipisah satu per satu.",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/08c42725d8fe5773633ba59c.mp3",
+      "bytes": 33141,
+      "duration": 5.486,
+      "sha256": "c41bf24891ad840f77e8c79dbda5a1b91719fc74ff4844a53b2cfd75d8cb7da1"
+    },
+    {
+      "text": "Permisi, Pak. Apakah ruang kelas BIPA ada di lantai dua?",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/6b2a5c408275c8f722a2822a.mp3",
+      "bytes": 24834,
+      "duration": 4.101,
+      "sha256": "1f3a234be57377f1251fa2a18c32d32861c9e44a20c9521f38a3c0f432a75f3d"
+    },
+    {
+      "text": "Permisi, Pak. Apakah ruang kelas BIPA ada di lantai dua?",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/6b2a5c408275c8f722a2822a.mp3",
+      "bytes": 25775,
+      "duration": 4.258,
+      "sha256": "ded2edb2a7610ccd6c6172cb0201ab25937894f9622af0bf31c878e6f0e928c2"
+    },
+    {
+      "text": "Betul, Mbak. Lurus saja, lalu belok kanan dekat perpustakaan.",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/b8f03ae0f20c453016a4cc5f.mp3",
+      "bytes": 32984,
+      "duration": 5.46,
+      "sha256": "0a0247b5e8b101da2f95ea7b497e7c680ae0fc1f5f96fde9be7cf39f6c5250c0"
+    },
+    {
+      "text": "Betul, Mbak. Lurus saja, lalu belok kanan dekat perpustakaan.",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/b8f03ae0f20c453016a4cc5f.mp3",
+      "bytes": 31260,
+      "duration": 5.172,
+      "sha256": "a62fda29c5c3e29277194c7b9b8218649061c34f4da5c35bfeae9ba33c6b3244"
+    },
+    {
+      "text": "Terima kasih banyak, Pak. Boleh saya menyapa staf perpustakaan dengan sebutan Kak?",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/a7b4f5d06160577f71d1b360.mp3",
+      "bytes": 32357,
+      "duration": 5.355,
+      "sha256": "fcb2220337d00373cd33c18f0a08079266741f30c8f81c8ca518372087f19317"
+    },
+    {
+      "text": "Terima kasih banyak, Pak. Boleh saya menyapa staf perpustakaan dengan sebutan Kak?",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/a7b4f5d06160577f71d1b360.mp3",
+      "bytes": 30477,
+      "duration": 5.042,
+      "sha256": "5c017d851f75e0949f61f3d4f458424f4d78270d6f59595791d77249369cfe10"
+    },
+    {
+      "text": "Boleh sekali jika usianya sebaya atau sedikit lebih tua, dan gunakan Bapak atau Ibu untuk orang yang lebih senior.",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/76cbcf713aa814a71aa58d1e.mp3",
+      "bytes": 46620,
+      "duration": 7.732,
+      "sha256": "47b90817a27db3c6f2d7b8b622f8acaefe3f973d912a0380e31288d717682059"
+    },
+    {
+      "text": "Boleh sekali jika usianya sebaya atau sedikit lebih tua, dan gunakan Bapak atau Ibu untuk orang yang lebih senior.",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/76cbcf713aa814a71aa58d1e.mp3",
+      "bytes": 50225,
+      "duration": 8.333,
+      "sha256": "49989c022b501bcc68c5795ec1f615448e3ed33a8ce2889412a2dff95ba6afee"
+    },
+    {
+      "text": "Maaf, apakah kamu sudah makan siang hari ini?",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/c4c886fcb2394c850b06c726.mp3",
+      "bytes": 20602,
+      "duration": 3.396,
+      "sha256": "e7a510477af068c3e3e03312fbf4ed23769971117f90b1b4ba1aa8f22344f677"
+    },
+    {
+      "text": "Maaf, apakah kamu sudah makan siang hari ini?",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/c4c886fcb2394c850b06c726.mp3",
+      "bytes": 21699,
+      "duration": 3.579,
+      "sha256": "72a63ee56c1f8214291851faa91da3e6bcd26b86df87ae05758ddb6f50004026"
+    },
+    {
+      "text": "Belum, saya masih menunggu teman di kantin.",
+      "voice": "nina",
+      "path": "assets/audio/bipasup/nina/0c7330175b7d014faac744a3.mp3",
+      "bytes": 18095,
+      "duration": 2.978,
+      "sha256": "b4eec5062a7e73ed7f385aee74fc0aa24c28e36bbfd8a9c2e649d84fcbca456b"
+    },
+    {
+      "text": "Belum, saya masih menunggu teman di kantin.",
+      "voice": "omar",
+      "path": "assets/audio/bipasup/omar/0c7330175b7d014faac744a3.mp3",
+      "bytes": 18251,
+      "duration": 3.004,
+      "sha256": "704818367d05b4ebf48f03a290b57b4ad3556abe4c5fe4de939efb4c90a84435"
+    }
+  ],
+  "units": 6,
+  "lessons": 24,
+  "vocabulary_entries": 144,
+  "dialogue_lines": 96,
+  "quiz_questions": 96,
+  "practice_tasks": 24,
+  "references": 240,
+  "unique_texts": 240,
+  "new_texts": 217,
+  "reused_texts": 23,
+  "new_clips": 434,
+  "reused_clips": 46,
+  "total_bipasup_clips": 480,
+  "new_bytes": 10049040,
+  "new_duration_seconds": 1658.447,
+  "bipasup_bytes_including_reuse": 10306799,
+  "bipasup_duration_seconds": 1699.667,
+  "total_physical_clips": 5910,
+  "total_physical_bytes": 128812812,
+  "coverage_percent": 100,
+  "native_speaker_review": "pending",
+  "source_commit": "b8099c8cab1f4bc944f1781d16192ba7eeee29da",
+  "actions_run": null,
+  "checks": [
+    "A1/A2/B1/B2/C1/C2/BIPA7 model provenance",
+    "reused clip size and SHA-256",
+    "20-clip pilot",
+    "new MP3 decode, format, bitrate, duration, size, RMS, peak, clipping and SHA-256",
+    "exact coverage and unique physical BIPASUP recordings"
+  ]
+}

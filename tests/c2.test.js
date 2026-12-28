@@ -11,10 +11,10 @@ import {c2Catalog} from '../scripts/audio_catalog_c2.mjs';
 
 test('C2 adds 40 complete original lessons across ten established units', () => {
   const c2 = levels.find(level => level.id === 'BIPA6');
-  assert.equal(c2.units.length, 10);
+  assert.equal(c2.units.length, 11);
   assert.equal(c2Lessons.length, 40);
   const earlier = lessons.filter(lesson => /^bipa[1-5]-/.test(lesson.id));
-  assert.equal(earlier.length, 216);
+  assert.equal(earlier.length, 236);
   const legacyDialogue = new Set(earlier.flatMap(lesson => lesson.dialogue.map(line => line[1])));
   for (const field of ['id', 'title', 'task']) {
     assert.equal(new Set(c2Lessons.map(lesson => lesson[field])).size, 40);

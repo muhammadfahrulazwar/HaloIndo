@@ -35,7 +35,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 
 <div align="center">
 
-| 7 levels | 74 units | 296 lessons | 10 explanation languages |
+| 7 levels | 80 units | 320 lessons | 10 explanation languages |
 | :---: | :---: | :---: | :---: |
 | BIPA 1–7 | Structured topics | Progressive practice | Indonesian as the target language |
 
@@ -73,7 +73,7 @@ The app runs without a backend, account, runtime AI or API key. Learning progres
 | BIPA 7 · Mastery (Paripurna) | Diplomacy, proposals, reports, journalism, literature & scholarship | 10 | 40 |
 | **Total** | | **74** | **296** |
 
-HaloIndo structures its seven-level course around the Indonesian **BIPA 1–7** framework (**SKL BIPA, Permendikbud No. 27 Tahun 2017** and *Sahabatku Indonesia*), including per-level SKL competency profiles, tiered grammar progression, and per-unit **Wawasan Keindonesiaan** cultural notes across all 74 units. Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
+HaloIndo structures its seven-level course around the Indonesian **BIPA 1–7** framework (**SKL BIPA, Permendikbud No. 27 Tahun 2017** and *Sahabatku Indonesia*), including per-level SKL competency profiles, tiered grammar progression, and per-unit **Wawasan Keindonesiaan** cultural notes across all 80 units. Formal educator/native-speaker review and assessment validation remain outstanding. HaloIndo does not issue official CEFR or BIPA certificates.
 
 ## Languages
 

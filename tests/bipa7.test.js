@@ -15,7 +15,7 @@ test('BIPA 7 adds 40 complete original lessons across ten SKL BIPA 7 units', () 
   assert.equal(bipa7.units.length, 10);
   assert.equal(bipa7Lessons.length, 40);
   const earlier = lessons.filter(lesson => /^bipa[1-6]-/.test(lesson.id));
-  assert.equal(earlier.length, 256);
+  assert.equal(earlier.length, 280);
   const legacyDialogue = new Set(earlier.flatMap(lesson => lesson.dialogue.map(line => line[1])));
   for (const field of ['id', 'title', 'task']) {
     assert.equal(new Set(bipa7Lessons.map(lesson => lesson[field])).size, 40);

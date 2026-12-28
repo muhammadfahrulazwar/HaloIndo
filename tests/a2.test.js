@@ -11,7 +11,7 @@ import {audioKey,voices} from '../scripts/audio_catalog.mjs';
 import {calculateScore,parseProgress,recordResult,isComplete} from '../src/progress.js';
 
 test('A2: 40 complete and original lessons, 10 units, meaningful practice and valid keys',()=>{
-  const a2=lessons.filter(l=>l.id.startsWith('bipa2-'));
+  const a2=lessons.filter(l=>/^bipa2-(0[1-9]|10)-/.test(l.id));
   assert.equal(a2.length,40);
   assert.equal(a2.reduce((n,l)=>n+l.words.length,0),298);
   assert.equal(a2.reduce((n,l)=>n+l.dialogue.length,0),160);
